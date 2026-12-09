@@ -589,3 +589,27 @@ a.mini-sub:hover{color:var(--brick);}
 .post-foto{display:block;margin-bottom:8px;}
 .post-img,.post-img-ph{width:100%;max-height:150px;aspect-ratio:16/9;object-fit:cover;background:var(--paper-dim);border:1px solid var(--line);display:block;}
 .post-img-ph{display:flex;align-items:center;justify-content:center;font-family:'Space Mono',monospace;font-size:9px;text-transform:uppercase;color:var(--ink-soft);}
+
+/* ---------- Sites mais acessados ---------- */
+.net-cols.dois{grid-template-columns:repeat(2,minmax(0,1fr));}
+.net-bloco .net-cols{border-top:0;padding-top:0;margin-top:14px;}
+.net-escopo{margin:0 0 4px;font-family:'Fraunces',serif;font-weight:600;font-size:19px;}
+.rank-foto.fav .rank-img{object-fit:contain;padding:14px;background:#fff;}
+@media (max-width: 860px){
+.net-cols.dois{grid-template-columns:1fr;}
+}
+
+/* vídeos em alta: cartão horizontal com miniatura 16:9 */
+.mini-video{flex-basis:min(400px,88vw);}
+.mini-video .mini-foto{flex:0 0 160px;}
+.mini-video .mini-img,.mini-video .mini-img-ph{width:160px;height:90px;}
+
+.rank li.site{grid-template-columns:26px 44px minmax(0,1fr) auto auto;align-items:center;padding:8px 0;}
+.rank li.site .rank-img{width:44px;height:44px;padding:9px;}
+.rank li.site .rank-t{font-size:16px;}
+.net-cols.um{grid-template-columns:1fr;}
+.net-cols.um .net-col{padding:0;border-left:0;}
+.net-cols.um .rank{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:column;grid-template-rows:repeat(5,auto);column-gap:40px;}
+@media (max-width: 860px){
+.net-cols.um .rank{grid-template-columns:1fr;grid-auto-flow:row;grid-template-rows:none;}
+}

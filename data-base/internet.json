@@ -468,6 +468,73 @@
     "wikipedia": 12,
     "bluesky": 8,
     "mastodon": 6,
-    "youtube": 12
+    "youtube": 12,
+    "tranco": 10,
+    "cloudflare_radar": "sem credencial"
+  },
+  "sites": {
+    "mundo": [
+      {
+        "posicao": 1,
+        "dominio": "google.com",
+        "link": "https://google.com",
+        "imagem": "https://www.google.com/s2/favicons?sz=64&domain=google.com"
+      },
+      {
+        "posicao": 2,
+        "dominio": "facebook.com",
+        "link": "https://facebook.com",
+        "imagem": "https://www.google.com/s2/favicons?sz=64&domain=facebook.com"
+      },
+      {
+        "posicao": 3,
+        "dominio": "microsoft.com",
+        "link": "https://microsoft.com",
+        "imagem": "https://www.google.com/s2/favicons?sz=64&domain=microsoft.com"
+      },
+      {
+        "posicao": 4,
+        "dominio": "youtube.com",
+        "link": "https://youtube.com",
+        "imagem": "https://www.google.com/s2/favicons?sz=64&domain=youtube.com"
+      },
+      {
+        "posicao": 5,
+        "dominio": "apple.com",
+        "link": "https://apple.com",
+        "imagem": "https://www.google.com/s2/favicons?sz=64&domain=apple.com"
+      },
+      {
+        "posicao": 6,
+        "dominio": "instagram.com",
+        "link": "https://instagram.com",
+        "imagem": "https://www.google.com/s2/favicons?sz=64&domain=instagram.com"
+      },
+      {
+        "posicao": 7,
+        "dominio": "linkedin.com",
+        "link": "https://linkedin.com",
+        "imagem": "https://www.google.com/s2/favicons?sz=64&domain=linkedin.com"
+      },
+      {
+        "posicao": 8,
+        "dominio": "twitter.com",
+        "link": "https://twitter.com",
+        "imagem": "https://www.google.com/s2/favicons?sz=64&domain=twitter.com"
+      },
+      {
+        "posicao": 9,
+        "dominio": "mail.ru",
+        "link": "https://mail.ru",
+        "imagem": "https://www.google.com/s2/favicons?sz=64&domain=mail.ru"
+      },
+      {
+        "posicao": 10,
+        "dominio": "amazon.com",
+        "link": "https://amazon.com",
+        "imagem": "https://www.google.com/s2/favicons?sz=64&domain=amazon.com"
+      }
+    ],
+    "brasil": []
   }
 }

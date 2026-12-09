@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="index.css?v=20261209s">
+<link rel="stylesheet" href="index.css?v=20261209v">
 
 </head>
 <body>
@@ -70,7 +70,7 @@
   Intelecto · Edição automatizada · Cada jornal tem a sua seção; os links apontam para a matéria original · O botão Entenda abre o Modo IA do Google (Gemini) com a pergunta pronta
 </footer>
 
-<script src="site.js?v=20261209s"></script>   <!-- ao mudar site.js ou index.css, troque o v=: o GitHub Pages guarda cada arquivo em cache por 10 min e o navegador pode misturar versões -->
+<script src="site.js?v=20261209v"></script>   <!-- ao mudar site.js ou index.css, troque o v=: o GitHub Pages guarda cada arquivo em cache por 10 min e o navegador pode misturar versões -->
 <script>
 (function(){
   const I = window.Intelecto;
@@ -278,7 +278,7 @@
       ? `<a class="mini-sub" href="${I.esc(I.url(c.rel.link))}" target="_blank" rel="noopener">${I.esc(c.rel.texto)} ↗</a>`
       : (c.sub ? `<p class="mini-sub">${I.esc(c.sub)}</p>` : '');
     return `
-      <article class="mini${c.imagem === undefined ? ' sem-foto' : ''}${c.post ? ' mini-post' : ''}">
+      <article class="mini${c.imagem === undefined ? ' sem-foto' : ''}${c.post ? ' mini-post' : ''}${c.video ? ' mini-video' : ''}">
         ${c.imagem !== undefined ? `<a class="mini-foto" href="${l}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${I.img(c.imagem, c.titulo, 'mini-img')}</a>` : ''}
         <div class="mini-txt">
           <a class="mini-titulo" href="${l}" target="_blank" rel="noopener">${I.esc(c.titulo)}</a>
@@ -303,24 +303,14 @@
   // Na internet agora, no formato do jornal: painel de "mais buscados / mais lidos" em colunas numeradas, citações das redes e vídeos
   const entendaIco = pergunta => I.entendaLivre(pergunta, 'entenda-ico', 'Abre o Modo IA do Google (Gemini) com a pergunta pronta');
   const cap = s => { s = String(s || ''); return s.charAt(0).toUpperCase() + s.slice(1); };
-  function rankLi(n, titulo, link, sub, valor, pergunta, imagem){
+  function rankLi(n, titulo, link, sub, valor, pergunta, imagem, fav){
     const foto = I.url(imagem);
-    return `<li${foto ? '' : ' class="sem-foto"'}><span class="rank-n">${n}</span>
-      ${foto ? `<a class="rank-foto" href="${I.esc(I.url(link))}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${I.img(foto, titulo, 'rank-img')}</a>` : ''}
+    return `<li${foto ? (fav ? ' class="site"' : '') : ' class="sem-foto"'}><span class="rank-n">${n}</span>
+      ${foto ? `<a class="rank-foto${fav ? ' fav' : ''}" href="${I.esc(I.url(link))}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${I.img(foto, titulo, 'rank-img')}</a>` : ''}
       <div class="rank-txt"><a class="rank-t" href="${I.esc(I.url(link))}" target="_blank" rel="noopener">${I.esc(titulo)}</a>${sub || ''}</div>
       ${valor ? `<span class="rank-v">${I.esc(valor)}</span>` : '<span></span>'}${entendaIco(pergunta)}</li>`;
   }
   const netCol = corpo => corpo ? `<div class="net-col">${corpo}</div>` : '';
-
-  function videoHtml(v){
-    const l = I.esc(I.url(v.link));
-    return `
-      <article class="video">
-        <a class="video-foto" href="${l}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${I.img(v.imagem, v.titulo, 'video-img')}</a>
-        <a class="mini-titulo" href="${l}" target="_blank" rel="noopener">${I.esc(v.titulo)}</a>
-        <div class="mini-meta"><span>${I.esc([v.canal, numOk(v.visualizacoes) ? numOk(v.visualizacoes) + ' visualizações' : ''].filter(Boolean).join(' · '))}</span>${I.entendaLivre(`Explique de forma clara e neutra do que trata o vídeo «${v.titulo}»${v.canal ? ' do canal ' + v.canal : ''}, que está entre os mais populares do YouTube no Brasil, e por que pode ter viralizado.`, 'entenda-sm')}</div>
-      </article>`;
-  }
 
   function renderInternet(net){
     const root = el('internet-root');
@@ -349,22 +339,34 @@
       (citacoes ? `<div class="posts">${subHead('Posts do Mastodon', 'mais compartilhados · global')}${citacoes}</div>` : '');
 
     const videos = ok(net.videos, 'titulo');
-    const faixaVideos = videos.length ? `
-      <div class="mais net-bloco">
-        ${subHead('Vídeos em alta', 'YouTube · Brasil', setasHtml)}
-        <div class="faixa" tabindex="0" role="region" aria-label="Vídeos em alta">${videos.map(videoHtml).join('')}</div>
+    // vídeos: mesma faixa horizontal de cartões das outras seções, dentro da própria seção Internet
+    const faixaVideos = netFaixa('Vídeos em alta', 'YouTube · Brasil', videos.map(v => ({
+      titulo: v.titulo, link: v.link, imagem: v.imagem || null, video: true, sub: v.canal || '',
+      meta: numOk(v.visualizacoes) ? numOk(v.visualizacoes) + ' visualizações' : '',
+      pergunta: `Explique de forma clara e neutra do que trata o vídeo «${v.titulo}»${v.canal ? ' do canal ' + v.canal : ''}, que está entre os mais populares do YouTube no Brasil, e por que pode ter viralizado.`
+    })));
+
+    // sites mais acessados: mundo (Tranco) e Brasil (Cloudflare Radar, quando houver)
+    const siteLi = (escopo) => (s, i) => rankLi(Number(s.posicao) || i + 1, s.dominio, s.link, '', '',
+      `Explique de forma clara e neutra o que é o site «${s.dominio}»: quem o mantém, para que serve e por que está entre os mais acessados ${escopo}.`, s.imagem, true);
+    const sitesM = ok(net.sites && net.sites.mundo, 'dominio').slice(0, 10), sitesB = ok(net.sites && net.sites.brasil, 'dominio').slice(0, 10);
+    const colSite = (titulo, origem, lista, escopo) => lista.length ? `<div class="net-col"><p class="net-escopo">${I.esc(titulo)} <span class="sub-fonte">${I.esc(origem)}</span></p><ol class="rank">${lista.map(siteLi(escopo)).join('')}</ol></div>` : '';
+    const blocoSites = (sitesM.length || sitesB.length) ? `
+      <div class="net-bloco">
+        ${subHead('Sites mais acessados', 'ranking de tráfego sem infraestrutura (CDN, DNS, anúncios)')}
+        <div class="net-cols dois${sitesM.length && sitesB.length ? '' : ' um'}">${colSite('No mundo', 'Tranco: Chrome, Cloudflare, Cisco Umbrella, Majestic', sitesM, 'do mundo')}${colSite('No Brasil', 'Cloudflare Radar', sitesB, 'do Brasil')}</div>
       </div>` : '';
 
     const cols = [
       netCol(buscas && subHead('Buscas em alta', 'Google Trends · Brasil') + `<ol class="rank">${buscas}</ol>`),
       netCol(wiki && subHead('Mais lidos na Wikipédia', 'português · ' + (net.wikipedia && net.wikipedia[0] ? I.fmtEdicao(net.wikipedia[0].data) : '')) + `<ol class="rank">${wiki}</ol>`),
       netCol(redes)].filter(Boolean);
-    if(!cols.length && !faixaVideos) return;
+    if(!cols.length && !faixaVideos && !blocoSites) return;
     el('internet').hidden = false;
     root.innerHTML = `
       <div class="section-head"><h3>Na internet agora</h3><span class="count">${net.gerado_em ? 'atualizado ' + I.fmtDate(net.gerado_em) : ''}</span></div>
       <p class="metodo">O que o público busca, lê e comenta agora. Mede atenção, não verdade: nada aqui foi verificado.</p>
-      ${cols.length ? `<div class="net-cols">${cols.join('')}</div>` : ''}${faixaVideos}`;
+      ${cols.length ? `<div class="net-cols">${cols.join('')}</div>` : ''}${faixaVideos}${blocoSites}`;
   }
 
   // ── Para aprofundar: o que dá vontade de saber mais (sem anúncios, sem comentário nosso; título, trecho e link vêm da fonte) ──
