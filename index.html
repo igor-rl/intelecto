@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="index.css?v=20261209g">
+<link rel="stylesheet" href="index.css?v=20261209h">
 
 </head>
 <body>
@@ -48,12 +48,12 @@
 
   <div id="temas-root"></div>
 
-  <section class="section" id="mundo">
-    <div id="mundo-root" class="state-msg">Carregando manchetes…</div>
-  </section>
-
   <section class="section" id="brasil" hidden>
     <div id="brasil-root"></div>
+  </section>
+
+  <section class="section" id="mundo">
+    <div id="mundo-root" class="state-msg">Carregando manchetes…</div>
   </section>
 </main>
 
@@ -62,7 +62,7 @@
   Intelecto · Edição automatizada · Cada jornal tem a sua seção; os links apontam para a matéria original · O botão Entenda abre o Modo IA do Google (Gemini) com a pergunta pronta
 </footer>
 
-<script src="site.js?v=20261209g"></script>   <!-- ao mudar site.js ou index.css, troque o v=: o GitHub Pages guarda cada arquivo em cache por 10 min e o navegador pode misturar versões -->
+<script src="site.js?v=20261209h"></script>   <!-- ao mudar site.js ou index.css, troque o v=: o GitHub Pages guarda cada arquivo em cache por 10 min e o navegador pode misturar versões -->
 <script>
 (function(){
   const I = window.Intelecto;
@@ -228,8 +228,8 @@
   function renderNav(jornais, temBrasil){
     const nav = el('nav-scroll');
     nav.insertAdjacentHTML('beforeend',
-      jornais.map(j => `<a href="#j-${encodeURIComponent(j.slug)}">${I.esc(j.nome)}</a>`).join('') +
-      (temBrasil ? '<a href="#brasil">Brasil</a>' : ''));
+      (temBrasil ? '<a href="#brasil">Brasil</a>' : '') +
+      jornais.map(j => `<a href="#j-${encodeURIComponent(j.slug)}">${I.esc(j.nome)}</a>`).join(''));
   }
 
   // Brasil: UMA lista mista das principais notícias do dia (sem dividir por veículo), escolhida pela IA
