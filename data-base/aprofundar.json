@@ -1,6 +1,6 @@
 {
   "edicao": "2026-12-09",
-  "gerado_em": "2026-12-09T16:45:54.264Z",
+  "gerado_em": "2026-12-09T16:56:56.709Z",
   "grupos": {
     "entender": [
       {
@@ -166,14 +166,16 @@
         "posicao": 7
       },
       {
-        "titulo": "the news",
+        "titulo": "a notícia",
         "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
         "resumo": "tns · Notícias diárias",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 8
+        "posicao": 8,
+        "titulo_original": "the news",
+        "traduzido": true
       },
       {
         "titulo": "Jota Jota Podcast | Joel Jota",
@@ -297,13 +299,16 @@
         "idioma": "pt"
       },
       {
-        "titulo": "China won’t achieve scale in memory chips for AI until at least 2028, research firm says",
+        "titulo": "China não alcançará escala em chips de memória para IA até pelo menos 2028, diz firma de pesquisa",
         "link": "https://www.scmp.com/tech/tech-trends/article/3377427/china-wont-achieve-scale-memory-chips-ai-until-least-2028-research-firm-says",
-        "fonte": "South China Morning Post · Tech (em inglês)",
+        "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-09T10:30:07.000Z",
-        "resumo": "China’s ambition to scale up shipments of advanced memory chips for artificial intelligence systems will remain constrained until at least 2028 as domestic chipmakers grapple with technical hurdles and the…",
+        "resumo": "A ambição da China de ampliar as exportações de chips de memória avançados para sistemas de inteligência artificial permanecerá limitada até pelo menos 2028, enquanto os fabricantes domésticos de chips enfrentam obstáculos técnicos e o…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/1c7b36da-72d2-4876-8c95-be0c4999b679_c95992ec.jpg?itok=3lRqeCh4&v=1796806604",
-        "idioma": "en"
+        "idioma": "pt",
+        "titulo_original": "China won’t achieve scale in memory chips for AI until at least 2028, research firm says",
+        "traduzido": true,
+        "resumo_original": "China’s ambition to scale up shipments of advanced memory chips for artificial intelligence systems will remain constrained until at least 2028 as domestic chipmakers grapple with technical hurdles and the…"
       }
     ],
     "ciencia": [
@@ -463,31 +468,40 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Ancient skulls challenge decades of thinking about human evolution",
+        "titulo": "Crânios antigos desafiam décadas de pensamento sobre a evolução humana",
         "link": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
-        "fonte": "ScienceDaily (em inglês)",
+        "fonte": "ScienceDaily",
         "publicado_em": "2026-12-01T01:32:12.000Z",
-        "resumo": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological…",
+        "resumo": "Uma análise extensa de crânios antigos sugere que a evolução de cérebros humanos maiores e faces menores foi muito menos direta do que os cientistas acreditavam. Mudanças evolutivas aleatórias, biológicas…",
         "imagem": null,
-        "idioma": "en"
+        "idioma": "pt",
+        "titulo_original": "Ancient skulls challenge decades of thinking about human evolution",
+        "traduzido": true,
+        "resumo_original": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological…"
       },
       {
-        "titulo": "600 years of collective happiness research points to one surprisingly simple secret",
+        "titulo": "600 anos de pesquisa coletiva sobre felicidade apontam para um segredo surpreendentemente simples",
         "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
-        "fonte": "ScienceDaily (em inglês)",
+        "fonte": "ScienceDaily",
         "publicado_em": "2026-11-30T12:25:06.000Z",
-        "resumo": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that…",
+        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relacionamentos pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Seus achados sugerem que…",
         "imagem": null,
-        "idioma": "en"
+        "idioma": "pt",
+        "titulo_original": "600 years of collective happiness research points to one surprisingly simple secret",
+        "traduzido": true,
+        "resumo_original": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that…"
       },
       {
-        "titulo": "What is a thought made of? Why human consciousness may be beyond AI’s reach",
+        "titulo": "Do que é feita uma ideia? Por que a consciência humana pode estar além do alcance da IA",
         "link": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm",
-        "fonte": "ScienceDaily (em inglês)",
+        "fonte": "ScienceDaily",
         "publicado_em": "2026-11-25T09:30:54.000Z",
-        "resumo": "A new theory suggests that the brain may chemically encode and retrieve memories rather than relying solely on electrical signals. Researchers propose that interactions between brain cells and their molecular…",
+        "resumo": "Uma nova teoria sugere que o cérebro pode codificar e recuperar memórias quimicamente em vez de depender apenas de sinais elétricos. Pesquisadores propõem que interações entre células cerebrais e suas moléculas…",
         "imagem": null,
-        "idioma": "en"
+        "idioma": "pt",
+        "titulo_original": "What is a thought made of? Why human consciousness may be beyond AI’s reach",
+        "traduzido": true,
+        "resumo_original": "A new theory suggests that the brain may chemically encode and retrieve memories rather than relying solely on electrical signals. Researchers propose that interactions between brain cells and their molecular…"
       },
       {
         "titulo": "O boletim Notícias FAPESP e um pigmento inovador",
@@ -564,13 +578,16 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Your brain has a hidden filter that helps decide which memories to keep",
+        "titulo": "Seu cérebro tem um filtro oculto que ajuda a decidir quais memórias manter",
         "link": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
-        "fonte": "ScienceDaily (em inglês)",
+        "fonte": "ScienceDaily",
         "publicado_em": "2026-12-08T13:25:08.000Z",
-        "resumo": "Scientists have discovered that the amygdala acts as a powerful memory filter, helping the brain decide which experiences to preserve and which to forget. The breakthrough challenges long-standing assumptions…",
+        "resumo": "Cientistas descobriram que a amígdala atua como um filtro de memória poderoso, ajudando o cérebro a decidir quais experiências preservar e quais esquecer. A descoberta desafia suposições de longa data…",
         "imagem": null,
-        "idioma": "en"
+        "idioma": "pt",
+        "titulo_original": "Your brain has a hidden filter that helps decide which memories to keep",
+        "traduzido": true,
+        "resumo_original": "Scientists have discovered that the amygdala acts as a powerful memory filter, helping the brain decide which experiences to preserve and which to forget. The breakthrough challenges long-standing assumptions…"
       },
       {
         "titulo": "Da Antártica ao laboratório: no estudo das algas do Atlântico Sul, uma busca por respostas sobre clima e saúde",
@@ -600,13 +617,16 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Scientists discover a hidden brain circuit that makes exercise more effective",
+        "titulo": "Cientistas descobrem um circuito cerebral oculto que torna o exercício mais eficaz",
         "link": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
-        "fonte": "ScienceDaily (em inglês)",
+        "fonte": "ScienceDaily",
         "publicado_em": "2026-12-04T03:19:50.000Z",
-        "resumo": "New research suggests that the brain may be the hidden engine behind the body's ability to build endurance through exercise. Scientists discovered that activating a specific brain circuit enhanced the benefits…",
+        "resumo": "Novas pesquisas sugerem que o cérebro pode ser o motor oculto por trás da capacidade do corpo de construir resistência por meio do exercício. Cientistas descobriram que ativar um circuito cerebral específico aumentou os benefícios…",
         "imagem": null,
-        "idioma": "en"
+        "idioma": "pt",
+        "titulo_original": "Scientists discover a hidden brain circuit that makes exercise more effective",
+        "traduzido": true,
+        "resumo_original": "New research suggests that the brain may be the hidden engine behind the body's ability to build endurance through exercise. Scientists discovered that activating a specific brain circuit enhanced the benefits…"
       }
     ],
     "cultura": [
@@ -715,8 +735,9 @@
     "mit": 10,
     "scmp_tech": 30,
     "canaltech": 13,
-    "tecnoblog": 24,
+    "tecnoblog": 25,
     "olhardigital": 5,
-    "agenciabrasil_cultura": 9
+    "agenciabrasil_cultura": 9,
+    "traducao": "13/13"
   }
 }
