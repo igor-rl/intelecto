@@ -1,0 +1,357 @@
+{
+  "nome": "Intelecto News",
+  "atualizado_em": "2026-12-09T09:48:00-03:00",
+  "edicao": "2026-12-09",
+  "itens_urgentes": {},
+  "capa": {
+    "categoria_nome": "O que marcou o dia?",
+    "titulo": "Ataques Houthi contra a Arábia Saudita dominam a agenda internacional",
+    "subtitulo": "Enquanto o Oriente Médio vive novas ofensivas, a Europa e a África permanecem à margem da cobertura",
+    "resumo": "Os ataques dos rebeldes Houthi contra alvos civis na Arábia Saudita foram o ponto de convergência entre diversas frentes de imprensa. A France 24 e o Hindu descrevem o bombardeio de um arranha‑céu emblemático em Riyadh, ressaltando o número de feridos e a escalada da violência. A Deutsche Welle, por sua vez, destaca o mesmo ataque ao mencionar 13 feridos e o risco de retaliações regionais. Em contraste, a cobertura ocidental mais ampla, como a do The Guardian ou do New York Times, não traz nenhum título sobre o episódio, indicando que o tema não entrou na pauta principal desses veículos entre as primeiras manchetes analisadas. Outro tema recorrente foi a crise de combustível e a escassez de energia no Irã, abordada pelo South China Morning Post, pela Deutsche Welle e pela Al Jazeera, que enfatizam o fechamento de instalações públicas e o impacto sobre a população. Já a ascensão da extrema‑direita na Europa aparece em duas fontes distintas: o New York Times relata a vitória da AfD na Alemanha, enquanto o Sydney Morning Herald destaca a tomada de poder por um partido de direita extrema em um estado alemão, ambos usando linguagem que sublinha a surpresa política. Entre os poucos assuntos tratados por um único veículo, destaca‑se o alerta do ex‑primeiro‑ministro sobre o risco de colapso total no Sudão, presente apenas no The Guardian, o que evidencia um ponto cego da mídia ocidental mainstream. A análise demonstra como diferentes blocos de imprensa priorizam ou relegam temas, oferecendo ao leitor múltiplas lentes para compreender a complexidade dos eventos globais sem impor conclusões definitivas.",
+    "fonte": "Intelecto News · Redação",
+    "publicado_em": "2026-12-09T09:48:00-03:00",
+    "link": null,
+    "imagem": null
+  },
+  "temas_principais": [
+    {
+      "tema": "Ataques Houthi na Arábia Saudita",
+      "descricao": "Rebeldes iemenitas lançam ataques aéreos contra alvos civis em Riyadh, causando dezenas de feridos.",
+      "divergencia_de_enquadramento": "France 24 e Hindu enfatizam a violência e o número de vítimas, enquanto DW destaca o risco de retaliação regional; nenhuma fonte ocidental de esquerda aparece entre as primeiras manchetes.",
+      "impacto": "Aumento das tensões de segurança no Golfo, potencial elevação de preços de energia.",
+      "n_veiculos": 3,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "dw",
+        "f24",
+        "hindu"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "aj",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "Houthi atinge Torre do Reino da Arábia Saudita, 13 feridos",
+              "link": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        },
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Houthis atacam arranha-céu icônico da Arábia Saudita",
+              "link": "https://www.france24.com/en/video/20261209-houthis-strike-iconic-saudi-skyscraper-second-hit-in-less-than-a-week"
+            },
+            {
+              "titulo": "Houthis atacam a Torre Kingdom de Riyadh",
+              "link": "https://www.france24.com/en/video/20261209-houthis-strike-riyadh-s-iconic-kingdom-tower"
+            }
+          ]
+        },
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "Ataque dos Houthi em Riad deixa 13 feridos",
+              "link": "https://www.thehindu.com/news/international/yemens-houthis-struck-a-tower-in-riyadh/article71794095.ece"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Hutis",
+          "artigo_original": "Houthi movement",
+          "data": "2026-12-08",
+          "visualizacoes_dia": 139,
+          "media_dias_anteriores": 107,
+          "variacao_pct": 30,
+          "link": "https://pt.wikipedia.org/wiki/Hutis"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Arábia Saudita",
+          "artigo_original": "Saudi Arabia",
+          "data": "2026-12-08",
+          "visualizacoes_dia": 4829,
+          "media_dias_anteriores": 4975,
+          "variacao_pct": -3,
+          "link": "https://pt.wikipedia.org/wiki/Ar%C3%A1bia_Saudita"
+        }
+      ]
+    },
+    {
+      "tema": "Crise de combustível e gripe no Irã",
+      "descricao": "Escassez de combustível e surtos de gripe forçam o fechamento de instalações públicas iranianas.",
+      "divergencia_de_enquadramento": "SCMP liga a crise a tensões de guerra, DW menciona a escassez como problema de saúde pública, e Al Jazeera foca na medida de fechar escritórios para conter a gripe.",
+      "impacto": "Possível redução da produção de energia regional, afetando mercados globais.",
+      "n_veiculos": 3,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "scmp",
+        "dw",
+        "aj"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "st",
+        "mt",
+        "smh",
+        "f24",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "scmp",
+          "nome": "South China Morning Post",
+          "manchetes": [
+            {
+              "titulo": "Irã fecha governo para conservar combustível, tensão de guerra afeta suprimentos energéticos",
+              "link": "https://www.scmp.com/news/world/middle-east/article/3377465/iran-shuts-government-conserve-fuel-war-strains-energy-supplies"
+            }
+          ]
+        },
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "Irã fecha instalações públicas por escassez de combustível e surto de gripe",
+              "link": "https://www.dw.com/en/iran-shuts-down-public-facilities-over-fuel-shortages-flu-outbreak/a-80176996?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Irã ordena fechamento de um dia para conter surto de gripe e escassez de combustível",
+              "link": "https://www.aljazeera.com/economy/2026/12/9/iran-orders-one-day-shutdown-to-curb-flu-surge-and-fuel-shortages?traffic_source=rss"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Irã",
+          "artigo_original": "Iran",
+          "data": "2026-12-08",
+          "visualizacoes_dia": 6718,
+          "media_dias_anteriores": 6537,
+          "variacao_pct": 3,
+          "link": "https://pt.wikipedia.org/wiki/Ir%C3%A3"
+        }
+      ]
+    },
+    {
+      "tema": "Ascensão da extrema‑direita na Europa",
+      "descricao": "Partidos de direita ganham terreno em eleições e governos regionais.",
+      "divergencia_de_enquadramento": "NYT relata a vitória da AfD como um choque para a Europa, enquanto SMH destaca a primeira tomada de poder por um partido de extrema‑direita desde a era nazista, usando tom de alerta histórico.",
+      "n_veiculos": 2,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "smh"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "The Far-Right AfD’s Win in Germany Rattles Europe",
+              "link": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html"
+            }
+          ]
+        },
+        {
+          "slug": "smh",
+          "nome": "The Sydney Morning Herald (SMH)",
+          "manchetes": [
+            {
+              "titulo": "Direita extrema toma poder em estado alemão, primeira vez desde a era nazista",
+              "link": "https://www.smh.com.au/world/europe/hard-right-gains-power-in-germany-for-first-time-since-wwii-20261209-p61kvm.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Alternativa para a Alemanha",
+          "artigo_original": "Alternative for Germany",
+          "data": "2026-12-08",
+          "visualizacoes_dia": 47760,
+          "media_dias_anteriores": 2816,
+          "variacao_pct": 1596,
+          "link": "https://pt.wikipedia.org/wiki/Alternativa_para_a_Alemanha"
+        }
+      ]
+    }
+  ],
+  "temas_subcobertos": [
+    {
+      "tema": "Risco de colapso no Sudão",
+      "por_que_importa": "Um ex‑primeiro‑ministro alerta para a possibilidade de o Sudão tornar‑se um estado falido pior que a Somália, indicando uma crise humanitária iminente que não recebe atenção de outras grandes redações.",
+      "n_veiculos": 1,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "the_guardian"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "the_guardian",
+          "nome": "The Guardian",
+          "manchetes": [
+            {
+              "titulo": "Ex-Premier pede ao mundo que evite o Sudão se tornar um estado falido pior que a Somália",
+              "link": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    }
+  ],
+  "fontes": [
+    {
+      "slug": "new_york_times",
+      "nome": "The New York Times"
+    },
+    {
+      "slug": "the_guardian",
+      "nome": "The Guardian"
+    },
+    {
+      "slug": "rt",
+      "nome": "Russia Today"
+    },
+    {
+      "slug": "scmp",
+      "nome": "South China Morning Post"
+    },
+    {
+      "slug": "st",
+      "nome": "The Straits Times"
+    },
+    {
+      "slug": "mt",
+      "nome": "The Moscow Times"
+    },
+    {
+      "slug": "smh",
+      "nome": "The Sydney Morning Herald (SMH)"
+    },
+    {
+      "slug": "dw",
+      "nome": "Deutsche Welle"
+    },
+    {
+      "slug": "f24",
+      "nome": "France 24"
+    },
+    {
+      "slug": "aj",
+      "nome": "Al Jazeera"
+    },
+    {
+      "slug": "hindu",
+      "nome": "The Hindu"
+    },
+    {
+      "slug": "afn",
+      "nome": "Africanews"
+    },
+    {
+      "slug": "infobae",
+      "nome": "Infobae (América Latina)"
+    },
+    {
+      "slug": "cgtn",
+      "nome": "CGTN (China)"
+    }
+  ],
+  "fontes_brasil": [
+    {
+      "slug": "brasil",
+      "nome": "Brasil"
+    }
+  ],
+  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 14 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
+  "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
+  "uso_tokens": {
+    "total": 20944,
+    "editor": 6650,
+    "por_fonte": {
+      "new_york_times": 898,
+      "the_guardian": 911,
+      "rt": 890,
+      "scmp": 940,
+      "st": 865,
+      "mt": 1023,
+      "smh": 818,
+      "dw": 933,
+      "f24": 1014,
+      "aj": 872,
+      "hindu": 1020,
+      "afn": 883,
+      "infobae": 1129,
+      "cgtn": 812,
+      "brasil": 1286
+    }
+  }
+}
