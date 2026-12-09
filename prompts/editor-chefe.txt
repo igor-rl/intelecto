@@ -43,7 +43,7 @@ Você receberá um JSON com a estrutura:
     "<slug>": {
       "nome": "Nome do Jornal",
       "artigos": [
-        {"titulo": "...", "resumo": "...", "link": "...", "publicado_em": "..."}
+        {"id": "slug:0", "t": "título", "r": "trecho"}
       ]
     }
   }
@@ -103,16 +103,17 @@ crases, sem texto antes ou depois. O objeto deve ter exatamente esta forma:
     {
       "tema": "Nome curto do tema",
       "descricao": "1-2 frases explicando o que está em jogo",
-      "fontes_que_cobriram": ["the_guardian", "new_york_times"],
-      "fontes_que_ignoraram_ou_minimizaram": ["rt"],
-      "divergencia_de_enquadramento": "Como cada lado narra o fato de forma diferente"
+      "manchetes": ["the_guardian:0", "new_york_times:2", "rt:1"],
+      "divergencia_de_enquadramento": "Como cada lado narra o fato de forma diferente (só com base nas manchetes recebidas)",
+      "impacto": "Efeito econômico ou de tensão geopolítica citado nas manchetes; omita este campo se elas não mencionarem nenhum",
+      "wikipedia": ["Iran", "Houthis"]
     }
   ],
   "temas_subcobertos": [
     {
       "tema": "Nome do tema esquecido",
       "por_que_importa": "...",
-      "cobertura": "Apenas X cobriu; Y e Z sequer mencionaram"
+      "manchetes": ["allafrica:3"]
     }
   ]
 }
@@ -148,11 +149,28 @@ Sem usar estes rótulos literalmente no texto, mas seguindo esta ordem:
 - Abertura com o(s) tema(s) mais dominante(s) do dia.
 - Como o mesmo fato aparece com enquadramentos diferentes em diferentes
   blocos de imprensa (dê 1–2 exemplos concretos e nomeie as fontes).
-- Um parágrafo específico sobre o que está sendo pouco coberto/ignorado
-  e por qual bloco de mídia.
+- Um parágrafo específico sobre o que aparece em poucos veículos entre as
+  manchetes analisadas e em quais blocos de mídia (sem dizer que alguém "ignorou").
 - Fechamento neutro, convidando o leitor a comparar as fontes por si mesmo
   (esse é o valor central do produto: pluralidade de olhares, não uma
   conclusão pronta).
+
+## Cobertura é medida pelo sistema, não por você
+
+- Em `temas_principais` e `temas_subcobertos`, indique em `manchetes` os **ids**
+  das manchetes recebidas que tratam do tema (somente ids que existem na entrada).
+  O sistema conta os veículos e calcula quem cobriu e quem não trouxe manchete.
+- **Nunca escreva** `fontes_que_cobriram`, `fontes_que_ignoraram_ou_minimizaram`
+  nem `cobertura`: esses campos são calculados pelo sistema.
+- Você só vê as primeiras manchetes de cada veículo. **Não afirme que um veículo
+  "ignorou", "omitiu" ou "minimizou"** um tema; diga, no máximo, que não há
+  manchete sobre ele entre as analisadas.
+- `wikipedia`: até 3 títulos de artigos da Wikipédia em inglês que representem o
+  tema (ex.: "Iran"). O sistema consulta as visualizações reais; títulos que não
+  existirem são descartados. Omita se não tiver certeza do título.
+- `impacto`: só efeitos econômicos ou geopolíticos que as próprias manchetes
+  mencionam (sanções, petróleo, tarifas, mercados, alianças). Nada de previsões
+  nem de causas que não estejam nos textos recebidos.
 
 ## Regras rígidas
 

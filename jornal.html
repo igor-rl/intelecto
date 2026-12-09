@@ -64,7 +64,7 @@
       <a class="card" href="${I.esc(I.url(a.link))}" target="_blank" rel="noopener">
         ${I.img(a.imagem, a.titulo, 'card-img')}
         <h4>${I.esc(a.titulo)}</h4>
-        <p>${I.esc(a.resumo)}</p>
+        ${a.resumo ? `<p>${I.esc(a.resumo)}</p>` : '<p class="vazio"></p>'}
         <div class="card-meta"><span>${I.esc(nome)}</span><span>${I.fmtDate(a.publicado_em)}</span></div>
       </a>`;
   }

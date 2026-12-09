@@ -37,7 +37,8 @@
     <div class="nav-scroll" id="nav-scroll">
       <a href="#capa">Capa</a>
       <a href="#temas">Temas</a>
-      <a href="#manchetes">Manchetes</a>
+      <a href="#mundo">Mundo</a>
+      <a href="#brasil" id="nav-brasil" hidden>Brasil</a>
     </div>
   </div>
 </nav>
@@ -49,8 +50,12 @@
 
   <div id="temas-root"></div>
 
-  <section class="section" id="manchetes">
-    <div id="manchetes-root" class="state-msg">Carregando manchetes…</div>
+  <section class="section" id="mundo">
+    <div id="mundo-root" class="state-msg">Carregando manchetes…</div>
+  </section>
+
+  <section class="section" id="brasil" hidden>
+    <div id="brasil-root"></div>
   </section>
 </main>
 
@@ -99,15 +104,42 @@
       </div>`;
   }
 
-  function fonteLabel(slug){
-    if(!slug) return '';
-    return String(slug).replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+  const num = n => Number(n).toLocaleString('pt-BR');
+  const linkJornal = slug => `jornal.html?j=${encodeURIComponent(slug)}`;
+
+  function pills(slugs, cls, nomes){
+    return (slugs || []).map(s => `<a class="pill ${cls}" href="${linkJornal(s)}">${I.esc(nomes[s] || s)}</a>`).join('');
   }
 
-  function renderFontesRow(list, label, cls, nomes){
-    if(!list || !list.length) return '';
-    const pills = list.map(s => `<span class="pill ${cls}">${I.esc(nomes[s] || fonteLabel(s))}</span>`).join('');
-    return `<div class="fontes-row"><span class="fontes-row-label">${I.esc(label)}</span>${pills}</div>`;
+  // cobertura MEDIDA pelo sistema (a IA só agrupa as manchetes por tema)
+  function medidaHtml(t, nomes){
+    if (!t.manchetes_por_veiculo) {      // edições antigas
+      return `<div class="tema-fontes">
+        ${t.fontes_que_cobriram ? `<div class="fontes-row"><span class="fontes-row-label">Cobriram</span>${pills(t.fontes_que_cobriram, 'pill-cobriu', nomes)}</div>` : ''}
+      </div>`;
+    }
+    const lista = t.manchetes_por_veiculo.map(v => `
+      <li><a class="det-veiculo" href="${linkJornal(v.slug)}">${I.esc(v.nome)}</a>
+        ${v.manchetes.map(m => `<a class="det-manchete" href="${I.esc(I.url(m.link))}" target="_blank" rel="noopener">${I.esc(m.titulo)} ↗</a>`).join('')}
+      </li>`).join('');
+    return `
+      <div class="tema-medida"><strong>${t.n_veiculos} de ${t.n_analisados}</strong> veículos trouxeram manchete sobre o tema</div>
+      <div class="tema-fontes">
+        <div class="fontes-row"><span class="fontes-row-label">Com manchete</span>${pills(t.fontes_que_cobriram, 'pill-cobriu', nomes)}</div>
+        ${t.sem_manchete_sobre_o_tema && t.sem_manchete_sobre_o_tema.length ? `<div class="fontes-row"><span class="fontes-row-label">Sem manchete entre as analisadas</span>${pills(t.sem_manchete_sobre_o_tema, 'pill-ignorou', nomes)}</div>` : ''}
+      </div>
+      <details class="tema-manchetes"><summary>Ver as manchetes</summary><ul>${lista}</ul></details>`;
+  }
+
+  // atenção do público: números reais da Wikipédia, com link
+  function atencaoHtml(t){
+    if (!t.atencao || !t.atencao.length) return '';
+    const itens = t.atencao.map(a => {
+      const v = a.variacao_pct;
+      const var_ = (v === null || v === undefined) ? '' : ` <span class="${v >= 0 ? 'sobe' : 'desce'}">${v >= 0 ? '▲' : '▼'} ${Math.abs(v)}% vs. média</span>`;
+      return `<li><a href="${I.esc(I.url(a.link))}" target="_blank" rel="noopener">${I.esc(a.artigo)}</a>: <strong>${num(a.visualizacoes_dia)}</strong> visualizações em ${I.fmtEdicao(a.data)}${var_}</li>`;
+    }).join('');
+    return `<div class="tema-atencao"><span class="tema-label">Atenção do público · Wikipédia</span><ul>${itens}</ul></div>`;
   }
 
   function temaCardHtml(t, nomes){
@@ -115,38 +147,48 @@
       <div class="tema-card">
         <h4>${I.esc(t.tema || '')}</h4>
         ${t.descricao ? `<p class="tema-desc">${I.esc(t.descricao)}</p>` : ''}
+        ${t.impacto ? `<div class="tema-diverg"><span class="tema-label">Impacto citado nas manchetes</span><p>${I.esc(t.impacto)}</p></div>` : ''}
         ${t.divergencia_de_enquadramento ? `
           <div class="tema-diverg">
             <span class="tema-label">Divergência de enquadramento</span>
             <p>${I.esc(t.divergencia_de_enquadramento)}</p>
           </div>` : ''}
-        <div class="tema-fontes">
-          ${renderFontesRow(t.fontes_que_cobriram, 'Cobriram', 'pill-cobriu', nomes)}
-          ${renderFontesRow(t.fontes_que_ignoraram_ou_minimizaram, 'Ignoraram / minimizaram', 'pill-ignorou', nomes)}
-        </div>
+        ${medidaHtml(t, nomes)}
+        ${atencaoHtml(t)}
       </div>`;
   }
 
-  function subcobertoHtml(t){
+  function subcobertoHtml(t, nomes){
+    const veic = (t.manchetes_por_veiculo || []).map(v => I.esc(v.nome)).join(', ');
+    const medida = t.manchetes_por_veiculo
+      ? `Aparece em ${t.n_veiculos} de ${t.n_analisados} veículos analisados: ${veic}.`
+      : (t.cobertura || '');
+    const links = (t.manchetes_por_veiculo || []).flatMap(v => v.manchetes.map(m =>
+      `<a class="det-manchete" href="${I.esc(I.url(m.link))}" target="_blank" rel="noopener">${I.esc(v.nome)}: ${I.esc(m.titulo)} ↗</a>`)).join('');
     return `
       <div class="subcoberto-item">
         <h5>${I.esc(t.tema || '')}</h5>
         ${t.por_que_importa ? `<p>${I.esc(t.por_que_importa)}</p>` : ''}
-        ${t.cobertura ? `<div class="subcoberto-cobertura">${I.esc(t.cobertura)}</div>` : ''}
+        ${medida ? `<div class="subcoberto-cobertura">${medida}</div>` : ''}
+        ${links ? `<div class="subcoberto-links">${links}</div>` : ''}
+        ${atencaoHtml(t)}
       </div>`;
   }
 
-  function renderTemas(principais, subcobertos, nomes){
+  function renderTemas(data, nomes){
     const root = el('temas-root');
+    const principais = data.temas_principais, subcobertos = data.temas_subcobertos;
     const tp = principais && principais.length, ts = subcobertos && subcobertos.length;
     if(!tp && !ts){ root.innerHTML = ''; return; }
     let html = `<section class="section temas-section" id="temas">
       <div class="section-head">
         <h3>Temas &amp; Divergências</h3>
         <span class="count">${tp ? principais.length : 0}${tp && principais.length === 1 ? ' tema cruzado' : ' temas cruzados'}</span>
-      </div>`;
+      </div>
+      ${data.cobertura_metodo ? `<p class="metodo">${I.esc(data.cobertura_metodo)}</p>` : ''}`;
     if(tp) html += `<div class="temas-grid">${principais.map(t => temaCardHtml(t, nomes)).join('')}</div>`;
-    if(ts) html += `<div class="subcobertos-block"><span class="capa-eyebrow">Fora do radar</span>${subcobertos.map(subcobertoHtml).join('')}</div>`;
+    if(ts) html += `<div class="subcobertos-block"><span class="capa-eyebrow">Pouco cobertos</span>${subcobertos.map(t => subcobertoHtml(t, nomes)).join('')}</div>`;
+    if(data.atencao_metodo) html += `<p class="metodo">${I.esc(data.atencao_metodo)}</p>`;
     root.innerHTML = html + `</section>`;
   }
 
@@ -155,11 +197,11 @@
     const a = j.artigos[0];
     const mais = j.artigos.length - 1;
     return `
-      <a class="card card-jornal" href="jornal.html?j=${encodeURIComponent(j.slug)}">
+      <a class="card card-jornal" href="${linkJornal(j.slug)}">
         ${I.img(a.imagem, a.titulo, 'card-img')}
         <span class="card-veiculo">${I.esc(j.nome)}</span>
         <h4>${I.esc(a.titulo)}</h4>
-        <p>${I.esc(a.resumo)}</p>
+        ${a.resumo ? `<p>${I.esc(a.resumo)}</p>` : '<p class="vazio"></p>'}
         <div class="card-meta">
           <span>${mais > 0 ? `+ ${mais} ${mais === 1 ? 'manchete' : 'manchetes'}` : 'Ver o jornal'}</span>
           <span class="card-cta">Abrir o jornal →</span>
@@ -167,32 +209,40 @@
       </a>`;
   }
 
-  function renderJornais(jornais){
-    const root = el('manchetes-root');
-    if(!jornais.length){ root.className = 'state-msg'; root.textContent = 'Nenhum jornal com manchetes no momento.'; return; }
+  function renderJornais(rootId, titulo, jornais, vazio){
+    const root = el(rootId);
+    if(!jornais.length){ if(vazio){ root.className = 'state-msg'; root.textContent = vazio; } return; }
     root.className = '';
     root.innerHTML = `
-      <div class="section-head"><h3>Manchete de cada jornal</h3><span class="count">${jornais.length} ${jornais.length === 1 ? 'jornal' : 'jornais'}</span></div>
+      <div class="section-head"><h3>${I.esc(titulo)}</h3><span class="count">${jornais.length} ${jornais.length === 1 ? 'jornal' : 'jornais'}</span></div>
       <div class="card-grid">${jornais.map(jornalCardHtml).join('')}</div>`;
+  }
+
+  // cada jornal tem o seu arquivo: um que falhar não derruba os outros
+  async function lerJornais(fontes){
+    const lista = (fontes || []).filter(f => I.slugOk(f.slug));
+    const lidos = await Promise.all(lista.map(f =>
+      I.json(`jornais/${f.slug}.json`).catch(err => { console.warn('sem arquivo de', f.slug, err.message); return null; })));
+    return lidos.filter(j => j && j.artigos)
+      .map(j => ({ ...j, artigos: j.artigos.filter(a => a && a.titulo) }))
+      .filter(j => j.artigos.length);
   }
 
   async function carregar(){
     const data = await I.json('content.json');
     renderDateline(data.edicao);
 
-    // cada jornal tem o seu arquivo: um que falhar não derruba os outros
-    const lista = (data.fontes || []).filter(f => I.slugOk(f.slug));
-    const lidos = await Promise.all(lista.map(f =>
-      I.json(`jornais/${f.slug}.json`).catch(err => { console.warn('sem arquivo de', f.slug, err.message); return null; })));
-    const jornais = lidos.filter(j => j && j.artigos && j.artigos.length)
-      .map(j => ({ ...j, artigos: j.artigos.filter(a => a && a.titulo) }))
-      .filter(j => j.artigos.length);
+    const [mundo, brasil] = await Promise.all([lerJornais(data.fontes), lerJornais(data.fontes_brasil)]);
+    const nomes = Object.fromEntries([...(data.fontes || []), ...(data.fontes_brasil || [])].map(f => [f.slug, f.nome]));
 
-    const nomes = Object.fromEntries(lista.map(f => [f.slug, f.nome]));
-    renderTicker(jornais);
+    renderTicker(mundo);
     renderCapa(data.capa);
-    renderTemas(data.temas_principais, data.temas_subcobertos, nomes);
-    renderJornais(jornais);
+    renderTemas(data, nomes);
+    renderJornais('mundo-root', 'Mundo · a manchete de cada jornal', mundo, 'Nenhum jornal com manchetes no momento.');
+    if(brasil.length){
+      el('brasil').hidden = false; el('nav-brasil').hidden = false;
+      renderJornais('brasil-root', 'Brasil · a manchete de cada jornal', brasil);
+    }
   }
 
   carregar().catch(err => {
