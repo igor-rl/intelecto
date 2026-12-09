@@ -1,0 +1,285 @@
+{
+  "nome": "Intelecto News",
+  "atualizado_em": "2026-12-09T08:59:00-03:00",
+  "edicao": "2026-12-09",
+  "itens_urgentes": {},
+  "capa": {
+    "categoria_nome": "O que marcou o dia?",
+    "titulo": "Instabilidade política em Israel domina a agenda internacional",
+    "subtitulo": "Enquanto veículos ocidentais analisam a crise de governo, meios russos e africanos focam em conflitos regionais e questões de segurança",
+    "resumo": "A principal pauta do dia gira em torno da turbulência política em Israel, refletida em diversas manchetes. O New York Times relata a iniciativa de Eisenkot para convocar votação que poderia destituir o primeiro‑ministro Netanyahu, enquanto a Al Jazeera destaca a revogação das reformas judiciais promovidas por Netanyahu no Knesset. A France 24 traz duas abordagens: um acordo de ajuda à Ucrânia que ocorre simultaneamente ao debate interno israelense e a busca de Netanyahu por apoio do partido ultraortodoxo, ao passo que o The Hindu informa que o parlamento decidirá em dezembro sobre a formação de um governo liderado por Eisenkot, apontando para o fim do atual mandato de Netanyahu. Essa convergência evidencia como diferentes veículos ocidentais enfatizam a fragilidade institucional, mas variam nos detalhes – alguns ressaltam a luta contra reformas judiciais, outros focam nas negociações com grupos religiosos. Em contraste, fontes como a RT e a CGTN não trazem nenhuma referência a Israel; seus títulos concentram‑se em questões de segurança na África e na Ásia, como o retorno de restos britânicos ao Zimbábue ou consultas estratégicas entre China e Rússia. A cobertura limitada de temas como a crise no Sudão – presente apenas em um artigo do Guardian – demonstra lacunas na agenda da grande imprensa ocidental, que deixa de lado conflitos que afetam diretamente populações vulneráveis. No panorama geral, a multiplicidade de enfoques sobre a crise israelense revela como a mesma realidade pode ser enquadrada como disputa de poder interno, ameaça à democracia ou simples ponto de partida para negociações políticas, convidando o leitor a comparar as narrativas e perceber quais aspectos são realçados ou silenciados por cada bloco midiático.",
+    "fonte": "Intelecto News · Redação",
+    "publicado_em": "2026-12-09T08:59:00-03:00",
+    "link": null,
+    "imagem": null
+  },
+  "temas_principais": [
+    {
+      "tema": "Crise política em Israel",
+      "descricao": "Debates sobre a formação de governo, reformas judiciais e apoio de partidos ultraortodoxos que podem mudar a liderança de Netanyahu.",
+      "divergencia_de_enquadramento": "NYT enfatiza a manobra de Eisenkot para remover Netanyahu; AJ foca na revogação das reformas judiciais como vitória democrática; France 24 destaca a necessidade de apoio ultraortodoxo e a ajuda à Ucrânia como pano de fundo; The Hindu relata a votação decisiva no parlamento, apontando para o fim do mandato de Netanyahu.",
+      "impacto": "Instabilidade governamental que pode gerar protestos internos e afetar acordos regionais.",
+      "n_veiculos": 4,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "aj",
+        "f24",
+        "hindu"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu",
+              "link": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Knesset de Israel revoga reformas judiciais de Netanyahu",
+              "link": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Israel busca acordo com partido ultraortodoxo enquanto Netanyahu convoca protestos",
+              "link": "https://www.france24.com/en/video/20261209-israel-s-eisenkot-seeks-deal-with-ultra-orthodox-party-as-netanyahu-calls-for-protests"
+            },
+            {
+              "titulo": "Parlamento israelense votará governo de Eisenkot enquanto Netanyahu convoca protestos",
+              "link": "https://www.france24.com/en/middle-east/20261209-israeli-parliament-to-vote-on-eisenkot-government-as-netanyahu-calls-for-protest"
+            }
+          ]
+        },
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "Parlamento israelense votará em 10 de dezembro sobre o governo Eisenkot para acabar com o reinado de Netanyahu",
+              "link": "https://www.thehindu.com/news/international/israeli-parliament-to-vote-on-december-10-on-eisenkot-govt-to-end-netanyahu-reign/article71795073.ece"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Israel",
+          "artigo_original": "Israel",
+          "data": "2026-12-08",
+          "visualizacoes_dia": 12548,
+          "media_dias_anteriores": 10713,
+          "variacao_pct": 17,
+          "link": "https://pt.wikipedia.org/wiki/Israel"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Benjamin Netanyahu",
+          "artigo_original": "Netanyahu",
+          "data": "2026-12-08",
+          "visualizacoes_dia": 44,
+          "media_dias_anteriores": 33,
+          "variacao_pct": 33,
+          "link": "https://pt.wikipedia.org/wiki/Benjamin_Netanyahu"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Judicial reform",
+          "artigo_original": "Judicial reform",
+          "data": "2026-12-08",
+          "visualizacoes_dia": 7,
+          "media_dias_anteriores": 6,
+          "variacao_pct": 17,
+          "link": "https://en.wikipedia.org/wiki/Judicial_reform"
+        }
+      ]
+    }
+  ],
+  "temas_subcobertos": [
+    {
+      "tema": "Colapso potencial do Sudão",
+      "por_que_importa": "O alerta sobre o risco de o Sudão se tornar um estado falido pior que a Somália tem implicações humanitárias e de segurança regional, mas recebeu atenção limitada na cobertura geral.",
+      "n_veiculos": 1,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "the_guardian"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "the_guardian",
+          "nome": "The Guardian",
+          "manchetes": [
+            {
+              "titulo": "Ex-Premier pede ao mundo que evite Sudão se tornar estado falido pior que Somália",
+              "link": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    },
+    {
+      "tema": "Retorno de restos britânicos ao Zimbábue",
+      "por_que_importa": "A devolução de restos humanos simboliza questões de memória colonial e relações bilaterais, porém foi tratada apenas por um veículo de mídia russa.",
+      "n_veiculos": 1,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "rt"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Zimbabwe traz de volta restos de 12 pessoas da Grã-Bretanha",
+              "link": "https://rt-english.com/africa/649860-zimbabwe-brings-home-remains/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    }
+  ],
+  "fontes": [
+    {
+      "slug": "new_york_times",
+      "nome": "The New York Times"
+    },
+    {
+      "slug": "the_guardian",
+      "nome": "The Guardian"
+    },
+    {
+      "slug": "rt",
+      "nome": "Russia Today"
+    },
+    {
+      "slug": "scmp",
+      "nome": "South China Morning Post"
+    },
+    {
+      "slug": "st",
+      "nome": "The Straits Times"
+    },
+    {
+      "slug": "mt",
+      "nome": "The Moscow Times"
+    },
+    {
+      "slug": "smh",
+      "nome": "The Sydney Morning Herald (SMH)"
+    },
+    {
+      "slug": "dw",
+      "nome": "Deutsche Welle"
+    },
+    {
+      "slug": "f24",
+      "nome": "France 24"
+    },
+    {
+      "slug": "aj",
+      "nome": "Al Jazeera"
+    },
+    {
+      "slug": "hindu",
+      "nome": "The Hindu"
+    },
+    {
+      "slug": "afn",
+      "nome": "Africanews"
+    },
+    {
+      "slug": "infobae",
+      "nome": "Infobae (América Latina)"
+    },
+    {
+      "slug": "cgtn",
+      "nome": "CGTN (China)"
+    }
+  ],
+  "fontes_brasil": [
+    {
+      "slug": "brasil",
+      "nome": "Brasil"
+    }
+  ],
+  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 14 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
+  "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
+  "uso_tokens": {
+    "total": 20690,
+    "editor": 6386,
+    "por_fonte": {
+      "new_york_times": 851,
+      "the_guardian": 887,
+      "rt": 1055,
+      "scmp": 795,
+      "st": 866,
+      "mt": 972,
+      "smh": 757,
+      "dw": 911,
+      "f24": 1050,
+      "aj": 882,
+      "hindu": 984,
+      "afn": 1046,
+      "infobae": 1122,
+      "cgtn": 750,
+      "brasil": 1376
+    }
+  }
+}
