@@ -473,15 +473,7 @@ font-family:'Space Mono',monospace;
 font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
 color:var(--brick);margin-bottom:6px;
 }
-.card-jornal{transition:background .15s;}
-.card-jornal:hover{background:var(--paper-dim);}
-.card-cta{color:var(--brick);}
 
-/* ---------- Página do jornal ---------- */
-.dateline .back{color:var(--brick);}
-.dateline .back:hover{text-decoration:underline;}
-.masthead-sm h1{font-size:clamp(34px, 6vw, 64px);}
-.lead{border-bottom:1px solid var(--ink);}
 
 /* ---------- Temas: cobertura medida e atenção do público ---------- */
 [hidden]{display:none !important;}
@@ -504,3 +496,38 @@ a.pill:hover{text-decoration:underline;}
 .sobe{color:#2f6b3a;}.desce{color:var(--brick);}
 .subcoberto-links{margin-top:6px;}
 p.vazio{display:none;}
+
+/* ---------- Página única: uma seção por jornal ---------- */
+html{scroll-padding-top:58px;}
+.jornal{padding:30px 0 28px;border-top:2px solid var(--ink);margin-top:8px;}
+.jornal-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:18px;}
+.jornal-head h4{font-family:'Fraunces',serif;font-weight:600;font-size:23px;margin:0;color:var(--brick);}
+.jornal-head .count{font-family:'Space Mono',monospace;font-size:11px;color:var(--ink-soft);text-transform:uppercase;}
+.jornal-destaque h2{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(24px,3.2vw,34px);line-height:1.1;margin:0 0 12px;}
+.jornal-destaque .resumo{font-size:16.5px;line-height:1.6;margin:0;}
+.acoes{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:18px;}
+.acoes .capa-readlink{margin-top:0;}
+.mais{margin-top:22px;padding-top:14px;border-top:1px dashed var(--line);}
+.manchetes{list-style:none;margin:8px 0 0;padding:0;}
+.manchetes li{display:flex;gap:14px;align-items:center;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);}
+.manchetes li:last-child{border-bottom:0;}
+.manchete-link{font-size:16px;line-height:1.4;}
+.manchete-link:hover{color:var(--brick);}
+
+/* botão Entenda (abre o Gemini com a pergunta copiada) */
+.entenda{display:inline-flex;align-items:center;gap:6px;flex:0 0 auto;font-family:'Space Mono',monospace;font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;padding:6px 12px;border:1px solid var(--ink);border-radius:999px;color:var(--ink);white-space:nowrap;transition:background .15s,color .15s;}
+.entenda svg{color:var(--gold);}
+.entenda:hover,.entenda:focus-visible{background:var(--ink);color:var(--paper);}
+.entenda:hover svg,.entenda:focus-visible svg{color:#e6c46a;}
+.entenda-sm{font-size:10.5px;padding:4px 10px;}
+#aviso{position:fixed;left:50%;bottom:24px;transform:translate(-50%,16px);background:var(--ink);color:var(--paper);font-family:'Space Mono',monospace;font-size:12px;line-height:1.4;padding:12px 18px;border-radius:6px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:100;max-width:90vw;}
+#aviso.on{opacity:1;transform:translate(-50%,0);}
+
+/* Brasil: lista mista de cartões */
+.card > a{display:block;}
+.card h4 a:hover{color:var(--brick);}
+.card .entenda-sm{margin-left:auto;}
+@media (max-width: 560px){
+  .manchetes li{flex-direction:column;align-items:flex-start;gap:8px;}
+}
+.card-meta{align-items:center;}

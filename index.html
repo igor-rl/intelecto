@@ -37,8 +37,6 @@
     <div class="nav-scroll" id="nav-scroll">
       <a href="#capa">Capa</a>
       <a href="#temas">Temas</a>
-      <a href="#mundo">Mundo</a>
-      <a href="#brasil" id="nav-brasil" hidden>Brasil</a>
     </div>
   </div>
 </nav>
@@ -61,7 +59,7 @@
 
 <footer>
   <hr class="rule">
-  Intelecto · Edição automatizada · Cada jornal tem a sua página com todas as manchetes; os links de cada matéria apontam para a fonte original
+  Intelecto · Edição automatizada · Cada jornal tem a sua seção; os links apontam para a matéria original · O botão Entenda copia uma pergunta pronta e abre o Gemini
 </footer>
 
 <script src="site.js"></script>
@@ -75,12 +73,12 @@
     el('dateline-left').textContent = `Edição de ${d}`;
   }
 
-  // ticker: a manchete principal de cada jornal, levando para a página do jornal
+  // ticker: a manchete principal de cada jornal, levando para a seção do jornal na própria página
   function renderTicker(jornais){
     const track = el('ticker-track');
     if(!jornais.length){ track.closest('.ticker-bar').style.display = 'none'; return; }
     const items = jornais.map(j =>
-      `<a class="ticker-item" href="jornal.html?j=${encodeURIComponent(j.slug)}"><span>●</span>${I.esc(j.nome)}: ${I.esc(j.artigos[0].titulo)}</a>`
+      `<a class="ticker-item" href="#j-${encodeURIComponent(j.slug)}"><span>●</span>${I.esc(j.nome)}: ${I.esc(j.artigos[0].titulo)}</a>`
     ).join('');
     track.innerHTML = items + items; // duplicado para loop contínuo
   }
@@ -105,7 +103,7 @@
   }
 
   const num = n => Number(n).toLocaleString('pt-BR');
-  const linkJornal = slug => `jornal.html?j=${encodeURIComponent(slug)}`;
+  const linkJornal = slug => `#j-${encodeURIComponent(slug)}`;   // seção do jornal, na mesma página
 
   function pills(slugs, cls, nomes){
     return (slugs || []).map(s => `<a class="pill ${cls}" href="${linkJornal(s)}">${I.esc(nomes[s] || s)}</a>`).join('');
@@ -137,7 +135,7 @@
     const itens = t.atencao.map(a => {
       const v = a.variacao_pct;
       const var_ = (v === null || v === undefined) ? '' : ` <span class="${v >= 0 ? 'sobe' : 'desce'}">${v >= 0 ? '▲' : '▼'} ${Math.abs(v)}% vs. média</span>`;
-      return `<li><a href="${I.esc(I.url(a.link))}" target="_blank" rel="noopener">${I.esc(a.artigo)}</a>: <strong>${num(a.visualizacoes_dia)}</strong> visualizações em ${I.fmtEdicao(a.data)}${var_}</li>`;
+      return `<li><a href="${I.esc(I.url(a.link))}" target="_blank" rel="noopener">${I.esc(a.artigo)}</a>: <strong>${num(a.visualizacoes_dia)}</strong> visualizações (Wikipédia em inglês) em ${I.fmtEdicao(a.data)}${var_}</li>`;
     }).join('');
     return `<div class="tema-atencao"><span class="tema-label">Atenção do público · Wikipédia</span><ul>${itens}</ul></div>`;
   }
@@ -192,42 +190,64 @@
     root.innerHTML = html + `</section>`;
   }
 
-  // um cartão por jornal: a manchete mais relevante; o clique abre a página do jornal
-  function jornalCardHtml(j){
-    const a = j.artigos[0];
-    const mais = j.artigos.length - 1;
+  // uma seção por jornal: a matéria em destaque (grande) e, abaixo, as demais manchetes
+  function jornalHtml(j){
+    const [a, ...resto] = j.artigos;
+    const temImg = !!I.url(a.imagem);
     return `
-      <a class="card card-jornal" href="${linkJornal(j.slug)}">
-        ${I.img(a.imagem, a.titulo, 'card-img')}
-        <span class="card-veiculo">${I.esc(j.nome)}</span>
-        <h4>${I.esc(a.titulo)}</h4>
-        ${a.resumo ? `<p>${I.esc(a.resumo)}</p>` : '<p class="vazio"></p>'}
-        <div class="card-meta">
-          <span>${mais > 0 ? `+ ${mais} ${mais === 1 ? 'manchete' : 'manchetes'}` : 'Ver o jornal'}</span>
-          <span class="card-cta">Abrir o jornal →</span>
+      <article class="jornal" id="j-${encodeURIComponent(j.slug)}">
+        <div class="jornal-head"><h4>${I.esc(j.nome)}</h4><span class="count">${j.artigos.length} ${j.artigos.length === 1 ? 'manchete' : 'manchetes'}</span></div>
+        <div class="capa-grid jornal-destaque ${temImg ? '' : 'sem-imagem'}">
+          <div>
+            <span class="capa-eyebrow">Matéria em destaque</span>
+            <h2>${I.esc(a.titulo)}</h2>
+            ${a.resumo ? `<p class="resumo">${I.esc(a.resumo)}</p>` : ''}
+            <div class="capa-meta">${I.esc(j.nome)}${a.publicado_em ? ' · ' + I.fmtDate(a.publicado_em) : ''}</div>
+            <div class="acoes">
+              <a class="capa-readlink" href="${I.esc(I.url(a.link))}" target="_blank" rel="noopener">Ler a matéria original ↗</a>
+              ${I.entendaBtn(a, j.nome)}
+            </div>
+          </div>
+          ${temImg ? `<div>${I.img(a.imagem, a.titulo, 'capa-img')}</div>` : ''}
         </div>
-      </a>`;
+        ${resto.length ? `
+          <div class="mais">
+            <span class="tema-label">Mais manchetes de ${I.esc(j.nome)}</span>
+            <ul class="manchetes">${resto.map(x => `
+              <li><a class="manchete-link" href="${I.esc(I.url(x.link))}" target="_blank" rel="noopener">${I.esc(x.titulo)} ↗</a>${I.entendaBtn(x, j.nome, 'entenda-sm')}</li>`).join('')}
+            </ul>
+          </div>` : ''}
+      </article>`;
   }
 
-  function renderJornais(rootId, titulo, jornais, vazio){
+  function renderJornais(rootId, jornais, vazio){
     const root = el(rootId);
-    if(!jornais.length){ if(vazio){ root.className = 'state-msg'; root.textContent = vazio; } return; }
+    if(!jornais.length){ root.className = 'state-msg'; root.textContent = vazio; return; }
     root.className = '';
     root.innerHTML = `
-      <div class="section-head"><h3>${I.esc(titulo)}</h3><span class="count">${jornais.length} ${jornais.length === 1 ? 'jornal' : 'jornais'}</span></div>
-      <div class="card-grid">${jornais.map(jornalCardHtml).join('')}</div>`;
+      <div class="section-head"><h3>Mundo · um jornal por seção</h3><span class="count">${jornais.length} ${jornais.length === 1 ? 'jornal' : 'jornais'}</span></div>
+      ${jornais.map(jornalHtml).join('')}`;
+  }
+
+  // a barra de navegação ganha um atalho para cada jornal que tem manchetes
+  function renderNav(jornais, temBrasil){
+    const nav = el('nav-scroll');
+    nav.insertAdjacentHTML('beforeend',
+      jornais.map(j => `<a href="#j-${encodeURIComponent(j.slug)}">${I.esc(j.nome)}</a>`).join('') +
+      (temBrasil ? '<a href="#brasil">Brasil</a>' : ''));
   }
 
   // Brasil: UMA lista mista das principais notícias do dia (sem dividir por veículo), escolhida pela IA
   function noticiaCardHtml(a){
+    const l = I.esc(I.url(a.link));
     return `
-      <a class="card" href="${I.esc(I.url(a.link))}" target="_blank" rel="noopener">
-        ${I.img(a.imagem, a.titulo, 'card-img')}
+      <article class="card">
+        <a href="${l}" target="_blank" rel="noopener">${I.img(a.imagem, a.titulo, 'card-img')}</a>
         <span class="card-veiculo">${I.esc(a.fonte || '')}</span>
-        <h4>${I.esc(a.titulo)}</h4>
+        <h4><a href="${l}" target="_blank" rel="noopener">${I.esc(a.titulo)}</a></h4>
         ${a.resumo ? `<p>${I.esc(a.resumo)}</p>` : '<p class="vazio"></p>'}
-        <div class="card-meta"><span>${I.esc(a.fonte || '')}</span><span>${I.fmtDate(a.publicado_em)}</span></div>
-      </a>`;
+        <div class="card-meta"><span>${I.fmtDate(a.publicado_em)}</span>${I.entendaBtn(a, a.fonte, 'entenda-sm')}</div>
+      </article>`;
   }
 
   function renderBrasil(lista){
@@ -260,12 +280,13 @@
     renderTicker(mundo);
     renderCapa(data.capa);
     renderTemas(data, nomes);
-    renderJornais('mundo-root', 'Mundo · a manchete de cada jornal', mundo, 'Nenhum jornal com manchetes no momento.');
+    renderJornais('mundo-root', mundo, 'Nenhum jornal com manchetes no momento.');
     const lista = brasil.length ? brasil[0].artigos : [];
     if(lista.length){
-      el('brasil').hidden = false; el('nav-brasil').hidden = false;
-      renderBrasil(lista, brasil[0].edicao);
+      el('brasil').hidden = false;
+      renderBrasil(lista);
     }
+    renderNav(mundo, lista.length > 0);
   }
 
   carregar().catch(err => {
