@@ -54,7 +54,7 @@ window.Intelecto = (function () {
   // O app do Gemini (gemini.google.com) não aceita pergunta pela URL (testado: ?q= e ?prompt= chegam com a caixa vazia);
   // o Modo IA da Busca aceita (udm=50) e responde na hora, com conversa de continuação.
   const MODO_IA = 'https://www.google.com/search?udm=50&q=';
-  const ICONE = '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M12 2c.6 5.2 4.8 9.4 10 10-5.2.6-9.4 4.8-10 10-.6-5.2-4.8-9.4-10-10 5.2-.6 9.4-4.8 10-10z"/></svg>';
+  const ICONE = '<svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M10 3c.5 4.4 3.6 7.5 8 8-4.4.5-7.5 3.6-8 8-.5-4.4-3.6-7.5-8-8 4.4-.5 7.5-3.6 8-8z"/><path d="M19 1.5c.2 1.8 1.5 3.1 3.3 3.3-1.8.2-3.1 1.5-3.3 3.3-.2-1.8-1.5-3.1-3.3-3.3 1.8-.2 3.1-1.5 3.3-3.3z"/><path d="M19 15c.2 1.6 1.4 2.8 3 3-1.6.2-2.8 1.4-3 3-.2-1.6-1.4-2.8-3-3 1.6-.2 2.8-1.4 3-3z"/></svg>';
 
   function entendaPrompt(titulo, fonte, link) {
     const l = url(link);
