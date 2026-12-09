@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="index.css?v=20261209c">
 
 </head>
 <body>
@@ -62,7 +62,7 @@
   Intelecto · Edição automatizada · Cada jornal tem a sua seção; os links apontam para a matéria original · O botão Entenda copia uma pergunta pronta e abre o Gemini
 </footer>
 
-<script src="site.js"></script>
+<script src="site.js?v=20261209c"></script>   <!-- ao mudar site.js ou index.css, troque o v=: o GitHub Pages guarda cada arquivo em cache por 10 min e o navegador pode misturar versões -->
 <script>
 (function(){
   const I = window.Intelecto;
@@ -190,6 +190,19 @@
     root.innerHTML = html + `</section>`;
   }
 
+  // cartão pequeno: imagem à esquerda, texto à direita (faixa rolável de "Mais manchetes")
+  function miniHtml(x, nome){
+    const l = I.esc(I.url(x.link));
+    return `
+      <article class="mini">
+        <a class="mini-foto" href="${l}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${I.img(x.imagem, x.titulo, 'mini-img')}</a>
+        <div class="mini-txt">
+          <a class="mini-titulo" href="${l}" target="_blank" rel="noopener">${I.esc(x.titulo)}</a>
+          <div class="mini-meta"><span>${I.fmtDate(x.publicado_em)}</span>${I.entendaBtn(x, nome, 'entenda-sm')}</div>
+        </div>
+      </article>`;
+  }
+
   // uma seção por jornal: a matéria em destaque (grande) e, abaixo, as demais manchetes
   function jornalHtml(j){
     const [a, ...resto] = j.artigos;
@@ -212,10 +225,11 @@
         </div>
         ${resto.length ? `
           <div class="mais">
-            <span class="tema-label">Mais manchetes de ${I.esc(j.nome)}</span>
-            <ul class="manchetes">${resto.map(x => `
-              <li><a class="manchete-link" href="${I.esc(I.url(x.link))}" target="_blank" rel="noopener">${I.esc(x.titulo)} ↗</a>${I.entendaBtn(x, j.nome, 'entenda-sm')}</li>`).join('')}
-            </ul>
+            <div class="mais-head">
+              <span class="tema-label">Mais manchetes de ${I.esc(j.nome)}</span>
+              <span class="setas"><button type="button" class="seta" data-dir="-1" aria-label="Manchetes anteriores">‹</button><button type="button" class="seta" data-dir="1" aria-label="Próximas manchetes">›</button></span>
+            </div>
+            <div class="faixa" tabindex="0" role="region" aria-label="Mais manchetes de ${I.esc(j.nome)}">${resto.map(x => miniHtml(x, j.nome)).join('')}</div>
           </div>` : ''}
       </article>`;
   }
@@ -268,6 +282,14 @@
       .filter(j => j.artigos.length);
   }
 
+  // setas da faixa: rolam um cartão por clique (quem usa mouse sem rolagem lateral)
+  document.addEventListener('click', e => {
+    const b = e.target.closest && e.target.closest('.seta');
+    if(!b) return;
+    const faixa = b.closest('.mais').querySelector('.faixa');
+    faixa.scrollBy({ left: Number(b.dataset.dir) * Math.round(faixa.clientWidth * 0.8), behavior: 'smooth' });
+  });
+
   async function carregar(){
     const data = await I.json('content.json');
     renderDateline(data.edicao);
@@ -292,7 +314,7 @@
   carregar().catch(err => {
     console.error('Falha ao carregar a edição:', err);
     el('capa-content').className = 'state-msg';
-    el('capa-content').textContent = 'Não foi possível carregar a edição (data-base/content.json). Se estiver testando localmente, sirva a pasta via HTTP em vez de abrir o arquivo direto.';
+    el('capa-content').textContent = 'Não foi possível carregar a edição (' + (err && err.message ? err.message : 'erro desconhecido') + '). Recarregue a página com Cmd/Ctrl+Shift+R; se estiver testando localmente, sirva a pasta via HTTP em vez de abrir o arquivo direto.';
   });
 })();
 </script>
