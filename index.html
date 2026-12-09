@@ -37,6 +37,7 @@
     <div class="nav-scroll" id="nav-scroll">
       <a href="#capa">Capa</a>
       <a href="#temas">Temas</a>
+      <a href="#manchetes">Manchetes</a>
     </div>
   </div>
 </nav>
@@ -48,240 +49,157 @@
 
   <div id="temas-root"></div>
 
-  <div id="sections-root"></div>
+  <section class="section" id="manchetes">
+    <div id="manchetes-root" class="state-msg">Carregando manchetes…</div>
+  </section>
 </main>
 
 <footer>
   <hr class="rule">
-  Intelecto · Edição automatizada · Os links de cada matéria apontam para a fonte original
+  Intelecto · Edição automatizada · Cada jornal tem a sua página com todas as manchetes; os links de cada matéria apontam para a fonte original
 </footer>
 
+<script src="site.js"></script>
 <script>
 (function(){
+  const I = window.Intelecto;
+  const el = (id) => document.getElementById(id);
 
-  const DATA_URL = "data-base/content.json";
-
-  function fmtDate(iso){
-    if(!iso) return "";
-    try{
-      const d = new Date(iso);
-      return d.toLocaleString('pt-BR', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
-    }catch(e){ return ""; }
+  function renderDateline(ed){
+    const d = I.fmtEdicao(ed) || new Date().toLocaleDateString('pt-BR');
+    el('dateline-left').textContent = `Edição de ${d}`;
   }
 
-  function el(tag, cls, html){
-    const e = document.createElement(tag);
-    if(cls) e.className = cls;
-    if(html !== undefined) e.innerHTML = html;
-    return e;
-  }
-
-  function escapeHtml(str){
-    if(!str) return "";
-    return str.replace(/[&<>"']/g, m => ({
-      '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
-    }[m]));
-  }
-
-  function renderDateline(jornal){
-    const left = document.getElementById('dateline-left');
-    const d = jornal && jornal.edicao ? jornal.edicao : new Date().toISOString().slice(0,10);
-    const parts = d.split('-');
-    left.textContent = `Edição de ${parts[2]}/${parts[1]}/${parts[0]}`;
-  }
-
-  function renderTicker(destaques){
-    const track = document.getElementById('ticker-track');
-    if(!destaques || !destaques.length){
-      track.parentElement.parentElement.parentElement.style.display = 'none';
-      return;
-    }
-    const items = destaques.map(d =>
-      `<a class="ticker-item" href="${d.link || '#'}" target="_blank" rel="noopener">
-        <span>●</span>${escapeHtml(d.titulo)}
-      </a>`
+  // ticker: a manchete principal de cada jornal, levando para a página do jornal
+  function renderTicker(jornais){
+    const track = el('ticker-track');
+    if(!jornais.length){ track.closest('.ticker-bar').style.display = 'none'; return; }
+    const items = jornais.map(j =>
+      `<a class="ticker-item" href="jornal.html?j=${encodeURIComponent(j.slug)}"><span>●</span>${I.esc(j.nome)}: ${I.esc(j.artigos[0].titulo)}</a>`
     ).join('');
     track.innerHTML = items + items; // duplicado para loop contínuo
   }
 
   function renderCapa(capa){
-    const root = document.getElementById('capa-content');
-    if(!capa){
-      root.className = 'state-msg';
-      root.textContent = 'Nenhuma matéria de capa disponível no momento.';
-      return;
-    }
+    const root = el('capa-content');
+    if(!capa){ root.className = 'state-msg'; root.textContent = 'Nenhuma matéria de capa disponível no momento.'; return; }
+    const temImg = !!I.url(capa.imagem);
     root.className = '';
     root.innerHTML = `
-      <div class="capa-grid">
+      <div class="capa-grid ${temImg ? '' : 'sem-imagem'}">
         <div>
-          <span class="capa-eyebrow">${escapeHtml(capa.categoria_nome || 'Capa')}</span>
-          <h2>${escapeHtml(capa.titulo || '')}</h2>
-          ${capa.subtitulo ? `<p class="subtitulo">${escapeHtml(capa.subtitulo)}</p>` : ''}
-          <p class="resumo">${escapeHtml(capa.resumo || '')}</p>
-          <div class="capa-meta">${escapeHtml(capa.fonte || '')}${capa.fonte && capa.publicado_em ? ' · ' : ''}${fmtDate(capa.publicado_em)}</div>
-          ${capa.link ? `<a class="capa-readlink" href="${capa.link}" target="_blank" rel="noopener">Leia a matéria completa →</a>` : ''}
+          <span class="capa-eyebrow">${I.esc(capa.categoria_nome || 'Capa')}</span>
+          <h2>${I.esc(capa.titulo || '')}</h2>
+          ${capa.subtitulo ? `<p class="subtitulo">${I.esc(capa.subtitulo)}</p>` : ''}
+          <p class="resumo">${I.esc(capa.resumo || '')}</p>
+          <div class="capa-meta">${I.esc(capa.fonte || '')}${capa.fonte && capa.publicado_em ? ' · ' : ''}${I.fmtDate(capa.publicado_em)}</div>
+          ${I.url(capa.link) ? `<a class="capa-readlink" href="${I.esc(I.url(capa.link))}" target="_blank" rel="noopener">Leia a matéria completa →</a>` : ''}
         </div>
-        <div>
-          ${capa.imagem
-            ? `<img class="capa-img" src="${capa.imagem}" alt="${escapeHtml(capa.titulo || '')}" loading="lazy" onerror="this.outerHTML='&lt;div class=&quot;capa-img-placeholder&quot;&gt;Sem imagem&lt;/div&gt;'">`
-            : `<div class="capa-img-placeholder">Sem imagem</div>`}
-        </div>
-      </div>
-    `;
+        ${temImg ? `<div>${I.img(capa.imagem, capa.titulo || '', 'capa-img')}</div>` : ''}
+      </div>`;
   }
 
   function fonteLabel(slug){
-    // slug de jornal (ex: "the_guardian") -> rótulo mais legível ("The Guardian")
     if(!slug) return '';
-    return String(slug)
-      .replace(/_/g, ' ')
-      .replace(/\b\w/g, c => c.toUpperCase());
+    return String(slug).replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
   }
 
-  function renderFontesRow(list, label, cls){
+  function renderFontesRow(list, label, cls, nomes){
     if(!list || !list.length) return '';
-    const pills = list.map(s => `<span class="pill ${cls}">${escapeHtml(fonteLabel(s))}</span>`).join('');
-    return `<div class="fontes-row"><span class="fontes-row-label">${escapeHtml(label)}</span>${pills}</div>`;
+    const pills = list.map(s => `<span class="pill ${cls}">${I.esc(nomes[s] || fonteLabel(s))}</span>`).join('');
+    return `<div class="fontes-row"><span class="fontes-row-label">${I.esc(label)}</span>${pills}</div>`;
   }
 
-  function temaCardHtml(t){
+  function temaCardHtml(t, nomes){
     return `
       <div class="tema-card">
-        <h4>${escapeHtml(t.tema || '')}</h4>
-        ${t.descricao ? `<p class="tema-desc">${escapeHtml(t.descricao)}</p>` : ''}
+        <h4>${I.esc(t.tema || '')}</h4>
+        ${t.descricao ? `<p class="tema-desc">${I.esc(t.descricao)}</p>` : ''}
         ${t.divergencia_de_enquadramento ? `
           <div class="tema-diverg">
             <span class="tema-label">Divergência de enquadramento</span>
-            <p>${escapeHtml(t.divergencia_de_enquadramento)}</p>
+            <p>${I.esc(t.divergencia_de_enquadramento)}</p>
           </div>` : ''}
         <div class="tema-fontes">
-          ${renderFontesRow(t.fontes_que_cobriram, 'Cobriram', 'pill-cobriu')}
-          ${renderFontesRow(t.fontes_que_ignoraram_ou_minimizaram, 'Ignoraram / minimizaram', 'pill-ignorou')}
+          ${renderFontesRow(t.fontes_que_cobriram, 'Cobriram', 'pill-cobriu', nomes)}
+          ${renderFontesRow(t.fontes_que_ignoraram_ou_minimizaram, 'Ignoraram / minimizaram', 'pill-ignorou', nomes)}
         </div>
-      </div>
-    `;
+      </div>`;
   }
 
   function subcobertoHtml(t){
     return `
       <div class="subcoberto-item">
-        <h5>${escapeHtml(t.tema || '')}</h5>
-        ${t.por_que_importa ? `<p>${escapeHtml(t.por_que_importa)}</p>` : ''}
-        ${t.cobertura ? `<div class="subcoberto-cobertura">${escapeHtml(t.cobertura)}</div>` : ''}
-      </div>
-    `;
+        <h5>${I.esc(t.tema || '')}</h5>
+        ${t.por_que_importa ? `<p>${I.esc(t.por_que_importa)}</p>` : ''}
+        ${t.cobertura ? `<div class="subcoberto-cobertura">${I.esc(t.cobertura)}</div>` : ''}
+      </div>`;
   }
 
-  function renderTemas(principais, subcobertos){
-    const root = document.getElementById('temas-root');
-    const temPrincipais = principais && principais.length;
-    const temSubcobertos = subcobertos && subcobertos.length;
-
-    if(!temPrincipais && !temSubcobertos){
-      root.innerHTML = '';
-      return;
-    }
-
+  function renderTemas(principais, subcobertos, nomes){
+    const root = el('temas-root');
+    const tp = principais && principais.length, ts = subcobertos && subcobertos.length;
+    if(!tp && !ts){ root.innerHTML = ''; return; }
     let html = `<section class="section temas-section" id="temas">
       <div class="section-head">
         <h3>Temas &amp; Divergências</h3>
-        <span class="count">${temPrincipais ? principais.length : 0}${temPrincipais && principais.length === 1 ? ' tema cruzado' : ' temas cruzados'}</span>
+        <span class="count">${tp ? principais.length : 0}${tp && principais.length === 1 ? ' tema cruzado' : ' temas cruzados'}</span>
       </div>`;
-
-    if(temPrincipais){
-      html += `<div class="temas-grid">${principais.map(temaCardHtml).join('')}</div>`;
-    }
-
-    if(temSubcobertos){
-      html += `
-        <div class="subcobertos-block">
-          <span class="capa-eyebrow">Fora do radar</span>
-          ${subcobertos.map(subcobertoHtml).join('')}
-        </div>
-      `;
-    }
-
-    html += `</section>`;
-    root.innerHTML = html;
+    if(tp) html += `<div class="temas-grid">${principais.map(t => temaCardHtml(t, nomes)).join('')}</div>`;
+    if(ts) html += `<div class="subcobertos-block"><span class="capa-eyebrow">Fora do radar</span>${subcobertos.map(subcobertoHtml).join('')}</div>`;
+    root.innerHTML = html + `</section>`;
   }
 
-  function cardHtml(art){
-    const img = art.imagem
-      ? `<img src="${art.imagem}" alt="${escapeHtml(art.titulo)}" loading="lazy" onerror="this.outerHTML='&lt;div class=&quot;img-placeholder&quot;&gt;Sem imagem&lt;/div&gt;'">`
-      : `<div class="img-placeholder">Sem imagem</div>`;
+  // um cartão por jornal: a manchete mais relevante; o clique abre a página do jornal
+  function jornalCardHtml(j){
+    const a = j.artigos[0];
+    const mais = j.artigos.length - 1;
     return `
-      <a class="card" href="${art.link || '#'}" target="_blank" rel="noopener">
-        ${img}
-        <h4>${escapeHtml(art.titulo || '')}</h4>
-        <p>${escapeHtml(art.resumo || '')}</p>
+      <a class="card card-jornal" href="jornal.html?j=${encodeURIComponent(j.slug)}">
+        ${I.img(a.imagem, a.titulo, 'card-img')}
+        <span class="card-veiculo">${I.esc(j.nome)}</span>
+        <h4>${I.esc(a.titulo)}</h4>
+        <p>${I.esc(a.resumo)}</p>
         <div class="card-meta">
-          <span>${escapeHtml(art.fonte || '')}</span>
-          <span>${fmtDate(art.publicado_em)}</span>
+          <span>${mais > 0 ? `+ ${mais} ${mais === 1 ? 'manchete' : 'manchetes'}` : 'Ver o jornal'}</span>
+          <span class="card-cta">Abrir o jornal →</span>
         </div>
-      </a>
-    `;
+      </a>`;
   }
 
-  function renderSections(jornais){
-    const navScroll = document.getElementById('nav-scroll');
-    const root = document.getElementById('sections-root');
-    root.innerHTML = '';
-
-    if(!jornais || !jornais.length){
-      root.appendChild(el('div','state-msg','Nenhuma categoria com conteúdo no momento.'));
-      return;
-    }
-
-    jornais.forEach(cat => {
-      if(!cat.artigos || !cat.artigos.length) return;
-
-      const navLink = el('a', null, escapeHtml(cat.nome));
-      navLink.href = '#' + cat.slug;
-      navScroll.appendChild(navLink);
-
-      const section = el('section','section');
-      section.id = cat.slug;
-
-      const head = el('div','section-head');
-      head.appendChild(el('h3', null, escapeHtml(cat.nome)));
-      head.appendChild(el('span','count', cat.artigos.length + (cat.artigos.length === 1 ? ' matéria' : ' matérias')));
-      section.appendChild(head);
-
-      const grid = el('div','card-grid');
-      grid.innerHTML = cat.artigos.map(cardHtml).join('');
-      section.appendChild(grid);
-
-      root.appendChild(section);
-    });
+  function renderJornais(jornais){
+    const root = el('manchetes-root');
+    if(!jornais.length){ root.className = 'state-msg'; root.textContent = 'Nenhum jornal com manchetes no momento.'; return; }
+    root.className = '';
+    root.innerHTML = `
+      <div class="section-head"><h3>Manchete de cada jornal</h3><span class="count">${jornais.length} ${jornais.length === 1 ? 'jornal' : 'jornais'}</span></div>
+      <div class="card-grid">${jornais.map(jornalCardHtml).join('')}</div>`;
   }
 
-  function render(data){
-    // o JSON agora vem sem o wrapper "jornal": os campos ficam direto na raiz
-    renderDateline(data);
-    renderTicker(data.destaques);
+  async function carregar(){
+    const data = await I.json('content.json');
+    renderDateline(data.edicao);
+
+    // cada jornal tem o seu arquivo: um que falhar não derruba os outros
+    const lista = (data.fontes || []).filter(f => I.slugOk(f.slug));
+    const lidos = await Promise.all(lista.map(f =>
+      I.json(`jornais/${f.slug}.json`).catch(err => { console.warn('sem arquivo de', f.slug, err.message); return null; })));
+    const jornais = lidos.filter(j => j && j.artigos && j.artigos.length)
+      .map(j => ({ ...j, artigos: j.artigos.filter(a => a && a.titulo) }))
+      .filter(j => j.artigos.length);
+
+    const nomes = Object.fromEntries(lista.map(f => [f.slug, f.nome]));
+    renderTicker(jornais);
     renderCapa(data.capa);
-    renderTemas(data.temas_principais, data.temas_subcobertos);
-
-    // jornais é um objeto { slug: {...} }, precisa virar array
-    const jornaisArray = data.jornais ? Object.values(data.jornais) : [];
-    renderSections(jornaisArray);
+    renderTemas(data.temas_principais, data.temas_subcobertos, nomes);
+    renderJornais(jornais);
   }
 
-  function showError(){
-    document.getElementById('capa-content').className = 'state-msg';
-    document.getElementById('capa-content').textContent =
-      'Não foi possível carregar data-base/content.json. Verifique se o arquivo existe e se a página está sendo servida via HTTP (não file://).';
-  }
-
-  fetch(DATA_URL, { cache: "no-store" })
-    .then(r => { if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-    .then(render)
-    .catch(err => {
-      console.error('Falha ao carregar content.json:', err);
-      showError();
-    });
-
+  carregar().catch(err => {
+    console.error('Falha ao carregar a edição:', err);
+    el('capa-content').className = 'state-msg';
+    el('capa-content').textContent = 'Não foi possível carregar a edição (data-base/content.json). Se estiver testando localmente, sirva a pasta via HTTP em vez de abrir o arquivo direto.';
+  });
 })();
 </script>
 </body>
