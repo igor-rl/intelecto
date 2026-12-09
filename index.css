@@ -265,44 +265,6 @@ text-transform:uppercase;
 letter-spacing:.08em;
 color:var(--gold);
 }
-.tema-fontes{
-display:flex;
-flex-direction:column;
-gap:8px;
-}
-.fontes-row{
-display:flex;
-flex-wrap:wrap;
-align-items:center;
-gap:6px;
-}
-.fontes-row-label{
-font-family:'Space Mono', monospace;
-font-size:9.5px;
-text-transform:uppercase;
-letter-spacing:.06em;
-color:var(--ink-soft);
-margin-right:2px;
-white-space:nowrap;
-}
-.pill{
-font-family:'Space Mono', monospace;
-font-size:10px;
-padding:2px 8px;
-border:1px solid var(--ink);
-text-transform:uppercase;
-letter-spacing:.03em;
-white-space:nowrap;
-}
-.pill-cobriu{
-background:var(--ink);
-color:var(--paper);
-}
-.pill-ignorou{
-background:transparent;
-color:var(--brick);
-border-color:var(--brick);
-}
 
 .subcobertos-block{
 border-top:1px dashed var(--line);
@@ -479,14 +441,6 @@ color:var(--brick);margin-bottom:6px;
 [hidden]{display:none !important;}
 .metodo{font-family:'Space Mono',monospace;font-size:10.5px;color:var(--ink-soft);margin:0 0 16px;line-height:1.5;}
 .tema-medida{font-family:'Space Mono',monospace;font-size:11.5px;margin:14px 0 8px;text-transform:uppercase;letter-spacing:.03em;}
-.pill{text-decoration:none;}
-a.pill:hover{text-decoration:underline;}
-.pill-ignorou{opacity:.7;}
-.tema-manchetes{margin-top:10px;font-size:13.5px;}
-.tema-manchetes summary{cursor:pointer;font-family:'Space Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--brick);}
-.tema-manchetes ul{list-style:none;margin:10px 0 0;padding:0;}
-.tema-manchetes li{margin:0 0 10px;padding-left:10px;border-left:2px solid var(--line);}
-.det-veiculo{display:block;font-weight:600;font-family:'Space Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.04em;margin-bottom:2px;}
 .det-manchete{display:block;color:var(--ink-soft);line-height:1.4;margin-bottom:2px;}
 .det-manchete:hover{color:var(--brick);}
 .tema-atencao{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);font-size:13.5px;}
@@ -530,8 +484,6 @@ html{scroll-padding-top:58px;}
 .entenda:hover,.entenda:focus-visible{background:var(--ink);color:var(--paper);}
 .entenda:hover svg,.entenda:focus-visible svg{color:#e6c46a;}
 .entenda-sm{font-size:10.5px;padding:4px 10px;}
-#aviso{position:fixed;left:50%;bottom:24px;transform:translate(-50%,16px);background:var(--ink);color:var(--paper);font-family:'Space Mono',monospace;font-size:12px;line-height:1.4;padding:12px 18px;border-radius:6px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:100;max-width:90vw;}
-#aviso.on{opacity:1;transform:translate(-50%,0);}
 
 /* Brasil: lista mista de cartões */
 .card > a{display:block;}

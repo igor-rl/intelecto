@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="index.css?v=20261209c">
+<link rel="stylesheet" href="index.css?v=20261209e">
 
 </head>
 <body>
@@ -59,10 +59,10 @@
 
 <footer>
   <hr class="rule">
-  Intelecto · Edição automatizada · Cada jornal tem a sua seção; os links apontam para a matéria original · O botão Entenda copia uma pergunta pronta e abre o Gemini
+  Intelecto · Edição automatizada · Cada jornal tem a sua seção; os links apontam para a matéria original · O botão Entenda abre o Modo IA do Google (Gemini) com a pergunta pronta
 </footer>
 
-<script src="site.js?v=20261209c"></script>   <!-- ao mudar site.js ou index.css, troque o v=: o GitHub Pages guarda cada arquivo em cache por 10 min e o navegador pode misturar versões -->
+<script src="site.js?v=20261209e"></script>   <!-- ao mudar site.js ou index.css, troque o v=: o GitHub Pages guarda cada arquivo em cache por 10 min e o navegador pode misturar versões -->
 <script>
 (function(){
   const I = window.Intelecto;
@@ -103,30 +103,11 @@
   }
 
   const num = n => Number(n).toLocaleString('pt-BR');
-  const linkJornal = slug => `#j-${encodeURIComponent(slug)}`;   // seção do jornal, na mesma página
 
-  function pills(slugs, cls, nomes){
-    return (slugs || []).map(s => `<a class="pill ${cls}" href="${linkJornal(s)}">${I.esc(nomes[s] || s)}</a>`).join('');
-  }
-
-  // cobertura MEDIDA pelo sistema (a IA só agrupa as manchetes por tema)
-  function medidaHtml(t, nomes){
-    if (!t.manchetes_por_veiculo) {      // edições antigas
-      return `<div class="tema-fontes">
-        ${t.fontes_que_cobriram ? `<div class="fontes-row"><span class="fontes-row-label">Cobriram</span>${pills(t.fontes_que_cobriram, 'pill-cobriu', nomes)}</div>` : ''}
-      </div>`;
-    }
-    const lista = t.manchetes_por_veiculo.map(v => `
-      <li><a class="det-veiculo" href="${linkJornal(v.slug)}">${I.esc(v.nome)}</a>
-        ${v.manchetes.map(m => `<a class="det-manchete" href="${I.esc(I.url(m.link))}" target="_blank" rel="noopener">${I.esc(m.titulo)} ↗</a>`).join('')}
-      </li>`).join('');
-    return `
-      <div class="tema-medida"><strong>${t.n_veiculos} de ${t.n_analisados}</strong> veículos trouxeram manchete sobre o tema</div>
-      <div class="tema-fontes">
-        <div class="fontes-row"><span class="fontes-row-label">Com manchete</span>${pills(t.fontes_que_cobriram, 'pill-cobriu', nomes)}</div>
-        ${t.sem_manchete_sobre_o_tema && t.sem_manchete_sobre_o_tema.length ? `<div class="fontes-row"><span class="fontes-row-label">Sem manchete entre as analisadas</span>${pills(t.sem_manchete_sobre_o_tema, 'pill-ignorou', nomes)}</div>` : ''}
-      </div>
-      <details class="tema-manchetes"><summary>Ver as manchetes</summary><ul>${lista}</ul></details>`;
+  // cobertura MEDIDA pelo sistema (a IA só agrupa as manchetes por tema); sem listas de veículos nem de manchetes nos cards
+  function medidaHtml(t){
+    if (t.n_veiculos === undefined || t.n_analisados === undefined) return '';
+    return `<div class="tema-medida"><strong>${t.n_veiculos} de ${t.n_analisados}</strong> veículos trouxeram manchete sobre o tema</div>`;
   }
 
   // atenção do público: números reais da Wikipédia, com link
@@ -151,7 +132,7 @@
             <span class="tema-label">Divergência de enquadramento</span>
             <p>${I.esc(t.divergencia_de_enquadramento)}</p>
           </div>` : ''}
-        ${medidaHtml(t, nomes)}
+        ${medidaHtml(t)}
         ${atencaoHtml(t)}
       </div>`;
   }
