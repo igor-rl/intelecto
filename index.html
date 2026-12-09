@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="index.css?v=20261209v">
+<link rel="stylesheet" href="index.css?v=20261209w">
 
 </head>
 <body>
@@ -70,7 +70,7 @@
   Intelecto · Edição automatizada · Cada jornal tem a sua seção; os links apontam para a matéria original · O botão Entenda abre o Modo IA do Google (Gemini) com a pergunta pronta
 </footer>
 
-<script src="site.js?v=20261209v"></script>   <!-- ao mudar site.js ou index.css, troque o v=: o GitHub Pages guarda cada arquivo em cache por 10 min e o navegador pode misturar versões -->
+<script src="site.js?v=20261209w"></script>   <!-- ao mudar site.js ou index.css, troque o v=: o GitHub Pages guarda cada arquivo em cache por 10 min e o navegador pode misturar versões -->
 <script>
 (function(){
   const I = window.Intelecto;
@@ -303,10 +303,10 @@
   // Na internet agora, no formato do jornal: painel de "mais buscados / mais lidos" em colunas numeradas, citações das redes e vídeos
   const entendaIco = pergunta => I.entendaLivre(pergunta, 'entenda-ico', 'Abre o Modo IA do Google (Gemini) com a pergunta pronta');
   const cap = s => { s = String(s || ''); return s.charAt(0).toUpperCase() + s.slice(1); };
-  function rankLi(n, titulo, link, sub, valor, pergunta, imagem, fav){
+  function rankLi(n, titulo, link, sub, valor, pergunta, imagem){
     const foto = I.url(imagem);
-    return `<li${foto ? (fav ? ' class="site"' : '') : ' class="sem-foto"'}><span class="rank-n">${n}</span>
-      ${foto ? `<a class="rank-foto${fav ? ' fav' : ''}" href="${I.esc(I.url(link))}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${I.img(foto, titulo, 'rank-img')}</a>` : ''}
+    return `<li${foto ? '' : ' class="sem-foto"'}><span class="rank-n">${n}</span>
+      ${foto ? `<a class="rank-foto" href="${I.esc(I.url(link))}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${I.img(foto, titulo, 'rank-img')}</a>` : ''}
       <div class="rank-txt"><a class="rank-t" href="${I.esc(I.url(link))}" target="_blank" rel="noopener">${I.esc(titulo)}</a>${sub || ''}</div>
       ${valor ? `<span class="rank-v">${I.esc(valor)}</span>` : '<span></span>'}${entendaIco(pergunta)}</li>`;
   }
@@ -315,16 +315,24 @@
   function renderInternet(net){
     const root = el('internet-root');
     const posts = (net && net.posts) || {};
+    const mundo = (net && net.mundo) || {};
     const ok = (lista, campo) => (lista || []).filter(x => x && x[campo] && I.url(x.link));
+    const noticiaSub = a => a.noticia && I.url(a.noticia.link)
+      ? `<a class="rank-sub" href="${I.esc(I.url(a.noticia.link))}" target="_blank" rel="noopener">${I.esc((a.noticia.fonte ? a.noticia.fonte + ': ' : '') + a.noticia.titulo)} ↗</a>` : '';
+    const buscaPrompt = (a, onde) => `Por que «${a.termo}» está entre os assuntos mais buscados no Google ${onde} hoje? Explique o que é, o contexto e o que pode ter feito as buscas aumentarem.` +
+      (a.noticia ? ` Uma notícia relacionada: «${a.noticia.titulo}»${a.noticia.fonte ? ' (' + a.noticia.fonte + ')' : ''}.` : '');
+    const wikiLi = (nome, onde) => (w, i) => rankLi(i + 1, w.titulo, w.link, w.descricao ? `<span class="rank-sub">${I.esc(cap(w.descricao))}</span>` : '', numOk(w.visualizacoes),
+      `Explique de forma clara e neutra o que é ou quem é «${w.titulo}» (${nome}) e por que esse artigo pode ter despertado tanto interesse ${onde}${w.data ? ' em ' + I.fmtEdicao(w.data) : ''}.`, w.imagem);
 
-    const buscas = ok(net.assuntos, 'termo').slice(0, 8).map((a, i) => rankLi(i + 1, cap(a.termo), a.link,
-      a.noticia && I.url(a.noticia.link) ? `<a class="rank-sub" href="${I.esc(I.url(a.noticia.link))}" target="_blank" rel="noopener">${I.esc((a.noticia.fonte ? a.noticia.fonte + ': ' : '') + a.noticia.titulo)} ↗</a>` : '',
-      a.trafego ? `${a.trafego} buscas` : '',
-      `Por que «${a.termo}» está entre os assuntos mais buscados no Google no Brasil hoje? Explique o que é, o contexto e o que pode ter feito as buscas aumentarem.` +
-        (a.noticia ? ` Uma notícia relacionada: «${a.noticia.titulo}»${a.noticia.fonte ? ' (' + a.noticia.fonte + ')' : ''}.` : ''), a.imagem || (a.noticia && a.noticia.imagem))).join('');
+    // Brasil: Google Trends BR e Wikipédia em português
+    const buscas = ok(net.assuntos, 'termo').slice(0, 8).map((a, i) => rankLi(i + 1, cap(a.termo), a.link, noticiaSub(a), a.trafego ? `${a.trafego} buscas` : '',
+      buscaPrompt(a, 'no Brasil'), a.imagem || (a.noticia && a.noticia.imagem))).join('');
+    const wiki = ok(net.wikipedia, 'titulo').slice(0, 8).map(wikiLi('Wikipédia em português', 'no Brasil')).join('');
 
-    const wiki = ok(net.wikipedia, 'titulo').slice(0, 8).map((w, i) => rankLi(i + 1, w.titulo, w.link, w.descricao ? `<span class="rank-sub">${I.esc(cap(w.descricao))}</span>` : '',
-      numOk(w.visualizacoes), `Explique de forma clara e neutra o que é ou quem é «${w.titulo}» (Wikipédia em português) e por que esse artigo pode ter despertado tanto interesse no Brasil${w.data ? ' em ' + I.fmtEdicao(w.data) : ''}.`, w.imagem)).join('');
+    // mundo: Google Trends (EUA, Reino Unido, Índia) e Wikipédia em inglês; as redes (Bluesky e Mastodon) são globais
+    const buscasM = ok(mundo.google, 'termo').slice(0, 8).map((a, i) => rankLi(i + 1, cap(a.termo), a.link, noticiaSub(a),
+      [a.pais, a.trafego].filter(Boolean).join(' · '), buscaPrompt(a, a.pais ? `(${a.pais})` : 'no mundo'), a.imagem || (a.noticia && a.noticia.imagem))).join('');
+    const wikiM = ok(mundo.wikipedia, 'titulo').slice(0, 8).map(wikiLi('Wikipédia em inglês', 'no mundo')).join('');
 
     const topicos = ok(posts.topicos, 'titulo').slice(0, 5).map((t, i) => rankLi(i + 1, t.titulo, t.link,
       t.descricao ? `<span class="rank-sub">${I.esc(t.descricao)}</span>` : '', '',
@@ -339,34 +347,26 @@
       (citacoes ? `<div class="posts">${subHead('Posts do Mastodon', 'mais compartilhados · global')}${citacoes}</div>` : '');
 
     const videos = ok(net.videos, 'titulo');
-    // vídeos: mesma faixa horizontal de cartões das outras seções, dentro da própria seção Internet
+    // vídeos: mesma faixa horizontal de cartões das outras seções, dentro da região Brasil
     const faixaVideos = netFaixa('Vídeos em alta', 'YouTube · Brasil', videos.map(v => ({
       titulo: v.titulo, link: v.link, imagem: v.imagem || null, video: true, sub: v.canal || '',
       meta: numOk(v.visualizacoes) ? numOk(v.visualizacoes) + ' visualizações' : '',
       pergunta: `Explique de forma clara e neutra do que trata o vídeo «${v.titulo}»${v.canal ? ' do canal ' + v.canal : ''}, que está entre os mais populares do YouTube no Brasil, e por que pode ter viralizado.`
     })));
 
-    // sites mais acessados: mundo (Tranco) e Brasil (Cloudflare Radar, quando houver)
-    const siteLi = (escopo) => (s, i) => rankLi(Number(s.posicao) || i + 1, s.dominio, s.link, '', '',
-      `Explique de forma clara e neutra o que é o site «${s.dominio}»: quem o mantém, para que serve e por que está entre os mais acessados ${escopo}.`, s.imagem, true);
-    const sitesM = ok(net.sites && net.sites.mundo, 'dominio').slice(0, 10), sitesB = ok(net.sites && net.sites.brasil, 'dominio').slice(0, 10);
-    const colSite = (titulo, origem, lista, escopo) => lista.length ? `<div class="net-col"><p class="net-escopo">${I.esc(titulo)} <span class="sub-fonte">${I.esc(origem)}</span></p><ol class="rank">${lista.map(siteLi(escopo)).join('')}</ol></div>` : '';
-    const blocoSites = (sitesM.length || sitesB.length) ? `
-      <div class="net-bloco">
-        ${subHead('Sites mais acessados', 'ranking de tráfego sem infraestrutura (CDN, DNS, anúncios)')}
-        <div class="net-cols dois${sitesM.length && sitesB.length ? '' : ' um'}">${colSite('No mundo', 'Tranco: Chrome, Cloudflare, Cisco Umbrella, Majestic', sitesM, 'do mundo')}${colSite('No Brasil', 'Cloudflare Radar', sitesB, 'do Brasil')}</div>
-      </div>` : '';
-
-    const cols = [
-      netCol(buscas && subHead('Buscas em alta', 'Google Trends · Brasil') + `<ol class="rank">${buscas}</ol>`),
-      netCol(wiki && subHead('Mais lidos na Wikipédia', 'português · ' + (net.wikipedia && net.wikipedia[0] ? I.fmtEdicao(net.wikipedia[0].data) : '')) + `<ol class="rank">${wiki}</ol>`),
-      netCol(redes)].filter(Boolean);
-    if(!cols.length && !faixaVideos && !blocoSites) return;
+    const dataWiki = l => l && l[0] && l[0].data ? ' · ' + I.fmtEdicao(l[0].data) : '';
+    const col = (titulo, origem, ol) => ol ? netCol(subHead(titulo, origem) + `<ol class="rank">${ol}</ol>`) : '';
+    const colsBR = [col('Buscas em alta', 'Google Trends · Brasil', buscas), col('Mais lidos na Wikipédia', 'português' + dataWiki(net.wikipedia), wiki)].filter(Boolean);
+    const colsM = [col('Buscas em alta', 'Google Trends · EUA, Reino Unido e Índia', buscasM), col('Mais lidos na Wikipédia', 'inglês' + dataWiki(mundo.wikipedia), wikiM), netCol(redes)].filter(Boolean);
+    const regiao = (titulo, cols, extra) => (cols.length || extra) ? `
+      <div class="net-regiao"><h4>${titulo}</h4>${cols.length ? `<div class="net-cols c${cols.length}">${cols.join('')}</div>` : ''}${extra || ''}</div>` : '';
+    const corpo = regiao('No Brasil', colsBR, faixaVideos) + regiao('No mundo', colsM, '');
+    if(!corpo) return;
     el('internet').hidden = false;
     root.innerHTML = `
       <div class="section-head"><h3>Na internet agora</h3><span class="count">${net.gerado_em ? 'atualizado ' + I.fmtDate(net.gerado_em) : ''}</span></div>
       <p class="metodo">O que o público busca, lê e comenta agora. Mede atenção, não verdade: nada aqui foi verificado.</p>
-      ${cols.length ? `<div class="net-cols">${cols.join('')}</div>` : ''}${faixaVideos}${blocoSites}`;
+      ${corpo}`;
   }
 
   // ── Para aprofundar: o que dá vontade de saber mais (sem anúncios, sem comentário nosso; título, trecho e link vêm da fonte) ──
