@@ -1,145 +1,38 @@
 {
   "nome": "Intelecto News",
-  "atualizado_em": "2026-12-09T07:59:00-03:00",
+  "atualizado_em": "2026-12-09T08:27:00-03:00",
   "edicao": "2026-12-09",
   "itens_urgentes": {},
   "capa": {
     "categoria_nome": "O que marcou o dia?",
-    "titulo": "Tensões entre Rússia e Ocidente dominam a agenda global",
-    "subtitulo": "Enquanto Washington questiona a paz proposta por Putin, a OTAN e aliados regionais apontam para riscos de escalada",
-    "resumo": "A principal pauta do dia gira em torno da relação entre Rússia e o bloco ocidental. O New York Times destaca a afirmação de Donald Trump de que Vladimir Putin busca a paz, mas registra o ceticismo dos líderes europeus. Em contraste, a Russia Today publica um alerta de que membros da OTAN europeia não resistiriam a uma semana de ataques aéreos russos, reforçando a narrativa de vulnerabilidade ocidental. O Straits Times relata ataques russos que feriram sete pessoas em Zaporizhzhia, Ucrânia, evidenciando o conflito em curso. A CGTN, por sua vez, enfatiza a cooperação estratégica entre China e Rússia ao relatar a 21ª rodada de consultas de segurança, apresentando a aliança como estabilizadora. A Deutsche Welle traz outra perspectiva ao questionar a aliança Rússia‑Coreia do Norte, sugerindo possíveis fissuras na parceria. Esses diferentes enquadramentos mostram como cada bloco enfatiza ou minimiza ameaças conforme seus interesses: o ocidente foca na agressão russa, enquanto a mídia pró‑Rússia sublinha a suposta fraqueza da OTAN e a cooperação com parceiros asiáticos. Entre os poucos temas menos divulgados, o New York Times relata que o Tribunal Superior do Quênia anulou um acordo de saúde com os EUA, mas nenhuma outra fonte traz a notícia, indicando um ponto cego da cobertura internacional. O resumo evidencia ainda a multiplicidade de crises regionais – ataques Houthi na Arábia Saudita (Al Jazeera, DW) e questões de segurança no Oriente Médio – que recebem atenção limitada nos veículos ocidentais. Ao final, o leitor é convidado a comparar as diferentes leituras dos fatos, percebendo como a escolha de palavras, ênfases e ausências moldam a percepção global dos eventos.",
+    "titulo": "Ascensão da extrema-direita na Alemanha domina o debate político global",
+    "subtitulo": "Enquanto o AfD celebra vitória, outras manchetes revelam tensões regionais e conflitos que permanecem à margem da cobertura ocidental",
+    "resumo": "A notícia mais recorrente entre os veículos analisados foi a vitória do partido de extrema‑direita AfD nas eleições estaduais da Alemanha, destacada pelo The New York Times, The Sydney Morning Herald e Al Jazeera. Cada um enfatiza aspectos diferentes: o NYT aponta o medo que a vitória desperta na Europa, o SMH sublinha a primeira vez desde a era nazista que a direita extrema assume o poder em um estado, e a AJ relata protestos massivos contra esse avanço. Essa convergência demonstra como a imprensa ocidental está atenta ao ressurgimento de forças nacionalistas na Europa.\n\nEm paralelo, três fontes (DW, France 24 e Al Jazeera) cobriram ataques dos rebeldes houthis contra a Torre Kingdom em Riyadh, reforçando a percepção de que o conflito no Iêmen continua a gerar repercussões diretas na Arábia Saudita. Enquanto a DW descreve o ataque como parte de uma série de ofensivas, a France 24 destaca a frequência dos ataques em menos de uma semana, e a AJ menciona danos à torre, evidenciando um enquadramento de ameaça contínua ao petróleo e à segurança regional.\n\nOutros temas receberam atenção limitada. O Guardian e a Africanews relataram a deterioração da situação no Sudão, mas nenhum outro veículo trouxe manchetes sobre o colapso econômico ou a crise de energia que afeta o país, indicando um ponto cego da mídia ocidental mainstream. Da mesma forma, o SCMP reportou o lançamento de mísseis balísticos norte‑coreanos, tema que não apareceu em nenhum outro jornal da amostra, revelando um foco geopolítico mais restrito ao Pacífico oriental.\n\nPor fim, a cobertura de incidentes cibernéticos variou: o NYT noticiou um ataque que paralisou um supermercado australiano, o Straits Times e o Hindu citaram suspeitas de envolvimento iraniano em um ciberataque de julho, e o MT relatou protestos russos contra planos japoneses de mísseis hipersônicos. Essa diversidade de relatos evidencia como diferentes blocos de imprensa priorizam ameaças tecnológicas conforme seus interesses regionais.\n\nA análise demonstra que, embora a ascensão da direita na Alemanha seja o fio condutor da cobertura, múltiplas crises – dos ataques houthis ao Sudão em colapso – permanecem marginalizadas ou tratadas de forma fragmentada. O leitor é convidado a comparar esses olhares para compreender melhor as prioridades e os vieses que moldam o discurso global.",
     "fonte": "Intelecto News · Redação",
-    "publicado_em": "2026-12-09T07:59:00-03:00",
+    "publicado_em": "2026-12-09T08:27:00-03:00",
     "link": null,
     "imagem": null
   },
   "temas_principais": [
     {
-      "tema": "Relações Rússia‑Ocidente",
-      "descricao": "Debate sobre a postura russa frente à OTAN e alegações de busca por paz.",
-      "divergencia_de_enquadramento": "NYT apresenta a proposta de paz como duvidosa, RT enfatiza a incapacidade da OTAN de resistir a ataques russos, ST relata ataques concretos na Ucrânia, CGTN destaca a cooperação estratégica China‑Rússia como estabilizadora e DW sugere tensões dentro da aliança Rússia‑Coreia do Norte.",
-      "impacto": "Risco de escalada militar na Europa e possíveis repercussões nos mercados de energia.",
-      "n_veiculos": 5,
+      "tema": "Ascensão da AfD na Alemanha",
+      "descricao": "O partido de extrema‑direita AfD venceu eleições estaduais, gerando preocupação sobre a volta de políticas nacionalistas na Europa.",
+      "divergencia_de_enquadramento": "O NYT enfatiza o medo europeu, o SMH destaca a ruptura histórica desde a era nazista, enquanto a AJ foca nos protestos populares contra a vitória.",
+      "impacto": "A vitória pode influenciar políticas migratórias e de direitos civis na UE, gerando tensão nas alianças europeias.",
+      "n_veiculos": 3,
       "n_analisados": 14,
       "fontes_que_cobriram": [
         "new_york_times",
-        "rt",
-        "st",
-        "cgtn",
-        "dw"
-      ],
-      "sem_manchete_sobre_o_tema": [
-        "the_guardian",
-        "scmp",
-        "mt",
         "smh",
-        "f24",
-        "aj",
-        "hindu",
-        "afn",
-        "infobae"
-      ],
-      "manchetes_por_veiculo": [
-        {
-          "slug": "new_york_times",
-          "nome": "The New York Times",
-          "manchetes": [
-            {
-              "titulo": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
-              "link": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html"
-            }
-          ]
-        },
-        {
-          "slug": "rt",
-          "nome": "Russia Today",
-          "manchetes": [
-            {
-              "titulo": "Membros da OTAN europeia não resistiriam a uma semana contra ataques aéreos russos",
-              "link": "https://rt-english.com/news/649851-estonia-war-russia-airstrikes/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
-            }
-          ]
-        },
-        {
-          "slug": "st",
-          "nome": "The Straits Times",
-          "manchetes": [
-            {
-              "titulo": "Ataques russos ferem sete pessoas em Zaporizhzhia, Ucrânia",
-              "link": "https://www.straitstimes.com/world/europe/russian-strikes-injure-seven-people-in-ukraines-zaporizhzhia-official-says"
-            }
-          ]
-        },
-        {
-          "slug": "cgtn",
-          "nome": "CGTN (China)",
-          "manchetes": [
-            {
-              "titulo": "China e Rússia realizam 21ª rodada de consulta de segurança estratégica",
-              "link": "https://news.cgtn.com/news/2026-12-09/China-and-Russia-hold-21st-round-of-strategic-security-consultation-1SIeIFZn73O/p.html"
-            }
-          ]
-        },
-        {
-          "slug": "dw",
-          "nome": "Deutsche Welle",
-          "manchetes": [
-            {
-              "titulo": "Aliança Rússia-Coreia do Norte está em risco?",
-              "link": "https://www.dw.com/en/is-the-russia-north-korea-alliance-on-the-rocks/a-80170149?maca=en-rss-en-all-1573-xml-mrss"
-            }
-          ]
-        }
-      ],
-      "atencao": [
-        {
-          "fonte": "Wikipédia (en)",
-          "artigo": "Russia",
-          "data": "2026-12-08",
-          "visualizacoes_dia": 9992,
-          "media_dias_anteriores": 10259,
-          "variacao_pct": -3,
-          "link": "https://en.wikipedia.org/wiki/Russia"
-        },
-        {
-          "fonte": "Wikipédia (en)",
-          "artigo": "NATO",
-          "data": "2026-12-08",
-          "visualizacoes_dia": 3390,
-          "media_dias_anteriores": 3513,
-          "variacao_pct": -4,
-          "link": "https://en.wikipedia.org/wiki/NATO"
-        },
-        {
-          "fonte": "Wikipédia (en)",
-          "artigo": "Ukraine",
-          "data": "2026-12-08",
-          "visualizacoes_dia": 5733,
-          "media_dias_anteriores": 5865,
-          "variacao_pct": -2,
-          "link": "https://en.wikipedia.org/wiki/Ukraine"
-        }
-      ]
-    },
-    {
-      "tema": "Ataques Houthi no Oriente Médio",
-      "descricao": "Incidentes contra infraestrutura saudita atribuídos ao grupo Houthi.",
-      "divergencia_de_enquadramento": "Al Jazeera descreve o ataque como dano à Torre Kingdom, enquanto DW destaca o número de feridos e a dimensão do ataque, sem atribuir responsabilidade direta.",
-      "impacto": "Aumento das tensões regionais e risco de retaliações que podem afetar o comércio de petróleo.",
-      "n_veiculos": 2,
-      "n_analisados": 14,
-      "fontes_que_cobriram": [
-        "aj",
-        "dw"
+        "aj"
       ],
       "sem_manchete_sobre_o_tema": [
-        "new_york_times",
         "the_guardian",
         "rt",
         "scmp",
         "st",
         "mt",
-        "smh",
+        "dw",
         "f24",
         "hindu",
         "afn",
@@ -148,22 +41,32 @@
       ],
       "manchetes_por_veiculo": [
         {
-          "slug": "aj",
-          "nome": "Al Jazeera",
+          "slug": "new_york_times",
+          "nome": "The New York Times",
           "manchetes": [
             {
-              "titulo": "Ataque da Houthi à Torre Kingdom na Arábia Saudita",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss"
+              "titulo": "Vitória do AfD de Extremismo Direita na Alemanha Assusta a Europa",
+              "link": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html"
             }
           ]
         },
         {
-          "slug": "dw",
-          "nome": "Deutsche Welle",
+          "slug": "smh",
+          "nome": "The Sydney Morning Herald (SMH)",
           "manchetes": [
             {
-              "titulo": "Houthi ataca Torre do Reino na Arábia Saudita, 13 feridos",
-              "link": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-xml-mrss"
+              "titulo": "Direita extrema toma poder em estado alemão, primeira vez desde a era nazista",
+              "link": "https://www.smh.com.au/world/europe/hard-right-gains-power-in-germany-for-first-time-since-wwii-20261209-p61kvm.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Al Jazeera: Thousands protest AfD’s historic rise to power in German state",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/thousands-protest-afds-historic-rise-to-power-in-german-state?traffic_source=rss"
             }
           ]
         }
@@ -171,12 +74,94 @@
       "atencao": [
         {
           "fonte": "Wikipédia (en)",
-          "artigo": "Houthi",
+          "artigo": "Alternative for Germany",
           "data": "2026-12-08",
-          "visualizacoes_dia": 79,
-          "media_dias_anteriores": 71,
-          "variacao_pct": 11,
-          "link": "https://en.wikipedia.org/wiki/Houthi"
+          "visualizacoes_dia": 47760,
+          "media_dias_anteriores": 2816,
+          "variacao_pct": 1596,
+          "link": "https://en.wikipedia.org/wiki/Alternative_for_Germany"
+        },
+        {
+          "fonte": "Wikipédia (en)",
+          "artigo": "Germany",
+          "data": "2026-12-08",
+          "visualizacoes_dia": 11884,
+          "media_dias_anteriores": 8440,
+          "variacao_pct": 41,
+          "link": "https://en.wikipedia.org/wiki/Germany"
+        }
+      ]
+    },
+    {
+      "tema": "Ataques houthis contra a Torre Kingdom em Riyadh",
+      "descricao": "Grupos houthis lançaram ataques aéreos contra um dos edifícios mais emblemáticos da Arábia Saudita, intensificando a guerra no Iêmen.",
+      "divergencia_de_enquadramento": "DW relata o número de feridos, France 24 enfatiza a frequência dos ataques, AJ destaca os danos materiais, mostrando foco em segurança e impacto econômico.",
+      "impacto": "Os ataques ameaçam infraestruturas críticas e podem elevar os preços do petróleo na região.",
+      "n_veiculos": 3,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "dw",
+        "f24",
+        "aj"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "Houthis atingem Torre do Reino Saudita, 13 feridos",
+              "link": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        },
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Houthis atacam arranha-céu icônico da Arábia Saudita, segundo ataque em menos de uma semana",
+              "link": "https://www.france24.com/en/video/20261209-houthis-strike-iconic-saudi-skyscraper-second-hit-in-less-than-a-week"
+            },
+            {
+              "titulo": "Houthis atacam a Torre Kingdom de Riyadh",
+              "link": "https://www.france24.com/en/video/20261209-houthis-strike-riyadh-s-iconic-kingdom-tower"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Al Jazeera: Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia (en)",
+          "artigo": "Houthi movement",
+          "data": "2026-12-08",
+          "visualizacoes_dia": 139,
+          "media_dias_anteriores": 107,
+          "variacao_pct": 30,
+          "link": "https://en.wikipedia.org/wiki/Houthi_movement"
         },
         {
           "fonte": "Wikipédia (en)",
@@ -188,20 +173,78 @@
           "link": "https://en.wikipedia.org/wiki/Saudi_Arabia"
         }
       ]
+    },
+    {
+      "tema": "Crise no Sudão",
+      "descricao": "A situação econômica e de segurança no Sudão se agrava, com risco de colapso semelhante ao da Somália.",
+      "divergencia_de_enquadramento": "O Guardian alerta para o risco de estado falido, enquanto a Africanews relata aumento de preços de gás doméstico, ambos apontam vulnerabilidade social.",
+      "n_veiculos": 2,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "the_guardian",
+        "afn"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "the_guardian",
+          "nome": "The Guardian",
+          "manchetes": [
+            {
+              "titulo": "Ex-Premier pede ao mundo que evite o Sudão se tornar um estado falido pior que a Somália",
+              "link": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees"
+            }
+          ]
+        },
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "Residentes de Khartoum recorrem à lenha enquanto preços do gás de cozinha sobem no Sudão",
+              "link": "http://www.africanews.com/2026/12/09/khartoum-residents-turn-to-firewood-as-cooking-gas-prices-soar/"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia (en)",
+          "artigo": "Sudan",
+          "data": "2026-12-08",
+          "visualizacoes_dia": 2599,
+          "media_dias_anteriores": 2869,
+          "variacao_pct": -9,
+          "link": "https://en.wikipedia.org/wiki/Sudan"
+        }
+      ]
     }
   ],
   "temas_subcobertos": [
     {
-      "tema": "Anulação de acordo de saúde Quênia‑EUA",
-      "por_que_importa": "A decisão pode impactar a cooperação em saúde pública e investimentos bilaterais entre Quênia e Estados Unidos.",
+      "tema": "Retorno de restos britânicos ao Zimbábue",
+      "por_que_importa": "Ilustra questões de memória histórica e relações pós‑coloniais que recebem pouca atenção na mídia global.",
       "n_veiculos": 1,
       "n_analisados": 14,
       "fontes_que_cobriram": [
-        "new_york_times"
+        "rt"
       ],
       "sem_manchete_sobre_o_tema": [
+        "new_york_times",
         "the_guardian",
-        "rt",
         "scmp",
         "st",
         "mt",
@@ -216,12 +259,12 @@
       ],
       "manchetes_por_veiculo": [
         {
-          "slug": "new_york_times",
-          "nome": "The New York Times",
+          "slug": "rt",
+          "nome": "Russia Today",
           "manchetes": [
             {
-              "titulo": "Kenyan High Court Voids Health Deal With U.S.",
-              "link": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html"
+              "titulo": "Zimbábue traz de volta restos de 12 pessoas da Grã-Bretanha",
+              "link": "https://rt-english.com/africa/649860-zimbabwe-brings-home-remains/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
             }
           ]
         }
@@ -287,27 +330,33 @@
       "nome": "CGTN (China)"
     }
   ],
-  "fontes_brasil": [],
+  "fontes_brasil": [
+    {
+      "slug": "brasil",
+      "nome": "Brasil"
+    }
+  ],
   "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 14 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
   "atencao_metodo": "Visualizações diárias dos artigos da Wikipédia indicados pela IA para cada tema (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
   "uso_tokens": {
-    "total": 19592,
-    "editor": 6411,
+    "total": 21276,
+    "editor": 7393,
     "por_fonte": {
-      "new_york_times": 868,
-      "the_guardian": 785,
-      "rt": 898,
-      "scmp": 1050,
-      "st": 704,
-      "mt": 1029,
-      "smh": 979,
-      "dw": 912,
-      "f24": 881,
-      "aj": 893,
-      "hindu": 870,
-      "afn": 1154,
-      "infobae": 1125,
-      "cgtn": 1033
+      "new_york_times": 876,
+      "the_guardian": 908,
+      "rt": 846,
+      "scmp": 1029,
+      "st": 1072,
+      "mt": 940,
+      "smh": 818,
+      "dw": 773,
+      "f24": 1031,
+      "aj": 844,
+      "hindu": 1028,
+      "afn": 929,
+      "infobae": 1027,
+      "cgtn": 827,
+      "brasil": 935
     }
   }
 }
