@@ -523,3 +523,4 @@ html{scroll-padding-top:58px;}
 a.mini-sub:hover{color:var(--brick);}
 .mini-post .mini-titulo{font-weight:400;font-size:14px;-webkit-line-clamp:5;}
 .mini-post{flex-basis:min(380px,84vw);}
+.net-bloco .mini-meta > span{white-space:normal;min-width:0;}
