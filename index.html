@@ -252,8 +252,10 @@
     const data = await I.json('content.json');
     renderDateline(data.edicao);
 
-    const [mundo, brasil] = await Promise.all([lerJornais(data.fontes), lerJornais(data.fontes_brasil)]);
-    const nomes = Object.fromEntries([...(data.fontes || []), ...(data.fontes_brasil || [])].map(f => [f.slug, f.nome]));
+    // o Brasil é um arquivo fixo (jornais/brasil.json): aparece assim que o workflow o grava,
+    // sem depender de o editor-chefe já ter listado a fonte no content.json
+    const [mundo, brasil] = await Promise.all([lerJornais(data.fontes), lerJornais([{ slug: 'brasil', nome: 'Brasil' }])]);
+    const nomes = Object.fromEntries((data.fontes || []).map(f => [f.slug, f.nome]));
 
     renderTicker(mundo);
     renderCapa(data.capa);
