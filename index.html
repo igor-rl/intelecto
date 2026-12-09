@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="index.css?v=20261209n">
+<link rel="stylesheet" href="index.css?v=20261209r">
 
 </head>
 <body>
@@ -36,7 +36,6 @@
   <div class="wrap">
     <div class="nav-scroll" id="nav-scroll">
       <a href="#capa">Capa</a>
-      <a href="#temas">Temas</a>
     </div>
     <div class="mundo-menu" id="mundo-menu" hidden role="menu" aria-label="Jornais do Mundo"></div>
   </div>
@@ -47,12 +46,6 @@
     <div id="capa-content" class="state-msg">Carregando edição…</div>
   </section>
 
-  <div id="temas-root"></div>
-
-  <section class="section" id="internet" hidden>
-    <div id="internet-root"></div>
-  </section>
-
   <section class="section" id="brasil" hidden>
     <div id="brasil-root"></div>
   </section>
@@ -61,8 +54,14 @@
     <div id="mundo-root" class="state-msg">Carregando manchetes…</div>
   </section>
 
+  <div id="temas-root"></div>
+
   <section class="section" id="aprofundar" hidden>
     <div id="aprofundar-root"></div>
+  </section>
+
+  <section class="section" id="internet" hidden>
+    <div id="internet-root"></div>
   </section>
 </main>
 
@@ -71,7 +70,7 @@
   Intelecto · Edição automatizada · Cada jornal tem a sua seção; os links apontam para a matéria original · O botão Entenda abre o Modo IA do Google (Gemini) com a pergunta pronta
 </footer>
 
-<script src="site.js?v=20261209n"></script>   <!-- ao mudar site.js ou index.css, troque o v=: o GitHub Pages guarda cada arquivo em cache por 10 min e o navegador pode misturar versões -->
+<script src="site.js?v=20261209r"></script>   <!-- ao mudar site.js ou index.css, troque o v=: o GitHub Pages guarda cada arquivo em cache por 10 min e o navegador pode misturar versões -->
 <script>
 (function(){
   const I = window.Intelecto;
@@ -92,22 +91,48 @@
     track.innerHTML = items + items; // duplicado para loop contínuo
   }
 
-  function renderCapa(capa){
+  // A capa é uma síntese do editor e não traz foto própria. Para ilustrá-la, usamos a foto de uma matéria real de hoje
+  // que trate do mesmo assunto (palavras raras em comum) e damos o crédito, com link, ao jornal de origem.
+  const norm = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  const palavras = s => new Set(norm(s).match(/[a-z0-9]{5,}/g) || []);
+  function fotoDaCapa(capa, jornais){
+    const todos = [];
+    (jornais || []).forEach(j => (j.artigos || []).forEach(a => todos.push({ j, a, w: palavras(a.titulo + ' ' + (a.resumo || '')) })));
+    if(!todos.length) return null;
+    const df = {};                                                  // em quantas matérias cada palavra aparece: as raras identificam o assunto
+    todos.forEach(x => x.w.forEach(p => { df[p] = (df[p] || 0) + 1; }));
+    const alvo = palavras(capa.titulo + ' ' + (capa.subtitulo || ''));   // só o assunto da manchete: o resumo mistura vários temas
+    let melhor = null;
+    todos.forEach(x => {
+      if(!I.url(x.a.imagem)) return;
+      let s = 0;
+      x.w.forEach(p => { if(alvo.has(p) && df[p] <= 4) s++; });
+      if(s >= 2 && (!melhor || s > melhor.s)) melhor = { s, ...x };    // exige 2 palavras raras em comum; sem isso, sem foto (nunca uma foto de outro assunto)
+    });
+    return melhor;
+  }
+
+  function renderCapa(capa, jornais){
     const root = el('capa-content');
     if(!capa){ root.className = 'state-msg'; root.textContent = 'Nenhuma matéria de capa disponível no momento.'; return; }
-    const temImg = !!I.url(capa.imagem);
+    let imagem = I.url(capa.imagem), credito = '';
+    if(!imagem){
+      const f = fotoDaCapa(capa, jornais);
+      if(f){
+        imagem = I.url(f.a.imagem);
+        credito = `Imagem: ${I.esc(f.j.nome || '')}` + (I.url(f.a.link) ? `, da matéria <a href="${I.esc(I.url(f.a.link))}" target="_blank" rel="noopener">${I.esc(f.a.titulo)} ↗</a>` : '');
+      }
+    }
     root.className = '';
     root.innerHTML = `
-      <div class="capa-grid ${temImg ? '' : 'sem-imagem'}">
-        <div>
-          <span class="capa-eyebrow">${I.esc(capa.categoria_nome || 'Capa')}</span>
-          <h2>${I.esc(capa.titulo || '')}</h2>
-          ${capa.subtitulo ? `<p class="subtitulo">${I.esc(capa.subtitulo)}</p>` : ''}
-          <p class="resumo">${I.esc(capa.resumo || '')}</p>
-          <div class="capa-meta">${I.esc(capa.fonte || '')}${capa.fonte && capa.publicado_em ? ' · ' : ''}${I.fmtDate(capa.publicado_em)}</div>
-          ${I.url(capa.link) ? `<a class="capa-readlink" href="${I.esc(I.url(capa.link))}" target="_blank" rel="noopener">Leia a matéria completa →</a>` : ''}
-        </div>
-        ${temImg ? `<div>${I.img(capa.imagem, capa.titulo || '', 'capa-img')}</div>` : ''}
+      <div class="capa-materia">
+        ${imagem ? `<figure class="capa-fig">${I.img(imagem, capa.titulo || '', 'capa-img')}${credito ? `<figcaption>${credito}</figcaption>` : ''}</figure>` : ''}
+        <span class="capa-eyebrow">${I.esc(capa.categoria_nome || 'Capa')}</span>
+        <h2>${I.esc(capa.titulo || '')}</h2>
+        ${capa.subtitulo ? `<p class="subtitulo">${I.esc(capa.subtitulo)}</p>` : ''}
+        <p class="resumo">${I.esc(capa.resumo || '')}</p>
+        <div class="capa-meta">${I.esc(capa.fonte || '')}${capa.fonte && capa.publicado_em ? ' · ' : ''}${I.fmtDate(capa.publicado_em)}</div>
+        ${I.url(capa.link) ? `<a class="capa-readlink" href="${I.esc(I.url(capa.link))}" target="_blank" rel="noopener">Leia a matéria completa →</a>` : ''}
       </div>`;
   }
 
@@ -132,6 +157,17 @@
   }
 
   // tema: texto corrido em colunas, com número e fio de jornal; nada de caixas
+  // Entenda dos temas: pede a explicação do assunto e de como a cobertura diverge; os fatos vêm do que o jornal já mostra
+  function temaEntenda(t, subcoberto){
+    const base = `${t.tema || ''}${t.descricao ? ' — ' + t.descricao : t.por_que_importa ? ' — ' + t.por_que_importa : ''}`.slice(0, 380);
+    const q = subcoberto
+      ? `Explique de forma clara e neutra este assunto, que poucos veículos noticiaram: «${base}». Diga o que é, por que importa e o que ainda é incerto.`
+      : `Explique de forma clara e neutra este tema do noticiário internacional: «${base}».` +
+        (t.divergencia_de_enquadramento ? ` Os veículos divergem assim: ${String(t.divergencia_de_enquadramento).slice(0, 220)}` : '') +
+        ' Apresente o contexto, o que cada lado destaca e o que ainda é incerto.';
+    return `<div class="tema-acao">${I.entendaLivre(q, '', 'Abre o Modo IA do Google (Gemini) com a pergunta pronta para você entender este tema')}</div>`;
+  }
+
   function temaCardHtml(t, i){
     return `
       <article class="tema-card">
@@ -146,6 +182,7 @@
           </div>` : ''}
         ${medidaHtml(t)}
         ${atencaoHtml(t)}
+        ${temaEntenda(t, false)}
       </article>`;
   }
 
@@ -160,6 +197,7 @@
         ${t.por_que_importa ? `<p>${I.esc(t.por_que_importa)}</p>` : ''}
         ${medida ? `<div class="subcoberto-cobertura">${I.esc(medida)}</div>` : ''}
         ${atencaoHtml(t)}
+        ${temaEntenda(t, true)}
       </div>`;
   }
 
@@ -263,42 +301,68 @@
       </div>`;
   }
 
+  // Na internet agora, no formato do jornal: painel de "mais buscados / mais lidos" em colunas numeradas, citações das redes e vídeos
+  const entendaIco = pergunta => I.entendaLivre(pergunta, 'entenda-ico', 'Abre o Modo IA do Google (Gemini) com a pergunta pronta');
+  function rankLi(n, titulo, link, sub, valor, pergunta){
+    return `<li><span class="rank-n">${n}</span>
+      <div class="rank-txt"><a class="rank-t" href="${I.esc(I.url(link))}" target="_blank" rel="noopener">${I.esc(titulo)}</a>${sub || ''}</div>
+      ${valor ? `<span class="rank-v">${I.esc(valor)}</span>` : '<span></span>'}${entendaIco(pergunta)}</li>`;
+  }
+  const netCol = (titulo, origem, corpo) => corpo ? `<div class="net-col"><span class="tema-label">${I.esc(titulo)} <em class="net-origem">${I.esc(origem)}</em></span>${corpo}</div>` : '';
+
+  function videoHtml(v){
+    const l = I.esc(I.url(v.link));
+    return `
+      <article class="video">
+        <a class="video-foto" href="${l}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${I.img(v.imagem, v.titulo, 'video-img')}</a>
+        <a class="mini-titulo" href="${l}" target="_blank" rel="noopener">${I.esc(v.titulo)}</a>
+        <div class="mini-meta"><span>${I.esc([v.canal, numOk(v.visualizacoes) ? numOk(v.visualizacoes) + ' visualizações' : ''].filter(Boolean).join(' · '))}</span>${I.entendaLivre(`Explique de forma clara e neutra do que trata o vídeo «${v.titulo}»${v.canal ? ' do canal ' + v.canal : ''}, que está entre os mais populares do YouTube no Brasil, e por que pode ter viralizado.`, 'entenda-sm')}</div>
+      </article>`;
+  }
+
   function renderInternet(net){
     const root = el('internet-root');
-    const posts = net && net.posts || {};
-    const blocos = [
-      netFaixa('Vídeos em alta', 'YouTube · Brasil', (net.videos || []).map(v => ({
-        titulo: v.titulo, link: v.link, imagem: v.imagem || undefined, sub: v.canal,
-        meta: numOk(v.visualizacoes) ? `${numOk(v.visualizacoes)} visualizações` : '',
-        pergunta: `Explique de forma clara e neutra do que trata o vídeo «${v.titulo}»${v.canal ? ' do canal ' + v.canal : ''}, que está entre os mais populares do YouTube no Brasil, e por que pode ter viralizado.`
-      }))),
-      netFaixa('Buscas em alta', 'Google Trends · Brasil', (net.assuntos || []).map(a => ({
-        titulo: a.termo, link: a.link, imagem: a.imagem || undefined,
-        rel: a.noticia ? { texto: `${a.noticia.fonte ? a.noticia.fonte + ': ' : ''}${a.noticia.titulo}`, link: a.noticia.link } : null,
-        meta: a.trafego ? `${a.trafego} buscas` : '',
-        pergunta: `Por que «${a.termo}» está entre os assuntos mais buscados no Google no Brasil hoje? Explique o que é, o contexto e o que pode ter feito as buscas aumentarem.` +
-          (a.noticia ? ` Uma notícia relacionada: «${a.noticia.titulo}»${a.noticia.fonte ? ' (' + a.noticia.fonte + ')' : ''}.` : '')
-      }))),
-      netFaixa('Mais lidos na Wikipédia', 'português · ' + (net.wikipedia && net.wikipedia[0] ? I.fmtEdicao(net.wikipedia[0].data) : ''), (net.wikipedia || []).map(w => ({
-        titulo: w.titulo, link: w.link, meta: numOk(w.visualizacoes) ? `${numOk(w.visualizacoes)} visualizações` : '',
-        pergunta: `Explique de forma clara e neutra o que é ou quem é «${w.titulo}» (Wikipédia em português) e por que esse artigo pode ter despertado tanto interesse no Brasil ${w.data ? ' em ' + I.fmtEdicao(w.data) : ''}.`
-      }))),
-      netFaixa('Posts em alta', 'Mastodon · global', (posts.destaques || []).map(p => ({
-        titulo: p.texto, link: p.link, imagem: p.imagem || undefined, post: true,
-        meta: [p.autor, numOk(p.curtidas) ? '♥ ' + numOk(p.curtidas) : '', numOk(p.compartilhamentos) ? '↻ ' + numOk(p.compartilhamentos) : ''].filter(Boolean).join(' · '),
-        pergunta: `Este post está em alta no Mastodon${p.autor ? ' (' + p.autor + ')' : ''}: «${p.texto}». Explique o contexto, de que assunto trata e o que ainda é incerto ou não verificado.`
-      }))),
-      netFaixa('Tópicos em alta', 'Bluesky · global', (posts.topicos || []).map(t => ({
-        titulo: t.titulo, link: t.link, sub: t.descricao, meta: 'Bluesky',
-        pergunta: `O tópico «${t.titulo}» está em alta no Bluesky${t.descricao ? ` (${t.descricao})` : ''}. Explique o contexto, quem são os envolvidos e o que ainda é incerto.`
-      })))
-    ].filter(Boolean);
-    if(!blocos.length) return;
+    const posts = (net && net.posts) || {};
+    const ok = (lista, campo) => (lista || []).filter(x => x && x[campo] && I.url(x.link));
+
+    const buscas = ok(net.assuntos, 'termo').slice(0, 8).map((a, i) => rankLi(i + 1, a.termo, a.link,
+      a.noticia && I.url(a.noticia.link) ? `<a class="rank-sub" href="${I.esc(I.url(a.noticia.link))}" target="_blank" rel="noopener">${I.esc((a.noticia.fonte ? a.noticia.fonte + ': ' : '') + a.noticia.titulo)} ↗</a>` : '',
+      a.trafego ? `${a.trafego} buscas` : '',
+      `Por que «${a.termo}» está entre os assuntos mais buscados no Google no Brasil hoje? Explique o que é, o contexto e o que pode ter feito as buscas aumentarem.` +
+        (a.noticia ? ` Uma notícia relacionada: «${a.noticia.titulo}»${a.noticia.fonte ? ' (' + a.noticia.fonte + ')' : ''}.` : ''))).join('');
+
+    const wiki = ok(net.wikipedia, 'titulo').slice(0, 8).map((w, i) => rankLi(i + 1, w.titulo, w.link, '',
+      numOk(w.visualizacoes), `Explique de forma clara e neutra o que é ou quem é «${w.titulo}» (Wikipédia em português) e por que esse artigo pode ter despertado tanto interesse no Brasil${w.data ? ' em ' + I.fmtEdicao(w.data) : ''}.`)).join('');
+
+    const topicos = ok(posts.topicos, 'titulo').slice(0, 5).map((t, i) => rankLi(i + 1, t.titulo, t.link,
+      t.descricao ? `<span class="rank-sub">${I.esc(t.descricao)}</span>` : '', '',
+      `O tópico «${t.titulo}» está em alta no Bluesky${t.descricao ? ` (${t.descricao})` : ''}. Explique o contexto, quem são os envolvidos e o que ainda é incerto.`)).join('');
+    const citacoes = ok(posts.destaques, 'texto').slice(0, 3).map(p => `
+      <blockquote class="post">
+        <a class="post-t" href="${I.esc(I.url(p.link))}" target="_blank" rel="noopener">${I.esc(p.texto)}</a>
+        <div class="mini-meta"><span>${I.esc([p.autor, numOk(p.curtidas) ? '♥ ' + numOk(p.curtidas) : ''].filter(Boolean).join(' · '))}</span>${entendaIco(`Este post está em alta no Mastodon${p.autor ? ' (' + p.autor + ')' : ''}: «${p.texto}». Explique o contexto, de que assunto trata e o que ainda é incerto ou não verificado.`)}</div>
+      </blockquote>`).join('');
+    const redes = (topicos ? `<ol class="rank">${topicos}</ol>` : '') + (citacoes ? `<div class="posts">${citacoes}</div>` : '');
+
+    const videos = ok(net.videos, 'titulo');
+    const faixaVideos = videos.length ? `
+      <div class="mais net-bloco">
+        <div class="mais-head">
+          <span class="tema-label">Vídeos em alta <em class="net-origem">YouTube · Brasil</em></span>
+          <span class="setas"><button type="button" class="seta" data-dir="-1" aria-label="Anteriores">‹</button><button type="button" class="seta" data-dir="1" aria-label="Próximos">›</button></span>
+        </div>
+        <div class="faixa" tabindex="0" role="region" aria-label="Vídeos em alta">${videos.map(videoHtml).join('')}</div>
+      </div>` : '';
+
+    const cols = [netCol('Buscas em alta', 'Google Trends · Brasil', buscas && `<ol class="rank">${buscas}</ol>`),
+      netCol('Mais lidos na Wikipédia', 'português · ' + (net.wikipedia && net.wikipedia[0] ? I.fmtEdicao(net.wikipedia[0].data) : ''), wiki && `<ol class="rank">${wiki}</ol>`),
+      netCol('Em alta nas redes', 'Bluesky e Mastodon · global', redes)].filter(Boolean);
+    if(!cols.length && !faixaVideos) return;
     el('internet').hidden = false;
     root.innerHTML = `
       <div class="section-head"><h3>Na internet agora</h3><span class="count">${net.gerado_em ? 'atualizado ' + I.fmtDate(net.gerado_em) : ''}</span></div>
       <p class="metodo">O que o público busca, lê e comenta agora. Mede atenção, não verdade: nada aqui foi verificado.</p>
-      ${blocos.join('')}`;
+      ${cols.length ? `<div class="net-cols">${cols.join('')}</div>` : ''}${faixaVideos}`;
   }
 
   // ── Para aprofundar: o que dá vontade de saber mais (sem anúncios, sem comentário nosso; título, trecho e link vêm da fonte) ──
@@ -350,13 +414,14 @@
   // Capa · Temas · Internet · Brasil · Mundo ▾ (uma só aba; os jornais ficam num menu recolhível).
   // O item da seção que está na tela fica marcado; dentro do Mundo a aba mostra "Mundo › jornal".
   let navMundo = null, navSub = null;
-  function renderNav(jornais, temBrasil, temInternet, temAprofundar){
+  function renderNav(jornais, temBrasil, temInternet, temAprofundar, temTemas){
     const nav = el('nav-scroll');
     nav.insertAdjacentHTML('beforeend',
-      (temInternet ? '<a href="#internet">Internet</a>' : '') +
       (temBrasil ? '<a href="#brasil">Brasil</a>' : '') +
       (jornais.length ? `<button type="button" class="nav-mundo" id="nav-mundo" aria-haspopup="true" aria-expanded="false" aria-controls="mundo-menu"><span>Mundo</span><span class="nav-sub" id="nav-sub"></span><span class="nav-seta" aria-hidden="true">▾</span></button>` : '') +
-      (temAprofundar ? '<a href="#aprofundar">Aprofundar</a>' : ''));
+      (temTemas ? '<a href="#temas">Temas</a>' : '') +
+      (temAprofundar ? '<a href="#aprofundar">Aprofundar</a>' : '') +
+      (temInternet ? '<a href="#internet">Internet</a>' : ''));
     el('mundo-menu').innerHTML = jornais.map(j =>
       `<a role="menuitem" href="#j-${encodeURIComponent(j.slug)}" data-jornal="j-${I.esc(encodeURIComponent(j.slug))}">${I.esc(j.nome)}</a>`).join('');
     navMundo = el('nav-mundo'); navSub = el('nav-sub');
@@ -386,7 +451,7 @@
   document.addEventListener('keydown', e => { if(e.key === 'Escape' && !el('mundo-menu').hidden){ fechaMenu(); if(navMundo) navMundo.focus(); } });
 
   // qual seção está na tela: a última cujo topo já passou da barra
-  const ORDEM = ['capa', 'temas', 'internet', 'brasil', 'mundo', 'aprofundar'];
+  const ORDEM = ['capa', 'brasil', 'mundo', 'temas', 'aprofundar', 'internet'];
   function espiar(){
     const nav = document.querySelector('.navbar');
     const limite = (nav ? nav.offsetHeight : 44) + Math.round(window.innerHeight * 0.3);   // a seção "atual" é a que ocupa o alto da tela
@@ -486,7 +551,7 @@
     const nomes = Object.fromEntries((data.fontes || []).map(f => [f.slug, f.nome]));
 
     renderTicker(mundo);
-    renderCapa(data.capa);
+    renderCapa(data.capa, [...mundo, ...brasil]);
     renderTemas(data);
     renderJornais('mundo-root', mundo, 'Nenhum jornal com manchetes no momento.');
     const lista = brasil.length ? brasil[0].artigos : [];
@@ -496,7 +561,7 @@
     }
     if(net) renderInternet(net);
     const temAprofundar = aprof ? renderAprofundar(aprof) : false;
-    renderNav(mundo, lista.length > 0, !!net && !el('internet').hidden, temAprofundar);
+    renderNav(mundo, lista.length > 0, !!net && !el('internet').hidden, temAprofundar, !!el('temas-root').innerHTML.trim());
   }
 
   carregar().catch(err => {
