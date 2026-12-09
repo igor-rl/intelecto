@@ -71,5 +71,12 @@ window.Intelecto = (function () {
       `title="Abre o Modo IA do Google (Gemini) com a pergunta pronta para você entender esta notícia">${ICONE}<span>Entenda</span></a>`;
   }
 
-  return { esc, url, fmtDate, fmtEdicao, img, json, slugOk, entendaBtn, entendaPrompt };
+  // botão Entenda para o que não é notícia (busca em alta, artigo da Wikipédia, post, vídeo): a pergunta é passada pronta
+  function entendaLivre(pergunta, cls, dica) {
+    const q = String(pergunta).slice(0, 600) + ' Não invente fatos: se algo não puder ser confirmado, diga.';
+    return `<a class="entenda ${cls || ''}" href="${esc(MODO_IA + encodeURIComponent(q))}" target="_blank" rel="noopener" ` +
+      `title="${esc(dica || 'Abre o Modo IA do Google (Gemini) com a pergunta pronta')}">${ICONE}<span>Entenda</span></a>`;
+  }
+
+  return { esc, url, fmtDate, fmtEdicao, img, json, slugOk, entendaBtn, entendaPrompt, entendaLivre };
 })();

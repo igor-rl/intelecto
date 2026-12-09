@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="index.css?v=20261209h">
+<link rel="stylesheet" href="index.css?v=20261209k">
 
 </head>
 <body>
@@ -38,6 +38,7 @@
       <a href="#capa">Capa</a>
       <a href="#temas">Temas</a>
     </div>
+    <div class="mundo-menu" id="mundo-menu" hidden role="menu" aria-label="Jornais do Mundo"></div>
   </div>
 </nav>
 
@@ -47,6 +48,10 @@
   </section>
 
   <div id="temas-root"></div>
+
+  <section class="section" id="internet" hidden>
+    <div id="internet-root"></div>
+  </section>
 
   <section class="section" id="brasil" hidden>
     <div id="brasil-root"></div>
@@ -62,7 +67,7 @@
   Intelecto · Edição automatizada · Cada jornal tem a sua seção; os links apontam para a matéria original · O botão Entenda abre o Modo IA do Google (Gemini) com a pergunta pronta
 </footer>
 
-<script src="site.js?v=20261209h"></script>   <!-- ao mudar site.js ou index.css, troque o v=: o GitHub Pages guarda cada arquivo em cache por 10 min e o navegador pode misturar versões -->
+<script src="site.js?v=20261209k"></script>   <!-- ao mudar site.js ou index.css, troque o v=: o GitHub Pages guarda cada arquivo em cache por 10 min e o navegador pode misturar versões -->
 <script>
 (function(){
   const I = window.Intelecto;
@@ -103,8 +108,9 @@
   }
 
   const num = n => Number(n).toLocaleString('pt-BR');
+  const numOk = n => (n === null || n === undefined || n === '' || !Number.isFinite(Number(n))) ? '' : num(n);
 
-  // cobertura MEDIDA pelo sistema (a IA só agrupa as manchetes por tema); sem listas de veículos nem de manchetes nos cards
+  // cobertura MEDIDA pelo sistema (a IA só agrupa as manchetes por tema); sem listas de veículos nem de manchetes
   function medidaHtml(t){
     if (t.n_veiculos === undefined || t.n_analisados === undefined) return '';
     return `<div class="tema-medida"><strong>${t.n_veiculos} de ${t.n_analisados}</strong> veículos trouxeram manchete sobre o tema</div>`;
@@ -121,9 +127,11 @@
     return `<div class="tema-atencao"><span class="tema-label">Atenção do público · Wikipédia</span><ul>${itens}</ul></div>`;
   }
 
-  function temaCardHtml(t, nomes){
+  // tema: texto corrido em colunas, com número e fio de jornal; nada de caixas
+  function temaCardHtml(t, i){
     return `
-      <div class="tema-card">
+      <article class="tema-card">
+        <span class="tema-num">${String(i + 1).padStart(2, '0')}</span>
         <h4>${I.esc(t.tema || '')}</h4>
         ${t.descricao ? `<p class="tema-desc">${I.esc(t.descricao)}</p>` : ''}
         ${t.impacto ? `<div class="tema-diverg"><span class="tema-label">Impacto citado nas manchetes</span><p>${I.esc(t.impacto)}</p></div>` : ''}
@@ -134,27 +142,24 @@
           </div>` : ''}
         ${medidaHtml(t)}
         ${atencaoHtml(t)}
-      </div>`;
+      </article>`;
   }
 
-  function subcobertoHtml(t, nomes){
-    const veic = (t.manchetes_por_veiculo || []).map(v => I.esc(v.nome)).join(', ');
-    const medida = t.manchetes_por_veiculo
-      ? `Aparece em ${t.n_veiculos} de ${t.n_analisados} veículos analisados: ${veic}.`
+  // pouco cobertos: só o assunto, por que importa e a medida; sem lista de veículos nem de manchetes
+  function subcobertoHtml(t){
+    const medida = (t.n_veiculos !== undefined && t.n_analisados !== undefined)
+      ? `Só ${t.n_veiculos} de ${t.n_analisados} veículos trouxeram manchete sobre o tema.`
       : (t.cobertura || '');
-    const links = (t.manchetes_por_veiculo || []).flatMap(v => v.manchetes.map(m =>
-      `<a class="det-manchete" href="${I.esc(I.url(m.link))}" target="_blank" rel="noopener">${I.esc(v.nome)}: ${I.esc(m.titulo)} ↗</a>`)).join('');
     return `
       <div class="subcoberto-item">
         <h5>${I.esc(t.tema || '')}</h5>
         ${t.por_que_importa ? `<p>${I.esc(t.por_que_importa)}</p>` : ''}
-        ${medida ? `<div class="subcoberto-cobertura">${medida}</div>` : ''}
-        ${links ? `<div class="subcoberto-links">${links}</div>` : ''}
+        ${medida ? `<div class="subcoberto-cobertura">${I.esc(medida)}</div>` : ''}
         ${atencaoHtml(t)}
       </div>`;
   }
 
-  function renderTemas(data, nomes){
+  function renderTemas(data){
     const root = el('temas-root');
     const principais = data.temas_principais, subcobertos = data.temas_subcobertos;
     const tp = principais && principais.length, ts = subcobertos && subcobertos.length;
@@ -165,8 +170,8 @@
         <span class="count">${tp ? principais.length : 0}${tp && principais.length === 1 ? ' tema cruzado' : ' temas cruzados'}</span>
       </div>
       ${data.cobertura_metodo ? `<p class="metodo">${I.esc(data.cobertura_metodo)}</p>` : ''}`;
-    if(tp) html += `<div class="temas-grid">${principais.map(t => temaCardHtml(t, nomes)).join('')}</div>`;
-    if(ts) html += `<div class="subcobertos-block"><span class="capa-eyebrow">Pouco cobertos</span>${subcobertos.map(t => subcobertoHtml(t, nomes)).join('')}</div>`;
+    if(tp) html += `<div class="temas-grid${principais.length === 1 ? ' um' : ''}">${principais.map(temaCardHtml).join('')}</div>`;
+    if(ts) html += `<div class="subcobertos-block"><span class="tema-label">Pouco cobertos</span><div class="subcobertos-grid">${subcobertos.map(subcobertoHtml).join('')}</div></div>`;
     if(data.atencao_metodo) html += `<p class="metodo">${I.esc(data.atencao_metodo)}</p>`;
     root.innerHTML = html + `</section>`;
   }
@@ -224,13 +229,161 @@
       ${jornais.map(jornalHtml).join('')}`;
   }
 
-  // a barra de navegação ganha um atalho para cada jornal que tem manchetes
-  function renderNav(jornais, temBrasil){
+  // ── Na internet agora: o que o público busca, lê e comenta (números direto das fontes, sem IA) ──
+  function netMini(c){
+    const l = I.esc(I.url(c.link));
+    const rel = c.rel && I.url(c.rel.link)
+      ? `<a class="mini-sub" href="${I.esc(I.url(c.rel.link))}" target="_blank" rel="noopener">${I.esc(c.rel.texto)} ↗</a>`
+      : (c.sub ? `<p class="mini-sub">${I.esc(c.sub)}</p>` : '');
+    return `
+      <article class="mini${c.imagem === undefined ? ' sem-foto' : ''}${c.post ? ' mini-post' : ''}">
+        ${c.imagem !== undefined ? `<a class="mini-foto" href="${l}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${I.img(c.imagem, c.titulo, 'mini-img')}</a>` : ''}
+        <div class="mini-txt">
+          <a class="mini-titulo" href="${l}" target="_blank" rel="noopener">${I.esc(c.titulo)}</a>
+          ${rel}
+          <div class="mini-meta"><span>${I.esc(c.meta || '')}</span>${I.entendaLivre(c.pergunta, 'entenda-sm')}</div>
+        </div>
+      </article>`;
+  }
+
+  function netFaixa(rotulo, origem, cards){
+    const ok = cards.filter(c => c.titulo && I.url(c.link));
+    if(!ok.length) return '';
+    return `
+      <div class="mais net-bloco">
+        <div class="mais-head">
+          <span class="tema-label">${I.esc(rotulo)} <em class="net-origem">${I.esc(origem)}</em></span>
+          <span class="setas"><button type="button" class="seta" data-dir="-1" aria-label="Anteriores">‹</button><button type="button" class="seta" data-dir="1" aria-label="Próximos">›</button></span>
+        </div>
+        <div class="faixa" tabindex="0" role="region" aria-label="${I.esc(rotulo)}">${ok.map(netMini).join('')}</div>
+      </div>`;
+  }
+
+  function renderInternet(net){
+    const root = el('internet-root');
+    const posts = net && net.posts || {};
+    const blocos = [
+      netFaixa('Vídeos em alta', 'YouTube · Brasil', (net.videos || []).map(v => ({
+        titulo: v.titulo, link: v.link, imagem: v.imagem || undefined, sub: v.canal,
+        meta: numOk(v.visualizacoes) ? `${numOk(v.visualizacoes)} visualizações` : '',
+        pergunta: `Explique de forma clara e neutra do que trata o vídeo «${v.titulo}»${v.canal ? ' do canal ' + v.canal : ''}, que está entre os mais populares do YouTube no Brasil, e por que pode ter viralizado.`
+      }))),
+      netFaixa('Buscas em alta', 'Google Trends · Brasil', (net.assuntos || []).map(a => ({
+        titulo: a.termo, link: a.link, imagem: a.imagem || undefined,
+        rel: a.noticia ? { texto: `${a.noticia.fonte ? a.noticia.fonte + ': ' : ''}${a.noticia.titulo}`, link: a.noticia.link } : null,
+        meta: a.trafego ? `${a.trafego} buscas` : '',
+        pergunta: `Por que «${a.termo}» está entre os assuntos mais buscados no Google no Brasil hoje? Explique o que é, o contexto e o que pode ter feito as buscas aumentarem.` +
+          (a.noticia ? ` Uma notícia relacionada: «${a.noticia.titulo}»${a.noticia.fonte ? ' (' + a.noticia.fonte + ')' : ''}.` : '')
+      }))),
+      netFaixa('Mais lidos na Wikipédia', 'português · ' + (net.wikipedia && net.wikipedia[0] ? I.fmtEdicao(net.wikipedia[0].data) : ''), (net.wikipedia || []).map(w => ({
+        titulo: w.titulo, link: w.link, meta: numOk(w.visualizacoes) ? `${numOk(w.visualizacoes)} visualizações` : '',
+        pergunta: `Explique de forma clara e neutra o que é ou quem é «${w.titulo}» (Wikipédia em português) e por que esse artigo pode ter despertado tanto interesse no Brasil ${w.data ? ' em ' + I.fmtEdicao(w.data) : ''}.`
+      }))),
+      netFaixa('Posts em alta', 'Mastodon · global', (posts.destaques || []).map(p => ({
+        titulo: p.texto, link: p.link, imagem: p.imagem || undefined, post: true,
+        meta: [p.autor, numOk(p.curtidas) ? '♥ ' + numOk(p.curtidas) : '', numOk(p.compartilhamentos) ? '↻ ' + numOk(p.compartilhamentos) : ''].filter(Boolean).join(' · '),
+        pergunta: `Este post está em alta no Mastodon${p.autor ? ' (' + p.autor + ')' : ''}: «${p.texto}». Explique o contexto, de que assunto trata e o que ainda é incerto ou não verificado.`
+      }))),
+      netFaixa('Tópicos em alta', 'Bluesky · global', (posts.topicos || []).map(t => ({
+        titulo: t.titulo, link: t.link, sub: t.descricao, meta: 'Bluesky',
+        pergunta: `O tópico «${t.titulo}» está em alta no Bluesky${t.descricao ? ` (${t.descricao})` : ''}. Explique o contexto, quem são os envolvidos e o que ainda é incerto.`
+      })))
+    ].filter(Boolean);
+    if(!blocos.length) return;
+    el('internet').hidden = false;
+    root.innerHTML = `
+      <div class="section-head"><h3>Na internet agora</h3><span class="count">${net.gerado_em ? 'atualizado ' + I.fmtDate(net.gerado_em) : ''}</span></div>
+      <p class="metodo">O que o público está buscando, lendo e comentando, direto das fontes públicas e sem IA nos números. Mede atenção, não verdade: nada aqui foi verificado pela redação. Use o botão Entenda para ver o contexto.</p>
+      ${blocos.join('')}`;
+  }
+
+  // ── Barra de navegação ──────────────────────────────────────────────────────────
+  // Capa · Temas · Internet · Brasil · Mundo ▾ (uma só aba; os jornais ficam num menu recolhível).
+  // O item da seção que está na tela fica marcado; dentro do Mundo a aba mostra "Mundo › jornal".
+  let navMundo = null, navSub = null;
+  function renderNav(jornais, temBrasil, temInternet){
     const nav = el('nav-scroll');
     nav.insertAdjacentHTML('beforeend',
+      (temInternet ? '<a href="#internet">Internet</a>' : '') +
       (temBrasil ? '<a href="#brasil">Brasil</a>' : '') +
-      jornais.map(j => `<a href="#j-${encodeURIComponent(j.slug)}">${I.esc(j.nome)}</a>`).join(''));
+      (jornais.length ? `<button type="button" class="nav-mundo" id="nav-mundo" aria-haspopup="true" aria-expanded="false" aria-controls="mundo-menu"><span>Mundo</span><span class="nav-sub" id="nav-sub"></span><span class="nav-seta" aria-hidden="true">▾</span></button>` : ''));
+    el('mundo-menu').innerHTML = jornais.map(j =>
+      `<a role="menuitem" href="#j-${encodeURIComponent(j.slug)}" data-jornal="j-${I.esc(encodeURIComponent(j.slug))}">${I.esc(j.nome)}</a>`).join('');
+    navMundo = el('nav-mundo'); navSub = el('nav-sub');
+    espiar();
   }
+
+  function fechaMenu(){
+    const m = el('mundo-menu');
+    if(m.hidden) return;
+    m.hidden = true;
+    if(navMundo) navMundo.setAttribute('aria-expanded', 'false');
+  }
+  function abreMenu(){
+    const m = el('mundo-menu');
+    m.hidden = false;
+    navMundo.setAttribute('aria-expanded', 'true');
+    // alinhado ao botão, sem sair da tela
+    const vw = document.documentElement.clientWidth, wrap = m.parentElement.getBoundingClientRect();
+    const quer = Math.max(8, Math.min(navMundo.getBoundingClientRect().left, vw - m.offsetWidth - 8));
+    m.style.left = Math.round(quer - wrap.left) + 'px';
+  }
+  document.addEventListener('click', e => {
+    if(e.target.closest('#nav-mundo')){ el('mundo-menu').hidden ? abreMenu() : fechaMenu(); return; }
+    if(!e.target.closest('#mundo-menu')) fechaMenu();
+    else if(e.target.closest('a')) fechaMenu();
+  });
+  document.addEventListener('keydown', e => { if(e.key === 'Escape' && !el('mundo-menu').hidden){ fechaMenu(); if(navMundo) navMundo.focus(); } });
+
+  // qual seção está na tela: a última cujo topo já passou da barra
+  const ORDEM = ['capa', 'temas', 'internet', 'brasil', 'mundo'];
+  function espiar(){
+    const nav = document.querySelector('.navbar');
+    const limite = (nav ? nav.offsetHeight : 44) + Math.round(window.innerHeight * 0.3);   // a seção "atual" é a que ocupa o alto da tela
+    let ativo = 'capa';
+    for(const id of ORDEM){
+      const s = el(id);
+      if(s && !s.hidden && s.getBoundingClientRect().top <= limite) ativo = id;
+    }
+    let jornal = null;
+    if(ativo === 'mundo'){
+      const arts = document.querySelectorAll('#mundo-root .jornal');
+      for(const a of arts){ if(!jornal || a.getBoundingClientRect().top <= limite) jornal = a; else break; }
+    }
+    const barra = el('nav-scroll');
+    let marcado = null;
+    for(const a of barra.querySelectorAll('a')){
+      const on = a.getAttribute('href') === '#' + ativo;
+      a.classList.toggle('ativo', on);
+      if(on){ a.setAttribute('aria-current', 'location'); marcado = a; } else a.removeAttribute('aria-current');
+    }
+    if(navMundo){
+      const on = ativo === 'mundo';
+      navMundo.classList.toggle('ativo', on);
+      if(on){ navMundo.setAttribute('aria-current', 'location'); marcado = navMundo; } else navMundo.removeAttribute('aria-current');
+      const nome = on && jornal ? (jornal.querySelector('.jornal-head h4') || {}).textContent || '' : '';
+      navSub.textContent = nome ? '› ' + nome : '';
+      for(const a of el('mundo-menu').querySelectorAll('a')){
+        const cur = !!jornal && a.dataset.jornal === jornal.id;
+        a.classList.toggle('ativo', cur);
+        if(cur) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current');
+      }
+    }
+    // mantém o item marcado à vista quando a barra rola na horizontal (celular)
+    if(marcado){
+      const x0 = marcado.offsetLeft, x1 = x0 + marcado.offsetWidth;
+      if(x0 < barra.scrollLeft) barra.scrollLeft = Math.max(0, x0 - 12);
+      else if(x1 > barra.scrollLeft + barra.clientWidth) barra.scrollLeft = x1 - barra.clientWidth + 12;
+    }
+  }
+  let espiando = false;
+  function agendaEspiar(){
+    if(espiando) return;
+    espiando = true;
+    requestAnimationFrame(() => { espiando = false; espiar(); });
+  }
+  window.addEventListener('scroll', agendaEspiar, { passive: true });
+  window.addEventListener('resize', () => { agendaEspiar(); fechaMenu(); });
 
   // Brasil: UMA lista mista das principais notícias do dia (sem dividir por veículo), escolhida pela IA
   function noticiaCardHtml(a){
@@ -277,19 +430,21 @@
 
     // o Brasil é um arquivo fixo (jornais/brasil.json): aparece assim que o workflow o grava,
     // sem depender de o editor-chefe já ter listado a fonte no content.json
-    const [mundo, brasil] = await Promise.all([lerJornais(data.fontes), lerJornais([{ slug: 'brasil', nome: 'Brasil' }])]);
+    const [mundo, brasil, net] = await Promise.all([lerJornais(data.fontes), lerJornais([{ slug: 'brasil', nome: 'Brasil' }]),
+      I.json('internet.json').catch(err => { console.warn('sem internet.json', err.message); return null; })]);
     const nomes = Object.fromEntries((data.fontes || []).map(f => [f.slug, f.nome]));
 
     renderTicker(mundo);
     renderCapa(data.capa);
-    renderTemas(data, nomes);
+    renderTemas(data);
     renderJornais('mundo-root', mundo, 'Nenhum jornal com manchetes no momento.');
     const lista = brasil.length ? brasil[0].artigos : [];
     if(lista.length){
       el('brasil').hidden = false;
       renderBrasil(lista);
     }
-    renderNav(mundo, lista.length > 0);
+    if(net) renderInternet(net);
+    renderNav(mundo, lista.length > 0, !!net && !el('internet').hidden);
   }
 
   carregar().catch(err => {
