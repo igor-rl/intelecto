@@ -1,0 +1,310 @@
+{
+  "nome": "Intelecto News",
+  "atualizado_em": "2026-12-10T08:46:00-03:00",
+  "edicao": "2026-12-10",
+  "itens_urgentes": {},
+  "capa": {
+    "categoria_nome": "Geopolítica",
+    "titulo": "Putin enfrenta perguntas sobre a guerra na Ucrânia em conferência anual de imprensa",
+    "subtitulo": "Enquanto ocidentais destacam a pressão militar, veículos russos enfatizam a soberania e a resistência",
+    "resumo": "A conferência anual de imprensa de Vladimir Putin foi o ponto de convergência das manchetes de hoje, aparecendo em veículos de diferentes blocos geopolíticos. O New York Times relata que Putin usou o evento para anunciar medidas de apoio à população russa afetada pela guerra, apresentando‑o como um líder preocupado com o bem‑estar interno. O Straits Times reproduz a mesma cena, mas foca nas respostas de Putin às perguntas sobre a estratégia militar, ressaltando a continuidade da ofensiva. Já o Moscow Times destaca a promessa de controle total da região de Zaporizhzhia, enquadrando a mensagem como demonstração de força e legitimação da ocupação. A France 24, por sua vez, coloca a conferência dentro de um contexto de “guerra de atrito”, sugerindo que Moscou está consolidando uma postura de resistência contra a pressão ocidental. A Deutsche Welle inclui a entrevista de Putin entre outras declarações, mas enfatiza o impacto da guerra na região de Kaliningrado, apontando consequências de segurança e econômicas locais. Essa variedade de enfoques evidencia como cada bloco escolhe o aspecto que melhor serve à sua narrativa: ocidentais sublinham o custo humano e a necessidade de apoio, enquanto a imprensa pró‑russa enfatiza soberania e vitória militar. \nAlém da cobertura sobre Putin, outros temas receberam atenção limitada. O lançamento de mísseis balísticos pela Coreia do Norte foi noticiado pelo South China Morning Post (duas vezes) e pela Al Jazeera, mas não apareceu nos veículos ocidentais, indicando um foco menor na imprensa euro‑atlântica. Por outro lado, a crise migratória no Atlântico, com 194 migrantes resgatados ao norte de Dakar, foi destacada apenas pela Africanews, permanecendo ausente nos demais meios analisados. \nEssas diferenças de agenda mostram que, embora alguns eventos dominem o discurso global, outros permanecem à margem de grandes redes. O leitor é convidado a comparar as diversas abordagens para entender como a seleção e o enquadramento das notícias moldam a percepção dos acontecimentos internacionais.",
+    "fonte": "Intelecto News · Redação",
+    "publicado_em": "2026-12-10T08:46:00-03:00",
+    "link": null,
+    "imagem": null
+  },
+  "temas_principais": [
+    {
+      "tema": "Conferência de Putin sobre Ucrânia",
+      "descricao": "O presidente russo responde a perguntas sobre a guerra na Ucrânia, anunciando apoio interno e reafirmando reivindicações territoriais.",
+      "divergencia_de_enquadramento": "NYT e ST apresentam Putin como figura sob pressão, destacando questões humanitárias e estratégicas; MT e F24 enfatizam a narrativa de soberania e controle militar; DW traz foco nas repercussões regionais em Kaliningrado.",
+      "impacto": "Reforço da presença russa em Zaporizhzhia e possíveis implicações para a segurança da fronteira da OTAN.",
+      "n_veiculos": 5,
+      "n_analisados": 13,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "st",
+        "mt",
+        "f24",
+        "dw"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "the_guardian",
+        "scmp",
+        "smh",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Putin realiza conferência anual de imprensa enquanto a guerra na Ucrânia pesa sobre os russos",
+              "link": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html"
+            }
+          ]
+        },
+        {
+          "slug": "st",
+          "nome": "The Straits Times",
+          "manchetes": [
+            {
+              "titulo": "Putin responde a perguntas sobre a guerra na Ucrânia em conferência anual de imprensa",
+              "link": "https://www.straitstimes.com/world/europe/putin-takes-questions-on-ukraine-war-at-annual-press-conference-and-phone-in1"
+            }
+          ]
+        },
+        {
+          "slug": "mt",
+          "nome": "The Moscow Times",
+          "manchetes": [
+            {
+              "titulo": "Putin promete controle total da região de Zaporizhzhia na Ucrânia",
+              "link": "https://www.themoscowtimes.com/2026/12/09/putin-vows-full-takeover-of-ukraines-zaporizhzhia-region-a812488"
+            }
+          ]
+        },
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Putin realiza conferência de fim de ano em meio ao conflito na Ucrânia",
+              "link": "https://www.france24.com/en/europe/20261210-putin-holds-annual-year-end-news-conference-amid-ukraine-conflict"
+            }
+          ]
+        },
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "Normalmente um evento de várias horas, o presidente russo Vladimir Putin enfrenta perguntas sobre a política interna e externa.",
+              "link": "https://www.dw.com/en/russia-s-putin-responds-to-questions-in-annual-press-conference/a-80187081?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Rússia",
+          "artigo_original": "Russia",
+          "data": "2026-12-09",
+          "visualizacoes_dia": 9832,
+          "media_dias_anteriores": 10244,
+          "variacao_pct": -4,
+          "link": "https://pt.wikipedia.org/wiki/R%C3%BAssia"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Ucrânia",
+          "artigo_original": "Ukraine",
+          "data": "2026-12-09",
+          "visualizacoes_dia": 5392,
+          "media_dias_anteriores": 5842,
+          "variacao_pct": -8,
+          "link": "https://pt.wikipedia.org/wiki/Ucr%C3%A2nia"
+        }
+      ]
+    },
+    {
+      "tema": "Mísseis da Coreia do Norte",
+      "descricao": "A Coreia do Norte lança mísseis balísticos por segundo dia consecutivo, elevando tensões regionais.",
+      "divergencia_de_enquadramento": "SCMP relata o lançamento como parte de uma escalada contínua, usando linguagem de tensão; AJ destaca o evento como ação isolada, sem aprofundar contexto geopolítico.",
+      "impacto": null,
+      "n_veiculos": 2,
+      "n_analisados": 13,
+      "fontes_que_cobriram": [
+        "scmp",
+        "aj"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "scmp",
+          "nome": "South China Morning Post",
+          "manchetes": [
+            {
+              "titulo": "Coreia do Norte dispara mísseis balísticos por segundo dia",
+              "link": "https://www.scmp.com/news/asia/east-asia/article/3377595/north-korea-fires-ballistic-missiles-second-straight-day-seoul"
+            },
+            {
+              "titulo": "Coreia do Norte dispara mísseis balísticos por segundo dia",
+              "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3377594/antidepressants-pregnancy-pose-little-autism-adhd-risk-child-study-finds"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Coreia do Norte lança míssil balístico no segundo dia",
+              "link": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles?traffic_source=rss"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Coreia do Norte",
+          "artigo_original": "North Korea",
+          "data": "2026-12-09",
+          "visualizacoes_dia": 5992,
+          "media_dias_anteriores": 6799,
+          "variacao_pct": -12,
+          "link": "https://pt.wikipedia.org/wiki/Coreia_do_Norte"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Míssil balístico",
+          "artigo_original": "Ballistic missile",
+          "data": "2026-12-09",
+          "visualizacoes_dia": 410,
+          "media_dias_anteriores": 421,
+          "variacao_pct": -3,
+          "link": "https://pt.wikipedia.org/wiki/M%C3%ADssil_bal%C3%ADstico"
+        }
+      ]
+    }
+  ],
+  "temas_subcobertos": [
+    {
+      "tema": "Crise migratória no Atlântico",
+      "por_que_importa": "O resgate de 194 migrantes ao norte de Dakar evidencia a persistente tragédia humana na rota atlântica, mas não recebeu atenção dos principais veículos ocidentais.",
+      "n_veiculos": 1,
+      "n_analisados": 13,
+      "fontes_que_cobriram": [
+        "afn"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "194 migrantes resgatados ao norte de Dakar, morte na rota atlântica ultrapassa 7.300 desde 2014",
+              "link": "http://www.africanews.com/2026/12/10/194-migrants-rescued-off-dakar-as-atlantic-route-death-toll-tops-7300-since-2014/"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    }
+  ],
+  "fontes": [
+    {
+      "slug": "new_york_times",
+      "nome": "The New York Times"
+    },
+    {
+      "slug": "the_guardian",
+      "nome": "The Guardian"
+    },
+    {
+      "slug": "scmp",
+      "nome": "South China Morning Post"
+    },
+    {
+      "slug": "st",
+      "nome": "The Straits Times"
+    },
+    {
+      "slug": "mt",
+      "nome": "The Moscow Times"
+    },
+    {
+      "slug": "smh",
+      "nome": "The Sydney Morning Herald (SMH)"
+    },
+    {
+      "slug": "dw",
+      "nome": "Deutsche Welle"
+    },
+    {
+      "slug": "f24",
+      "nome": "France 24"
+    },
+    {
+      "slug": "aj",
+      "nome": "Al Jazeera"
+    },
+    {
+      "slug": "hindu",
+      "nome": "The Hindu"
+    },
+    {
+      "slug": "afn",
+      "nome": "Africanews"
+    },
+    {
+      "slug": "infobae",
+      "nome": "Infobae (América Latina)"
+    },
+    {
+      "slug": "cgtn",
+      "nome": "CGTN (China)"
+    }
+  ],
+  "fontes_brasil": [
+    {
+      "slug": "brasil",
+      "nome": "Brasil"
+    }
+  ],
+  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 13 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
+  "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
+  "uso_tokens": {
+    "total": 20586,
+    "editor": 6276,
+    "por_fonte": {
+      "new_york_times": 1088,
+      "the_guardian": 935,
+      "scmp": 917,
+      "st": 830,
+      "mt": 1121,
+      "smh": 1111,
+      "dw": 1122,
+      "f24": 927,
+      "aj": 773,
+      "hindu": 958,
+      "afn": 1085,
+      "infobae": 1211,
+      "cgtn": 956,
+      "brasil": 1276
+    }
+  }
+}
