@@ -1,6 +1,6 @@
 {
   "edicao": "2026-12-10",
-  "gerado_em": "2026-12-10T05:25:18.338Z",
+  "gerado_em": "2026-12-10T09:25:19.729Z",
   "grupos": {
     "entender": [
       {
@@ -176,16 +176,14 @@
         "posicao": 8
       },
       {
-        "titulo": "a notícia",
-        "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
+        "titulo": "Escafandro",
+        "link": "https://podcasts.apple.com/br/podcast/escafandro/id1451605322?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
-        "resumo": "tns · Notícias diárias",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
+        "resumo": "Rádio Escafandro · Documentário",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/1e/dd/9c/1edd9c5c-346f-8d65-4ea0-87bcf5d9dd39/mza_8389258683731400387.jpg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 9,
-        "titulo_original": "the news",
-        "traduzido": true
+        "posicao": 9
       },
       {
         "titulo": "Modus Operandi",
@@ -200,43 +198,67 @@
     ],
     "tecnologia": [
       {
+        "titulo": "Câmera do tamanho de um chaveiro tem diferentes lentes e filtro retrô",
+        "link": "https://olhardigital.com.br/2026/12/10/internet-e-redes-sociais/camera-do-tamanho-de-um-chaveiro-tem-diferentes-lentes-e-filtro-retro/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-10T09:00:00.000Z",
+        "resumo": "Projeto aposta na nostalgia das redes sociais e reúne recursos fotográficos em uma câmera que cabe no bolso",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/Thumbs-Arquivo-Compartilhvel-22-1-1024x576.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "São Paulo x Palmeiras: onde assistir, horário e escalações da semifinal do Paulistão Feminino",
+        "link": "https://olhardigital.com.br/2026/12/10/internet-e-redes-sociais/sao-paulo-x-palmeiras-onde-assistir-horario-e-escalacoes-da-semifinal-do-paulistao-feminino/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-10T08:10:00.000Z",
+        "resumo": "Confira onde assistir, horário e prováveis escalações de São Paulo x Palmeiras; \"choque-rainha\" abre a semifinal do Paulistão Feminino",
+        "imagem": null,
+        "idioma": "pt"
+      },
+      {
+        "titulo": "O boom de data centers na Ásia Sudeste bate muro diante das restrições dos EUA ao acesso de chips da China: fontes",
+        "link": "https://www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources",
+        "fonte": "South China Morning Post · Tech",
+        "publicado_em": "2026-12-10T08:00:21.000Z",
+        "resumo": "Uma onda de paralisações na construção varreu o setor de data centers em crescimento na Ásia Sudeste – um importante hub de computação offshore para gigantes da tecnologia chinesa – enquanto os desenvolvedores pausam projetos após novas restrições dos EUA sobr",
+        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/10/b32f92c4-a7f8-423f-89c1-b64934c6f8b7_43b749c2.jpg?itok=2b27z-3G&v=1796877357",
+        "idioma": "pt",
+        "titulo_original": "Southeast Asia’s data centre boom hits wall amid US curbs on China’s chip access: sources",
+        "traduzido": true,
+        "resumo_original": "A wave of construction halts has swept through Southeast Asia’s booming data centre sector – a key offshore computing hub for Chinese tech giants – as developers pause projects following new US restrictions on…"
+      },
+      {
+        "titulo": "Resumo do OD: Big techs e streamings taxados; Nvidia entrega relatório",
+        "link": "https://olhardigital.com.br/2026/12/10/pro/resumo-do-od-big-techs-e-streamings-taxados-nvidia-entrega-relatorio/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-10T08:00:00.000Z",
+        "resumo": "E mais: verificação de idade nas redes; computador quântico do Google; estrutura misteriosa em nosso Sistema Solar",
+        "imagem": null,
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Uvas azedas ou verdades duras? Alerta de ex-CEO da Volkswagen sobre EVs bate nervo na China",
+        "link": "https://www.scmp.com/business/china-evs/article/3377452/sour-grapes-or-hard-truths-former-volkswagen-ceos-ev-warning-hits-nerve-china",
+        "fonte": "South China Morning Post · Tech",
+        "publicado_em": "2026-12-10T07:00:11.000Z",
+        "resumo": "Um alerta do ex-CEO do Grupo Volkswagen, Herbert Diess, de que alguns veículos elétricos chineses (EVs) poderiam valer quase nada em cinco anos, provocou debate acalorado na China, onde EVs nacionais são…",
+        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/45f5d450-62f1-47c8-bf11-c18ee8bef767_3f1179ab.jpg?itok=EqXSvjot&v=1796812424",
+        "idioma": "pt",
+        "titulo_original": "Sour grapes or hard truths? Former Volkswagen CEO’s EV warning hits a nerve in China",
+        "traduzido": true,
+        "resumo_original": "A warning by former Volkswagen Group CEO Herbert Diess that some Chinese electric vehicles (EVs) could be worth next to nothing within five years has sparked heated debate in China, where home-grown EVs are a…"
+      },
+      {
         "titulo": "Nvidia reduz salário de Jensen Huang para US$1, alerta sobre penalidades vinculadas a embarques para Taiwan",
         "link": "https://www.scmp.com/tech/big-tech/article/3377532/nvidia-cuts-jensen-huangs-salary-us1-warns-penalties-linked-taiwan-shipments",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-10T05:17:43.000Z",
-        "resumo": "Nvidia enfrenta possíveis penalidades dos EUA por embarques de chips restritos em Taiwan e uma citação de um grande júri federal vinculada ao cliente singapurense Megaspeed, a fabricante de chips alertou, enquanto apresentou uma denúncia atrasada…",
+        "resumo": "Nvidia enfrenta possíveis penalidades dos EUA por embarques de chips restritos em Taiwan e uma convocação de júri federal vinculada ao cliente singapurense Megaspeed, a fabricante de chips alertou, enquanto apresentou uma…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/10/eb3c8322-5dc5-437e-9d63-4c637923a782_80db4322.jpg?itok=mlgDPe4o&v=1796879859",
         "idioma": "pt",
         "titulo_original": "Nvidia cuts Jensen Huang’s salary to US$1, warns of penalties linked to Taiwan shipments",
         "traduzido": true,
         "resumo_original": "Nvidia is facing potential US penalties over shipments of restricted chips in Taiwan and a federal grand jury subpoena tied to Singaporean customer Megaspeed, the chipmaker has warned, as it filed a delayed…"
-      },
-      {
-        "titulo": "Câmara aprova imposto de 5% sobre receitas de big techs em pacote fiscal",
-        "link": "https://olhardigital.com.br/2026/12/09/pro/camara-aprova-imposto-de-5-sobre-receitas-de-big-techs-em-pacote-fiscal/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-10T01:55:21.000Z",
-        "resumo": "A chamada Cide-Digital deve alcançar plataformas que atuam com publicidade digital, intermediação de serviços e produtos e exploração econômica de dados de usuários no Brasil",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2025/08/camara-1-1024x575.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Ataques hackers tiram sistemas de seguro-desemprego do ar em 7 estados dos EUA",
-        "link": "https://olhardigital.com.br/2026/12/09/seguranca/ataques-hackers-tiram-sistemas-de-seguro-desemprego-do-ar-em-7-estados-dos-eua/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-10T01:15:02.000Z",
-        "resumo": "Onda de ataques cibernéticos atingiu sistemas de seguro-desemprego de pelo menos 17 estados dos EUA",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/ataque-hacker-1-1024x576.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Olhar do Amanhã: Brasil já tem 535 data centers, mas a infraestrutura da IA é nossa?",
-        "link": "https://olhardigital.com.br/2026/12/09/colunistas/olhar-do-amanha-brasil-ja-tem-535-data-centers-mas-a-infraestrutura-da-ia-e-nossa/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-10T01:02:57.000Z",
-        "resumo": "Álvaro Machado Dias, colunista do Olhar Digital News, analisa se o Brasil se tornou atraente para receber data centers",
-        "imagem": null,
-        "idioma": "pt"
       },
       {
         "titulo": "Educar na era da inteligência artificial: estamos formando pessoas para pensar ou apenas para obter respostas?",
@@ -255,18 +277,6 @@
         "resumo": "Especialista destaca que novos medicamentos e exames de sangue ampliam as possibilidades de diagnóstico e tratamento, mas a transformação também depende de uma gestão mais integrada do cuidado",
         "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
         "idioma": "pt"
-      },
-      {
-        "titulo": "Restrições de chips dos EUA são um sinal para o Sudeste Asiático diversificar, não desesperar",
-        "link": "https://www.scmp.com/opinion/asia-opinion/article/3377137/us-chip-curbs-are-cue-southeast-asia-diversify-not-despair",
-        "fonte": "South China Morning Post · Tech",
-        "publicado_em": "2026-12-09T21:30:08.000Z",
-        "resumo": "Em 16 de novembro, o Bureau de Indústria e Segurança dos EUA revelou medidas de controle de exportação de semicondutores que afetam especificamente cinco países – Indonésia, Malásia, Singapura, Tailândia e Brasil – quatro dos quais…",
-        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/94e1b228-f342-46ec-a225-5c5727cedf89_795d53c2.jpg?itok=l5J9JLEK&v=1796780440",
-        "idioma": "pt",
-        "titulo_original": "US chip curbs are a cue for Southeast Asia to diversify, not despair",
-        "traduzido": true,
-        "resumo_original": "On November 16, the US Bureau of Industry and Security unveiled semiconductor export control measures specifically affecting five countries – Indonesia, Malaysia, Singapore, Thailand and Brazil – four of which…"
       },
       {
         "titulo": "O futuro da CAR-T depende de novos caminhos para o acesso",
@@ -303,18 +313,18 @@
         "resumo": "Download E-mail Enviar No podcast da MIT Technology Review Brasil, em parceria com a OutSystems, a conversa mediada por Carlos Aros reuniu Rodrigo Soares, gerente de Arquitetura de Soluções da OutSystems…",
         "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
         "idioma": "pt"
-      },
-      {
-        "titulo": "Google entra na onda de agentes fofinhos e lança Gemini Minis",
-        "link": "https://tecnoblog.net/noticias/google-entra-na-onda-de-agentes-fofinhos-e-lanca-gemini-minis/",
-        "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-09T19:14:05.000Z",
-        "resumo": "Assistentes de IA personalizáveis podem assumir tarefas recorrentes e colaborar em documentos, planilhas e conversas no Google Workspace. Google entra na onda de agentes fofinhos e lança Gemini Minis",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/gemini-mini.jpeg",
-        "idioma": "pt"
       }
     ],
     "ciencia": [
+      {
+        "titulo": "Como Thomas Edison criou a tradição de usar luzes pisca-pisca no natal",
+        "link": "https://super.abril.com.br/ciencia/como-thomas-edison-criou-a-tradicao-de-usar-luzes-pisca-pisca-no-natal/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-10T09:00:09.000Z",
+        "resumo": "Durante as festividades de 1880, o inventor pensou em uma jogada de marketing para divulgar a lâmpada incandescente. Entenda.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_pisca-pisca-natal_site.jpg",
+        "idioma": "pt"
+      },
       {
         "titulo": "Maratona espacial? Astronauta da Nasa corre prova no espaço, a bordo da ISS",
         "link": "https://super.abril.com.br/ciencia/maratona-espacial-astronauta-da-nasa-corre-prova-no-espaco-a-bordo-da-iss/",
@@ -331,15 +341,6 @@
         "publicado_em": "2026-12-09T19:00:38.000Z",
         "resumo": "O peixe desidratado da sua ceia de Natal já foi mais importante do que você imagina",
         "imagem": "https://super.abril.com.br/wp-content/uploads/2025/04/SI_474_Bacalhau_1.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Para que serve a “unha lateral” do cachorro?",
-        "link": "https://super.abril.com.br/mundo-estranho/para-que-serve-a-unha-lateral-do-cachorro/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-09T18:00:47.000Z",
-        "resumo": "Pode parecer inútil, mas é um dígito extremamente importante para o animal",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_unha-lateral-dos-cachorros_site.jpg",
         "idioma": "pt"
       },
       {
@@ -719,7 +720,7 @@
   "fontes_ok": {
     "atualidades": 12,
     "podcasts": 12,
-    "super": 42,
+    "super": 43,
     "super_cultura": 3,
     "fapesp": 14,
     "usp": 12,
@@ -727,11 +728,11 @@
     "drauzio": 30,
     "sciencedaily": 60,
     "mit": 10,
-    "scmp_tech": 31,
+    "scmp_tech": 29,
     "canaltech": 15,
     "tecnoblog": 27,
     "olhardigital": 8,
     "agenciabrasil_cultura": 8,
-    "traducao": "15/15"
+    "traducao": "16/16"
   }
 }
