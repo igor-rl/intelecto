@@ -1,56 +1,64 @@
 {
   "slug": "mt",
   "nome": "The Moscow Times",
-  "edicao": "2026-12-09",
-  "gerado_em": "2026-12-09T12:47:48.854Z",
+  "edicao": "2026-12-10",
+  "gerado_em": "2026-12-10T11:45:23.647Z",
   "artigos": [
     {
-      "id": "mt-2026-12-09-09-01",
-      "titulo": "Múltiplas Pessoas Mortas em Ataque ‘Maior’ na Ucrânia em Taganrog, Dizem Oficiais",
-      "resumo": "Ataque de ar na Ucrânia matou várias pessoas em Taganrog, considerado tragédia pelo governador Yury Slyusar.",
+      "id": "mt-2026-12-10-08-01",
+      "titulo": "Jornalista da Novaya Gazeta Sentenciado a 5 anos e 10 meses de prisão",
+      "resumo": "Jornalista da Novaya Gazeta condenado a 5 anos e 10 meses de prisão por supostos crimes.",
+      "imagem": "https://static.themoscowtimes.com/image/article_1360/c7/sotavision-2026-12-10-13-21-37.jpg",
+      "link": "https://www.themoscowtimes.com/2026/12/10/novaya-gazeta-journalist-sentenced-to-5-years-and-10-months-in-prison-a812497",
+      "publicado_em": "2026-12-10T10:50:52.000Z"
+    },
+    {
+      "id": "mt-2026-12-10-08-02",
+      "titulo": "Explosão em Usina Nuclear Russa Mata Cientistas de Projeto Militar Experimental",
+      "resumo": "Explosão em usina nuclear russa matou cientistas envolvidos em projeto militar experimental.",
+      "imagem": "https://static.themoscowtimes.com/image/article_1360/94/2026-12-04t115350z-464375542-rc2z0paq567i-rtrmadp-3-russia-n.jpg",
+      "link": "https://www.themoscowtimes.com/2026/12/10/russian-nuclear-plant-blast-killed-scientists-behind-experimental-military-a812496",
+      "publicado_em": "2026-12-10T10:03:48.000Z"
+    },
+    {
+      "id": "mt-2026-12-10-08-03",
+      "titulo": "Diretor do FBI viaja à Rússia para conversas com autoridades russas",
+      "resumo": "O diretor do FBI viajou à Rússia para discutir questões de segurança e cooperação.",
+      "imagem": "https://static.themoscowtimes.com/image/article_1360/63/Kash_Patel_53860347665.jpg",
+      "link": "https://www.themoscowtimes.com/2026/12/09/fbi-director-patel-traveled-to-russia-for-talks-with-russian-officials-blanche-a812493",
+      "publicado_em": "2026-12-09T19:03:26.000Z"
+    },
+    {
+      "id": "mt-2026-12-10-08-04",
+      "titulo": "Putin promete controle total da região de Zaporizhzhia na Ucrânia",
+      "resumo": "",
+      "imagem": "https://static.themoscowtimes.com/image/article_1360/f0/gerasimov-putin-23o847239846729.jpg",
+      "link": "https://www.themoscowtimes.com/2026/12/09/putin-vows-full-takeover-of-ukraines-zaporizhzhia-region-a812488",
+      "publicado_em": "2026-12-09T15:33:27.000Z"
+    },
+    {
+      "id": "mt-2026-12-10-08-05",
+      "titulo": "8 pessoas mortas em ataque ucraniano em Taganrog",
+      "resumo": "",
       "imagem": "https://static.themoscowtimes.com/image/article_1360/72/w9czd44mw0q2dsvtx4hrivmhxmu7epq8.jpg",
-      "link": "https://www.themoscowtimes.com/2026/12/09/multiple-people-killed-in-major-ukrainian-strike-on-taganrog-officials-say-a812486",
+      "link": "https://www.themoscowtimes.com/2026/12/09/8-people-killed-in-major-ukrainian-strike-on-taganrog-officials-say-a812486",
       "publicado_em": "2026-12-09T12:29:20.000Z"
     },
     {
-      "id": "mt-2026-12-09-09-02",
-      "titulo": "Naryshkin Afirma que Conversas com Inteligência Ocidental Não Relacionam-se a Voos Misteriosos dos EUA",
-      "resumo": "O chefe de espionagem russo Naryshkin disse ter tido reunião importante em Moscou com oficiais de inteligência estrangeiros.",
-      "imagem": "https://static.themoscowtimes.com/image/article_1360/49/Lavrov_and_Naryshkin.jpg",
-      "link": "https://www.themoscowtimes.com/2026/12/09/naryshkin-says-talks-with-western-intelligence-officials-were-unrelated-to-a812485",
-      "publicado_em": "2026-12-09T12:08:50.000Z"
-    },
-    {
-      "id": "mt-2026-12-09-09-03",
-      "titulo": "Rússia Avalia Conversão de Terminais de Exportação de Combustível para Importação",
-      "resumo": "O país começou a importar gasolina no verão após ataques ucranianos, considerando converter terminais de exportação.",
+      "id": "mt-2026-12-10-08-06",
+      "titulo": "Rússia avalia converter terminais de exportação de combustível para importação",
+      "resumo": "",
       "imagem": "https://static.themoscowtimes.com/image/article_1360/5b/gallery55.jpg",
       "link": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484",
       "publicado_em": "2026-12-09T11:23:56.000Z"
     },
     {
-      "id": "mt-2026-12-09-09-04",
-      "titulo": "Colapso Mortal de Apartamento Próximo à Base Aérea de Ryazan Suspeita Acidente Militar",
+      "id": "mt-2026-12-10-08-07",
+      "titulo": "Colapso mortal de apartamento perto da base aérea de Ryazan gera especulação de acidente militar",
       "resumo": "",
       "imagem": "https://static.themoscowtimes.com/image/article_1360/03/ogislqqw6o7zqcgziu3wgareuju7beqwneakcr62-copy.jpg",
       "link": "https://www.themoscowtimes.com/2026/12/09/deadly-apartment-collapse-near-ryazan-air-base-fuels-speculation-of-military-a812482",
       "publicado_em": "2026-12-09T10:17:14.000Z"
-    },
-    {
-      "id": "mt-2026-12-09-09-05",
-      "titulo": "Duma Estatal Aprova Lei que Eleva Idade Máxima de Serviço Militar para Mulheres",
-      "resumo": "",
-      "imagem": "https://static.themoscowtimes.com/image/article_1360/8c/wa2dah0bt7sdevyce4duwh9vmwlhxwiy.jpg",
-      "link": "https://www.themoscowtimes.com/2026/12/08/state-duma-passes-bill-raising-maximum-military-service-age-for-women-a812478",
-      "publicado_em": "2026-12-08T14:47:03.000Z"
-    },
-    {
-      "id": "mt-2026-12-09-09-06",
-      "titulo": "Em Kaliningrado, Reclamações de Moscou sobre Bloqueio Europeu Geram Desconforto, mas Pouca Alarme",
-      "resumo": "",
-      "imagem": "https://static.themoscowtimes.com/image/article_1360/37/alexandr-popadin-sszu0vkxh4s-unsplash.jpg",
-      "link": "https://www.themoscowtimes.com/2026/12/08/in-kaliningrad-moscow-s-claims-of-a-european-blockade-stir-unease-but-little-a812477",
-      "publicado_em": "2026-12-08T14:14:31.000Z"
     }
   ]
 }
