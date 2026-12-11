@@ -1,0 +1,472 @@
+{
+  "nome": "Intelecto News",
+  "atualizado_em": "2026-12-11T06:01:00-03:00",
+  "edicao": "2026-12-11",
+  "itens_urgentes": {},
+  "capa": {
+    "categoria_nome": "O que marcou o dia?",
+    "titulo": "Israel elege novo primeiro‑ministro enquanto conflitos no Sudão e tensões na Ucrânia dominam as manchetes globais",
+    "subtitulo": "Enquanto a imprensa ocidental destaca a mudança de governo em Israel, veículos russos e chineses focam em ataques na Ucrânia e na expansão comercial da China",
+    "resumo": "O dia foi marcado pela nomeação de Gadi Eisenkot como primeiro‑ministro de Israel, notícia que aparece em quase todas as fontes ocidentais, desde o New York Times até o The Guardian, passando pelo The Hindu e o Deutsche Welle. Cada veículo enfatiza aspectos diferentes: o NYT destaca a fragilidade da coalizão e a pressão interna, o Guardian aponta para a continuidade da política de segurança, enquanto o SMH menciona a oportunidade de diplomacia com os EUA. Em contraste, a imprensa russa (RT, Moscow Times) e a chinesa (SCMP, CGTN) dão pouca atenção ao assunto israelense, concentrando‑se em outros temas. O ataque de drones ucraniano em Bryansk, relatado pela RT, e o lançamento de 16 mísseis balísticos russos contra Kiev, coberto pela Infobae e pelo ST, ilustram como a guerra na Ucrânia continua a ser enquadrada como ameaça à segurança europeia, com a Rússia apresentando-se como defensora da estabilidade e a mídia ocidental ressaltando a agressão russa. Outro ponto de convergência é a crise no Sudão: o Guardian e a Africanews descrevem o uso da fome como arma e a intensificação da violência, enquanto a cobertura ocidental mais ampla omite detalhes sobre as negociações de paz. Por fim, a China aparece em destaque nas manchetes da SCMP e do CGTN, que relatam a entrega de drones de vigilância a Tonga e a expansão do comércio com a Europa, reforçando a narrativa de crescimento econômico e influência geopolítica. O panorama revela como diferentes blocos midiáticos priorizam e enquadram eventos de acordo com suas agendas regionais, deixando alguns temas, como a situação no Sudão, menos visíveis nos veículos ocidentais de grande circulação. O leitor é convidado a comparar essas perspectivas para entender melhor as múltiplas dimensões dos acontecimentos globais.",
+    "fonte": "Intelecto News · Redação",
+    "publicado_em": "2026-12-11T06:01:00-03:00",
+    "link": null,
+    "imagem": null
+  },
+  "temas_principais": [
+    {
+      "tema": "Mudança de governo em Israel",
+      "descricao": "Gadi Eisenkot assume como primeiro‑ministro, enfrentando uma coalizão frágil e desafios de segurança.",
+      "divergencia_de_enquadramento": "NYT enfatiza a pressão política interna; The Guardian destaca a questão da fome como arma no Sudão, mas menciona a mudança em Israel como parte de um cenário de instabilidade regional; SMH foca nas oportunidades diplomáticas com os EUA; DW relata a nomeação como fato de rotina; Hindu repete a aprovação formal sem análise profunda.",
+      "impacto": "Instabilidade política pode afetar acordos de segurança no Oriente Médio.",
+      "n_veiculos": 5,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "the_guardian",
+        "smh",
+        "dw",
+        "hindu"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "f24",
+        "aj",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Israel: Eisenkot planeja mudança drástica de curso",
+              "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html"
+            }
+          ]
+        },
+        {
+          "slug": "the_guardian",
+          "nome": "The Guardian",
+          "manchetes": [
+            {
+              "titulo": "Home Office proíbe todos os eritrianos de visitar Reino Unido em movimento sem precedentes",
+              "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
+            }
+          ]
+        },
+        {
+          "slug": "smh",
+          "nome": "The Sydney Morning Herald (SMH)",
+          "manchetes": [
+            {
+              "titulo": "Eisenkot assumido como novo primeiro-ministro de Israel",
+              "link": "https://www.smh.com.au/world/middle-east/netanyahu-ousted-as-eisenkot-takes-power-in-israel-with-fragile-new-government-20261211-p61lk3.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            }
+          ]
+        },
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "Gadi Eisenkot assume como novo primeiro-ministro de Israel",
+              "link": "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        },
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "Israel aprova Gadi Eisenkot como novo Primeiro-Ministro, destituindo Netanyahu",
+              "link": "https://www.thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Israel",
+          "artigo_original": "Israel",
+          "data": "2026-12-10",
+          "visualizacoes_dia": 39198,
+          "media_dias_anteriores": 11422,
+          "variacao_pct": 243,
+          "link": "https://pt.wikipedia.org/wiki/Israel"
+        }
+      ]
+    },
+    {
+      "tema": "Guerra na Ucrânia",
+      "descricao": "Ataques russos e ucranianos continuam a atingir infraestrutura civil e militar.",
+      "divergencia_de_enquadramento": "RT relata um drone ucraniano atingindo Bryansk, apresentando a Ucrânia como agressora; Infobae e ST descrevem o ataque russo de 16 mísseis contra Kiev, enfatizando a agressão russa; Moscow Times cobre um ataque de mísseis ucraniano em Oryol, mostrando a retaliação ucraniana.",
+      "impacto": "Risco de escalada militar na Europa, possíveis repercussões nos mercados de energia.",
+      "n_veiculos": 4,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "rt",
+        "infobae",
+        "st",
+        "mt"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "scmp",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Drone ucraniano atinge prédio residencial em Bryansk, Rússia",
+              "link": "https://rt-english.com/russia/650019-ukrainian-drone-hits-apartment-block/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        },
+        {
+          "slug": "infobae",
+          "nome": "Infobae (América Latina)",
+          "manchetes": [
+            {
+              "titulo": "Rússia lança ataque de 16 mísseis balísticos contra ponte e outras infraestruturas em Kiev",
+              "link": "https://www.infobae.com/america/mundo/2026/12/11/rusia-lanzo-un-nuevo-ataque-con-16-misiles-balisticos-contra-un-puente-y-otras-infraestructuras-de-kiev/"
+            }
+          ]
+        },
+        {
+          "slug": "st",
+          "nome": "The Straits Times",
+          "manchetes": [
+            {
+              "titulo": "Ataques russos matam seis na Ucrânia e atingem ponte em Kiev",
+              "link": "https://www.straitstimes.com/world/europe/russian-strikes-kill-six-in-ukraine-hit-a-kyiv-bridge"
+            }
+          ]
+        },
+        {
+          "slug": "mt",
+          "nome": "The Moscow Times",
+          "manchetes": [
+            {
+              "titulo": "Ataque de Mísseis Ucraniano Mata Dois na Região de Oryol",
+              "link": "https://www.themoscowtimes.com/2026/12/10/ukrainian-missile-strike-kills-2-in-oryol-region-a812499"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    },
+    {
+      "tema": "Conflito no Sudão",
+      "descricao": "A guerra civil continua com denúncias de uso da fome como arma e violência contra civis.",
+      "divergencia_de_enquadramento": "The Guardian denuncia o uso da fome como crime contra a humanidade, enquanto Africanews relata esforços da ONU e nega responsabilidade pessoal do chefe paramilitar; ambas mantêm foco humanitário, sem menção a interesses geopolíticos externos.",
+      "impacto": null,
+      "n_veiculos": 2,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "the_guardian",
+        "afn"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "the_guardian",
+          "nome": "The Guardian",
+          "manchetes": [
+            {
+              "titulo": "Uso da fome como arma na guerra do Sudão é ‘ofensa à humanidade’, diz ministro britânico",
+              "link": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators"
+            },
+            {
+              "titulo": "Emirados Árabes Unidos ‘tentaram intimidar’ investigador da ONU sobre ligação a armas smuggled no Sudão",
+              "link": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan"
+            }
+          ]
+        },
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "Missão ONU intensifica esforços para acabar com conflito armado no Sudão do Sul antes das eleições",
+              "link": "http://www.africanews.com/2026/12/10/south-sudan-un-mission-steps-efforts-to-end-armed-conflict-ahead-of-elections/"
+            },
+            {
+              "titulo": "Chefe paramilitar do Sudão nega responsabilidade pessoal por atrocidades",
+              "link": "http://www.africanews.com/2026/12/10/sudans-paramilitary-chief-denies-personal-responsibility-for-atrocities/"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Sudão",
+          "artigo_original": "Sudan",
+          "data": "2026-12-10",
+          "visualizacoes_dia": 2757,
+          "media_dias_anteriores": 2727,
+          "variacao_pct": 1,
+          "link": "https://pt.wikipedia.org/wiki/Sud%C3%A3o"
+        }
+      ]
+    },
+    {
+      "tema": "Expansão comercial da China",
+      "descricao": "China entrega drones a Tonga e busca aprofundar relações comerciais com a Europa.",
+      "divergencia_de_enquadramento": "SCMP destaca a entrega de drones de vigilância como apoio à segurança de Tonga; CGTN enfatiza o crescimento econômico e a cooperação comercial global, apresentando a China como motor de desenvolvimento.",
+      "impacto": "Aumento da influência chinesa em regiões estratégicas do Pacífico.",
+      "n_veiculos": 2,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "scmp",
+        "cgtn"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "scmp",
+          "nome": "South China Morning Post",
+          "manchetes": [
+            {
+              "titulo": "China entrega drones de vigilância à polícia de Tonga",
+              "link": "https://www.scmp.com/news/china/diplomacy/article/3377708/pacific-power-play-china-gifts-drones-tonga-police-days-after-japan-fms-visit"
+            }
+          ]
+        },
+        {
+          "slug": "cgtn",
+          "nome": "CGTN (China)",
+          "manchetes": [
+            {
+              "titulo": "Crescimento econômico da China e cooperação comercial global",
+              "link": "https://news.cgtn.com/news/2026-12-11/BizTalk-China-s-economic-growth-global-trade-cooperation-1SLySQs6P7O/p.html"
+            },
+            {
+              "titulo": "China monitora ferramentas de restrição comercial da UE",
+              "link": "https://news.cgtn.com/news/2026-12-11/China-to-monitor-EU-s-restrictive-trade-tools-safeguard-interests-1SMirVcdr3y/p.html"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "China",
+          "artigo_original": "China",
+          "data": "2026-12-10",
+          "visualizacoes_dia": 11835,
+          "media_dias_anteriores": 12377,
+          "variacao_pct": -4,
+          "link": "https://pt.wikipedia.org/wiki/China"
+        }
+      ]
+    }
+  ],
+  "temas_subcobertos": [
+    {
+      "tema": "Busca do tigre fugitivo na Índia",
+      "por_que_importa": "Ilustra o uso de tecnologia avançada (drones) em operações de conservação, mas recebeu pouca atenção fora da DW.",
+      "n_veiculos": 1,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "dw"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "Índia procura tigre fugitivo com drones, elefantes e comandantes",
+              "link": "https://www.dw.com/en/india-searches-for-escaped-tiger-with-drones-elephants-and-commandos/a-80196544?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    },
+    {
+      "tema": "Ciclone nas Maldivas",
+      "por_que_importa": "Evento climático raro que afeta comunidades vulneráveis, mencionado apenas pelo The Hindu.",
+      "n_veiculos": 1,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "hindu"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "Maldivas atingidas por ciclone pela primeira vez em 150 anos",
+              "link": "https://www.thehindu.com/news/international/maldives-hit-by-cyclone-for-first-time-in-150-years/article71802911.ece"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    }
+  ],
+  "fontes": [
+    {
+      "slug": "new_york_times",
+      "nome": "The New York Times"
+    },
+    {
+      "slug": "the_guardian",
+      "nome": "The Guardian"
+    },
+    {
+      "slug": "rt",
+      "nome": "Russia Today"
+    },
+    {
+      "slug": "scmp",
+      "nome": "South China Morning Post"
+    },
+    {
+      "slug": "st",
+      "nome": "The Straits Times"
+    },
+    {
+      "slug": "mt",
+      "nome": "The Moscow Times"
+    },
+    {
+      "slug": "smh",
+      "nome": "The Sydney Morning Herald (SMH)"
+    },
+    {
+      "slug": "dw",
+      "nome": "Deutsche Welle"
+    },
+    {
+      "slug": "f24",
+      "nome": "France 24"
+    },
+    {
+      "slug": "aj",
+      "nome": "Al Jazeera"
+    },
+    {
+      "slug": "hindu",
+      "nome": "The Hindu"
+    },
+    {
+      "slug": "afn",
+      "nome": "Africanews"
+    },
+    {
+      "slug": "infobae",
+      "nome": "Infobae (América Latina)"
+    },
+    {
+      "slug": "cgtn",
+      "nome": "CGTN (China)"
+    }
+  ],
+  "fontes_brasil": [
+    {
+      "slug": "brasil",
+      "nome": "Brasil"
+    }
+  ],
+  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 14 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
+  "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
+  "uso_tokens": {
+    "total": 21531,
+    "editor": 6695,
+    "por_fonte": {
+      "new_york_times": 916,
+      "the_guardian": 860,
+      "rt": 987,
+      "scmp": 1031,
+      "st": 816,
+      "mt": 1061,
+      "smh": 905,
+      "dw": 946,
+      "f24": 1107,
+      "aj": 862,
+      "hindu": 874,
+      "afn": 924,
+      "infobae": 1135,
+      "cgtn": 1034,
+      "brasil": 1378
+    }
+  }
+}
