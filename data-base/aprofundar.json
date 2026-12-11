@@ -1,6 +1,6 @@
 {
   "edicao": "2026-12-11",
-  "gerado_em": "2026-12-11T11:25:17.263Z",
+  "gerado_em": "2026-12-11T15:25:19.164Z",
   "grupos": {
     "entender": [
       {
@@ -126,16 +126,6 @@
         "posicao": 3
       },
       {
-        "titulo": "Medo e Delírio em Brasília",
-        "link": "https://podcasts.apple.com/br/podcast/medo-e-del%C3%ADrio-em-bras%C3%ADlia/id1502134265?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "Central 3 Podcasts · Política",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/13/52/78/1352781f-450b-277b-8197-c4bbdee09e32/mza_7750582131290757040.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 4
-      },
-      {
         "titulo": "Petit Journal",
         "link": "https://podcasts.apple.com/br/podcast/petit-journal/id1193387182?uo=2",
         "fonte": "Apple Podcasts · Brasil",
@@ -143,27 +133,7 @@
         "resumo": "Petit Journal · Notícias",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/92/0a/bc/920abc52-a830-7d40-4c97-ca20496b13be/mza_15900765804048820826.jpg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 5
-      },
-      {
-        "titulo": "Modus Operandi",
-        "link": "https://podcasts.apple.com/br/podcast/modus-operandi/id1492958937?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "Modus Operandi · Crimes verídicos",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/d8/0c/06d80c01-9805-92be-3014-15110a5fa23f/mza_15419489522249389235.jpeg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 6
-      },
-      {
-        "titulo": "NerdCast",
-        "link": "https://podcasts.apple.com/br/podcast/nerdcast/id381816509?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "Jovem Nerd · Comédia",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4c/7a/65/4c7a6515-85e9-cf2a-5342-5f11cfce9a0f/mza_17837230665868506995.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 7
+        "posicao": 4
       },
       {
         "titulo": "Café Com Deus Pai | Podcast oficial",
@@ -173,7 +143,49 @@
         "resumo": "Junior Rostirola · Religião e espiritualidade",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c8/6f/65/c86f6539-6362-4581-b44c-49afe8ed9263/mza_10814374570282812992.jpeg/300x300bb.png",
         "idioma": "pt",
+        "posicao": 5
+      },
+      {
+        "titulo": "Medo e Delírio em Brasília",
+        "link": "https://podcasts.apple.com/br/podcast/medo-e-del%C3%ADrio-em-bras%C3%ADlia/id1502134265?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "Central 3 Podcasts · Política",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/13/52/78/1352781f-450b-277b-8197-c4bbdee09e32/mza_7750582131290757040.jpg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 6
+      },
+      {
+        "titulo": "Modus Operandi",
+        "link": "https://podcasts.apple.com/br/podcast/modus-operandi/id1492958937?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "Modus Operandi · Crimes verídicos",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/d8/0c/06d80c01-9805-92be-3014-15110a5fa23f/mza_15419489522249389235.jpeg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 7
+      },
+      {
+        "titulo": "NerdCast",
+        "link": "https://podcasts.apple.com/br/podcast/nerdcast/id381816509?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "Jovem Nerd · Comédia",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4c/7a/65/4c7a6515-85e9-cf2a-5342-5f11cfce9a0f/mza_17837230665868506995.jpg/300x300bb.png",
+        "idioma": "pt",
         "posicao": 8
+      },
+      {
+        "titulo": "a notícia",
+        "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "tns · Notícias diárias",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 9,
+        "titulo_original": "the news",
+        "traduzido": true
       },
       {
         "titulo": "Rádio Novelo Apresenta",
@@ -183,136 +195,144 @@
         "resumo": "Rádio Novelo · Documentário",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/22/27/49/222749ff-043c-9ca0-01d8-a39f6e678814/mza_808122346027557053.jpeg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 9
-      },
-      {
-        "titulo": "Flow Podcast",
-        "link": "https://podcasts.apple.com/br/podcast/flow-podcast/id1466327128?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "Grupo Flow · Autoajuda",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/53/bf/39/53bf396b-7722-39c3-334b-44250289d6da/mza_8108217580151050881.jpg/300x300bb.png",
-        "idioma": "pt",
         "posicao": 10
       }
     ],
     "tecnologia": [
       {
-        "titulo": "Google lança Gemini minis, agentes de IA com e-mail próprio para trabalhar em equipe",
-        "link": "https://canaltech.com.br/inteligencia-artificial/google-lanca-gemini-minis-agentes-de-ia-com-e-mail-proprio-para-trabalhar-em-equipe/",
-        "fonte": "Canaltech",
-        "publicado_em": "2026-12-11T11:03:00.000Z",
-        "resumo": "Google lança Gemini minis, agentes de IA com e-mail próprio para trabalhar em equipe O Google anunciou, nesta quarta-feira (9), os Gemini minis , agentes de intelig&ecirc;ncia artificial (IA) que podem assumir…",
-        "imagem": "https://tl.ctcdn.com.br/INLTqijMqsgSW2EsDI1p99DqQ4Q=/1200x675/smart/filters:format(webp):quality(85)/2340ad69-4ca0-4b08-9744-f3aeaebc4b97.png",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Lua hoje: confira a fase da Lua desta sexta-feira 11/12/2026",
-        "link": "https://olhardigital.com.br/2026/12/11/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-desta-sexta-feira-11-12-2026/",
+        "titulo": "Falhas em sistemas de imigração expõem passaportes de famosos",
+        "link": "https://olhardigital.com.br/2026/12/11/seguranca/falhas-em-sistemas-de-imigracao-expoem-passaportes-de-famosos/",
         "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-11T10:48:00.000Z",
-        "resumo": "Em qual fase a Lua está hoje, 11 de dezembro de 2026? Confira e veja o calendário completo do mês",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2022/07/fases-da-Lua-1024x186.png",
+        "publicado_em": "2026-12-11T14:58:57.000Z",
+        "resumo": "Falhas em sistemas migratórios de seis países expuseram dados; informações roubadas podem facilitar fraudes e ataques de phishing",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/imigracao-1024x540.jpg",
         "idioma": "pt"
       },
       {
-        "titulo": "NVIDIA Reflex 2 reduz latência em até 74% nas GeForce RTX",
-        "link": "https://canaltech.com.br/hardware/nvidia-reflex-2-reduz-latencia-em-ate-74-nas-geforce-rtx/",
-        "fonte": "Canaltech",
-        "publicado_em": "2026-12-11T10:35:00.000Z",
-        "resumo": "NVIDIA Reflex 2 reduz latência em até 74% nas GeForce RTX Quase dois anos ap&oacute;s anunciar a tecnologia junto com a linha GeForce RTX 50 na CES 2025, a NVIDIA lan&ccedil;ou oficialmente o Reflex 2 . O…",
-        "imagem": "https://tl.ctcdn.com.br/7WsBgDjm01gItNFOB42Y2H-lvAs=/1200x675/smart/filters:format(webp):quality(85)/e0e734c4-bba5-4af3-a051-cf56aa816194.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Anvisa vai analisar nova injeção semanal para tratar a obesidade",
-        "link": "https://olhardigital.com.br/2026/12/11/medicina-e-saude/anvisa-vai-analisar-nova-injecao-semanal-para-tratar-a-obesidade/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-11T10:31:11.000Z",
-        "resumo": "A Anvisa avaliará eficácia, segurança e fabricação do CagriSema. Nos EUA, o pedido da Novo Nordisk ainda aguarda autorização da FDA",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2025/12/ozempic-1024x683.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Vírgula na senha pode mesmo atrapalhar hackers? Entenda a história",
-        "link": "https://olhardigital.com.br/2026/12/11/seguranca/virgula-na-senha-pode-mesmo-atrapalhar-hackers-entenda-a-historia/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-11T09:45:00.000Z",
-        "resumo": "Adicionar vírgulas ou aspas não impede a leitura de credenciais vazadas; entenda como o CSV preserva os campos corretamente",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/08/shutterstock_2772627953-1024x576.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Carro da BYD deixa ícones para trás e lidera buscas no Google em 2026",
-        "link": "https://canaltech.com.br/carros/carro-da-byd-deixa-icones-para-tras-e-lidera-buscas-no-google-em-2026/",
-        "fonte": "Canaltech",
-        "publicado_em": "2026-12-11T09:02:00.000Z",
-        "resumo": "Carro da BYD deixa ícones para trás e lidera buscas no Google em 2026 O BYD Dolphin foi o carro mais buscado pelos brasileiros no Google em 2026 . O modelo disputou a aten&ccedil;&atilde;o do p&uacute;blico…",
-        "imagem": "https://tl.ctcdn.com.br/biBZH4AGgeSUr-_WP1DbDy0i2Yo=/1200x675/smart/filters:format(webp):quality(85)/5b2990d2-9c5b-44ba-9c7c-db65f71152e4.jpeg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "O uso de chips RISC-V na China deve triplicar à medida que a tecnologia livre de royalties assume papel na IA de borda",
-        "link": "https://www.scmp.com/tech/tech-trends/article/3377707/chinas-use-risc-v-chips-set-triple-royalty-free-tech-takes-role-edge-ai",
-        "fonte": "South China Morning Post · Tech",
-        "publicado_em": "2026-12-11T08:00:10.000Z",
-        "resumo": "O mercado chinês de processadores RISC-V deve mais que triplicar até 2031, segundo um renomado cientista da computação, destacando o impulso acelerado do país em arquitetura de chips de código aberto amid…",
-        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/b86b7989-052c-4112-9f8a-92791350b13e_0cc424c4.jpg?itok=skisePZP&v=1796970840",
-        "idioma": "pt",
-        "titulo_original": "China’s use of RISC-V chips set to triple as royalty-free tech takes role in edge AI",
-        "traduzido": true,
-        "resumo_original": "China’s market for RISC-V processors is expected to more than triple by 2031, according to a prominent computer scientist, underscoring the country’s accelerating push into open-source chip architecture amid…"
-      },
-      {
-        "titulo": "Nvidia vai alugar, não vender, sistemas de IA Vera Rubin para conter desvio de chips para a China",
-        "link": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
-        "fonte": "South China Morning Post · Tech",
-        "publicado_em": "2026-12-11T05:10:11.000Z",
-        "resumo": "A Nvidia efetivamente alugará, em vez de vender, seus sistemas de IA Vera Rubin de próxima geração fornecidos a provedores de nuvem regionais em uma nova tentativa de impedir que chips avançados sejam desviados para a China, according…",
-        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/20976388-ddb1-43a6-8076-1e5229a59a33_a48749ae.jpg?itok=xEkwAkHF&v=1796965804",
-        "idioma": "pt",
-        "titulo_original": "Nvidia to lease, not sell, Vera Rubin AI systems to curb chip diversion to China",
-        "traduzido": true,
-        "resumo_original": "Nvidia will effectively lease out, rather than sell, its next-generation Vera Rubin AI systems supplied to regional cloud providers in a new bid to stop advanced chips from being diverted to China, according…"
-      },
-      {
-        "titulo": "Natal conectado: Echo Show 11 com 11″ e Alexa+ cai 34% e pode ser parcelado",
-        "link": "https://tecnoblog.net/achados/natal-conectado-echo-show-11-com-11-e-alexa-cai-34-e-pode-ser-parcelado/",
+        "titulo": "Apple pode lançar quatro iPhones Pro em 2027",
+        "link": "https://tecnoblog.net/noticias/apple-pode-lancar-quatro-iphones-pro-em-2027/",
         "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-10T21:41:12.000Z",
-        "resumo": "Dispositivo tem tela Full HD de 11 polegadas, câmera de 13 MP e Alexa+ integrada. Amazon oferece possibilidade de parcelar em até 10x sem juros Natal conectado: Echo Show 11 com 11″ e Alexa+ cai 34% e pode ser…",
+        "publicado_em": "2026-12-11T14:39:09.000Z",
+        "resumo": "Fabricante estaria preparando dois modelos com o design atual e dois com painel quad-curvo para marcar os 20 anos do iPhone. Apple pode lançar quatro iPhones Pro em 2027",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2023/10/iphone-15-capas-2.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "iPhone 20: Apple pode lançar 4 modelos Pro de uma vez e bagunçar toda a linha",
+        "link": "https://canaltech.com.br/smartphone/iphone-20-apple-pode-lancar-4-modelos-pro-de-uma-vez-e-baguncar-toda-a-linha/",
+        "fonte": "Canaltech",
+        "publicado_em": "2026-12-11T14:23:52.000Z",
+        "resumo": "iPhone 20: Apple pode lançar 4 modelos Pro de uma vez e bagunçar toda a linha A Apple pode fazer uma das maiores mudan&ccedil;as na hist&oacute;ria da linha iPhone em 2027. De acordo com…",
+        "imagem": "https://tl.ctcdn.com.br/C-xmDtOG5D8J7tTh3a8-yBA6IlE=/1200x675/smart/filters:format(webp):quality(85)/b5df9b46-e6fc-4543-9629-8dde33addbb6.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "iPhones são os celulares mais roubados em São Paulo, revela pesquisa",
+        "link": "https://canaltech.com.br/smartphone/iphones-sao-os-celulares-mais-roubados-em-sao-paulo-revela-pesquisa/",
+        "fonte": "Canaltech",
+        "publicado_em": "2026-12-11T14:14:18.000Z",
+        "resumo": "iPhones são os celulares mais roubados em São Paulo, revela pesquisa Os iPhones s&atilde;o os celulares mais roubados e furtados em S&atilde;o Paulo, segundo levantamento da Funda&ccedil;&atilde;o Escola de…",
+        "imagem": "https://tl.ctcdn.com.br/xSILFQjinF4CA4-Ajx7O4NZL_Vc=/1200x675/smart/filters:format(webp):quality(85)/5e6d7630-03b4-4600-9f1d-d5a747cd0ab8.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Novo recurso do DirectX 12 vai extrair mais desempenho de IA de GPUs atuais",
+        "link": "https://canaltech.com.br/hardware/novo-recurso-do-directx-12-vai-extrair-mais-desempenho-de-ia-de-gpus-atuais/",
+        "fonte": "Canaltech",
+        "publicado_em": "2026-12-11T14:04:00.000Z",
+        "resumo": "Novo recurso do DirectX 12 vai extrair mais desempenho de IA de GPUs atuais A Microsoft n&atilde;o quer ser a culpada por impedir o potencial total do hardware em infer&ecirc;ncia e treinamento de IA. Por…",
+        "imagem": "https://tl.ctcdn.com.br/1JPYeC7_zGpvpnfkkHizd9Mw_wQ=/1200x675/smart/filters:format(webp):quality(85)/96d6dd89-eac7-44d6-8774-ce7ad2159281.jpeg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Autopilot para todos",
+        "link": "https://super.abril.com.br/tecnologia/autopilot-para-todos/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-11T14:00:35.000Z",
+        "resumo": "Adicionar direção autônoma a qualquer carro. Eis a proposta do Comma 4, um computador de bordo compatível com veículos de 26 marcas.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/comma-foto-principal.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Tablet Vaio TL10 com bateria de longa duração baixa 30% na Amazon",
+        "link": "https://tecnoblog.net/achados/tablet-vaio-tl10-com-bateria-de-longa-duracao-baixa-30-na-amazon/",
+        "fonte": "Tecnoblog",
+        "publicado_em": "2026-12-11T13:39:30.000Z",
+        "resumo": "Vaio TL10 tem conexão 4G e vem com capa-teclado; tablet acessível recebe desconto de 30% no Pix e chega a tempo de presentear no Natal Tablet Vaio TL10 com bateria de longa duração baixa 30% na Amazon",
         "imagem": "https://tecnoblog.net/tecnoblog.net/wp-content/themes/tb/blocks/toc-oferta/img/amz.png",
         "idioma": "pt"
       },
       {
-        "titulo": "Windows 11: confira as principais novidades da atualização de dezembro",
-        "link": "https://tecnoblog.net/noticias/windows-11-confira-as-principais-novidades-da-atualizacao-de-dezembro/",
+        "titulo": "Você se lembra? Estes foram os piores apagões digitais do Brasil",
+        "link": "https://tecnoblog.net/noticias/voce-se-lembra-estes-foram-os-piores-apagoes-de-2026/",
         "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-10T21:14:05.000Z",
-        "resumo": "Microsoft liberou Patch Tuesday de dezembro para Windows 11 26H2 ou 25H2. Novidade traz avanços no Explorador de Arquivos, no Windows Hello e até no Executar. Windows 11: confira as principais novidades da…",
-        "imagem": "https://www.youtube.com/embed/W-rF-aG2kqo",
+        "publicado_em": "2026-12-11T13:33:08.000Z",
+        "resumo": "YouTube liderou o ranking em 2026, seguido de Microsoft e Banco do Brasil. Você se lembra? Estes foram os piores apagões digitais do Brasil",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/maiores-apagoes-tecnoblog-20262.jpg",
         "idioma": "pt"
       },
       {
-        "titulo": "IA, segurança e cultura em uma empresa de 127 anos | Odercio Claro, CIO da Klabin",
-        "link": "https://mittechreview.com.br/ia-seguranca-e-cultura-em-uma-empresa-de-127-anos-odercio-claro-cio-da-klabin/",
-        "fonte": "MIT Technology Review Brasil",
-        "publicado_em": "2026-12-10T21:04:15.000Z",
-        "resumo": "Download E-mail Enviar Como aplicar Inteligência Artificial em uma operação que vai da floresta ao mercado global? Com 900 mil hectares de floresta e 18 mil colaboradores, a Klabin enfrenta o desafio de…",
-        "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
+        "titulo": "Acúmulo de assinaturas de streaming pressiona o orçamento dos brasileiros",
+        "link": "https://jornal.usp.br/campus-ribeirao-preto/acumulo-de-assinaturas-de-streaming-pressiona-o-orcamento-dos-brasileiros/",
+        "fonte": "Jornal da USP",
+        "publicado_em": "2026-12-11T13:33:00.000Z",
+        "resumo": "Fragmentação dos catálogos, facilidade de contratação e cobranças automáticas estimulam a manutenção de serviços diversos",
+        "imagem": "https://jornal.usp.br/wp-content/uploads/2026/12/20261210_streaming-1024x538.jpg",
         "idioma": "pt"
       },
       {
-        "titulo": "O que é um agente de IA? Conheça as opções prontas para uso pessoal",
-        "link": "https://tecnoblog.net/responde/o-que-e-um-agente-de-ia-conheca-as-opcoes-prontas-para-uso-pessoal/",
-        "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-10T20:07:12.000Z",
-        "resumo": "Diferente dos chatbots tradicionais, os agentes de inteligência artificial atuam sozinhos para cumprir metas em aplicativos conectados O que é um agente de IA? Conheça as opções prontas para uso pessoal",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/ia-agente.jpg",
+        "titulo": "Quem ganha um lugar no C929 da China? Para a Comac, qualidade do fornecedor vence a origem",
+        "link": "https://www.scmp.com/economy/china-economy/article/3377695/who-wins-place-chinas-c929-comac-supplier-quality-beats-origin",
+        "fonte": "South China Morning Post · Tech",
+        "publicado_em": "2026-12-11T13:00:10.000Z",
+        "resumo": "Fornecedores chineses que perderam a oportunidade no programa C919 estão ansiosos para embarcar no projeto do jato de fuselagem larga C929, aproveitando o vento favorável do impulso de Pequim para maior autossuficiência na aviação. Mas…",
+        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/4a1ea888-e46a-40e1-bb09-a885ec5715d6_e89df2fe.jpg?itok=XCvc2vLG&v=1796968121",
+        "idioma": "pt",
+        "titulo_original": "Who wins a place on China’s C929? For Comac, supplier quality beats origin",
+        "traduzido": true,
+        "resumo_original": "Chinese suppliers who missed the boat on the C919 programme are eager to get on board the C929 widebody jetliner project, riding the tailwind of Beijing’s push for greater aviation self-sufficiency. But…"
+      },
+      {
+        "titulo": "Proposta dos EUA de \"conheça seu cliente\" para modelos abertos provoca reação negativa do setor de IA da China",
+        "link": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
+        "fonte": "South China Morning Post · Tech",
+        "publicado_em": "2026-12-11T12:30:11.000Z",
+        "resumo": "Figuras de destaque na indústria de inteligência artificial da China se manifestaram contra as restrições propostas pelos EUA que exigiriam verificação de \"conheça seu cliente\" (KYC) em nome real para usuários que baixam e…",
+        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/2a0db19a-4746-4f22-8483-eeddf8c12628_5f5d6ae8.jpg?itok=VLcNthP6&v=1796979409",
+        "idioma": "pt",
+        "titulo_original": "US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector",
+        "traduzido": true,
+        "resumo_original": "Leading figures in China’s artificial intelligence industry have spoken out against proposed US restrictions that would require real-name “know your customer” (KYC) verification for users downloading and…"
+      },
+      {
+        "titulo": "O dilema da IA e do jornalismo: como o Brasil quer fazer as “Big Techs” pagarem pelo conteúdo",
+        "link": "https://theconversation.com/o-dilema-da-ia-e-do-jornalismo-como-o-brasil-quer-fazer-as-big-techs-pagarem-pelo-conteudo-298301",
+        "fonte": "The Conversation Brasil",
+        "publicado_em": "2026-12-11T12:13:23.000Z",
+        "resumo": "Como as plataformas devem usar o conteúdo jornalístico e como devem pagar por ele? O Congresso e o Conselho Administrativo de Defesa Econômica (Cade), que investiga o Google, buscam respostas para essas…",
+        "imagem": "https://images.theconversation.com/files/777830/original/file-20261210-62-5wm105.jpg?ixlib=rb-4.1.1&rect=0%2C0%2C3352%2C2234&q=45&auto=format&w=1050&h=700&fit=crop",
         "idioma": "pt"
       }
     ],
     "ciencia": [
+      {
+        "titulo": "Morre Punch, o macaco japonês que emocionou o mundo com sua pelúcia de orangotango",
+        "link": "https://super.abril.com.br/ciencia/morre-punch-o-macaco-japones-que-emocionou-o-mundo-com-sua-pelucia-de-orangotango/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-11T15:21:03.000Z",
+        "resumo": "O animal e seu brinquedo viralizaram em vídeos no começo do ano. Suspeita é de infecção intestinal.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/02/2602-macaco-Punch-layout_site.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Como evitar o “Climacídio”: a luta para que os efeitos desiguais das mudanças climáticas não se transformem em tragédia",
+        "link": "https://theconversation.com/como-evitar-o-climacidio-a-luta-para-que-os-efeitos-desiguais-das-mudancas-climaticas-nao-se-transformem-em-tragedia-298806",
+        "fonte": "The Conversation Brasil",
+        "publicado_em": "2026-12-11T12:13:39.000Z",
+        "resumo": "A juventude periférica já compreende que as mudanças climáticas atingem de maneira desigual diferentes áreas e grupos sociais. A luta agora é para que o poder público aja antes que o risco se transforme em…",
+        "imagem": "https://images.theconversation.com/files/777828/original/file-20261210-76-hb98nl.jpg?ixlib=rb-4.1.1&rect=31%2C0%2C3335%2C2223&q=45&auto=format&w=1050&h=700&fit=crop",
+        "idioma": "pt"
+      },
       {
         "titulo": "Por que não se pode cortar bigode de gato?",
         "link": "https://super.abril.com.br/ciencia/por-que-nao-se-pode-cortar-bigode-de-gato/",
@@ -332,30 +352,12 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Comer insetos é mesmo mais sustentável?",
-        "link": "https://super.abril.com.br/ciencia/comer-insetos-e-mesmo-mais-sustentavel/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-10T19:00:00.000Z",
-        "resumo": "Segundo a FAO, esses animais emitem menos gases, ocupam menos espaço e têm maior eficiência na conversão alimentar em comparação com o gado.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_comer-insetos_site.jpg",
-        "idioma": "pt"
-      },
-      {
         "titulo": "Por que materiais da coleta seletiva acabam no aterro?",
         "link": "https://jornal.usp.br/ciencias/por-que-materiais-da-coleta-seletiva-acabam-no-aterro/",
         "fonte": "Jornal da USP",
         "publicado_em": "2026-12-10T14:02:42.000Z",
         "resumo": "Estudo em Guaxupé (MG) identifica perdas na triagem, embalagens sem mercado para reciclagem e problemas no encaminhamento de resíduos; método pode ajudar Prefeituras e cooperativas",
         "imagem": "https://jornal.usp.br/wp-content/uploads/2026/12/20261209_destacada-1024x538.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Escolha do novo secretário-geral da ONU acende alerta climático",
-        "link": "https://jornal.usp.br/radio-usp/escolha-do-novo-secretario-geral-da-onu-acende-alerta-climatico/",
-        "fonte": "Jornal da USP",
-        "publicado_em": "2026-12-10T12:34:24.000Z",
-        "resumo": "Indicação pode influenciar o posicionamento da organização diante das mudanças climáticas",
-        "imagem": "https://jornal.usp.br/wp-content/uploads/2023/03/pasta-dos-20230313_jose-eli--1024x1024.jpg",
         "idioma": "pt"
       },
       {
@@ -402,18 +404,27 @@
         "resumo": "Alguns animais são capazes de compreender centenas de palavras, e embora tenham cérebros diferentes dos humanos, têm algo em comum que contribui para a linguagem: são programados para a vida social",
         "imagem": "https://images.theconversation.com/files/775753/original/file-20261103-78-pq00k3.jpg?ixlib=rb-4.1.1&rect=0%2C1%2C7952%2C5301&q=45&auto=format&w=1050&h=700&fit=crop",
         "idioma": "pt"
-      },
-      {
-        "titulo": "Jovens pesquisadores propõem caminhos para enfrentar desafios climáticos",
-        "link": "https://theconversation.com/jovens-pesquisadores-propoem-caminhos-para-enfrentar-desafios-climaticos-298432",
-        "fonte": "The Conversation Brasil",
-        "publicado_em": "2026-12-04T20:08:56.000Z",
-        "resumo": "Iniciativa promovida pelo Pulitzer Center e pelo The Conversation Brasil recebeu mais de 200 textos. Cinco artigos premiados e outros 15 selecionados serão publicados nas próximas semanas",
-        "imagem": "https://counter.theconversation.com/content/298432/count.gif",
-        "idioma": "pt"
       }
     ],
     "comportamento": [
+      {
+        "titulo": "Humanos do lado de dentro das jaulas: como era o último “zoológico humano”, fechado em 1958",
+        "link": "https://super.abril.com.br/historia/humanos-do-lado-de-dentro-das-jaulas-como-era-o-ultimo-zoologico-humano-fechado-em-1958/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-11T15:00:34.000Z",
+        "resumo": "Ele tinha cerca de 600 congoleses, exibidos em uma vila cenográfica na Bélgica. A prática colonial e racista ocorreu em muitos lugares, até no Brasil.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_zoo-humano_site-CAPA.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Inteligência artificial sofisticada amplia golpes com clonagem de voz de familiares",
+        "link": "https://jornal.usp.br/radio-usp/inteligencia-artificial-sofisticada-amplia-golpes-com-clonagem-de-voz-de-familiares/",
+        "fonte": "Jornal da USP",
+        "publicado_em": "2026-12-11T11:37:24.000Z",
+        "resumo": "Criminosos simulam situações de emergência envolvendo filhos, netos ou parentes para pressionar vítimas a realizar transferências bancárias; palavra-código e cuidados com a privacidade ajudam a prevenir fraudes",
+        "imagem": "https://jornal.usp.br/wp-content/uploads/2023/03/pasta-dos-20230313_luli2--1024x1024.jpg",
+        "idioma": "pt"
+      },
       {
         "titulo": "Existe uma cidade brasileira além de Brasília em que os endereços são códigos?",
         "link": "https://super.abril.com.br/coluna/oraculo/existe-uma-cidade-brasileira-alem-de-brasilia-em-que-os-enderecos-sao-codigos/",
@@ -451,15 +462,6 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Décadas depois, ainda não temos respostas sobre as 1.049 ossadas da ditadura militar encontradas em São Paulo",
-        "link": "https://super.abril.com.br/sociedade/decadas-depois-ainda-nao-temos-respostas-sobre-as-1-049-ossadas-da-ditadura-militar-encontradas-em-sao-paulo/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-08T22:00:10.000Z",
-        "resumo": "Novo documentário resgata a busca por respostas sobre as 1.049 ossadas encontradas na vala clandestina de Perus, em SP",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_Cemiterio-do-Perus-_site-CAPA.jpg",
-        "idioma": "pt"
-      },
-      {
         "titulo": "Um ano após restrição de redes sociais para menores de 16 anos na Austrália, estudo mostra que maioria dos adolescentes ainda navega nelas",
         "link": "https://theconversation.com/um-ano-apos-restricao-de-redes-sociais-para-menores-de-16-anos-na-australia-estudo-mostra-que-maioria-dos-adolescentes-ainda-navega-nelas-298592",
         "fonte": "The Conversation Brasil",
@@ -494,7 +496,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-11-30T12:25:06.000Z",
-        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relações pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Seus achados sugerem que…",
+        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relacionamentos pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Seus achados sugerem que…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "600 years of collective happiness research points to one surprisingly simple secret",
@@ -524,6 +526,33 @@
       }
     ],
     "saude": [
+      {
+        "titulo": "O boletim Notícias FAPESP e os caminhos para uma quimioterapia menos agressiva",
+        "link": "https://revistapesquisa.fapesp.br/o-boletim-noticias-fapesp-e-os-caminhos-para-uma-quimioterapia-menos-agressiva/",
+        "fonte": "Pesquisa FAPESP",
+        "publicado_em": "2026-12-11T13:18:16.000Z",
+        "resumo": "O boletim Notícias FAPESP anunciou um caminho para uma quimioterapia menos agressiva",
+        "imagem": null,
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Podcast Dossiê Tabaco: Da abstinência à ansiedade, por que é tão difícil largar o cigarro",
+        "link": "https://jornal.usp.br/atualidades/podcast-dossie-tabaco-da-abstinencia-a-ansiedade-por-que-e-tao-dificil-largar-o-cigarro/",
+        "fonte": "Jornal da USP",
+        "publicado_em": "2026-12-11T12:48:34.000Z",
+        "resumo": "No segundo episódio da série, professores da USP analisam a evolução das leis antifumo, os riscos para quem convive com fumantes dentro de casa e o tratamento oferecido gratuitamente pelo SUS",
+        "imagem": "https://jornal.usp.br/wp-content/uploads/2026/10/20261019_dossiecigarrotumb2-1200-1024x538.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Adaptações musculares podem ajudar atletas de jiu-jítsu com dor lombar a preservar a força",
+        "link": "https://jornal.usp.br/ciencias/adaptacoes-musculares-podem-ajudar-atletas-de-jiu-jitsu-com-dor-lombar-a-preservar-a-forca/",
+        "fonte": "Jornal da USP",
+        "publicado_em": "2026-12-11T11:27:25.000Z",
+        "resumo": "Pesquisa aponta que os atletas com dor lombar crônica mantêm força semelhante à de praticantes sem dor",
+        "imagem": "https://jornal.usp.br/wp-content/uploads/2026/12/20261210_jiujitsu-1024x538.jpg",
+        "idioma": "pt"
+      },
       {
         "titulo": "Melanoma e Terapia Neoadjuvante – DrauzioCast #277",
         "link": "https://drauziovarella.uol.com.br/podcasts/drauziocast/melanoma-e-terapia-neoadjuvante/",
@@ -592,7 +621,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/12/261208005155.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-10T12:43:24.000Z",
-        "resumo": "Crianças que consomem mais alimentos ultraprocessados aos três anos têm maior probabilidade de experimentar ansiedade, agressão, hiperatividade e outras dificuldades comportamentais aos cinco anos. Pesquisadores descobriram que mesmo modesto…",
+        "resumo": "Crianças que consomem mais alimentos ultraprocessados aos três anos têm maior probabilidade de experimentar ansiedade, agressão, hiperatividade e outras dificuldades comportamentais aos cinco anos. Os pesquisadores descobriram que mesmo modesta…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "Scientists link popular childhood foods to anxiety, aggression, and hyperactivity",
@@ -604,42 +633,12 @@
         "link": "https://www.sciencedaily.com/releases/2026/12/261208005153.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-10T12:34:34.000Z",
-        "resumo": "Pesquisadores descobriram que a atividade contínua do cérebro contém pistas importantes sobre como ele responderá à estimulação elétrica. Sincronizar a estimulação com padrões específicos de atividade cerebral pode fazer…",
+        "resumo": "Pesquisadores descobriram que a atividade contínua do cérebro contém pistas importantes sobre como ele responderá à estimulação elétrica. Sincronizar a estimulação com padrões específicos de atividade cerebral poderia fazer…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "The secret to better brain stimulation may be all in the timing",
         "traduzido": true,
         "resumo_original": "Researchers have discovered that the brain’s ongoing activity holds important clues to how it will respond to electrical stimulation. Timing stimulation to specific brain activity patterns could make…"
-      },
-      {
-        "titulo": "Nossa obsessão por sono perfeito pode ser o que nos mantém acordados",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
-        "fonte": "ScienceDaily",
-        "publicado_em": "2026-12-10T12:14:59.000Z",
-        "resumo": "Uma exploração fascinante de 3.000 anos de história do sono revela remédios bizarros, tratamentos perigosos e mitos surpreendentes que desafiam nossas suposições sobre como os humanos deveriam dormir. Pesquisadores revelam…",
-        "imagem": null,
-        "idioma": "pt",
-        "titulo_original": "Our obsession with perfect sleep may be what’s keeping us awake",
-        "traduzido": true,
-        "resumo_original": "A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments, and surprising myths that challenge our assumptions about how humans should sleep. Researchers reveal…"
-      },
-      {
-        "titulo": "Chá-preto pode reduzir risco de doenças vasculares, indica estudo",
-        "link": "https://super.abril.com.br/saude/cha-preto-pode-reduzir-risco-de-doencas-vasculares-indica-estudo/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-08T14:00:21.000Z",
-        "resumo": "A bebida apresentou resultados mais favoráveis na prevenção de infarto e AVC em pesquisa observacional conduzida durante nove anos na China",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_cha-preto-reduzir-risco_site.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Da Antártica ao laboratório: no estudo das algas do Atlântico Sul, uma busca por respostas sobre clima e saúde",
-        "link": "https://theconversation.com/da-antartica-ao-laboratorio-no-estudo-das-algas-do-atlantico-sul-uma-busca-por-respostas-sobre-clima-e-saude-297365",
-        "fonte": "The Conversation Brasil",
-        "publicado_em": "2026-12-08T12:58:46.000Z",
-        "resumo": "Como as mudanças climáticas estão transformando os oceanos? O que acontece com a vida marinha quando a temperatura da água muda? As algas podem responder essas e outras perguntas",
-        "imagem": "https://images.theconversation.com/files/773736/original/file-20261123-62-9j84ta.png?ixlib=rb-4.1.1&rect=17%2C0%2C788%2C525&q=45&auto=format&w=1050&h=700&fit=crop",
-        "idioma": "pt"
       }
     ],
     "cultura": [
@@ -686,15 +685,6 @@
         "publicado_em": "2026-12-10T12:47:00.000Z",
         "resumo": "O ano era 2000. Equipado de uma câmera e um filme preto e branco, Vantoen Pereira Júnior correu ansioso para Ipanema, no Rio de Janeiro. Gordon Parks, um dos maiores fotógrafos da história dos Estados Unidos,…",
         "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1711885&o=rss",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Como a troca do cinema de rua pelos shoppings restringiu o acesso à cultura em São Paulo",
-        "link": "https://jornal.usp.br/atualidades/como-a-troca-do-cinema-de-rua-pelos-shoppings-restringiu-o-acesso-a-cultura-em-sao-paulo/",
-        "fonte": "Jornal da USP",
-        "publicado_em": "2026-12-10T12:25:01.000Z",
-        "resumo": "Está novamente em curso um processo de elitização do cinema em São Paulo, condição agravada pelo corte no orçamento da Spcine, órgão municipal criado para a democratização do audiovisual",
-        "imagem": "https://jornal.usp.br/wp-content/uploads/2024/01/20240110_sala-de-cinema_sesc-1024x538.jpg",
         "idioma": "pt"
       },
       {
@@ -756,19 +746,19 @@
   "fontes_ok": {
     "atualidades": 12,
     "podcasts": 12,
-    "super": 42,
+    "super": 44,
     "super_cultura": 1,
-    "fapesp": 15,
-    "usp": 8,
-    "conversation": 22,
+    "fapesp": 16,
+    "usp": 10,
+    "conversation": 23,
     "drauzio": 30,
     "sciencedaily": 60,
     "mit": 10,
-    "scmp_tech": 28,
-    "canaltech": 14,
-    "tecnoblog": 23,
-    "olhardigital": 7,
+    "scmp_tech": 31,
+    "canaltech": 10,
+    "tecnoblog": 21,
+    "olhardigital": 1,
     "agenciabrasil_cultura": 8,
-    "traducao": "16/16"
+    "traducao": "15/15"
   }
 }
