@@ -1,48 +1,40 @@
 {
   "slug": "the_guardian",
   "nome": "The Guardian",
-  "edicao": "2026-12-11",
-  "gerado_em": "2026-12-11T09:00:04.855Z",
+  "edicao": "2026-12-12",
+  "gerado_em": "2026-12-12T09:00:04.374Z",
   "artigos": [
     {
-      "id": "the_guardian-2026-12-11-06-01",
-      "titulo": "Home Office proíbe todos os eritrianos de visitar Reino Unido em movimento sem precedentes",
-      "resumo": "Decisão após governo eritriano recusar devolução de criminosos",
+      "id": "the_guardian-2026-12-12-06-01",
+      "titulo": "Eritreia condena proibição de vistos do Reino Unido após conflito sobre devolução de migrantes",
+      "resumo": "O Reino Unido proibiu visitantes eritreus após a negativa do governo eritreu em devolver migrantes, provocando tensão diplomática.",
+      "imagem": "https://i.guim.co.uk/img/media/4539fbb71ff0bd07bf1567a9d63230ae255c17ae/435_0_4669_3734/master/4669.jpg?width=700&quality=85&auto=format&fit=max&s=ad1de38c53d21718b6c1a8f308460d5f",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+      "publicado_em": "2026-12-11T11:48:18.000Z"
+    },
+    {
+      "id": "the_guardian-2026-12-12-06-02",
+      "titulo": "Reino Unido proíbe todos os eritreus de visitar o país em movimento sem precedentes",
+      "resumo": "A decisão segue a recusa do governo eritreu em recolher migrantes, intensificando a crise de migração e relações bilaterais.",
       "imagem": "https://i.guim.co.uk/img/media/4539fbb71ff0bd07bf1567a9d63230ae255c17ae/573_0_4667_3734/master/4667.jpg?width=700&quality=85&auto=format&fit=max&s=595c8f0f61c0e11d9faf12efb6877494",
       "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
       "publicado_em": "2026-12-10T17:42:51.000Z"
     },
     {
-      "id": "the_guardian-2026-12-11-06-02",
+      "id": "the_guardian-2026-12-12-06-03",
       "titulo": "Uso da fome como arma na guerra do Sudão é ‘ofensa à humanidade’, diz ministro britânico",
-      "resumo": "Ministro afirma que fome se tornou arma de guerra",
+      "resumo": "O ministro Kirsty McNeill destaca que a fome se tornou uma ferramenta de guerra, violando direitos humanos.",
       "imagem": "https://i.guim.co.uk/img/media/06a019b5803421bb2731f707928db52e142e6fdd/244_0_4850_3880/master/4850.jpg?width=700&quality=85&auto=format&fit=max&s=5555abc3463dc171544762a3b27f5067",
       "link": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
       "publicado_em": "2026-12-10T12:00:27.000Z"
     },
     {
-      "id": "the_guardian-2026-12-11-06-03",
-      "titulo": "Emirados Árabes Unidos ‘tentaram intimidar’ investigador da ONU sobre ligação a armas smuggled no Sudão",
-      "resumo": "Documentos revelam tentativa de coação de investigador",
-      "imagem": "https://i.guim.co.uk/img/media/08382ac6f774e305448d48c502b301256b2f0826/512_0_2562_2049/master/2562.jpg?width=700&quality=85&auto=format&fit=max&s=09d58e3cb877f5b976d74ec4b8b41fa9",
-      "link": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
-      "publicado_em": "2026-12-10T06:00:20.000Z"
-    },
-    {
-      "id": "the_guardian-2026-12-11-06-04",
-      "titulo": "Presidente colombiano afirma que 20 dissidentes da FARC foram mortos em ataque aéreo ao acampamento",
+      "id": "the_guardian-2026-12-12-06-04",
+      "titulo": "Presidente colombiano relata morte de 20 dissidentes da FARC em ataque aéreo a acampamento",
       "resumo": "",
       "imagem": "https://i.guim.co.uk/img/media/c43c9b87a7d86a6c05530ef92c7d8d63fea20331/439_0_3743_2994/master/3743.jpg?width=700&quality=85&auto=format&fit=max&s=fca768adc98e8ac0b0744b9b40b0b036",
       "link": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
       "publicado_em": "2026-12-11T06:23:16.000Z"
-    },
-    {
-      "id": "the_guardian-2026-12-11-06-05",
-      "titulo": "Presidente colombiano diz que helicóptero foi alvo de ataque com drone",
-      "resumo": "",
-      "imagem": "https://i.guim.co.uk/img/media/94d7856fa401ad97ee38c3b43a900bfb01b2f396/581_0_3769_3016/master/3769.jpg?width=700&quality=85&auto=format&fit=max&s=22dd2b7832ebbb38c137bd1adfb90adf",
-      "link": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
-      "publicado_em": "2026-12-09T23:29:12.000Z"
     }
   ]
 }
