@@ -1,6 +1,6 @@
 {
   "edicao": "2026-12-12",
-  "gerado_em": "2026-12-12T15:25:18.273Z",
+  "gerado_em": "2026-12-12T19:25:14.951Z",
   "grupos": {
     "entender": [
       {
@@ -106,22 +106,22 @@
         "posicao": 1
       },
       {
-        "titulo": "O Assunto",
-        "link": "https://podcasts.apple.com/br/podcast/o-assunto/id1477406521?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "G1 · Notícias",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/1a/07/7b/1a077b7a-9897-08fd-0b34-ca126757736b/mza_659742744913709222.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 2
-      },
-      {
         "titulo": "Foro de Teresina",
         "link": "https://podcasts.apple.com/br/podcast/foro-de-teresina/id1384660882?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
         "resumo": "piauí · Política",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/39/e5/bd/39e5bd2c-3c6f-452f-ff95-7f75abc2a804/mza_4513085051670041992.jpeg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 2
+      },
+      {
+        "titulo": "O Assunto",
+        "link": "https://podcasts.apple.com/br/podcast/o-assunto/id1477406521?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "G1 · Notícias",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/1a/07/7b/1a077b7a-9897-08fd-0b34-ca126757736b/mza_659742744913709222.jpg/300x300bb.png",
         "idioma": "pt",
         "posicao": 3
       },
@@ -136,6 +136,16 @@
         "posicao": 4
       },
       {
+        "titulo": "Café Com Deus Pai | Podcast oficial",
+        "link": "https://podcasts.apple.com/br/podcast/caf%C3%A9-com-deus-pai-podcast-oficial/id1715521195?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "Junior Rostirola · Religião e espiritualidade",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c8/6f/65/c86f6539-6362-4581-b44c-49afe8ed9263/mza_10814374570282812992.jpeg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 5
+      },
+      {
         "titulo": "Inteligência Ltda.",
         "link": "https://podcasts.apple.com/br/podcast/intelig%C3%AAncia-ltda/id1566207871?uo=2",
         "fonte": "Apple Podcasts · Brasil",
@@ -143,7 +153,7 @@
         "resumo": "Rogério Vilela · Entrevistas cômicas",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/41/8e/e8/418ee807-c149-96f6-bf81-c379538c1571/mza_9306777545034514338.jpg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 5
+        "posicao": 6
       },
       {
         "titulo": "Modus Operandi",
@@ -153,7 +163,7 @@
         "resumo": "Modus Operandi · Crimes verídicos",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/d8/0c/06d80c01-9805-92be-3014-15110a5fa23f/mza_15419489522249389235.jpeg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 6
+        "posicao": 7
       },
       {
         "titulo": "Petit Journal",
@@ -162,16 +172,6 @@
         "publicado_em": null,
         "resumo": "Petit Journal · Notícias",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/92/0a/bc/920abc52-a830-7d40-4c97-ca20496b13be/mza_15900765804048820826.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 7
-      },
-      {
-        "titulo": "Café Com Deus Pai | Podcast oficial",
-        "link": "https://podcasts.apple.com/br/podcast/caf%C3%A9-com-deus-pai-podcast-oficial/id1715521195?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "Junior Rostirola · Religião e espiritualidade",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c8/6f/65/c86f6539-6362-4581-b44c-49afe8ed9263/mza_10814374570282812992.jpeg/300x300bb.png",
         "idioma": "pt",
         "posicao": 8
       },
@@ -198,20 +198,29 @@
     ],
     "tecnologia": [
       {
-        "titulo": "Maryland decreta estado de emergência após ciberataques",
-        "link": "https://olhardigital.com.br/2026/12/12/pro/maryland-decreta-estado-de-emergencia-apos-ciberataques/",
+        "titulo": "Covid-19 volta a ganhar força no Brasil e acende alerta",
+        "link": "https://olhardigital.com.br/2026/12/12/medicina-e-saude/covid-19-volta-a-ganhar-forca-no-brasil-e-acende-alerta/",
         "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-12T14:53:11.000Z",
-        "resumo": "Medida assinada pelo governador Wes Moore mobiliza especialistas da Guarda Nacional; ofensiva digital já afeta ao menos 12 estados americanos.",
+        "publicado_em": "2026-12-12T18:21:56.000Z",
+        "resumo": "Casos graves aumentaram nas últimas seis semanas, principalmente no Centro-Sul; Ministério da Saúde reforça vacinação e medidas de prevenção",
         "imagem": null,
         "idioma": "pt"
       },
       {
-        "titulo": "Autoridade de Energia Atômica britânica sofre ataque cibernético",
-        "link": "https://olhardigital.com.br/2026/12/12/pro/autoridade-de-energia-atomica-britanica-sofre-ataque-cibernetico/",
+        "titulo": "Botão secreto no Google Maps ajuda a não se perder dentro de shoppings e aeroportos",
+        "link": "https://canaltech.com.br/apps/google-maps-botao-secreto-para-nao-se-perder-shoppings-e-aeroportos/",
+        "fonte": "Canaltech",
+        "publicado_em": "2026-12-12T18:00:00.000Z",
+        "resumo": "Botão secreto no Google Maps ajuda a não se perder dentro de shoppings e aeroportos Encontrar uma loja em um shopping enorme ou chegar ao port&atilde;o de embarque certo em um aeroporto desconhecido pode tomar…",
+        "imagem": "https://tl.ctcdn.com.br/-_NnHiGF9Scp1U8CSfk_4CzFT_s=/1200x675/smart/filters:format(webp):quality(85)/896cde3f-125f-4931-bab4-6148e702a5ed.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Empresas aéreas europeias sofrem ataques digitais que expõem mais de 575 mil passageiros",
+        "link": "https://olhardigital.com.br/2026/12/12/seguranca/virgin-atlantic-e-outras-tres-empresas-aereas-sofrem-ataques-digitais-que-expoem-mais-de-575-mil-passageiros/",
         "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-12T13:59:05.000Z",
-        "resumo": "Órgão bloqueou e-mails por segurança após incidente, mas garante que operações e instalações não foram afetadas.",
+        "publicado_em": "2026-12-12T16:34:26.000Z",
+        "resumo": "Ataque à processadora de pagamentos Apexx expôs clientes das empresas Ryanair, Jet2 e Virgin Atlantic; Wizz Air sofreu invasão paralela",
         "imagem": null,
         "idioma": "pt"
       },
@@ -225,20 +234,11 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Bactérias, fungos e falta de princípio ativo: o que a PF encontrou em canetas emagrecedoras contrabandeadas do Paraguai",
-        "link": "https://olhardigital.com.br/2026/12/12/medicina-e-saude/bacterias-fungos-e-falta-de-principio-ativo-o-que-a-pf-encontrou-em-canetas-emagrecedoras-contrabandeadas-do-paraguai/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-12T12:51:41.000Z",
-        "resumo": "Laudos da Polícia Federal revelam lotes contaminados e frascos sem efeito terapêutico entre versões ilegais da tirzepatida e da retatrutida",
-        "imagem": null,
-        "idioma": "pt"
-      },
-      {
         "titulo": "Ant Group vai impulsionar investimentos em IA de ponta em Hong Kong enquanto a cidade hospeda desafio de robótica",
         "link": "https://www.scmp.com/tech/big-tech/article/3377834/ant-group-boost-frontier-ai-investments-hong-kong-city-hosts-robotics-challenge",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-12T09:22:23.000Z",
-        "resumo": "O presidente da Ant Group, Eric Jing, prometeu intensificar investimentos estratégicos no setor de inteligência artificial de ponta de Hong Kong, enquanto a empresa co-organizou uma competição de robótica ao ar livre de alto risco na cidade…",
+        "resumo": "O presidente da Ant Group, Eric Jing, prometeu intensificar os investimentos estratégicos no setor de inteligência artificial de ponta de Hong Kong, enquanto a empresa co-organizou uma competição de robótica ao ar livre de alto risco na cidade…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/f033a5eb-e879-445f-b330-68b7400c802f_b1483d54.jpg?itok=L7XB1SXh&v=1797067332",
         "idioma": "pt",
         "titulo_original": "Ant Group to boost frontier AI investments in Hong Kong as city hosts robotics challenge",
@@ -267,7 +267,7 @@
         "resumo_original": "Huawei Technologies expects shipments of its Ascend artificial intelligence chips to grow tenfold over the next five years after surpassing 1 million units in 2026, underscoring the critical role it plays in…"
       },
       {
-        "titulo": "À medida que os temores globais sobre IA atingem o auge, a China corre para recrutar engenheiros de segurança",
+        "titulo": "À medida que os temores globais de IA atingem o auge, a China corre para recrutar engenheiros de segurança",
         "link": "https://www.scmp.com/tech/big-tech/article/3377813/global-ai-fears-reach-fever-pitch-china-races-recruit-safety-engineers",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-12T06:00:13.000Z",
@@ -297,15 +297,6 @@
         "idioma": "pt"
       },
       {
-        "titulo": "INSS começa a testar IA generativa na assistente virtual do Meu INSS",
-        "link": "https://canaltech.com.br/apps/inss-comeca-a-testar-ia-generativa-na-assistente-virtual-do-meu-inss/",
-        "fonte": "Canaltech",
-        "publicado_em": "2026-12-11T19:54:00.000Z",
-        "resumo": "INSS começa a testar IA generativa na assistente virtual do Meu INSS O Instituto Nacional do Seguro Social (INSS) come&ccedil;a a testar, nesta sexta-feira (11), o uso de intelig&ecirc;ncia artificial (IA)…",
-        "imagem": "https://tl.ctcdn.com.br/qt3kUlyCoTdrW4orqvbmv3TNnu4=/1200x675/smart/filters:format(webp):quality(85)/a80c1a82-c283-4005-bf5e-4cc5df32d77b.png",
-        "idioma": "pt"
-      },
-      {
         "titulo": "Laboratório na China restringe IA por riscos a sistemas de criptografia",
         "link": "https://tecnoblog.net/noticias/laboratorio-na-china-restringe-ia-por-riscos-a-criptografia-da-internet/",
         "fonte": "Tecnoblog",
@@ -313,9 +304,27 @@
         "resumo": "MiniMax reduziu capacidades do M4 após modelo avançar em pesquisas de sistemas criptográficos. Empresa não detalha quais foram analisados. Laboratório na China restringe IA por riscos a sistemas de criptografia",
         "imagem": "https://files.tecnoblog.net/wp-content/uploads/2021/09/ilustracao-de-criptografia.png",
         "idioma": "pt"
+      },
+      {
+        "titulo": "O câncer brasileiro ganha um “retrato genético”",
+        "link": "https://mittechreview.com.br/o-cancer-brasileiro-ganha-um-retrato-genetico/",
+        "fonte": "MIT Technology Review Brasil",
+        "publicado_em": "2026-12-11T19:23:51.000Z",
+        "resumo": "Primeiro banco de dados moleculares de tumores da América Latina, o atlas lançado pelo INCA quer mostrar como o câncer se comporta na população miscigenada do país",
+        "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
+        "idioma": "pt"
       }
     ],
     "ciencia": [
+      {
+        "titulo": "Seis partes do corpo que já foram consideradas inúteis – e quais são suas funções",
+        "link": "https://super.abril.com.br/ciencia/seis-partes-do-corpo-que-ja-foram-consideradas-inuteis-e-quais-sao-suas-funcoes/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-12T17:00:05.000Z",
+        "resumo": "Cóccix, apêndice e até os seios nasais já foram deixados de lado pela medicina. Mas não é bem assim.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/coccix-partes-do-corpo-inuteis.jpg",
+        "idioma": "pt"
+      },
       {
         "titulo": "O que foi a Guerra de Troia? Saiba o que há de real no mito grego",
         "link": "https://super.abril.com.br/mundo-estranho/o-que-foi-a-guerra-de-troia-saiba-o-que-ha-de-real-no-mito-grego/",
@@ -359,15 +368,6 @@
         "publicado_em": "2026-12-11T12:13:39.000Z",
         "resumo": "A juventude periférica já compreende que as mudanças climáticas atingem de maneira desigual diferentes áreas e grupos sociais. A luta agora é para que o poder público aja antes que o risco se transforme em…",
         "imagem": "https://images.theconversation.com/files/777828/original/file-20261210-76-hb98nl.jpg?ixlib=rb-4.1.1&rect=31%2C0%2C3335%2C2223&q=45&auto=format&w=1050&h=700&fit=crop",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Por que não se pode cortar bigode de gato?",
-        "link": "https://super.abril.com.br/ciencia/por-que-nao-se-pode-cortar-bigode-de-gato/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-11T10:00:27.000Z",
-        "resumo": "Isso pode causar desorientação, perda de noção espacial e estresse no seu pet. Entenda.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_bigode-de-gato_site.jpg",
         "idioma": "pt"
       },
       {
@@ -418,6 +418,15 @@
     ],
     "comportamento": [
       {
+        "titulo": "Cão jogador de basquete entra no livro dos recordes com 22 “enterradas” em apenas 1 minuto",
+        "link": "https://super.abril.com.br/sociedade/cao-jogador-de-basquete-entra-no-livro-dos-recordes-com-22-enterradas-em-apenas-1-minuto/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-12T19:00:15.000Z",
+        "resumo": "Este Border Collie anda a cavalo, pinta quadros, pratica esportes – e tem quatro recordes no Guinness. Conheça Leonard Lee e veja vídeos.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_cachorro-basquete-guiness_site.jpg",
+        "idioma": "pt"
+      },
+      {
         "titulo": "Engenheiro do Google pede demissão por “ritmo irresponsável” de desenvolvimento da IA",
         "link": "https://super.abril.com.br/coluna/bruno-garattoni/engenheiro-do-google-pede-demissao-por-ritmo-irresponsavel-de-desenvolvimento-da-ia/",
         "fonte": "Superinteressante",
@@ -442,15 +451,6 @@
         "publicado_em": "2026-12-11T11:37:24.000Z",
         "resumo": "Criminosos simulam situações de emergência envolvendo filhos, netos ou parentes para pressionar vítimas a realizar transferências bancárias; palavra-código e cuidados com a privacidade ajudam a prevenir fraudes",
         "imagem": "https://jornal.usp.br/wp-content/uploads/2023/03/pasta-dos-20230313_luli2--1024x1024.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Existe uma cidade brasileira além de Brasília em que os endereços são códigos?",
-        "link": "https://super.abril.com.br/coluna/oraculo/existe-uma-cidade-brasileira-alem-de-brasilia-em-que-os-enderecos-sao-codigos/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-11T09:00:17.000Z",
-        "resumo": "Palmas (rs) para quem fez a pergunta",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Oraculo_Ruas_em_codigo.jpg",
         "idioma": "pt"
       },
       {
@@ -488,7 +488,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-11-30T12:25:06.000Z",
-        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relacionamentos pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Suas descobertas sugerem que…",
+        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relações pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Suas descobertas sugerem que…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "600 years of collective happiness research points to one surprisingly simple secret",
@@ -632,6 +632,15 @@
     ],
     "cultura": [
       {
+        "titulo": "Bezerra da Silva cantava visão popular sobre realidade brasileira",
+        "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/bezerra-da-silva-cantava-visao-popular-sobre-realidade-brasileira",
+        "fonte": "Agência Brasil",
+        "publicado_em": "2026-12-12T15:21:00.000Z",
+        "resumo": "Violência policial, corrupção, desigualdades e inflação foram temas frequentes na música de Bezerra da Silva. Uma pesquisa da Universidade Federal Fluminense (UFF) divulgada neste mês, em que se comemora o Dia…",
+        "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+        "idioma": "pt"
+      },
+      {
         "titulo": "TV Brasil: Cena Musical apresenta show exclusivo de jazz neste sábado",
         "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-cena-musical-apresenta-show-exclusivo-de-jazz-neste-sabado",
         "fonte": "Agência Brasil",
@@ -646,15 +655,6 @@
         "fonte": "Agência Brasil",
         "publicado_em": "2026-12-12T14:18:00.000Z",
         "resumo": "O Tendal da Lapa, na capital paulista, abriga neste final de semana a primeira edição da Virada Indígena. Gratuito e aberto ao público, o evento reúne artes, saberes e formas de expressão dos povos originários…",
-        "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Brasileiro vence Prêmio Oceanos 2026 na categoria poesia",
-        "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/brasileiro-vence-premio-oceanos-2026-na-categoria-poesia",
-        "fonte": "Agência Brasil",
-        "publicado_em": "2026-12-12T00:01:00.000Z",
-        "resumo": "O brasileiro Edimilson de Almeida Pereira foi o vencedor da edição 2026 do Prêmio Oceanos na categoria poesia, com o livro Porte Étoile . Na categoria prosa, a vencedora é a escritora portuguesa Judite Canha…",
         "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
         "idioma": "pt"
       },
@@ -744,7 +744,7 @@
   "fontes_ok": {
     "atualidades": 12,
     "podcasts": 12,
-    "super": 45,
+    "super": 47,
     "super_cultura": 2,
     "fapesp": 16,
     "usp": 13,
@@ -753,9 +753,9 @@
     "sciencedaily": 60,
     "mit": 10,
     "scmp_tech": 33,
-    "canaltech": 9,
+    "canaltech": 10,
     "tecnoblog": 20,
-    "olhardigital": 7,
+    "olhardigital": 2,
     "agenciabrasil_cultura": 9,
     "traducao": "14/14"
   }
