@@ -1,0 +1,408 @@
+{
+  "nome": "Intelecto News",
+  "atualizado_em": "2026-12-12T06:01:00-03:00",
+  "edicao": "2026-12-12",
+  "itens_urgentes": {},
+  "capa": {
+    "categoria_nome": "O que marcou o dia?",
+    "titulo": "Cessação temporária de hostilidades na Ucrânia ganha destaque global",
+    "subtitulo": "Enquanto ocidentais e russos celebram um cessar‑fogo de férias, explosões na Sérvia e debates sobre financiamento dos EUA dividem a agenda internacional",
+    "resumo": "O tema mais recorrente nas manchetes do dia foi a proposta de um cessar‑fogo de férias na guerra da Ucrânia. O New York Times relata que Trump e Putin anunciaram a pausa, enquanto o Moscow Times enfatiza que o presidente americano confirmou o acordo. A CGTN descreve a discussão como uma “pausa nas hostilidades para férias”, e a Deutsche Welle destaca o apoio de Zelensky a essa iniciativa. O The Straits Times, por sua vez, menciona um cessar‑fogo de férias após ataques russos a ônibus e carros, reforçando a percepção de que a proposta está sendo usada para aliviar a pressão humanitária. Essa convergência mostra como diferentes blocos – ocidental, russo e chinês – enquadram o mesmo acordo como um gesto de boa‑vontade, ainda que cada um destaque aspectos distintos: diplomacia bilateral, oportunidade de negociação ou alívio humanitário.\n\nOutro ponto de foco foi a série de explosões em fábricas de explosivos na Sérvia. O RT descreve explosões múltiplas em uma fábrica de defesa perto de Belgrado, enquanto a France 24 e a Infobae relatam fatalidades massivas e centenas de feridos. O Hindu repete o número de feridos, e a Deutsche Welle também cobre a explosão, apontando para a gravidade do incidente. A cobertura conjunta evidencia um consenso sobre a gravidade do desastre, mas a ênfase varia entre a descrição de danos materiais (RT) e o impacto humano (Infobae, Hindu).\n\nEm contraste, poucos veículos abordaram a aprovação nos EUA de uma lei para evitar o fechamento do governo. O Al Jazeera destaca a extensão do financiamento federal até 19 de março, enquanto o South China Morning Post relata a aprovação de um projeto semelhante no Senado americano. A ausência de menções a esse tema em outras fontes indica que, entre as manchetes analisadas, o debate sobre a continuidade do orçamento norte‑americano recebeu atenção limitada.\n\nPor fim, manchetes isoladas como a proibição de vistos eritreus pelo Reino Unido (The Guardian) e as sanções de Níger à CNPC chinesa (SCMP) mostram que questões regionais específicas permanecem à margem da cobertura global. O leitor é convidado a comparar esses diferentes olhares para entender como a agenda internacional é moldada por prioridades editoriais distintas.",
+    "fonte": "Intelecto News · Redação",
+    "publicado_em": "2026-12-12T06:01:00-03:00",
+    "link": null,
+    "imagem": null
+  },
+  "temas_principais": [
+    {
+      "tema": "Cessar‑fogo de férias na Ucrânia",
+      "descricao": "Proposta de pausa temporária nas hostilidades entre Rússia e Ucrânia, anunciada por Trump e Putin.",
+      "divergencia_de_enquadramento": "NYT enfatiza o acordo bilateral entre Trump e Putin; MT destaca a confirmação de Putin; CGTN apresenta a discussão como \"pausa nas hostilidades\"; DW foca no apoio de Zelensky; SMH menciona o cessar‑fogo como resposta a ataques russos.",
+      "impacto": "Possível abertura de negociações de paz e alívio humanitário na zona de conflito.",
+      "n_veiculos": 5,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "mt",
+        "cgtn",
+        "dw",
+        "smh"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Trump e Putin anunciam cessar-fogo de férias na guerra da Ucrânia",
+              "link": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html"
+            }
+          ]
+        },
+        {
+          "slug": "mt",
+          "nome": "The Moscow Times",
+          "manchetes": [
+            {
+              "titulo": "Trump afirma que Putin concordou com cessar‑fogo de férias",
+              "link": "https://www.themoscowtimes.com/2026/12/11/trump-says-putin-has-agreed-to-a-holiday-ceasefire-a812512"
+            }
+          ]
+        },
+        {
+          "slug": "cgtn",
+          "nome": "CGTN (China)",
+          "manchetes": [
+            {
+              "titulo": "Putin e Trump discutem cessar-fogo de férias na Ucrânia",
+              "link": "https://news.cgtn.com/news/2026-12-12/Putin-Trump-discuss-Ukraine-holiday-ceasefires-Zelenskyy-backs-move-1SO04Emxhvy/p.html"
+            }
+          ]
+        },
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "Zelenskyy apoia cessar-fogo de feriados anunciados por Trump",
+              "link": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        },
+        {
+          "slug": "smh",
+          "nome": "The Sydney Morning Herald (SMH)",
+          "manchetes": [
+            {
+              "titulo": "Ceasefire de férias chamado após ataques russos em ônibus e carros",
+              "link": "https://www.smh.com.au/world/europe/absolutely-insane-dozens-killed-in-russian-bus-strikes-car-bombing-in-ukraine-20261212-p61lw6.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Guerra Russo-Ucraniana",
+          "artigo_original": "Russia–Ukraine war",
+          "data": "2026-12-11",
+          "visualizacoes_dia": 1,
+          "media_dias_anteriores": 1,
+          "variacao_pct": 0,
+          "link": "https://pt.wikipedia.org/wiki/Guerra_Russo-Ucraniana"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Cessar-fogo",
+          "artigo_original": "Ceasefire",
+          "data": "2026-12-11",
+          "visualizacoes_dia": 101,
+          "media_dias_anteriores": 94,
+          "variacao_pct": 7,
+          "link": "https://pt.wikipedia.org/wiki/Cessar-fogo"
+        }
+      ]
+    },
+    {
+      "tema": "Explosões em fábricas de explosivos na Sérvia",
+      "descricao": "Explosões massivas em instalações de produção de munições causam centenas de feridos.",
+      "divergencia_de_enquadramento": "RT descreve danos à fábrica de defesa; F24 e Infobae ressaltam o número de feridos e mortos; DW destaca a gravidade do incidente; Hindu repete os números de feridos, focando no impacto humano.",
+      "impacto": "Aumento de preocupações de segurança industrial e possíveis repercussões econômicas na cadeia de suprimentos de explosivos.",
+      "n_veiculos": 5,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "rt",
+        "f24",
+        "dw",
+        "hindu",
+        "infobae"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "aj",
+        "afn",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Explosões múltiplas atingem fábrica de defesa na periferia de Belgrado",
+              "link": "https://rt-english.com/news/650060-explosion-military-explosives-plant-belgrade/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        },
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Explosão massiva em fábrica de explosivos na Sérvia causa fatalidades e feridos",
+              "link": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations"
+            }
+          ]
+        },
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "Explosão em fábrica de explosivos na Sérvia mata vários",
+              "link": "https://www.dw.com/en/several-killed-hundreds-hurt-by-blast-at-serbian-explosives-factory/a-80206839?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        },
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "Mais de 600 feridos e vários mortos em explosão em fábrica de explosivos na Sérvia",
+              "link": "https://www.thehindu.com/news/international/huge-blast-at-serbian-explosives-factory-injures-many-forcing-evacuations/article71807113.ece"
+            }
+          ]
+        },
+        {
+          "slug": "infobae",
+          "nome": "Infobae (América Latina)",
+          "manchetes": [
+            {
+              "titulo": "Explosões na Sérvia: mais de 700 feridos e vários mortos",
+              "link": "https://www.infobae.com/america/mundo/2026/12/12/en-vivo-explosiones-en-serbia/"
+            },
+            {
+              "titulo": "Explosão maciça perto de fábrica de explosivos gera pânico na Sérvia",
+              "link": "https://www.infobae.com/america/mundo/2026/12/12/una-enorme-explosion-cerca-de-una-fabrica-de-explosivos-genero-panico-en-serbia-evacuan-a-los-civiles-de-la-zona/"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Sérvia",
+          "artigo_original": "Serbia",
+          "data": "2026-12-11",
+          "visualizacoes_dia": 3978,
+          "media_dias_anteriores": 4413,
+          "variacao_pct": -10,
+          "link": "https://pt.wikipedia.org/wiki/S%C3%A9rvia"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Explosão",
+          "artigo_original": "Explosions",
+          "data": "2026-12-11",
+          "visualizacoes_dia": 8,
+          "media_dias_anteriores": 6,
+          "variacao_pct": 33,
+          "link": "https://pt.wikipedia.org/wiki/Explos%C3%A3o"
+        }
+      ]
+    },
+    {
+      "tema": "Lei americana para evitar paralisação do governo",
+      "descricao": "Aprovação de medida que estende o financiamento federal e impede o shutdown.",
+      "divergencia_de_enquadramento": "Al Jazeera relata a extensão do financiamento até 19 de março; SCMP destaca a aprovação no Senado como medida para manter o governo aberto.",
+      "impacto": "Prevenção de interrupções nos serviços públicos dos EUA e estabilidade econômica doméstica.",
+      "n_veiculos": 2,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "aj",
+        "scmp"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Senado dos EUA aprova lei para evitar fechamento do governo",
+              "link": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "slug": "scmp",
+          "nome": "South China Morning Post",
+          "manchetes": [
+            {
+              "titulo": "Senado dos EUA aprova lei para manter governo aberto, encaminha a Trump",
+              "link": "https://www.scmp.com/news/world/united-states-canada/article/3377812/us-senate-passes-bill-keep-government-open-sends-it-trump"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Paralisações do governo dos Estados Unidos",
+          "artigo_original": "United States federal government shutdown",
+          "data": "2026-12-11",
+          "visualizacoes_dia": 0,
+          "media_dias_anteriores": 18,
+          "variacao_pct": -100,
+          "link": "https://pt.wikipedia.org/wiki/Paralisa%C3%A7%C3%B5es_do_governo_dos_Estados_Unidos"
+        }
+      ]
+    }
+  ],
+  "temas_subcobertos": [
+    {
+      "tema": "Sanções de Níger à CNPC chinesa",
+      "por_que_importa": "Reflete tensões sobre recursos energéticos e a influência chinesa na África, mas recebeu cobertura apenas de um veículo.",
+      "n_veiculos": 1,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "scmp"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "scmp",
+          "nome": "South China Morning Post",
+          "manchetes": [
+            {
+              "titulo": "Niger impõe sanções à CNPC chinesa em disputa de US$5 bilhões",
+              "link": "https://www.scmp.com/news/china/diplomacy/article/3377705/why-niger-targeting-chinas-cnpc-sanctions-us5-billion-oil-stand"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    }
+  ],
+  "fontes": [
+    {
+      "slug": "new_york_times",
+      "nome": "The New York Times"
+    },
+    {
+      "slug": "the_guardian",
+      "nome": "The Guardian"
+    },
+    {
+      "slug": "rt",
+      "nome": "Russia Today"
+    },
+    {
+      "slug": "scmp",
+      "nome": "South China Morning Post"
+    },
+    {
+      "slug": "st",
+      "nome": "The Straits Times"
+    },
+    {
+      "slug": "mt",
+      "nome": "The Moscow Times"
+    },
+    {
+      "slug": "smh",
+      "nome": "The Sydney Morning Herald (SMH)"
+    },
+    {
+      "slug": "dw",
+      "nome": "Deutsche Welle"
+    },
+    {
+      "slug": "f24",
+      "nome": "France 24"
+    },
+    {
+      "slug": "aj",
+      "nome": "Al Jazeera"
+    },
+    {
+      "slug": "hindu",
+      "nome": "The Hindu"
+    },
+    {
+      "slug": "afn",
+      "nome": "Africanews"
+    },
+    {
+      "slug": "infobae",
+      "nome": "Infobae (América Latina)"
+    },
+    {
+      "slug": "cgtn",
+      "nome": "CGTN (China)"
+    }
+  ],
+  "fontes_brasil": [
+    {
+      "slug": "brasil",
+      "nome": "Brasil"
+    }
+  ],
+  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 14 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
+  "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
+  "uso_tokens": {
+    "total": 21872,
+    "editor": 6821,
+    "por_fonte": {
+      "new_york_times": 935,
+      "the_guardian": 838,
+      "rt": 888,
+      "scmp": 937,
+      "st": 872,
+      "mt": 910,
+      "smh": 1005,
+      "dw": 954,
+      "f24": 925,
+      "aj": 875,
+      "hindu": 1046,
+      "afn": 1388,
+      "infobae": 1139,
+      "cgtn": 995,
+      "brasil": 1344
+    }
+  }
+}
