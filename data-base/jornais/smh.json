@@ -1,48 +1,32 @@
 {
   "slug": "smh",
   "nome": "The Sydney Morning Herald (SMH)",
-  "edicao": "2026-12-12",
-  "gerado_em": "2026-12-12T09:00:57.367Z",
+  "edicao": "2026-12-13",
+  "gerado_em": "2026-12-13T09:00:52.048Z",
   "artigos": [
     {
-      "id": "smh-2026-12-12-06-01",
-      "titulo": "Carro bomba em Kiev mata comandante ucraniano",
-      "resumo": "Carro bomba no centro de Kiev matou quatro pessoas, incluindo um comandante ucraniano decorado.",
+      "id": "smh-2026-12-13-06-01",
+      "titulo": "Explosão na fábrica de explosivos na Sérvia mata 11",
+      "resumo": "Explosão em fábrica de explosivos na Sérvia matou 11 e feriu mais de 1.700 pessoas.",
+      "imagem": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/c1e9642ee70ae36393f6a91a8153fdef6efa0586",
+      "link": "https://www.smh.com.au/world/at-least-11-killed-in-serbia-explosion-20261213-p61lzn.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+      "publicado_em": "2026-12-13T07:41:09.000Z"
+    },
+    {
+      "id": "smh-2026-12-13-06-02",
+      "titulo": "Explosões na fábrica de explosivos na Sérvia matam 11 e ferem centenas",
+      "resumo": "Explosões mataram 11 e feriram centenas na fábrica de explosivos na Sérvia.",
+      "imagem": "https://static.ffx.io/images/$zoom_2.3533333333333335%2C$multiply_0.3720%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_4/t_crop_custom/q_86%2Cf_auto/164b2efcdfb865a7374bb4771ff473b9635bb1e7b83572ca44859dfdb28608d6",
+      "link": "https://www.smh.com.au/world/europe/huge-blast-at-serbian-explosives-factory-injures-many-forcing-evacuations-20261212-p61lyz.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+      "publicado_em": "2026-12-12T13:06:16.000Z"
+    },
+    {
+      "id": "smh-2026-12-13-06-03",
+      "titulo": "Quatro mortos, incluindo comandante ucraniano decorado, em ataque com bomba de carro em Kiev",
+      "resumo": "",
       "imagem": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/cb18e85572e2129748dbcd86c828da98e7769a5b",
       "link": "https://www.smh.com.au/world/four-dead-including-decorated-ukrainian-commander-in-kyiv-car-bomb-attack-20261212-p61lyt.html?ref=rss&utm_medium=rss&utm_source=rss_world",
       "publicado_em": "2026-12-12T07:26:58.000Z"
-    },
-    {
-      "id": "smh-2026-12-12-06-02",
-      "titulo": "Quem é Gadi Eisenkot e ele pode trazer paz para Israel?",
-      "resumo": "Eisenkot, ex-ministro de Defesa, busca negociar paz entre Israel e Palestina.",
-      "imagem": "https://static.ffx.io/images/$zoom_0.353%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/4348694b5e2c8081a2e7a7f23f71f50b7d9b1f6f",
-      "link": "https://www.smh.com.au/world/middle-east/who-is-gadi-eisenkot-and-can-he-bring-peace-to-israel-20261212-p61lmr.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-      "publicado_em": "2026-12-12T04:53:08.000Z"
-    },
-    {
-      "id": "smh-2026-12-12-06-03",
-      "titulo": "Ceasefire de férias chamado após ataques russos em ônibus e carros",
-      "resumo": "Ataques russos em ônibus e carros na Ucrânia mataram dezenas, levando a pedido de cessar-fogo.",
-      "imagem": "https://static.ffx.io/images/$zoom_1.3917351851851854%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_520%2C$y_450/t_crop_custom/q_86%2Cf_auto/a048f132c757875a36677b0548eb1faf9b1636f7004fc0a67f10d30b0151c7cd",
-      "link": "https://www.smh.com.au/world/europe/absolutely-insane-dozens-killed-in-russian-bus-strikes-car-bombing-in-ukraine-20261212-p61lw6.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-      "publicado_em": "2026-12-12T00:16:24.000Z"
-    },
-    {
-      "id": "smh-2026-12-12-06-04",
-      "titulo": "Alerta para Austrália na mais recente propaganda de Putin",
-      "resumo": "Putin lança propaganda que alerta a Austrália sobre possíveis ameaças.",
-      "imagem": "https://static.ffx.io/images/$zoom_0.1835%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_78%2C$y_0/t_crop_custom/q_86%2Cf_auto/57858dedfe7b18b66b6887046da14772d61b9081",
-      "link": "https://www.smh.com.au/world/europe/there-is-a-warning-for-australia-in-putin-s-latest-propaganda-20261211-p61lk6.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-      "publicado_em": "2026-12-11T04:30:00.000Z"
-    },
-    {
-      "id": "smh-2026-12-12-06-05",
-      "titulo": "Fãs emocionados homenageiam Punch, o macaco, em luto",
-      "resumo": "",
-      "imagem": "https://static.ffx.io/images/$zoom_0.1325572662410815%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_57/t_crop_custom/q_86%2Cf_auto/c94d11cba5f679c148da7b6172f4cc9b0f971a6a",
-      "link": "https://www.smh.com.au/world/asia/tearful-fans-of-punch-the-monkey-pay-tribute-20261212-p61lz1.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-      "publicado_em": "2026-12-12T09:00:47.000Z"
     }
   ]
 }
