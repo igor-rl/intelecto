@@ -1,146 +1,62 @@
 {
   "nome": "Intelecto News",
-  "atualizado_em": "2026-12-13T21:13:00-03:00",
-  "edicao": "2026-12-13",
+  "atualizado_em": "2026-12-14T06:01:00-03:00",
+  "edicao": "2026-12-14",
   "itens_urgentes": {},
   "capa": {
     "categoria_nome": "O que marcou o dia?",
-    "titulo": "Explosões em fábrica sérvia dominam a agenda internacional",
-    "subtitulo": "Enquanto ocidentais destacam a tragédia humana, veículos russos e chineses focam em números de vítimas e impactos regionais",
-    "resumo": "A série de explosões em uma fábrica de munições na Sérvia foi o tema mais recorrente entre as manchetes analisadas, aparecendo em veículos de diferentes blocos geopolíticos. O New York Times relata a morte de 11 pessoas e centenas de feridos, enfatizando a dimensão humana da tragédia. O Sydney Morning Herald repete a mesma informação, acrescentando detalhes sobre a extensão dos danos e a resposta das autoridades locais. A France 24, embora mencione o número crescente de mortos, destaca a necessidade de investigação das causas técnicas. O CGTN, por sua vez, limita-se a apresentar os números de vítimas – onze mortos e 1.772 feridos – sem aprofundar nas consequências políticas. Já o RT não traz uma manchete direta sobre o incidente, mas inclui um título sobre o lançamento de ICBMs russos, indicando que a cobertura russa está focada em questões de segurança nacional. Essa divergência de enfoque revela como cada bloco prioriza diferentes aspectos: a imprensa ocidental enfatiza o sofrimento das vítimas e a necessidade de respostas governamentais, enquanto a mídia russa e chinesa tratam o evento como um dado estatístico dentro de um panorama mais amplo de segurança. Além das explosões, outros temas apareceram de forma pontual: o G20, com líderes mundiais reunidos sob a presidência de Trump, foi mencionado pelo The Straits Times, The Hindu e Al Jazeera, cada um ressaltando a participação de Putin via Zoom ou a agenda de cooperação. A Rússia anunciou a entrada em serviço operacional do míssil ICBM Sarmat, coberta exclusivamente pela RT, que usa linguagem de reforço da capacidade estratégica. Por fim, a crise humanitária na Ucrânia – ataque a hospital em Zaporizhzhia – aparece apenas em Africanews, indicando que a cobertura da guerra ucraniana está ausente nos demais veículos analisados. Essa distribuição evidencia lacunas na atenção da grande imprensa ocidental a conflitos fora do foco euro‑americano. O leitor é convidado a comparar esses diferentes olhares para compreender como a mesma realidade pode ser moldada por narrativas distintas.",
+    "titulo": "Cúpula do G20 em Miami domina a agenda global enquanto crises regionais permanecem à margem",
+    "subtitulo": "Enquanto líderes se reúnem em Miami, terremoto na China, ataque a drones no Kuwait e tensões comerciais entre Índia e Canadá recebem atenção desigual",
+    "resumo": "A reunião do G20 em Miami foi o ponto de convergência das manchetes de diversos veículos, aparecendo em reportagens do Moscow Times, Deutsche Welle, Al Jazeera, France 24 e Infobae. Cada um destaca um aspecto distinto: o Moscow Times enfatiza a presença de Lavrov como sinal de diplomacia russa, a DW ressalta a necessidade de reforçar a diplomacia antes da cúpula, a Al Jazeera lista os participantes e a agenda, enquanto a France 24 aponta a pressão dos líderes europeus sobre a China e a Infobae menciona a presença de Trump e as tensões comerciais e de guerra na Ucrânia. Essa variedade demonstra como o mesmo evento pode ser enquadrado como oportunidade de diálogo, palco de rivalidades ou foco de críticas políticas.\n\nEm paralelo, um terremoto mortal na província de Gansu, na China, recebeu cobertura do New York Times, Africanews e Infobae, que ressaltam o número de vítimas e os danos estruturais. Nenhum dos veículos ocidentais de maior circulação – como The Guardian ou The Straits Times – trouxe a notícia entre as primeiras cinco manchetes, indicando um foco menor na catástrofe asiática. Já o acordo comercial entre Índia e Canadá foi destacado pelo New York Times e pela RT, que sublinham a ambição de dobrar o comércio bilateral, enquanto outras fontes não mencionam o pacto.\n\nA escalada de tensões no Oriente Médio também aparece em diferentes blocos: o ataque de drone iraniano a Kuwait foi relatado pelo South China Morning Post, The Straits Times e The Hindu, todos usando termos como “escalada perigosa”. Por outro lado, a RT traz a reivindicação dos Houthi de ataques a um porto saudita, e a The Straits Times relata um ataque saudita a um hospital em Hodeidah, evidenciando narrativas divergentes sobre quem é agressor e quem é vítima. Ainda, protestos em Israel ligados ao ministro Eisenkot são citados pelo New York Times e pelo SMH, mas não aparecem em veículos focados em política externa.\n\nPor fim, alguns eventos permanecem quase invisíveis na cobertura cruzada: a explosão em uma fábrica de explosivos na Sérvia, que matou ao menos 11 pessoas, aparece apenas no SMH, sem menção de outros jornais. Essa disparidade ilustra como crises locais podem ser ofuscadas pela atenção concentrada em grandes encontros internacionais. O leitor é convidado a comparar esses diferentes olhares para entender melhor quais histórias são amplificadas e quais permanecem à margem.",
     "fonte": "Intelecto News · Redação",
-    "publicado_em": "2026-12-13T21:13:00-03:00",
+    "publicado_em": "2026-12-14T06:01:00-03:00",
     "link": null,
     "imagem": null
   },
   "temas_principais": [
     {
-      "tema": "Explosões na Sérvia",
-      "descricao": "Fábrica de munições explode, causando dezenas de mortos e milhares de feridos, gerando preocupação sobre segurança industrial na região dos Bálcãs.",
-      "divergencia_de_enquadramento": "A imprensa ocidental (NYT, SMH, France24) enfatiza o número de vítimas, o sofrimento das famílias e a necessidade de investigação; o CGTN apresenta apenas os números de mortos e feridos sem análise adicional; a RT não cobre o evento, focando em questões militares russas.",
-      "impacto": "A tragédia pode pressionar autoridades sérvias a rever normas de segurança industrial e afetar cadeias de suprimentos de munições na região.",
-      "n_veiculos": 4,
-      "n_analisados": 11,
+      "tema": "Cúpula do G20 em Miami",
+      "descricao": "Reunião de líderes mundiais que define agenda econômica e geopolítica.",
+      "divergencia_de_enquadramento": "Moscow Times destaca a diplomacia russa, DW enfatiza a necessidade de reforçar a diplomacia, Al Jazeera lista participantes e agenda, France 24 aponta pressão europeia sobre a China, Infobae menciona a presença de Trump e tensões da Ucrânia.",
+      "impacto": "Discussões sobre comércio, sanções e segurança global são centrais nas manchetes.",
+      "n_veiculos": 5,
+      "n_analisados": 14,
       "fontes_que_cobriram": [
-        "new_york_times",
-        "smh",
-        "f24",
-        "cgtn"
-      ],
-      "sem_manchete_sobre_o_tema": [
-        "the_guardian",
-        "rt",
-        "st",
+        "mt",
+        "dw",
         "aj",
-        "hindu",
-        "afn",
+        "f24",
         "infobae"
       ],
-      "manchetes_por_veiculo": [
-        {
-          "slug": "new_york_times",
-          "nome": "The New York Times",
-          "manchetes": [
-            {
-              "titulo": "Explosões em Fábrica na Sérvia Seguem Padrão de Caos",
-              "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html"
-            }
-          ]
-        },
-        {
-          "slug": "smh",
-          "nome": "The Sydney Morning Herald (SMH)",
-          "manchetes": [
-            {
-              "titulo": "Explosão na fábrica de explosivos na Sérvia mata 11",
-              "link": "https://www.smh.com.au/world/at-least-11-killed-in-serbia-explosion-20261213-p61lzn.html?ref=rss&utm_medium=rss&utm_source=rss_world"
-            }
-          ]
-        },
-        {
-          "slug": "f24",
-          "nome": "France 24",
-          "manchetes": [
-            {
-              "titulo": "Número de mortos aumenta para 13 após explosão em fábrica na Sérvia",
-              "link": "https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13"
-            }
-          ]
-        },
-        {
-          "slug": "cgtn",
-          "nome": "CGTN (China)",
-          "manchetes": [
-            {
-              "titulo": "Explosões em fábrica de munições na Sérvia",
-              "link": "https://news.cgtn.com/news/2026-12-13/Serbia-munitions-plant-explosions-What-we-know-so-far-1SPD5Vdv6Pm/p.html"
-            }
-          ]
-        }
-      ],
-      "atencao": [
-        {
-          "fonte": "Wikipédia",
-          "artigo": "Sérvia",
-          "artigo_original": "Serbia",
-          "data": "2026-12-12",
-          "visualizacoes_dia": 39554,
-          "media_dias_anteriores": 4318,
-          "variacao_pct": 816,
-          "link": "https://pt.wikipedia.org/wiki/S%C3%A9rvia"
-        },
-        {
-          "fonte": "Wikipédia",
-          "artigo": "Acidente de trabalho",
-          "artigo_original": "Industrial accident",
-          "data": "2026-12-12",
-          "visualizacoes_dia": 3,
-          "media_dias_anteriores": 5,
-          "variacao_pct": -40,
-          "link": "https://pt.wikipedia.org/wiki/Acidente_de_trabalho"
-        }
-      ]
-    },
-    {
-      "tema": "G20 sob presidência de Trump",
-      "descricao": "Líderes mundiais se reúnem ao G20, com Putin participando via Zoom, enquanto questões de comércio e segurança são debatidas.",
-      "divergencia_de_enquadramento": "The Straits Times destaca a presença virtual de Putin; The Hindu enfatiza a chegada de líderes ao G20; Al Jazeera menciona a reunião de Lula com Xi e outros líderes, sublinhando a diplomacia sul‑global.",
-      "impacto": "As decisões do G20 podem influenciar acordos comerciais e políticas de segurança internacional.",
-      "n_veiculos": 3,
-      "n_analisados": 11,
-      "fontes_que_cobriram": [
-        "st",
-        "hindu",
-        "aj"
-      ],
       "sem_manchete_sobre_o_tema": [
         "new_york_times",
         "the_guardian",
         "rt",
+        "scmp",
+        "st",
         "smh",
-        "f24",
+        "hindu",
         "afn",
-        "infobae",
         "cgtn"
       ],
       "manchetes_por_veiculo": [
         {
-          "slug": "st",
-          "nome": "The Straits Times",
+          "slug": "mt",
+          "nome": "The Moscow Times",
           "manchetes": [
             {
-              "titulo": "Líderes mundiais chegam ao G20 hospedado por Trump, Putin participará via Zoom",
-              "link": "https://www.straitstimes.com/world/united-states/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom"
+              "titulo": "Lavrov chega a Miami para o G20",
+              "link": "https://www.themoscowtimes.com/2026/12/14/fm-lavrov-arrives-in-miami-for-g20-summit-a812516"
             }
           ]
         },
         {
-          "slug": "hindu",
-          "nome": "The Hindu",
+          "slug": "dw",
+          "nome": "Deutsche Welle",
           "manchetes": [
             {
-              "titulo": "Líderes mundiais chegam ao G20 organizado por Trump, Putin participa via Zoom",
-              "link": "https://www.thehindu.com/news/international/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom/article71811961.ece"
+              "titulo": "G20: Líderes reforçam diplomacia antes de início da cúpula",
+              "link": "https://www.dw.com/en/g20-world-leaders-double-down-on-diplomacy-before-summit-begins/live-80214236?maca=en-rss-en-all-1573-xml-mrss"
             }
           ]
         },
@@ -149,8 +65,28 @@
           "nome": "Al Jazeera",
           "manchetes": [
             {
-              "titulo": "Lula se reúne com Xi, Carney e Sheinbaum no G20 de Trump",
-              "link": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20?traffic_source=rss"
+              "titulo": "Cúpula do G20 em Miami: quem participa e o que está na agenda",
+              "link": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Trump pede 'respeito' a Putin enquanto Reino Unido se prepara para confrontar o líder russo no G20",
+              "link": "https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20"
+            }
+          ]
+        },
+        {
+          "slug": "infobae",
+          "nome": "Infobae (América Latina)",
+          "manchetes": [
+            {
+              "titulo": "Trump reúne líderes do G20 em Miami em meio a tensões comerciais e guerra na Ucrânia",
+              "link": "https://www.infobae.com/america/mundo/2026/12/14/trump-reune-en-miami-a-los-lideres-del-g20-en-una-cumbre-marcada-por-las-tensiones-comerciales-y-la-guerra-en-ucrania/"
             }
           ]
         }
@@ -160,54 +96,77 @@
           "fonte": "Wikipédia",
           "artigo": "G20",
           "artigo_original": "G20",
-          "data": "2026-12-12",
-          "visualizacoes_dia": 7170,
-          "media_dias_anteriores": 4536,
-          "variacao_pct": 58,
+          "data": "2026-12-13",
+          "visualizacoes_dia": 26133,
+          "media_dias_anteriores": 4865,
+          "variacao_pct": 437,
           "link": "https://pt.wikipedia.org/wiki/G20"
         },
         {
           "fonte": "Wikipédia",
-          "artigo": "Donald Trump",
-          "artigo_original": "Donald Trump",
-          "data": "2026-12-12",
-          "visualizacoes_dia": 23716,
-          "media_dias_anteriores": 25259,
+          "artigo": "Relações internacionais",
+          "artigo_original": "International relations",
+          "data": "2026-12-13",
+          "visualizacoes_dia": 335,
+          "media_dias_anteriores": 358,
           "variacao_pct": -6,
-          "link": "https://pt.wikipedia.org/wiki/Donald_Trump"
+          "link": "https://pt.wikipedia.org/wiki/Rela%C3%A7%C3%B5es_internacionais"
         }
       ]
-    }
-  ],
-  "temas_subcobertos": [
+    },
     {
-      "tema": "Ataques a hospitais ucranianos",
-      "por_que_importa": "A violência contra infraestrutura civil na Ucrânia continua gerando crises humanitárias, mas aparece apenas em Africanews entre as fontes analisadas.",
-      "n_veiculos": 1,
-      "n_analisados": 11,
+      "tema": "Terremoto na China",
+      "descricao": "Sismo mortal na província de Gansu deixa dezenas de mortos e danos extensos.",
+      "divergencia_de_enquadramento": "NYT relata condições de resgate geladas, Africanews foca no número de vítimas, Infobae destaca a magnitude e o número de mortos.",
+      "impacto": "Impacto humanitário significativo, mas sem menção a repercussões econômicas nas manchetes.",
+      "n_veiculos": 3,
+      "n_analisados": 14,
       "fontes_que_cobriram": [
-        "afn"
+        "new_york_times",
+        "afn",
+        "infobae"
       ],
       "sem_manchete_sobre_o_tema": [
-        "new_york_times",
         "the_guardian",
         "rt",
+        "scmp",
         "st",
+        "mt",
         "smh",
+        "dw",
         "f24",
         "aj",
         "hindu",
-        "infobae",
         "cgtn"
       ],
       "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Terremoto mata dezenas no noroeste da China",
+              "link": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html"
+            }
+          ]
+        },
         {
           "slug": "afn",
           "nome": "Africanews",
           "manchetes": [
             {
-              "titulo": "Ucrânia: Ataques russos atingem hospital em Zaporizhzhia e local industrial na região de Chernihiv",
-              "link": "http://www.africanews.com/2026/12/13/ukraine-russian-strikes-hit-a-hospital-in-zaporizhzhia-and-an-industrial-site-in-chernihiv/"
+              "titulo": "China: Edifícios tremem violentamente após terremoto mortal na província de Gansu",
+              "link": "http://www.africanews.com/2026/12/14/china-buildings-shake-violently-as-deadly-earthquake-strikes-gansu-province/"
+            }
+          ]
+        },
+        {
+          "slug": "infobae",
+          "nome": "Infobae (América Latina)",
+          "manchetes": [
+            {
+              "titulo": "Terremoto de magnitude 5,8 deixa pelo menos 61 mortos na China",
+              "link": "https://www.infobae.com/america/mundo/2026/12/14/un-terremoto-de-magnitud-58-dejo-al-menos-61-muertos-en-china-los-rescatistas-buscan-sobrevivientes-entre-los-escombros/"
             }
           ]
         }
@@ -215,33 +174,216 @@
       "atencao": []
     },
     {
-      "tema": "Conflito no Sudão",
-      "por_que_importa": "O uso de drones e o aumento de baixas civis no Sudão são mencionados apenas em Africanews, indicando baixa visibilidade nos demais veículos.",
-      "n_veiculos": 1,
-      "n_analisados": 11,
+      "tema": "Ataque de drone iraniano a Kuwait",
+      "descricao": "Drones iranianos atingem alvo no Kuwait, gerando alerta de escalada.",
+      "divergencia_de_enquadramento": "SCMP e The Straits Times usam termos como “escalada perigosa”, Hindu relata a resposta das defesas aéreas.",
+      "impacto": "Tensão regional no Golfo, risco de retaliações.",
+      "n_veiculos": 3,
+      "n_analisados": 14,
       "fontes_que_cobriram": [
-        "afn"
+        "scmp",
+        "st",
+        "hindu"
       ],
       "sem_manchete_sobre_o_tema": [
         "new_york_times",
         "the_guardian",
         "rt",
-        "st",
+        "mt",
         "smh",
+        "dw",
         "f24",
         "aj",
-        "hindu",
+        "afn",
         "infobae",
         "cgtn"
       ],
       "manchetes_por_veiculo": [
         {
-          "slug": "afn",
-          "nome": "Africanews",
+          "slug": "scmp",
+          "nome": "South China Morning Post",
           "manchetes": [
             {
-              "titulo": "Uso de drones aumenta baixas civis enquanto guerra no Sudão continua",
-              "link": "http://www.africanews.com/2026/12/13/drone-use-drives-up-civilian-casualities-as-sudan-war-rages-on/"
+              "titulo": "Kuwait condena escalada perigosa após drones iranianos atingirem base usada pelos EUA",
+              "link": "https://www.scmp.com/news/world/middle-east/article/3377976/kuwait-condemns-dangerous-escalation-after-iranian-drones-target-base-used-us"
+            }
+          ]
+        },
+        {
+          "slug": "st",
+          "nome": "The Straits Times",
+          "manchetes": [
+            {
+              "titulo": "Kuwait critica ‘escalada perigosa’ após ataque com drone iraniano",
+              "link": "https://www.straitstimes.com/world/middle-east/kuwait-slams-dangerous-escalation-after-iranian-drone-attack"
+            }
+          ]
+        },
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "Kuwait condena escalada perigosa após ataque de drone iraniano",
+              "link": "https://www.thehindu.com/news/international/irans-irgc-says-it-targeted-us-drone-communication-centre-in-kuwait/article71812954.ece"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    },
+    {
+      "tema": "Acordo comercial Índia‑Canadá",
+      "descricao": "Objetivo de dobrar o comércio bilateral entre os dois países.",
+      "divergencia_de_enquadramento": "NYT apresenta o acordo como abrangente, RT enfatiza a ambição de dobrar o comércio.",
+      "impacto": "Potencial aumento de fluxos comerciais bilaterais.",
+      "n_veiculos": 2,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "rt"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "the_guardian",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Canadá e Índia firmam acordo comercial abrangente",
+              "link": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html"
+            }
+          ]
+        },
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Índia e Canadá firmam acordo para dobrar comércio bilateral",
+              "link": "https://rt-english.com/india/650108-india-canada-trade-deal/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Relações entre Canadá e Índia",
+          "artigo_original": "India–Canada relations",
+          "data": "2026-12-13",
+          "visualizacoes_dia": 8,
+          "media_dias_anteriores": 1,
+          "variacao_pct": 700,
+          "link": "https://pt.wikipedia.org/wiki/Rela%C3%A7%C3%B5es_entre_Canad%C3%A1_e_%C3%8Dndia"
+        }
+      ]
+    },
+    {
+      "tema": "Conflitos envolvendo Houthi",
+      "descricao": "Reivindicações de ataques a alvos sauditas e respostas regionais.",
+      "divergencia_de_enquadramento": "RT relata reivindicação Houthi de ataque a porto saudita, enquanto ST descreve ataque saudita a hospital em Hodeidah como causa de mortes.",
+      "n_veiculos": 2,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "rt",
+        "st"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "scmp",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Houthi reivindica ataques a porto saudita e oleoduto",
+              "link": "https://rt-english.com/news/650094-houthi-attack-saudi-port-oil-pipeline/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        },
+        {
+          "slug": "st",
+          "nome": "The Straits Times",
+          "manchetes": [
+            {
+              "titulo": "Houthis afirmam que ataque saudita em hospital de Hodeidah matou sete pessoas",
+              "link": "https://www.straitstimes.com/world/middle-east/yemens-houthis-say-saudi-strike-on-hodeidah-hospital-kills-seven-people"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Hutis",
+          "artigo_original": "Houthi movement",
+          "data": "2026-12-13",
+          "visualizacoes_dia": 81,
+          "media_dias_anteriores": 127,
+          "variacao_pct": -36,
+          "link": "https://pt.wikipedia.org/wiki/Hutis"
+        }
+      ]
+    }
+  ],
+  "temas_subcobertos": [
+    {
+      "tema": "Explosão em fábrica de explosivos na Sérvia",
+      "por_que_importa": "Evento mortal que gerou 11 vítimas, mas aparece apenas em um veículo, indicando baixa visibilidade internacional.",
+      "n_veiculos": 1,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "smh"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "smh",
+          "nome": "The Sydney Morning Herald (SMH)",
+          "manchetes": [
+            {
+              "titulo": "Ao menos 11 mortos em explosão na Sérvia",
+              "link": "https://www.smh.com.au/world/at-least-11-killed-in-serbia-explosion-20261213-p61lzn.html?ref=rss&utm_medium=rss&utm_source=rss_world"
             }
           ]
         }
@@ -263,12 +405,24 @@
       "nome": "Russia Today"
     },
     {
+      "slug": "scmp",
+      "nome": "South China Morning Post"
+    },
+    {
       "slug": "st",
       "nome": "The Straits Times"
     },
     {
+      "slug": "mt",
+      "nome": "The Moscow Times"
+    },
+    {
       "slug": "smh",
       "nome": "The Sydney Morning Herald (SMH)"
+    },
+    {
+      "slug": "dw",
+      "nome": "Deutsche Welle"
     },
     {
       "slug": "f24",
@@ -301,24 +455,27 @@
       "nome": "Brasil"
     }
   ],
-  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 11 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
+  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 14 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
   "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
   "uso_tokens": {
-    "total": 17442,
-    "editor": 5883,
+    "total": 21612,
+    "editor": 6893,
     "por_fonte": {
-      "new_york_times": 930,
-      "the_guardian": 906,
-      "rt": 880,
-      "st": 775,
-      "smh": 946,
-      "f24": 881,
-      "aj": 793,
-      "hindu": 821,
-      "afn": 950,
-      "infobae": 1714,
-      "cgtn": 728,
-      "brasil": 1235
+      "new_york_times": 914,
+      "the_guardian": 871,
+      "rt": 978,
+      "scmp": 1036,
+      "st": 861,
+      "mt": 960,
+      "smh": 877,
+      "dw": 801,
+      "f24": 928,
+      "aj": 880,
+      "hindu": 887,
+      "afn": 974,
+      "infobae": 1179,
+      "cgtn": 1241,
+      "brasil": 1332
     }
   }
 }
