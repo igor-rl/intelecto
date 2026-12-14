@@ -1,6 +1,6 @@
 {
   "edicao": "2026-12-14",
-  "gerado_em": "2026-12-14T03:25:16.883Z",
+  "gerado_em": "2026-12-14T07:25:17.209Z",
   "grupos": {
     "entender": [
       {
@@ -106,22 +106,22 @@
         "posicao": 1
       },
       {
-        "titulo": "Foro de Teresina",
-        "link": "https://podcasts.apple.com/br/podcast/foro-de-teresina/id1384660882?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "piauí · Política",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/39/e5/bd/39e5bd2c-3c6f-452f-ff95-7f75abc2a804/mza_4513085051670041992.jpeg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 2
-      },
-      {
         "titulo": "NerdCast",
         "link": "https://podcasts.apple.com/br/podcast/nerdcast/id381816509?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
         "resumo": "Jovem Nerd · Comédia",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4c/7a/65/4c7a6515-85e9-cf2a-5342-5f11cfce9a0f/mza_17837230665868506995.jpg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 2
+      },
+      {
+        "titulo": "Foro de Teresina",
+        "link": "https://podcasts.apple.com/br/podcast/foro-de-teresina/id1384660882?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "piauí · Política",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/39/e5/bd/39e5bd2c-3c6f-452f-ff95-7f75abc2a804/mza_4513085051670041992.jpeg/300x300bb.png",
         "idioma": "pt",
         "posicao": 3
       },
@@ -186,23 +186,47 @@
         "posicao": 9
       },
       {
-        "titulo": "Flow Podcast",
-        "link": "https://podcasts.apple.com/br/podcast/flow-podcast/id1466327128?uo=2",
+        "titulo": "Noites Gregas",
+        "link": "https://podcasts.apple.com/br/podcast/noites-gregas/id1492808646?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
-        "resumo": "Grupo Flow · Autoajuda",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/53/bf/39/53bf396b-7722-39c3-334b-44250289d6da/mza_8108217580151050881.jpg/300x300bb.png",
+        "resumo": "Cláudio Moreno & Filipe Speck · Sociedade e cultura",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/4c/4f/0f/4c4f0f88-9aea-eea7-d09c-b8ced38c8cfa/mza_5192708291333176230.jpg/300x300bb.png",
         "idioma": "pt",
         "posicao": 10
       }
     ],
     "tecnologia": [
       {
+        "titulo": "A China e os EUA podem avançar nas diretrizes de IA no G20 em Miami?",
+        "link": "https://www.scmp.com/tech/policy/article/3377966/can-china-and-us-make-progress-ai-guard-rails-g20-miami",
+        "fonte": "South China Morning Post · Tech",
+        "publicado_em": "2026-12-14T07:00:05.000Z",
+        "resumo": "Os líderes do G20 estão se reunindo em Miami para um cúpula que testará quão bem as principais potências mundiais podem gerenciar suas diferenças sobre comércio e tecnologia. Na última de uma série de quatro partes, Vincent Chow examina…",
+        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/88f1f0c0-5448-4584-872d-0679821f047a_eb74be05.jpg?itok=VxREo4yp&v=1797230141",
+        "idioma": "pt",
+        "titulo_original": "Can China and the US make progress on AI guard rails at the G20 in Miami?",
+        "traduzido": true,
+        "resumo_original": "G20 leaders are gathering in Miami for a summit that will test how well the world’s major powers can manage their differences over trade and technology. In the last of a four-part series, Vincent Chow examines…"
+      },
+      {
+        "titulo": "China lidera avanço em painéis solares de próxima geração",
+        "link": "https://www.scmp.com/plus/tech/big-tech/article/3377953/china-powers-ahead-next-generation-solar-panels",
+        "fonte": "South China Morning Post · Tech",
+        "publicado_em": "2026-12-14T06:29:43.000Z",
+        "resumo": "Neste verão, uma equipe de pesquisa liderada pela China anunciou que havia superado o último obstáculo importante para comercializar a alternativa mais promissora aos painéis solares convencionais, que são conversores ineficientes de…",
+        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/587c8bd6-fe94-441b-aa13-e5875e85536e_dfdb2540.jpg?itok=IBG4wnUj&v=1797224878",
+        "idioma": "pt",
+        "titulo_original": "China powers ahead on next-generation solar panels",
+        "traduzido": true,
+        "resumo_original": "This summer, a China-led research team announced it had cleared the last major hurdle to commercialising the most promising alternative to conventional solar panels, which are inefficient converters of the…"
+      },
+      {
         "titulo": "Como empresas chinesas deram vida a robôs dançantes: elas algum dia superarão os humanos?",
         "link": "https://www.scmp.com/tech/tech-trends/article/3377814/how-chinese-firms-breathed-life-dancing-robots-will-they-ever-outperform-humans",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-14T02:00:20.000Z",
-        "resumo": "Sete, oito ou, às vezes, dezenas de vezes seguidas, Amy Li executa a mesma sequência de passos enquanto câmeras e sensores a acompanham de todos os ângulos. Uma aluna de balé na prestigiada Beijing Dance Academy, …",
+        "resumo": "Sete, oito ou, às vezes, dezenas de vezes seguidas, Amy Li executa a mesma sequência de passos enquanto câmeras e sensores a acompanham de todos os ângulos. Uma aluna de balé na prestigiada Beijing Dance Academy,…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/2210d242-5479-4408-937a-4ad13993660a_9fddcc65.jpg?itok=ieMKlFvb&v=1797046504",
         "idioma": "pt",
         "titulo_original": "How Chinese firms breathed life into dancing robots: will they ever outperform humans?",
@@ -264,18 +288,6 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Ant Group vai impulsionar investimentos em IA de ponta em Hong Kong enquanto a cidade recebe desafio de robótica",
-        "link": "https://www.scmp.com/tech/big-tech/article/3377834/ant-group-boost-frontier-ai-investments-hong-kong-city-hosts-robotics-challenge",
-        "fonte": "South China Morning Post · Tech",
-        "publicado_em": "2026-12-12T09:22:23.000Z",
-        "resumo": "O presidente da Ant Group, Eric Jing, prometeu intensificar investimentos estratégicos no setor de inteligência artificial de ponta de Hong Kong, enquanto a empresa co-organizou uma competição de robótica ao ar livre de alto risco na cidade…",
-        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/f033a5eb-e879-445f-b330-68b7400c802f_b1483d54.jpg?itok=L7XB1SXh&v=1797067332",
-        "idioma": "pt",
-        "titulo_original": "Ant Group to boost frontier AI investments in Hong Kong as city hosts robotics challenge",
-        "traduzido": true,
-        "resumo_original": "Ant Group chairman Eric Jing has pledged to step up strategic investments in Hong Kong’s frontier artificial intelligence sector, as the company co-hosted a high-stakes outdoor robotics competition in the city…"
-      },
-      {
         "titulo": "Criadora de Pokémon Go desenvolve modelo de IA que espelha o mundo real",
         "link": "https://mittechreview.com.br/niantic-spatial-ia-mapeamento-mundo-real-3d/",
         "fonte": "MIT Technology Review Brasil",
@@ -283,18 +295,6 @@
         "resumo": "Vega, da Niantic Spatial, transforma dados de câmeras e sensores em um mapa 3D constantemente atualizado. Ele pode ajudar robôs a se orientar pelo ambiente",
         "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
         "idioma": "pt"
-      },
-      {
-        "titulo": "Huawei projeta aumento de dez vezes nas entregas do chip Ascend AI apesar de controles de exportação dos EUA",
-        "link": "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls",
-        "fonte": "South China Morning Post · Tech",
-        "publicado_em": "2026-12-12T07:19:18.000Z",
-        "resumo": "A Huawei Technologies espera que as entregas de seus chips de inteligência artificial Ascend cresçam dez vezes nos próximos cinco anos após ultrapassar 1 milhão de unidades em 2026, destacando o papel crítico que desempenha em…",
-        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/430d3403-d900-4a14-adb8-1e219d62d816_facb1032.jpg?itok=n9rQo78P&v=1797059946",
-        "idioma": "pt",
-        "titulo_original": "Huawei projects tenfold surge in Ascend AI chip shipments despite US export controls",
-        "traduzido": true,
-        "resumo_original": "Huawei Technologies expects shipments of its Ascend artificial intelligence chips to grow tenfold over the next five years after surpassing 1 million units in 2026, underscoring the critical role it plays in…"
       },
       {
         "titulo": "Microsoft apresenta os novos papéis de parede oficiais do Windows",
@@ -472,7 +472,7 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Crânios antigos desafiam décadas de pensamento sobre evolução humana",
+        "titulo": "Crânios antigos desafiam décadas de pensamento sobre a evolução humana",
         "link": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-01T01:32:12.000Z",
@@ -484,7 +484,7 @@
         "resumo_original": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological…"
       },
       {
-        "titulo": "600 anos de pesquisa coletiva sobre felicidade apontam um segredo surpreendentemente simples",
+        "titulo": "600 anos de pesquisa coletiva sobre felicidade apontam para um segredo surpreendentemente simples",
         "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-11-30T12:25:06.000Z",
@@ -613,7 +613,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/12/261208005155.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-10T12:43:24.000Z",
-        "resumo": "Crianças que consomem mais alimentos ultraprocessados aos três anos têm maior probabilidade de experimentar ansiedade, agressão, hiperatividade e outras dificuldades comportamentais aos cinco anos. Os pesquisadores descobriram que mesmo modesta…",
+        "resumo": "Crianças que consomem mais alimentos ultraprocessados aos três anos têm maior probabilidade de experimentar ansiedade, agressão, hiperatividade e outras dificuldades comportamentais aos cinco anos. Pesquisadores descobriram que mesmo modestas…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "Scientists link popular childhood foods to anxiety, aggression, and hyperactivity",
@@ -743,7 +743,7 @@
     "drauzio": 30,
     "sciencedaily": 60,
     "mit": 10,
-    "scmp_tech": 32,
+    "scmp_tech": 33,
     "canaltech": 10,
     "tecnoblog": 20,
     "olhardigital": 1,
