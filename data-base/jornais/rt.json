@@ -1,48 +1,80 @@
 {
   "slug": "rt",
   "nome": "Russia Today",
-  "edicao": "2026-12-13",
-  "gerado_em": "2026-12-14T00:13:05.164Z",
+  "edicao": "2026-12-14",
+  "gerado_em": "2026-12-14T09:00:18.862Z",
   "artigos": [
     {
-      "id": "rt-2026-12-13-21-01",
-      "titulo": "Rússia lança ICBMs Sarmat em serviço operacional",
-      "resumo": "A Rússia anunciou que o ICBM Sarmat entrou em serviço operacional, reforçando sua capacidade nuclear.",
+      "id": "rt-2026-12-14-06-01",
+      "titulo": "Índia e Canadá firmam acordo para dobrar comércio bilateral",
+      "resumo": "Acordo visa mais que dobrar o comércio entre os dois países",
+      "imagem": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b1fa0d4203027796565c382.jpeg",
+      "link": "https://rt-english.com/india/650108-india-canada-trade-deal/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "publicado_em": "2026-12-14T08:02:23.000Z"
+    },
+    {
+      "id": "rt-2026-12-14-06-02",
+      "titulo": "Arábia Saudita pede a Trump que evite escalada com Irã",
+      "resumo": "Autoridade saudita alerta Trump sobre risco de conflito com Irã",
+      "imagem": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b1f72f120302767d9404536.jpg",
+      "link": "https://rt-english.com/news/650099-saudi-lobbies-trump-de-escalation-iran/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "publicado_em": "2026-12-14T04:47:00.000Z"
+    },
+    {
+      "id": "rt-2026-12-14-06-03",
+      "titulo": "Irã afirma ter destruído centro de comando de drones dos EUA no Kuwait",
+      "resumo": "IRGC diz ter destruído centro de controle de drones dos EUA em Kuwait",
+      "imagem": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b1f69f220302762df59b212.jpg",
+      "link": "https://rt-english.com/news/650098-iran-strike-us-drone/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "publicado_em": "2026-12-14T03:33:04.000Z"
+    },
+    {
+      "id": "rt-2026-12-14-06-04",
+      "titulo": "Partido de Netanyahu critica investigação de 7 de outubro como parcial",
+      "resumo": "",
+      "imagem": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b1f445d85f5404ecf5264c4.jpg",
+      "link": "https://rt-english.com/news/650097-netanyahus-party-october-7-inquiry/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "publicado_em": "2026-12-14T01:22:12.000Z"
+    },
+    {
+      "id": "rt-2026-12-14-06-05",
+      "titulo": "Houthi reivindica ataques a porto saudita e oleoduto",
+      "resumo": "",
+      "imagem": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b1edf4185f54025911a41ba.png",
+      "link": "https://rt-english.com/news/650094-houthi-attack-saudi-port-oil-pipeline/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "publicado_em": "2026-12-13T20:25:04.000Z"
+    },
+    {
+      "id": "rt-2026-12-14-06-06",
+      "titulo": "Rússia anuncia implantação de ICBMs Sarmat",
+      "resumo": "",
       "imagem": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b1eb8c82030272cf901fef8.jpg",
       "link": "https://rt-english.com/russia/650089-russia-sarmat-icbm-putin/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "publicado_em": "2026-12-13T15:43:41.000Z"
     },
     {
-      "id": "rt-2026-12-13-21-02",
-      "titulo": "Houthi afirma atacar porto e oleoduto saudita",
-      "resumo": "Os Houthi afirmam ter atingido cinco alvos na Arábia Saudita, incluindo porto e oleoduto.",
-      "imagem": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b1edf1485f5407acd1f9850.png",
-      "link": "https://rt-english.com/news/650094-houthi-attack-saudi-port-oil-pipeline/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "publicado_em": "2026-12-13T20:25:04.000Z"
-    },
-    {
-      "id": "rt-2026-12-13-21-03",
-      "titulo": "Manifestantes exigem proibição do maior partido de oposição da Alemanha",
-      "resumo": "Milhares de manifestantes na Alemanha pedem medidas contra o maior partido de oposição.",
-      "imagem": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b1f0a6b20302740fa404ad4.jpg",
-      "link": "https://rt-english.com/news/650095-german-activists-demand-afd-ban/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "publicado_em": "2026-12-13T22:21:55.000Z"
-    },
-    {
-      "id": "rt-2026-12-13-21-04",
-      "titulo": "Chamada telefônica pode mudar curso do conflito na Ucrânia",
+      "id": "rt-2026-12-14-06-07",
+      "titulo": "Ligação telefônica pode mudar curso do conflito na Ucrânia",
       "resumo": "",
       "imagem": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b1ebaab2030273447482fb8.jpg",
       "link": "https://rt-english.com/news/650075-phone-call-could-change-europe/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "publicado_em": "2026-12-13T15:38:02.000Z"
     },
     {
-      "id": "rt-2026-12-13-21-05",
-      "titulo": "Polônia bloqueia negociações de adesão da Ucrânia à UE",
+      "id": "rt-2026-12-14-06-08",
+      "titulo": "O que saber sobre a divisão da UE em restrições de visto russo",
       "resumo": "",
-      "imagem": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b1e929f2030272cf901fef4.jpg",
-      "link": "https://rt-english.com/news/650087-poland-ukraine-eu-framers/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "publicado_em": "2026-12-13T15:14:42.000Z"
+      "imagem": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b1d4f292030274b8f6c1ae5.jpg",
+      "link": "https://rt-english.com/news/650064-eu-rift-russian-visa-ban/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "publicado_em": "2026-12-13T11:18:02.000Z"
+    },
+    {
+      "id": "rt-2026-12-14-06-09",
+      "titulo": "A UE intensifica confrontação com a Rússia",
+      "resumo": "",
+      "imagem": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b1d855085f54012de2102dc.jpg",
+      "link": "https://rt-english.com/news/650069-eu-is-doubling-down/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "publicado_em": "2026-12-13T08:56:17.000Z"
     }
   ]
 }
