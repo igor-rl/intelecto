@@ -1,6 +1,6 @@
 {
   "edicao": "2026-12-14",
-  "gerado_em": "2026-12-14T15:25:19.007Z",
+  "gerado_em": "2026-12-14T19:25:16.187Z",
   "grupos": {
     "entender": [
       {
@@ -156,6 +156,18 @@
         "posicao": 6
       },
       {
+        "titulo": "a notícia",
+        "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "tns · Notícias diárias",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 7,
+        "titulo_original": "the news",
+        "traduzido": true
+      },
+      {
         "titulo": "Inteligência Ltda.",
         "link": "https://podcasts.apple.com/br/podcast/intelig%C3%AAncia-ltda/id1566207871?uo=2",
         "fonte": "Apple Podcasts · Brasil",
@@ -163,7 +175,7 @@
         "resumo": "Rogério Vilela · Entrevistas cômicas",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/41/8e/e8/418ee807-c149-96f6-bf81-c379538c1571/mza_9306777545034514338.jpg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 7
+        "posicao": 8
       },
       {
         "titulo": "Modus Operandi",
@@ -173,19 +185,7 @@
         "resumo": "Modus Operandi · Crimes verídicos",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/d8/0c/06d80c01-9805-92be-3014-15110a5fa23f/mza_15419489522249389235.jpeg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 8
-      },
-      {
-        "titulo": "a notícia",
-        "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "tns · Notícias diárias",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 9,
-        "titulo_original": "the news",
-        "traduzido": true
+        "posicao": 9
       },
       {
         "titulo": "Flow Podcast",
@@ -200,118 +200,133 @@
     ],
     "tecnologia": [
       {
-        "titulo": "DeepSeek revela novo modelo de IA treinado em chips Huawei e Nvidia",
-        "link": "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips",
-        "fonte": "South China Morning Post · Tech",
-        "publicado_em": "2026-12-14T15:20:44.000Z",
-        "resumo": "O mais recente modelo de IA de peso aberto da DeepSeek foi treinado usando chips avançados tanto da Huawei Technologies quanto da Nvidia, revelou o campeão chinês de inteligência artificial na segunda-feira. O anúncio – que veio…",
-        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/e9884b42-afa9-4b31-8594-2ef9bac0a791_bcbdcff8.jpg?itok=PB_CJ6n3&v=1797261640",
-        "idioma": "pt",
-        "titulo_original": "DeepSeek reveals new AI model trained on both Huawei and Nvidia chips",
-        "traduzido": true,
-        "resumo_original": "DeepSeek’s newest open-weight AI model was trained using advanced chips from both Huawei Technologies and Nvidia, the Chinese artificial intelligence champion revealed on Monday. The announcement – which came…"
-      },
-      {
-        "titulo": "Google Play Store vai adotar biometria como padrão para autorizar compras",
-        "link": "https://canaltech.com.br/apps/google-play-store-vai-adotar-biometria-como-padrao-para-autorizar-compras/",
+        "titulo": "Claude Design encerra site separado nesta segunda; veja como salvar seus projetos",
+        "link": "https://canaltech.com.br/inteligencia-artificial/claude-design-encerra-site-separado-nesta-segunda-veja-como-salvar-seus-projetos/",
         "fonte": "Canaltech",
-        "publicado_em": "2026-12-14T15:08:00.000Z",
-        "resumo": "Google Play Store vai adotar biometria como padrão para autorizar compras O Google vai tornar a biometria o m&eacute;todo padr&atilde;o de verifica&ccedil;&atilde;o de compras na Play Store. A mudan&ccedil;a…",
-        "imagem": "https://tl.ctcdn.com.br/qay4OIIDSgh7jS9vr80fvMGgHQg=/1200x675/smart/filters:format(webp):quality(85)/60bcffe1-b4d1-4d7c-b07d-3ba8be1fda13.png",
+        "publicado_em": "2026-12-14T19:00:00.000Z",
+        "resumo": "Claude Design encerra site separado nesta segunda; veja como salvar seus projetos A Anthropic encerra, nesta segunda-feira (14), o site independente do Claude Design, sua ferramenta de intelig&ecirc;ncia…",
+        "imagem": "https://tl.ctcdn.com.br/7hsADN3QG0FIBwnr3-J9B_yMLUw=/1200x675/smart/filters:format(webp):quality(85)/4c03a197-4217-4ac2-aba7-761c16cb8d12.png",
         "idioma": "pt"
       },
       {
-        "titulo": "UE sanciona unidade iraniana após ataques a 700 supermercados",
-        "link": "https://olhardigital.com.br/2026/12/14/seguranca/ue-sanciona-unidade-iraniana-apos-ataques-a-700-supermercados/",
+        "titulo": "Interoperabilizar: a infraestrutura de que a IA em saúde precisa",
+        "link": "https://mittechreview.com.br/interoperabilizar-a-infraestrutura-de-que-a-ia-em-saude-precisa/",
+        "fonte": "MIT Technology Review Brasil",
+        "publicado_em": "2026-12-14T18:55:25.000Z",
+        "resumo": "Quem trabalha com inteligência artificial (IA) na saúde aprende cedo que o algoritmo raramente é o maior problema. O que costuma impedir uma solução de sair do piloto e chegar à rotina vem antes dele: dados…",
+        "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Motorola Razr 27 está a caminho do Brasil",
+        "link": "https://tecnoblog.net/noticias/motorola-razr-27-esta-a-caminho-do-brasil/",
+        "fonte": "Tecnoblog",
+        "publicado_em": "2026-12-14T18:47:48.000Z",
+        "resumo": "Smartphone dobrável flip foi homologado pela Anatel e pode estrear em janeiro. Modelo deve ter especificações semelhantes às do antecessor Razr 70. Motorola Razr 27 está a caminho do Brasil",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/05/motorola-razr-70-1.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Nova versão do Zabbix traz mais recursos e soluções para monitoramento de mercado",
+        "link": "https://tecnoblog.net/publieditoriais/nova-versao-do-zabbix-traz-mais-recursos-e-solucoes-para-monitoramento-de-mercado/",
+        "fonte": "Tecnoblog",
+        "publicado_em": "2026-12-14T18:41:32.000Z",
+        "resumo": "Software traz APM com OpenTelemetry, processamento complexo de eventos e servidor MCP para agentes de IA para reforçar o controle das empresas sobre seus dados, custos e decisões. Nova versão do Zabbix traz…",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/summit26_1008-28.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Governança da inteligência artificial na ciência: portaria do CNPq é um marco",
+        "link": "https://jornal.usp.br/artigos/governanca-da-inteligencia-artificial-na-ciencia-portaria-do-cnpq-e-um-marco/",
+        "fonte": "Jornal da USP",
+        "publicado_em": "2026-12-14T18:41:27.000Z",
+        "resumo": "Por José Luiz Esteves, pesquisador da Cátedra Otávio Frias Filho do Instituto de Estudos Avançados da USP",
+        "imagem": "https://jornal.usp.br/wp-content/uploads/2025/12/20251201_jose-luiz-esteves-1024x538.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "No G20, Lula critica relação financeira entre empresas de IA",
+        "link": "https://olhardigital.com.br/2026/12/14/inteligencia-artificial/no-g20-lula-critica-relacao-financeira-entre-empresas-de-ia/",
         "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-14T14:45:53.000Z",
-        "resumo": "As sanções europeias incluem congelamento de bens, restrições financeiras e proibição de entrada no bloco para os três iranianos",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/ataque-cibernetico-1-1024x576.jpg",
+        "publicado_em": "2026-12-14T18:26:05.000Z",
+        "resumo": "Segundo Lula, empresas do setor de tecnologia estariam envolvidas em uma relação financeira arriscada",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/09/presidente-lula-1024x683.jpg",
         "idioma": "pt"
       },
       {
-        "titulo": "Promessa de entrega turbo no delivery esbarra em lei e acende alerta",
-        "link": "https://canaltech.com.br/carros/promessa-de-entrega-turbo-no-delivery-esbarra-em-lei-e-acende-alerta/",
+        "titulo": "Meta planejou destruir milhões de livros para treinar IA",
+        "link": "https://tecnoblog.net/noticias/meta-planejou-destruir-milhoes-de-livros-para-treinar-ia/",
+        "fonte": "Tecnoblog",
+        "publicado_em": "2026-12-14T18:20:14.000Z",
+        "resumo": "Documentos revelam projeto que previa cortar lombadas e digitalizar até 20 milhões de obras. Meta planejou destruir milhões de livros para treinar IA",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2022/11/meta-capa-2-nov-2022.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Gemini ganha agente que faz compras e organiza tarefas sozinho",
+        "link": "https://olhardigital.com.br/2026/12/14/inteligencia-artificial/gemini-ganha-agente-que-faz-compras-e-organiza-tarefas-sozinho/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-14T18:12:04.000Z",
+        "resumo": "Com tarefas em segundo plano e integração a serviços Google, o agente reúne compromissos, mensagens, pesquisas e compras em uma conversa",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/agentes-de-ia-2-1024x695.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "TV 3.0 em todas as capitais? Governo tem plano, mas enfrenta obstáculo",
+        "link": "https://canaltech.com.br/telecom/tv-30-em-todas-as-capitais-governo-tem-plano-mas-enfrenta-obstaculo/",
         "fonte": "Canaltech",
-        "publicado_em": "2026-12-14T14:40:00.000Z",
-        "resumo": "Promessa de entrega turbo no delivery esbarra em lei e acende alerta Apps de delivery como o Keeta, iFood, 99Food e Z&eacute; Delivery est&atilde;o no centro de uma pol&ecirc;mica no Brasil. O motivo &eacute;…",
-        "imagem": "https://tl.ctcdn.com.br/vBDAiIrA8lf7aMtdhg8iLM-qXIw=/1200x675/smart/filters:format(webp):quality(85)/44ae4086-8948-4105-ad62-91cfd5dc2cde.jpeg",
+        "publicado_em": "2026-12-14T18:08:29.000Z",
+        "resumo": "TV 3.0 em todas as capitais? Governo tem plano, mas enfrenta obstáculo O Minist&eacute;rio das Comunica&ccedil;&otilde;es (MCom) quer levar a TV 3.0 (DTV+) p&uacute;blica a todas as capitais brasileiras, mas a…",
+        "imagem": "https://tl.ctcdn.com.br/WQcsUtD9Lt_3nuNOPgkMsxbXAsk=/1200x675/smart/filters:format(webp):quality(85)/94313250-3b88-40cc-9041-0e13cbdc0219.png",
         "idioma": "pt"
       },
       {
-        "titulo": "Amazon deve lançar aparelhos de IA no próximo ano, diz executivo",
-        "link": "https://tecnoblog.net/noticias/amazon-deve-lancar-aparelhos-de-ia-no-proximo-ano-diz-executivo/",
-        "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-14T14:39:52.000Z",
-        "resumo": "Panos Panay afirmou que a Alexa+ deve chegar a novos formatos a partir de 2027. Movimento pode rivalizar com o Muse Charm, da Meta. Amazon deve lançar aparelhos de IA no próximo ano, diz executivo",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2025/02/20250226_1016340.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Alice Huang seguiu no comando da Megaspeed após saída oficial",
-        "link": "https://olhardigital.com.br/2026/12/14/pro/alice-huang-seguiu-no-comando-da-megaspeed-apos-saida-oficial/",
+        "titulo": "Carros elétricos podem ter novas regras contra incêndios após colisões na China",
+        "link": "https://olhardigital.com.br/2026/12/14/carros-e-tecnologia/carros-eletricos-podem-ter-novas-regras-contra-incendios-apos-colisoes-na-china/",
         "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-14T14:20:52.000Z",
-        "resumo": "Alice Huang deixou oficialmente a Megaspeed em 2025, mas continuou orientando uma afiliada em Xangai até ser afastada em maio de 2026. Após saída, empresária procurou emprego na Nvidia",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/megaspeed-1024x768.jpg",
+        "publicado_em": "2026-12-14T17:39:49.000Z",
+        "resumo": "As regras abrangem baterias, vazamentos e tensão residual, além de testes pós-colisão para carros elétricos e híbridos na China",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/bateria-carro-eltrico-1024x683.jpg",
         "idioma": "pt"
       },
       {
-        "titulo": "Cade abre processo contra Meta por barrar IAs rivais no WhatsApp",
-        "link": "https://tecnoblog.net/noticias/cade-abre-processo-contra-meta-por-barrar-ias-rivais-no-whatsapp/",
-        "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-14T13:49:13.000Z",
-        "resumo": "Órgão federal investiga se a Meta favoreceu sua própria IA ao restringir acesso de assistentes concorrentes ao WhatsApp Business. Cade abre processo contra Meta por barrar IAs rivais no WhatsApp",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/01/como-escrever-com-ia-no-whatsapp-usando-a-meta-ai.jpeg",
+        "titulo": "Placa de programação desenvolvida na USP com tecnologia nacional pode ter aplicação industrial e educacional",
+        "link": "https://jornal.usp.br/universidade/placa-de-programacao-desenvolvida-na-usp-com-tecnologia-nacional-pode-ter-aplicacao-industrial-e-educacional/",
+        "fonte": "Jornal da USP",
+        "publicado_em": "2026-12-14T17:30:02.000Z",
+        "resumo": "Tecnologia 100% nacional reúne placa e chip produzidos na Escola Politécnica da USP e tem potencial de aplicação na educação, no desenvolvimento de produtos e na indústria",
+        "imagem": "https://jornal.usp.br/wp-content/uploads/2026/12/20261207_00_placa_programacao_poodletoy_usp-1024x538.jpg",
         "idioma": "pt"
       },
       {
-        "titulo": "Perdeu a chuva de meteoros Geminídeas? Saiba como ver esta noite",
-        "link": "https://olhardigital.com.br/2026/12/14/ciencia-e-espaco/perdeu-a-chuva-de-meteoros-geminideas-saiba-como-ver-esta-noite/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-14T13:49:00.000Z",
-        "resumo": "Mesmo após o pico, a chuva de meteoros Geminídeas continua significativa nesta noite; locais escuros e céu aberto favorecem a observação do fenômeno",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/chuva-de-meteoros-geminideas-1024x576.jpeg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Samsung TV OLED 55” de 120 Hz sai com 32% OFF no Mercado Livre",
-        "link": "https://tecnoblog.net/achados/samsung-tv-oled-55-de-120-hz-sai-com-32-off-no-mercado-livre/",
-        "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-14T13:43:22.000Z",
-        "resumo": "Vision AI OLED S85H de 55\" tem tela 4K de 120 Hz e experiência gamer; smart TV da Samsung fica 32% abaixo do preço original no Pix com cupom Samsung TV OLED 55” de 120 Hz sai com 32% OFF no Mercado Livre",
-        "imagem": "https://tecnoblog.net/tecnoblog.net/wp-content/themes/tb/blocks/toc-oferta/img/ml.png",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "WhatsApp ganha integração com a Agenda do Google no Android",
-        "link": "https://canaltech.com.br/apps/whatsapp-ganha-integracao-com-a-agenda-do-google-no-android/",
-        "fonte": "Canaltech",
-        "publicado_em": "2026-12-14T13:07:00.000Z",
-        "resumo": "WhatsApp ganha integração com a Agenda do Google no Android O WhatsApp come&ccedil;ou a testar uma integra&ccedil;&atilde;o com aplicativos de calend&aacute;rio no Android. A novidade permite agendar chamadas…",
-        "imagem": "https://tl.ctcdn.com.br/3e-3LpYrj-zB_C4sqq4fF8P7FP8=/1200x675/smart/filters:format(webp):quality(85)/bb14286b-d7d6-4092-91dc-1f21519537e9.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Câmara aprova lei para inibir práticas abusivas das “Big Techs” contra a concorrência",
-        "link": "https://theconversation.com/camara-aprova-lei-para-inibir-praticas-abusivas-das-big-techs-contra-a-concorrencia-298561",
-        "fonte": "The Conversation Brasil",
-        "publicado_em": "2026-12-14T12:06:04.000Z",
-        "resumo": "Se o projeto virar lei, o Conselho Administrativo de Defesa Econômica (Cade) poderá impor regras a grandes plataformas digitais para evitar que usem seu poder de mercado para dificultar a atuação de…",
-        "imagem": "https://images.theconversation.com/files/777858/original/file-20261210-62-a2g1ns.JPG?ixlib=rb-4.1.1&rect=0%2C719%2C4096%2C2730&q=45&auto=format&w=1050&h=700&fit=crop",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Assistentes de IA falam português. Mas sabem conversar com brasileiros?",
-        "link": "https://super.abril.com.br/tecnologia/assistentes-de-ia-falam-portugues-mas-sabem-conversar-com-brasileiros/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-14T12:00:54.000Z",
-        "resumo": "Estudo mostra que a adaptação da IA vai além do idioma e exige compreender hábitos e normas culturais dos brasileiros.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2023/02/SI_chatgpt_site.jpg",
+        "titulo": "LLMs privadas e soberania de dados: como garantir governança sem comprometer a performance",
+        "link": "https://mittechreview.com.br/llms-privadas-e-soberania-de-dados-como-garantir-governanca-sem-comprometer-a-performance/",
+        "fonte": "MIT Technology Review Brasil",
+        "publicado_em": "2026-12-14T17:24:20.000Z",
+        "resumo": "Em setores que lidam com informações sensíveis ou reguladas, a adoção de modelos de linguagem exige mais do que capacidade computacional. A arquitetura precisa conciliar controle sobre os dados, segurança,…",
+        "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
         "idioma": "pt"
       }
     ],
     "ciencia": [
+      {
+        "titulo": "Tráfico internacional ameaça mais de 47 mil espécies de animais",
+        "link": "https://jornal.usp.br/radio-usp/trafico-internacional-ameaca-mais-de-47-mil-especies-de-animais/",
+        "fonte": "Jornal da USP",
+        "publicado_em": "2026-12-14T14:31:28.000Z",
+        "resumo": "Comércio global de animais silvestres e exóticos pode comprometer a biodiversidade e desequilibrar ecossistemas",
+        "imagem": "https://jornal.usp.br/wp-content/uploads/2026/05/20260511_cobra-1024x537.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Reforma Tributária pode elevar em 1,7% emissões de gases de efeito estufa",
+        "link": "https://jornal.usp.br/ciencias/reforma-tributaria-pode-elevar-em-17-emissoes-de-gases-de-efeito-estufa/",
+        "fonte": "Jornal da USP",
+        "publicado_em": "2026-12-14T13:47:34.000Z",
+        "resumo": "Pesquisadores da USP apontam que a isenção de impostos sobre alimentos de origem animal pode aumentar emissões de carbono",
+        "imagem": "https://jornal.usp.br/wp-content/uploads/2026/12/20261203_gados-1024x538.jpg",
+        "idioma": "pt"
+      },
       {
         "titulo": "O que é a sequência de Fibonacci e qual a sua relação com a proporção áurea",
         "link": "https://super.abril.com.br/ciencia/o-que-e-a-sequencia-de-fibonacci-e-qual-a-sua-relacao-com-a-proporcao-aurea/",
@@ -346,15 +361,6 @@
         "publicado_em": "2026-12-11T20:31:08.000Z",
         "resumo": "Análise de vestígios arqueológicos mostra que povos amazônicos dominavam técnicas de fermentação e estocagem sob o solo no século 13; achado ilumina debates atuais sobre soberania alimentar e desmatamento",
         "imagem": "https://jornal.usp.br/wp-content/uploads/2026/12/20261211_pao-de-indio-1024x538.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Professor da USP recebe prêmio por projeto inovador na licenciatura em Física",
-        "link": "https://jornal.usp.br/universidade/professor-da-usp-recebe-premio-por-projeto-inovador-na-licenciatura-em-fisica/",
-        "fonte": "Jornal da USP",
-        "publicado_em": "2026-12-11T16:43:08.000Z",
-        "resumo": "Concedida pela Fundação Carlos Chagas, a honraria reconhece a disciplina Ciência, Educação e Linguagem, do Instituto de Física da USP, que renova a formação inicial de professores ao integrar ciência,…",
-        "imagem": "https://jornal.usp.br/wp-content/uploads/2026/12/20241017_00_cristiano_mattos_if_usp.jpg",
         "idioma": "pt"
       },
       {
@@ -414,6 +420,15 @@
     ],
     "comportamento": [
       {
+        "titulo": "Mexicano conquista recorde mundial de mais flexões em 24 horas",
+        "link": "https://super.abril.com.br/sociedade/mexicano-conquista-recorde-mundial-de-mais-flexoes-em-24-horas/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-14T19:00:58.000Z",
+        "resumo": "Enrique Zapata completou 12.345 repetições na barra fixa em janeiro deste ano. Conheça sua história de superação.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_recorde-flexoes-24-horas_site.jpg",
+        "idioma": "pt"
+      },
+      {
         "titulo": "Um mês com o iPhone Duo",
         "link": "https://super.abril.com.br/tecnologia/um-mes-com-o-iphone-duo/",
         "fonte": "Superinteressante",
@@ -447,15 +462,6 @@
         "publicado_em": "2026-12-14T09:00:31.000Z",
         "resumo": "A maioria das pessoas se informa pelas redes sociais – e cada vez menos gente clica nos links do Google. Isso é um problema para as empresas jornalísticas, cuja receita fica comprometida. Veja como outros…",
         "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_dilema-IA-e-jornalismo_site.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Futebol feminino ou masculino? Torcedores não percebem a diferença sem olhar os jogadores",
-        "link": "https://super.abril.com.br/sociedade/futebol-feminino-ou-masculino-torcedores-nao-percebem-a-diferenca-sem-olhar-os-jogadores/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-13T16:00:28.000Z",
-        "resumo": "Experimento às cegas revelou que nem especialistas em futebol conseguiam distinguir partidas femininas e masculinas apenas pela dinâmica do jogo.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_distinguir-futebol-por-genero_site.jpg",
         "idioma": "pt"
       },
       {
@@ -493,7 +499,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-11-30T12:25:06.000Z",
-        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relações pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Seus achados sugerem que…",
+        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relacionamentos pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Suas descobertas sugerem que…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "600 years of collective happiness research points to one surprisingly simple secret",
@@ -514,6 +520,33 @@
       }
     ],
     "saude": [
+      {
+        "titulo": "Pterígio: conheça essa condição que afeta os olhos",
+        "link": "https://drauziovarella.uol.com.br/oftalmologia/pterigio-conheca-essa-condicao-que-afeta-os-olhos/",
+        "fonte": "Drauzio Varella",
+        "publicado_em": "2026-12-14T19:00:00.000Z",
+        "resumo": "Vermelhidão, irritação e sensação de areia nos olhos podem ser sinais de pterígio. Saiba quando procurar um oftalmologista. The post Pterígio: conheça essa condição que afeta os olhos first appeared on Portal…",
+        "imagem": null,
+        "idioma": "pt"
+      },
+      {
+        "titulo": "O lenacapavir e o HIV",
+        "link": "https://drauziovarella.uol.com.br/artigo-do-drauzio-varella/o-lenacapavir-e-o-hiv/",
+        "fonte": "Drauzio Varella",
+        "publicado_em": "2026-12-14T18:00:39.000Z",
+        "resumo": "O lenacapavir é muito eficiente na prevenção ao HIV, no entanto poucos terão acesso ao medicamento. Leia no artigo do dr. Drauzio. The post O lenacapavir e o HIV first appeared on Portal Drauzio Varella .",
+        "imagem": null,
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Gene neandertal reduziu o cérebro humano",
+        "link": "https://super.abril.com.br/ciencia/gene-neandertal-reduziu-o-cerebro-humano/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-14T17:00:53.000Z",
+        "resumo": "Ele está presente em parte da população atual e diminui uma região de processamento de imagem - mas também reduz um pouco o risco de esquizofrenia.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Novas_Gene_Neanderthal.jpg",
+        "idioma": "pt"
+      },
       {
         "titulo": "Câncer de próstata: além do diagnóstico, tratamento ainda é um desafio no Brasil",
         "link": "https://theconversation.com/cancer-de-prostata-alem-do-diagnostico-tratamento-ainda-e-um-desafio-no-brasil-298198",
@@ -551,57 +584,12 @@
         "idioma": "pt"
       },
       {
-        "titulo": "12 maneiras de reduzir o risco de Alzheimer",
-        "link": "https://drauziovarella.uol.com.br/coluna-da-mariana-varella/12-maneiras-de-reduzir-o-risco-de-alzheimer/",
-        "fonte": "Drauzio Varella",
-        "publicado_em": "2026-12-11T20:51:10.000Z",
-        "resumo": "Veja como reduzir o risco de desenvolver Alzheimer na coluna de Mariana Varella. The post 12 maneiras de reduzir o risco de Alzheimer first appeared on Portal Drauzio Varella .",
-        "imagem": null,
-        "idioma": "pt"
-      },
-      {
-        "titulo": "USP busca voluntários LGBTQIA+ para avaliar questionário sobre barreiras à atividade física",
-        "link": "https://jornal.usp.br/campus-ribeirao-preto/usp-busca-voluntarios-para-avaliar-questionario-sobre-barreiras-a-atividade-fisica/",
-        "fonte": "Jornal da USP",
-        "publicado_em": "2026-12-11T19:46:14.000Z",
-        "resumo": "Pessoas LGBTQIA+ com 18 anos ou mais que moram no município ou na região podem participar de rodas de conversa previstas para dezembro e janeiro",
-        "imagem": "https://jornal.usp.br/wp-content/uploads/2023/08/20230830_lgbt-1024x538.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Qualquer infecção pode evoluir para sepse, que exige atendimento médico imediato",
-        "link": "https://drauziovarella.uol.com.br/infectologia/qualquer-infeccao-pode-evoluir-para-sepse-que-exige-atendimento-medico-imediato/",
-        "fonte": "Drauzio Varella",
-        "publicado_em": "2026-12-11T18:00:08.000Z",
-        "resumo": "Em casos muito graves, quando ocorre o choque séptico, a mortalidade por sepse pode chegar a 50%. Conheça os sinais de alerta. The post Qualquer infecção pode evoluir para sepse, que exige atendimento médico…",
-        "imagem": null,
-        "idioma": "pt"
-      },
-      {
         "titulo": "Leite integral ou desnatado: estamos removendo a gordura errada?",
         "link": "https://super.abril.com.br/saude/leite-integral-ou-desnatado-estamos-removendo-a-gordura-errada/",
         "fonte": "Superinteressante",
         "publicado_em": "2026-12-11T17:00:12.000Z",
         "resumo": "O leite integral não necessariamente engorda mais, nem aumenta o risco de doenças cardiovasculares. Veja o que revelam os estudos.",
         "imagem": "https://super.abril.com.br/wp-content/uploads/2022/05/SI_439_oraculo_leite.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Faculdade de Medicina da USP em Bauru abre seleção para residências médicas em 20 especialidades",
-        "link": "https://jornal.usp.br/universidade/faculdade-de-medicina-da-usp-em-bauru-abre-selecao-para-residencias-medicas-em-20-especialidades/",
-        "fonte": "Jornal da USP",
-        "publicado_em": "2026-12-11T14:58:39.000Z",
-        "resumo": "Realizado pela Fuvest, o processo seletivo recebe inscrições até o dia 15 de janeiro de 2027; as atividades têm início programado para março de 2027",
-        "imagem": "https://jornal.usp.br/wp-content/uploads/2025/03/20250319_00_fmbru_fob_campus_bauru-1024x538.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Professor da Faculdade de Medicina de Ribeirão Preto é premiado por trajetória de pesquisa em saúde ocular",
-        "link": "https://jornal.usp.br/campus-ribeirao-preto/projeto-veredas-de-ribeirao-preto-e-destaque-em-premio-de-pesquisa-e-inovacao-social/",
-        "fonte": "Jornal da USP",
-        "publicado_em": "2026-12-11T14:31:27.000Z",
-        "resumo": "O oftalmologista João Marcello Furtado recebeu o Prêmio USP de Pesquisa e Inovação Social por uma trajetória de estudos que ajudam a identificar problemas de visão e barreiras no acesso a consultas e óculos",
-        "imagem": "https://jornal.usp.br/wp-content/uploads/2020/12/20201210_projeto_veredas_fmrp_usp2.jpg",
         "idioma": "pt"
       },
       {
@@ -621,9 +609,51 @@
         "resumo": "Pesquisa identificou variedades de técnicas e ingredientes, confrontando a ideia de que a floresta sempre foi um ambiente hostil",
         "imagem": "https://revistapesquisa.fapesp.br/wp-content/uploads/2026/12/RPF-pao-indigena-ilustracao-2026-12-1140.webp",
         "idioma": "pt"
+      },
+      {
+        "titulo": "Cientistas ligam alimentos infantis populares a ansiedade, agressão e hiperatividade",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261208005155.htm",
+        "fonte": "ScienceDaily",
+        "publicado_em": "2026-12-10T12:43:24.000Z",
+        "resumo": "Crianças que consomem mais alimentos ultraprocessados aos três anos têm maior probabilidade de experimentar ansiedade, agressão, hiperatividade e outras dificuldades comportamentais aos cinco anos. Os pesquisadores descobriram que mesmo modestas…",
+        "imagem": null,
+        "idioma": "pt",
+        "titulo_original": "Scientists link popular childhood foods to anxiety, aggression, and hyperactivity",
+        "traduzido": true,
+        "resumo_original": "Children who consume more ultra-processed foods at age three are more likely to experience anxiety, aggression, hyperactivity, and other behavioral difficulties by age five. Researchers found that even modest…"
+      },
+      {
+        "titulo": "O segredo para melhor estimulação cerebral pode estar tudo no timing",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261208005153.htm",
+        "fonte": "ScienceDaily",
+        "publicado_em": "2026-12-10T12:34:34.000Z",
+        "resumo": "Pesquisadores descobriram que a atividade contínua do cérebro contém pistas importantes sobre como ele responderá à estimulação elétrica. Sincronizar a estimulação com padrões específicos de atividade cerebral pode fazer…",
+        "imagem": null,
+        "idioma": "pt",
+        "titulo_original": "The secret to better brain stimulation may be all in the timing",
+        "traduzido": true,
+        "resumo_original": "Researchers have discovered that the brain’s ongoing activity holds important clues to how it will respond to electrical stimulation. Timing stimulation to specific brain activity patterns could make…"
       }
     ],
     "cultura": [
+      {
+        "titulo": "Conheça os vencedores do 17º Festival de Música Rádio Nacional",
+        "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/conheca-os-vencedores-do-17o-festival-de-musica-radio-nacional",
+        "fonte": "Agência Brasil",
+        "publicado_em": "2026-12-14T17:25:00.000Z",
+        "resumo": "Os vencedores da 17ª edição do Festival de Música Rádio Nacional foram conhecidos na noite de sábado (12), em cerimônia no auditório da Caixa Cultural Brasília. Os candidatos foram contemplados nas categorias…",
+        "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Morango, amora e framboesa: livro digital auxilia produtores no cultivo de pequenas frutas",
+        "link": "https://jornal.usp.br/universidade/morango-amora-e-framboesa-livro-digital-auxilia-produtores-no-cultivo-de-pequenas-frutas/",
+        "fonte": "Jornal da USP",
+        "publicado_em": "2026-12-14T14:17:35.000Z",
+        "resumo": "Integrante da série Casa Produtor Rural, guia aborda desde a implantação do pomar até práticas de manejo como poda e fertirrigação",
+        "imagem": "https://jornal.usp.br/wp-content/uploads/2026/12/20261214_00_fruta_plantacao_mirtilo.jpg",
+        "idioma": "pt"
+      },
       {
         "titulo": "TV Brasil celebra os 91 anos da cantora Alaíde Costa neste domingo",
         "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-os-91-anos-da-cantora-alaide-costa-neste-domingo",
@@ -640,15 +670,6 @@
         "publicado_em": "2026-12-13T15:01:00.000Z",
         "resumo": "Estão abertas as inscrições para o 4º Concurso de Fotos e Vídeos da Agência Nacional de Telecomunicações (Anatel). Os candidatos podem se inscrever gratuitamente até 3 de janeiro de 2027, pelo site da Agência.…",
         "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1711970&o=rss",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Dia do Forró: Rio de Janeiro ganha \"mapa\" dos forrozeiros no estado",
-        "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/dia-do-forro-rio-de-janeiro-ganha-mapa-dos-forrozeiros-no-estado",
-        "fonte": "Agência Brasil",
-        "publicado_em": "2026-12-13T14:00:00.000Z",
-        "resumo": "Neste 13 de dezembro é celebrado o Dia Nacional do Forró, data que marca o aniversário do Rei do Baião, Luiz Gonzaga, que em 2026 completaria 114 anos. O gênero musical recebeu um reforço para a preservação…",
-        "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
         "idioma": "pt"
       },
       {
@@ -676,24 +697,6 @@
         "publicado_em": "2026-12-11T19:58:43.000Z",
         "resumo": "O grande lançamento do ano varreu a premiação e só perdeu uma categoria das 9 que disputava. Confira os (poucos) outros vencedores.",
         "imagem": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_atestado-GTA-qual-queda-atividade-economica-por-lancamento_site.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Rádio USP é premiada pela Rede de Rádios Universitárias",
-        "link": "https://jornal.usp.br/cultura/radio-usp-e-premiada-pela-rede-de-radios-universitarias/",
-        "fonte": "Jornal da USP",
-        "publicado_em": "2026-12-11T19:31:13.000Z",
-        "resumo": "A emissora venceu o 5º Prêmio Rubra de Rádio Universitário na categoria Radiojornal Diário e ficou em segundo lugar na categoria Programa Cultural",
-        "imagem": "https://jornal.usp.br/wp-content/uploads/20170324_00_Roxane.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Livro traz as contribuições da teoria corpomídia para as artes cênicas e a dança",
-        "link": "https://jornal.usp.br/cultura/livro-traz-as-contribuicoes-da-teoria-corpomidia-para-as-artes-cenicas-e-a-danca/",
-        "fonte": "Jornal da USP",
-        "publicado_em": "2026-12-11T19:10:58.000Z",
-        "resumo": "Obra sobre a teoria desenvolvida pelas professoras Helena Katz e Christine Greiner será lançada no dia 17, no Centro MariAntonia da USP",
-        "imagem": "https://jornal.usp.br/wp-content/uploads/2026/12/20261211_capa-1024x538.jpg",
         "idioma": "pt"
       },
       {
@@ -731,25 +734,34 @@
         "resumo": "As madeiras preservadas em construções históricas são verdadeiros arquivos da história ambiental. Elas revelam como mudaram os usos de recursos naturais e ajudam a embasar ações de conservação da…",
         "imagem": "https://images.theconversation.com/files/773166/original/file-20261119-62-3gqfp4.png?ixlib=rb-4.1.1&rect=0%2C59%2C1449%2C966&q=45&auto=format&w=1050&h=700&fit=crop",
         "idioma": "pt"
+      },
+      {
+        "titulo": "Leitura da Fuvest, Sophia de Mello Breyner cantou o Brasil",
+        "link": "https://revistapesquisa.fapesp.br/leitura-da-fuvest-sophia-de-mello-breyner-cantou-o-brasil/",
+        "fonte": "Pesquisa FAPESP",
+        "publicado_em": "2026-11-30T11:57:31.000Z",
+        "resumo": "Poeta portuguesa foi amiga de João Cabral de Melo Neto e dedicou ao país uma seção do livro Geografia",
+        "imagem": "https://revistapesquisa.fapesp.br/wp-content/uploads/2026/11/RPF-poeta-sophia-paginas-2026-11-1140-1.webp",
+        "idioma": "pt"
       }
     ]
   },
   "fontes_ok": {
     "atualidades": 12,
     "podcasts": 12,
-    "super": 52,
+    "super": 53,
     "super_cultura": 3,
     "fapesp": 17,
-    "usp": 11,
+    "usp": 9,
     "conversation": 23,
     "drauzio": 30,
     "sciencedaily": 60,
     "mit": 10,
     "scmp_tech": 32,
     "canaltech": 15,
-    "tecnoblog": 20,
-    "olhardigital": 5,
+    "tecnoblog": 23,
+    "olhardigital": 3,
     "agenciabrasil_cultura": 10,
-    "traducao": "9/9"
+    "traducao": "11/11"
   }
 }
