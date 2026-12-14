@@ -1,48 +1,64 @@
 {
   "slug": "new_york_times",
   "nome": "The New York Times",
-  "edicao": "2026-12-13",
-  "gerado_em": "2026-12-14T00:12:53.671Z",
+  "edicao": "2026-12-14",
+  "gerado_em": "2026-12-14T09:00:01.868Z",
   "artigos": [
     {
-      "id": "new_york_times-2026-12-13-21-01",
-      "titulo": "Ucranianos Capturam Navio de Pesquisa Russo Molchanov",
-      "resumo": "Rússia roubou bilhões da Ucrânia; tentativa de recuperar parte dos recursos",
+      "id": "new_york_times-2026-12-14-06-01",
+      "titulo": "Terremoto mata dezenas no noroeste da China",
+      "resumo": "Resgatadores enfrentaram condições geladas após terremoto de magnitude 5,4",
+      "imagem": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-china-quake-zkgm/14int-china-quake-zkgm-mediumSquareAt3X.jpg",
+      "link": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+      "publicado_em": "2026-12-14T06:25:06.000Z"
+    },
+    {
+      "id": "new_york_times-2026-12-14-06-02",
+      "titulo": "Ucranianos sequestram professor Molchanov, navio de pesquisa russo",
+      "resumo": "Rússia teria roubado bilhões da Ucrânia, tentando recuperar parte",
       "imagem": "https://static01.nyt.com/images/2026/12/13/multimedia/13arctic-ship-01-lcjq/13arctic-ship-01-lcjq-mediumSquareAt3X.jpg",
       "link": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
       "publicado_em": "2026-12-13T12:24:11.000Z"
     },
     {
-      "id": "new_york_times-2026-12-13-21-02",
-      "titulo": "Eisenkot Trabalha em Israel Enquanto Protestos Eclodem",
-      "resumo": "Novo primeiro-ministro promete reparar divisões internas",
+      "id": "new_york_times-2026-12-14-06-03",
+      "titulo": "Eisenkot trabalha em Israel enquanto protestos eruptam",
+      "resumo": "Novo primeiro-ministro promete reparar divisões internas do país",
       "imagem": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-Israel-Government-mgtp/13int-Israel-Government-mgtp-mediumSquareAt3X.jpg",
       "link": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
-      "publicado_em": "2026-12-13T19:47:40.000Z"
+      "publicado_em": "2026-12-13T19:47:41.000Z"
     },
     {
-      "id": "new_york_times-2026-12-13-21-03",
-      "titulo": "Explosões em Fábrica na Sérvia Seguem Padrão de Caos",
-      "resumo": "Investigadores ainda não identificaram causa das explosões",
-      "imagem": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-serbia-explosions-cqpt/13int-serbia-explosions-cqpt-mediumSquareAt3X.jpg",
-      "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
-      "publicado_em": "2026-12-13T20:46:43.000Z"
+      "id": "new_york_times-2026-12-14-06-04",
+      "titulo": "Visões de apocalipse para vizinhos de fábrica de explosivos que explodiu",
+      "resumo": "",
+      "imagem": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-serbia-explosion-WTK-01-ljhm/13int-serbia-explosion-WTK-01-ljhm-mediumSquareAt3X.jpg",
+      "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html",
+      "publicado_em": "2026-12-14T08:35:40.000Z"
     },
     {
-      "id": "new_york_times-2026-12-13-21-04",
-      "titulo": "Canadá e Índia Firmam Acordo Comercial Abrangente",
+      "id": "new_york_times-2026-12-14-06-05",
+      "titulo": "Canadá e Índia firmam acordo comercial abrangente",
       "resumo": "",
       "imagem": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-Canada-Modi-bjhl/12int-Canada-Modi-bjhl-mediumSquareAt3X.jpg",
       "link": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
-      "publicado_em": "2026-12-12T23:22:38.000Z"
+      "publicado_em": "2026-12-12T23:22:39.000Z"
     },
     {
-      "id": "new_york_times-2026-12-13-21-05",
-      "titulo": "Kaliningrado, Exclave Russa, Torna-se Ponto de Conflito com a Europa",
+      "id": "new_york_times-2026-12-14-06-06",
+      "titulo": "Milhares respondem ao chamado de Netanyahu para protestar contra novo governo de Israel",
       "resumo": "",
-      "imagem": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-russia-kaliningrad-plzq/12int-russia-kaliningrad-plzq-mediumSquareAt3X.jpg",
-      "link": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
-      "publicado_em": "2026-12-13T11:03:41.000Z"
+      "imagem": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-israel-protest-topart-01-lqvp/12int-israel-protest-topart-01-lqvp-mediumSquareAt3X.jpg",
+      "link": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
+      "publicado_em": "2026-12-13T10:01:04.000Z"
+    },
+    {
+      "id": "new_york_times-2026-12-14-06-07",
+      "titulo": "Rússia pretende intensificar ataques de sabotagem na Europa, chefe de defesa do Reino Unido alerta",
+      "resumo": "",
+      "imagem": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-uk-russia-01-vglt/13int-uk-russia-01-vglt-mediumSquareAt3X.jpg",
+      "link": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
+      "publicado_em": "2026-12-14T00:01:05.000Z"
     }
   ]
 }
