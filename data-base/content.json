@@ -1,202 +1,33 @@
 {
   "nome": "Intelecto News",
-  "atualizado_em": "2026-12-13T20:33:00-03:00",
+  "atualizado_em": "2026-12-13T21:13:00-03:00",
   "edicao": "2026-12-13",
   "itens_urgentes": {},
   "capa": {
     "categoria_nome": "O que marcou o dia?",
-    "titulo": "Cúpula do G20 reúne líderes enquanto crises regionais permanecem à margem",
-    "subtitulo": "Coberturas ocidentais focam nas negociações de alto nível, enquanto veículos de outras regiões destacam conflitos na Ucrânia e explosões na Sérvia",
-    "resumo": "A agenda do dia foi dominada pela reunião do G20, com diversas manchetes descrevendo a presença de líderes como o presidente dos EUA, Donald Trump, e o primeiro‑ministro israelense Gadi Eisenkot, além da participação virtual do presidente russo Vladimir Putin. O The Hindu relata a visita do primeiro‑ministro indiano Narendra Modi a Miami para encontros bilaterais, enquanto o The Straits Times destaca a recusa britânica de financiar a BBC por meio de taxa adicional e a promessa de denunciar Putin no G20. A cobertura ocidental enfatiza a diplomacia e as questões econômicas, como a taxa de licença da BBC, sem mencionar conflitos armados. Em contraste, a RT traz à tona a tensão na Ucrânia, citando a captura de um navio de pesquisa russo por ucranianos e a decisão da Polônia de bloquear a adesão da Ucrânia à UE, além de relatar ataques dos houthis na Arábia Saudita. A AfricaNews relata bombardeios russos em hospitais ucranianos, mostrando que a guerra continua sendo um ponto de atenção em veículos fora do eixo ocidental. Outro tema recorrente foi a explosão em fábrica de munições na Sérvia, coberta por fontes como o SMH, France 24, CGTN e o The Sydney Morning Herald, que detalham mortes e feridos, mas recebem pouca atenção nas análises de política internacional. Essa disparidade evidencia como a mesma data pode ser interpretada de formas distintas: enquanto a imprensa ocidental privilegia a diplomacia do G20, outras redes dão destaque a conflitos em curso e desastres locais. O leitor é convidado a comparar esses olhares para entender a complexidade da agenda global.",
+    "titulo": "Explosões em fábrica sérvia dominam a agenda internacional",
+    "subtitulo": "Enquanto ocidentais destacam a tragédia humana, veículos russos e chineses focam em números de vítimas e impactos regionais",
+    "resumo": "A série de explosões em uma fábrica de munições na Sérvia foi o tema mais recorrente entre as manchetes analisadas, aparecendo em veículos de diferentes blocos geopolíticos. O New York Times relata a morte de 11 pessoas e centenas de feridos, enfatizando a dimensão humana da tragédia. O Sydney Morning Herald repete a mesma informação, acrescentando detalhes sobre a extensão dos danos e a resposta das autoridades locais. A France 24, embora mencione o número crescente de mortos, destaca a necessidade de investigação das causas técnicas. O CGTN, por sua vez, limita-se a apresentar os números de vítimas – onze mortos e 1.772 feridos – sem aprofundar nas consequências políticas. Já o RT não traz uma manchete direta sobre o incidente, mas inclui um título sobre o lançamento de ICBMs russos, indicando que a cobertura russa está focada em questões de segurança nacional. Essa divergência de enfoque revela como cada bloco prioriza diferentes aspectos: a imprensa ocidental enfatiza o sofrimento das vítimas e a necessidade de respostas governamentais, enquanto a mídia russa e chinesa tratam o evento como um dado estatístico dentro de um panorama mais amplo de segurança. Além das explosões, outros temas apareceram de forma pontual: o G20, com líderes mundiais reunidos sob a presidência de Trump, foi mencionado pelo The Straits Times, The Hindu e Al Jazeera, cada um ressaltando a participação de Putin via Zoom ou a agenda de cooperação. A Rússia anunciou a entrada em serviço operacional do míssil ICBM Sarmat, coberta exclusivamente pela RT, que usa linguagem de reforço da capacidade estratégica. Por fim, a crise humanitária na Ucrânia – ataque a hospital em Zaporizhzhia – aparece apenas em Africanews, indicando que a cobertura da guerra ucraniana está ausente nos demais veículos analisados. Essa distribuição evidencia lacunas na atenção da grande imprensa ocidental a conflitos fora do foco euro‑americano. O leitor é convidado a comparar esses diferentes olhares para compreender como a mesma realidade pode ser moldada por narrativas distintas.",
     "fonte": "Intelecto News · Redação",
-    "publicado_em": "2026-12-13T20:33:00-03:00",
+    "publicado_em": "2026-12-13T21:13:00-03:00",
     "link": null,
     "imagem": null
   },
   "temas_principais": [
     {
-      "tema": "G20",
-      "descricao": "Encontro de líderes mundiais em Miami, com foco em economia, segurança e diplomacia",
-      "divergencia_de_enquadramento": "Al Jazeera destaca a presença de Lula, Xi, Carney e Sheinbaum, enfatizando alianças sul‑sul; The Hindu foca na visita de Modi e na segurança reforçada; The Straits Times relata a recusa britânica de financiar a BBC e a promessa de denunciar Putin, centrando-se em questões de mídia e segurança; outras fontes ocidentais tratam o G20 como palco de negociações econômicas, enquanto a cobertura russa não menciona o encontro.",
-      "impacto": "Discussões sobre financiamento da BBC e possíveis sanções ao Kremlin foram citadas nas manchetes",
-      "n_veiculos": 3,
-      "n_analisados": 11,
-      "fontes_que_cobriram": [
-        "aj",
-        "hindu",
-        "st"
-      ],
-      "sem_manchete_sobre_o_tema": [
-        "new_york_times",
-        "the_guardian",
-        "rt",
-        "smh",
-        "f24",
-        "afn",
-        "infobae",
-        "cgtn"
-      ],
-      "manchetes_por_veiculo": [
-        {
-          "slug": "aj",
-          "nome": "Al Jazeera",
-          "manchetes": [
-            {
-              "titulo": "Lula se reúne com Xi, Carney e Sheinbaum no G20 de Trump",
-              "link": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "slug": "hindu",
-          "nome": "The Hindu",
-          "manchetes": [
-            {
-              "titulo": "PM Modi visita Miami para reunião bilateral com chanceler alemão Friedrich Merz",
-              "link": "https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece"
-            },
-            {
-              "titulo": "PM Modi chega a Miami para reunião do G20, Trump também se reúne em paralelo",
-              "link": "https://www.thehindu.com/news/international/pm-modi-arrives-in-miami-for-g20-meeting-trump-tete-a-tete-also-on-cards/article71811807.ece"
-            },
-            {
-              "titulo": "Miami reforça segurança enquanto líderes mundiais se reúnem no G20",
-              "link": "https://www.thehindu.com/news/international/miami-steps-up-security-as-world-leaders-gather-for-g20-summit/article71811833.ece"
-            }
-          ]
-        },
-        {
-          "slug": "st",
-          "nome": "The Straits Times",
-          "manchetes": [
-            {
-              "titulo": "Líderes mundiais chegam ao G20 organizado por Trump, Putin participa via Zoom",
-              "link": "https://www.straitstimes.com/world/united-states/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom"
-            },
-            {
-              "titulo": "Primeiro-ministro britânico promete denunciar Putin sobre Ucrânia no G20",
-              "link": "https://www.straitstimes.com/world/europe/uks-burnham-vows-to-call-out-putin-over-ukraine-at-g20"
-            },
-            {
-              "titulo": "Reino Unido faz lobby junto à OTAN para ampliar definição de gastos com defesa",
-              "link": "https://www.straitstimes.com/world/europe/britain-lobbies-nato-to-broaden-definition-of-defence-spending-ft-reports"
-            }
-          ]
-        }
-      ],
-      "atencao": [
-        {
-          "fonte": "Wikipédia",
-          "artigo": "G20",
-          "artigo_original": "G20",
-          "data": "2026-12-12",
-          "visualizacoes_dia": 7170,
-          "media_dias_anteriores": 4308,
-          "variacao_pct": 66,
-          "link": "https://pt.wikipedia.org/wiki/G20"
-        },
-        {
-          "fonte": "Wikipédia",
-          "artigo": "Relações internacionais",
-          "artigo_original": "International relations",
-          "data": "2026-12-12",
-          "visualizacoes_dia": 267,
-          "media_dias_anteriores": 360,
-          "variacao_pct": -26,
-          "link": "https://pt.wikipedia.org/wiki/Rela%C3%A7%C3%B5es_internacionais"
-        }
-      ]
-    },
-    {
-      "tema": "Conflito na Ucrânia",
-      "descricao": "Continuação da guerra com incidentes militares e diplomáticos",
-      "divergencia_de_enquadramento": "NYT relata a captura de um navio de pesquisa russo pelos ucranianos, apresentando a ação como vitória; RT enfatiza a decisão da Polônia de bloquear a adesão da Ucrânia à UE, sugerindo resistência ocidental; Africanews descreve bombardeios russos em hospitais e indústrias, focando no impacto humanitário.",
-      "impacto": "Sanções e bloqueios de adesão à UE são mencionados como repercussões políticas",
-      "n_veiculos": 3,
+      "tema": "Explosões na Sérvia",
+      "descricao": "Fábrica de munições explode, causando dezenas de mortos e milhares de feridos, gerando preocupação sobre segurança industrial na região dos Bálcãs.",
+      "divergencia_de_enquadramento": "A imprensa ocidental (NYT, SMH, France24) enfatiza o número de vítimas, o sofrimento das famílias e a necessidade de investigação; o CGTN apresenta apenas os números de mortos e feridos sem análise adicional; a RT não cobre o evento, focando em questões militares russas.",
+      "impacto": "A tragédia pode pressionar autoridades sérvias a rever normas de segurança industrial e afetar cadeias de suprimentos de munições na região.",
+      "n_veiculos": 4,
       "n_analisados": 11,
       "fontes_que_cobriram": [
         "new_york_times",
-        "rt",
-        "afn"
-      ],
-      "sem_manchete_sobre_o_tema": [
-        "the_guardian",
-        "st",
-        "smh",
-        "f24",
-        "aj",
-        "hindu",
-        "infobae",
-        "cgtn"
-      ],
-      "manchetes_por_veiculo": [
-        {
-          "slug": "new_york_times",
-          "nome": "The New York Times",
-          "manchetes": [
-            {
-              "titulo": "Ucranianos Capturam Navio de Pesquisa Russo Molchanov",
-              "link": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html"
-            }
-          ]
-        },
-        {
-          "slug": "rt",
-          "nome": "Russia Today",
-          "manchetes": [
-            {
-              "titulo": "Polônia bloqueia negociações de adesão da Ucrânia à UE",
-              "link": "https://rt-english.com/news/650087-poland-ukraine-eu-framers/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
-            }
-          ]
-        },
-        {
-          "slug": "afn",
-          "nome": "Africanews",
-          "manchetes": [
-            {
-              "titulo": "Ucrânia: Ataques russos atingem hospital em Zaporizhzhia e local industrial na região de Chernihiv",
-              "link": "http://www.africanews.com/2026/12/13/ukraine-russian-strikes-hit-a-hospital-in-zaporizhzhia-and-an-industrial-site-in-chernihiv/"
-            }
-          ]
-        }
-      ],
-      "atencao": [
-        {
-          "fonte": "Wikipédia",
-          "artigo": "Guerra Russo-Ucraniana",
-          "artigo_original": "Russia–Ukraine war",
-          "data": "2026-12-12",
-          "visualizacoes_dia": 0,
-          "media_dias_anteriores": 1,
-          "variacao_pct": -100,
-          "link": "https://pt.wikipedia.org/wiki/Guerra_Russo-Ucraniana"
-        },
-        {
-          "fonte": "Wikipédia",
-          "artigo": "Ucrânia",
-          "artigo_original": "Ukraine",
-          "data": "2026-12-12",
-          "visualizacoes_dia": 5045,
-          "media_dias_anteriores": 5546,
-          "variacao_pct": -9,
-          "link": "https://pt.wikipedia.org/wiki/Ucr%C3%A2nia"
-        }
-      ]
-    },
-    {
-      "tema": "Explosão na Sérvia",
-      "descricao": "Acidente em fábrica de munições que causou dezenas de mortos e feridos",
-      "divergencia_de_enquadramento": "SMH e France 24 descrevem o número de vítimas e a gravidade do desastre; CGTN relata o evento de forma factual, sem adjetivação; todas as fontes mantêm foco nos danos humanos, sem ligar o incidente a questões políticas.",
-      "n_veiculos": 3,
-      "n_analisados": 11,
-      "fontes_que_cobriram": [
         "smh",
         "f24",
         "cgtn"
       ],
       "sem_manchete_sobre_o_tema": [
-        "new_york_times",
         "the_guardian",
         "rt",
         "st",
@@ -207,20 +38,22 @@
       ],
       "manchetes_por_veiculo": [
         {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Explosões em Fábrica na Sérvia Seguem Padrão de Caos",
+              "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html"
+            }
+          ]
+        },
+        {
           "slug": "smh",
           "nome": "The Sydney Morning Herald (SMH)",
           "manchetes": [
             {
-              "titulo": "Explosão em fábrica de explosivos na Sérvia mata 11",
+              "titulo": "Explosão na fábrica de explosivos na Sérvia mata 11",
               "link": "https://www.smh.com.au/world/at-least-11-killed-in-serbia-explosion-20261213-p61lzn.html?ref=rss&utm_medium=rss&utm_source=rss_world"
-            },
-            {
-              "titulo": "Vídeo aéreo mostra danos após explosão na Sérvia",
-              "link": "https://www.smh.com.au/world/aerial-video-shows-damage-in-serbia-after-an-explosion-kills-at-least-11-20261213-p61m27.html?ref=rss&utm_medium=rss&utm_source=rss_world"
-            },
-            {
-              "titulo": "Explosões em fábrica de explosivos na Sérvia causam mortes",
-              "link": "https://www.smh.com.au/world/europe/huge-blast-at-serbian-explosives-factory-injures-many-forcing-evacuations-20261212-p61lyz.html?ref=rss&utm_medium=rss&utm_source=rss_world"
             }
           ]
         },
@@ -252,8 +85,8 @@
           "artigo_original": "Serbia",
           "data": "2026-12-12",
           "visualizacoes_dia": 39554,
-          "media_dias_anteriores": 4337,
-          "variacao_pct": 812,
+          "media_dias_anteriores": 4318,
+          "variacao_pct": 816,
           "link": "https://pt.wikipedia.org/wiki/S%C3%A9rvia"
         },
         {
@@ -267,41 +100,114 @@
           "link": "https://pt.wikipedia.org/wiki/Acidente_de_trabalho"
         }
       ]
-    }
-  ],
-  "temas_subcobertos": [
+    },
     {
-      "tema": "Eritreia e proibição de vistos do Reino Unido",
-      "por_que_importa": "A medida afeta a mobilidade de migrantes e tem implicações de direitos humanos, mas aparece apenas em manchetes do The Guardian, sem cobertura em outras fontes analisadas.",
-      "n_veiculos": 1,
+      "tema": "G20 sob presidência de Trump",
+      "descricao": "Líderes mundiais se reúnem ao G20, com Putin participando via Zoom, enquanto questões de comércio e segurança são debatidas.",
+      "divergencia_de_enquadramento": "The Straits Times destaca a presença virtual de Putin; The Hindu enfatiza a chegada de líderes ao G20; Al Jazeera menciona a reunião de Lula com Xi e outros líderes, sublinhando a diplomacia sul‑global.",
+      "impacto": "As decisões do G20 podem influenciar acordos comerciais e políticas de segurança internacional.",
+      "n_veiculos": 3,
       "n_analisados": 11,
       "fontes_que_cobriram": [
-        "the_guardian"
+        "st",
+        "hindu",
+        "aj"
       ],
       "sem_manchete_sobre_o_tema": [
         "new_york_times",
+        "the_guardian",
         "rt",
-        "st",
         "smh",
         "f24",
-        "aj",
-        "hindu",
         "afn",
         "infobae",
         "cgtn"
       ],
       "manchetes_por_veiculo": [
         {
-          "slug": "the_guardian",
-          "nome": "The Guardian",
+          "slug": "st",
+          "nome": "The Straits Times",
           "manchetes": [
             {
-              "titulo": "Eritreia condena proibição de vistos do Reino Unido após conflito sobre retorno de migrantes",
-              "link": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns"
-            },
+              "titulo": "Líderes mundiais chegam ao G20 hospedado por Trump, Putin participará via Zoom",
+              "link": "https://www.straitstimes.com/world/united-states/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom"
+            }
+          ]
+        },
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
             {
-              "titulo": "Reino Unido proíbe todos os eritreus de visitar o país em movimento sem precedentes",
-              "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
+              "titulo": "Líderes mundiais chegam ao G20 organizado por Trump, Putin participa via Zoom",
+              "link": "https://www.thehindu.com/news/international/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom/article71811961.ece"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Lula se reúne com Xi, Carney e Sheinbaum no G20 de Trump",
+              "link": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20?traffic_source=rss"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "G20",
+          "artigo_original": "G20",
+          "data": "2026-12-12",
+          "visualizacoes_dia": 7170,
+          "media_dias_anteriores": 4536,
+          "variacao_pct": 58,
+          "link": "https://pt.wikipedia.org/wiki/G20"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Donald Trump",
+          "artigo_original": "Donald Trump",
+          "data": "2026-12-12",
+          "visualizacoes_dia": 23716,
+          "media_dias_anteriores": 25259,
+          "variacao_pct": -6,
+          "link": "https://pt.wikipedia.org/wiki/Donald_Trump"
+        }
+      ]
+    }
+  ],
+  "temas_subcobertos": [
+    {
+      "tema": "Ataques a hospitais ucranianos",
+      "por_que_importa": "A violência contra infraestrutura civil na Ucrânia continua gerando crises humanitárias, mas aparece apenas em Africanews entre as fontes analisadas.",
+      "n_veiculos": 1,
+      "n_analisados": 11,
+      "fontes_que_cobriram": [
+        "afn"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "st",
+        "smh",
+        "f24",
+        "aj",
+        "hindu",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "Ucrânia: Ataques russos atingem hospital em Zaporizhzhia e local industrial na região de Chernihiv",
+              "link": "http://www.africanews.com/2026/12/13/ukraine-russian-strikes-hit-a-hospital-in-zaporizhzhia-and-an-industrial-site-in-chernihiv/"
             }
           ]
         }
@@ -309,33 +215,33 @@
       "atencao": []
     },
     {
-      "tema": "Ataques dos Houthis na Arábia Saudita",
-      "por_que_importa": "Os ataques a alvos estratégicos sauditas têm repercussões regionais de segurança, porém são mencionados somente pela RT.",
+      "tema": "Conflito no Sudão",
+      "por_que_importa": "O uso de drones e o aumento de baixas civis no Sudão são mencionados apenas em Africanews, indicando baixa visibilidade nos demais veículos.",
       "n_veiculos": 1,
       "n_analisados": 11,
       "fontes_que_cobriram": [
-        "rt"
+        "afn"
       ],
       "sem_manchete_sobre_o_tema": [
         "new_york_times",
         "the_guardian",
+        "rt",
         "st",
         "smh",
         "f24",
         "aj",
         "hindu",
-        "afn",
         "infobae",
         "cgtn"
       ],
       "manchetes_por_veiculo": [
         {
-          "slug": "rt",
-          "nome": "Russia Today",
+          "slug": "afn",
+          "nome": "Africanews",
           "manchetes": [
             {
-              "titulo": "Houthi afirma ataques a cinco alvos na Arábia Saudita, incluindo porto e oleoduto",
-              "link": "https://rt-english.com/news/650094-houthi-attack-saudi-port-oil-pipeline/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+              "titulo": "Uso de drones aumenta baixas civis enquanto guerra no Sudão continua",
+              "link": "http://www.africanews.com/2026/12/13/drone-use-drives-up-civilian-casualities-as-sudan-war-rages-on/"
             }
           ]
         }
@@ -398,21 +304,21 @@
   "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 11 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
   "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
   "uso_tokens": {
-    "total": 17606,
-    "editor": 5919,
+    "total": 17442,
+    "editor": 5883,
     "por_fonte": {
-      "new_york_times": 1007,
-      "the_guardian": 996,
-      "rt": 1163,
-      "st": 874,
-      "smh": 989,
-      "f24": 871,
+      "new_york_times": 930,
+      "the_guardian": 906,
+      "rt": 880,
+      "st": 775,
+      "smh": 946,
+      "f24": 881,
       "aj": 793,
-      "hindu": 1032,
-      "afn": 928,
-      "infobae": 1078,
-      "cgtn": 719,
-      "brasil": 1237
+      "hindu": 821,
+      "afn": 950,
+      "infobae": 1714,
+      "cgtn": 728,
+      "brasil": 1235
     }
   }
 }
