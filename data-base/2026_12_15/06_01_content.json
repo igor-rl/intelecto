@@ -1,0 +1,621 @@
+{
+  "nome": "Intelecto News",
+  "atualizado_em": "2026-12-15T06:01:00-03:00",
+  "edicao": "2026-12-15",
+  "itens_urgentes": {},
+  "capa": {
+    "categoria_nome": "O que marcou o dia?",
+    "titulo": "Cúpula do G20 domina a agenda global, enquanto conflitos regionais permanecem à margem",
+    "subtitulo": "Ocidente, Rússia e Ásia apresentam narrativas distintas sobre o encontro de líderes, ao passo que crises como a guerra na Ucrânia e o terremoto na China recebem cobertura limitada",
+    "resumo": "A reunião do G20, realizada em Miami, foi o ponto de convergência das manchetes de quase todos os veículos analisados. A imprensa ocidental – The Guardian, The New York Times, The Straits Times, SMH e Deutsche Welle – enfatiza a agenda de inteligência artificial, acordos comerciais e a presença de Xi Jinping, destacando a tentativa de alinhar políticas econômicas e tecnológicas. O South China Morning Post, por sua vez, relata os apertos de mão entre Xi e o ministro japonês Takachi, sublinhando a diplomacia asiática dentro do fórum. A cobertura russa, representada pela RT, traz o discurso de Putin no G20, lembrando a necessidade de paz na Ucrânia e alertando para riscos nucleares, enquanto o Moscow Times relata a defesa da invasão como “autodeterminação”. Essa divergência evidencia como cada bloco enquadra o mesmo evento: como oportunidade de cooperação ou como palco de confrontos geopolíticos. \nAlém do G20, a guerra na Ucrânia aparece em poucos títulos, sobretudo nos veículos ligados à Rússia (RT, Moscow Times) e na Deutsche Welle, que menciona críticas de Merz ao Kremlin. As manchetes ocidentais focam mais nas negociações de troca de prisioneiros e nas declarações de Zelensky, sem aprofundar as consequências econômicas. \nOutros temas recebem atenção restrita. O terremoto no noroeste da China, que matou ao menos 62 pessoas, foi noticiado apenas pelo New York Times e pelo Guardian, sem repercussão nas demais fontes, indicando um ponto cego da cobertura internacional. Da mesma forma, a investigação sobre o ataque de 7 de outubro em Israel aparece nos jornais norte‑americanos e australianos, mas não nos veículos asiáticos ou russos. Incidentes no Estreito de Hormuz – envolvendo um navio de LNG do Qatar, marinheiros indianos desaparecidos e um incêndio em petroleiros iranianos – foram citados por RT, Al Jazeera e CGTN, mas ausentes nos meios ocidentais. \nO panorama revela que, embora o G20 seja universalmente abordado, a ênfase varia conforme interesses regionais, enquanto crises prolongadas como a guerra na Ucrânia ou desastres naturais recebem cobertura fragmentada. Essa pluralidade de olhares convida o leitor a comparar as narrativas e perceber quais assuntos permanecem à margem da atenção global.",
+    "fonte": "Intelecto News · Redação",
+    "publicado_em": "2026-12-15T06:01:00-03:00",
+    "link": null,
+    "imagem": null
+  },
+  "temas_principais": [
+    {
+      "tema": "Cúpula do G20",
+      "descricao": "Encontro de líderes mundiais focado em IA, comércio e segurança, com presença de Xi Jinping e Trump.",
+      "divergencia_de_enquadramento": "Mídia ocidental destaca acordos comerciais, IA e presença de Xi; RT traz discurso de Putin sobre paz na Ucrânia e risco nuclear; Moscow Times defende a invasão da Ucrânia como autodeterminação; CGTN enfatiza a cooperação asiática e a ausência da África do Sul no G20.",
+      "impacto": "Discussões sobre IA e comércio podem influenciar políticas tarifárias e investimentos tecnológicos globais.",
+      "n_veiculos": 9,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "scmp",
+        "st",
+        "smh",
+        "dw",
+        "f24",
+        "afn",
+        "infobae",
+        "aj",
+        "hindu"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "mt",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "scmp",
+          "nome": "South China Morning Post",
+          "manchetes": [
+            {
+              "titulo": "Resumo do dia 1 do G20: Xi e Takachi apertam mãos, Jensen Huang não comparece ao jantar",
+              "link": "https://www.scmp.com/news/china/diplomacy/article/3378142/g20-summit-day-1-highlights-xi-takachi-handshake-jensen-huang-skips-dinner-and-more"
+            },
+            {
+              "titulo": "Xi Jinping e Sanae Takaichi apertam mãos no G20",
+              "link": "https://www.scmp.com/news/china/diplomacy/article/3378115/japans-sanae-takaichi-and-chinas-xi-jinping-exchange-handshake-g20-summit"
+            }
+          ]
+        },
+        {
+          "slug": "st",
+          "nome": "The Straits Times",
+          "manchetes": [
+            {
+              "titulo": "Trump pressionará líderes do G20 por mais produção de energia e IA",
+              "link": "https://www.straitstimes.com/world/trump-will-press-g20-leaders-for-more-energy-production-and-make-a-brighter-pitch-for-ai"
+            }
+          ]
+        },
+        {
+          "slug": "smh",
+          "nome": "The Sydney Morning Herald (SMH)",
+          "manchetes": [
+            {
+              "titulo": "Cúpula do G20 foca em inteligência artificial e guerra",
+              "link": "https://www.smh.com.au/world/g20-summit-ruled-by-talks-of-artificial-intelligence-and-war-20261215-p61mpl.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            },
+            {
+              "titulo": "Xi Jinping chega ao G20 em Miami",
+              "link": "https://www.smh.com.au/world/xi-jinping-arrives-at-miami-g20-20261215-p61mir.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            },
+            {
+              "titulo": "Discurso de Anthony Albanese no G20",
+              "link": "https://www.smh.com.au/world/anthony-albaneses-speech-at-g20-20261215-p61mgp.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            }
+          ]
+        },
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "Cúpula do G20: Merz critica Rússia pela guerra na Ucrânia",
+              "link": "https://www.dw.com/en/g20-summit-germany-s-merz-calls-out-russia-over-ukraine-war/live-80214236?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        },
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Líderes do G20 abordarão riscos da IA antes do jantar Trump-Xi",
+              "link": "https://www.france24.com/en/americas/20261215-g20-leaders-to-tackle-ai-risks-ahead-of-trump-xi-dinner"
+            },
+            {
+              "titulo": "Líderes europeus confrontam Putin sobre a guerra na Ucrânia no G20",
+              "link": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit"
+            }
+          ]
+        },
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "Trump recebe líderes do G20 em Palm Beach para jantar formal",
+              "link": "http://www.africanews.com/2026/12/15/us-trump-hosts-g20-leaders-for-formal-banquet-in-palm-beach/"
+            }
+          ]
+        },
+        {
+          "slug": "infobae",
+          "nome": "Infobae (América Latina)",
+          "manchetes": [
+            {
+              "titulo": "Trump convoca líderes do G20 a aumentar produção energética",
+              "link": "https://www.infobae.com/america/mundo/2026/12/15/en-la-segunda-jornada-del-g20-trump-instara-a-los-lideres-mundiales-a-aumentar-la-produccion-energetica-e-impulsar-la-inteligencia-artificial/"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "A ausência da África do Sul prejudica o bloco G20, diz União Africana",
+              "link": "https://www.aljazeera.com/opinions/2026/12/15/why-the-french-left-is-being-demonised?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "G20: acordo com EUA será divisor de águas para 'Viksit Bharat'",
+              "link": "https://www.thehindu.com/news/international/pm-modi-donald-trump-g20-leaders-summit-meet-miami/article71815376.ece"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "G20",
+          "artigo_original": "G20",
+          "data": "2026-12-14",
+          "visualizacoes_dia": 107176,
+          "media_dias_anteriores": 7808,
+          "variacao_pct": 1273,
+          "link": "https://pt.wikipedia.org/wiki/G20"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Inteligência artificial",
+          "artigo_original": "Artificial intelligence",
+          "data": "2026-12-14",
+          "visualizacoes_dia": 14747,
+          "media_dias_anteriores": 12720,
+          "variacao_pct": 16,
+          "link": "https://pt.wikipedia.org/wiki/Intelig%C3%AAncia_artificial"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Comércio internacional",
+          "artigo_original": "International trade",
+          "data": "2026-12-14",
+          "visualizacoes_dia": 165,
+          "media_dias_anteriores": 147,
+          "variacao_pct": 12,
+          "link": "https://pt.wikipedia.org/wiki/Com%C3%A9rcio_internacional"
+        }
+      ]
+    },
+    {
+      "tema": "Guerra na Ucrânia",
+      "descricao": "Conflito em curso entre Rússia e Ucrânia, com foco em trocas de prisioneiros e cessar‑fires.",
+      "divergencia_de_enquadramento": "RT enfatiza a necessidade de paz e alerta nuclear; Moscow Times relata troca de prisioneiros como gesto humanitário e defende a invasão; Deutsche Welle menciona cessar‑fires e críticas ocidentais ao Kremlin.",
+      "impacto": "Trocas de prisioneiros e cessar‑fires afetam negociações de ajuda militar e sanções econômicas.",
+      "n_veiculos": 4,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "rt",
+        "mt",
+        "dw",
+        "f24"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "scmp",
+        "st",
+        "smh",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Esforços de paz na Ucrânia, riscos de guerra nuclear e turbulência econômica: principais conclusões da fala de Putin no G20",
+              "link": "https://rt-english.com/news/650116-putin-g20-summit-address/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        },
+        {
+          "slug": "mt",
+          "nome": "The Moscow Times",
+          "manchetes": [
+            {
+              "titulo": "Rússia e Ucrânia realizarão grande troca de prisioneiros de guerra na Bielorrússia",
+              "link": "https://www.themoscowtimes.com/2026/12/15/russia-and-ukraine-to-hold-major-pow-exchange-in-belarus-this-week-a812524"
+            },
+            {
+              "titulo": "Zelensky pede aos aliados que não ignorem os ataques intensificados da Rússia na Ucrânia",
+              "link": "https://www.themoscowtimes.com/2026/12/13/ukraines-zelensky-urges-allies-not-to-ignore-intensifying-russian-attacks-a812515"
+            }
+          ]
+        },
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "Rússia confirma três cessar-fires de Natal e Ano Novo na Ucrânia",
+              "link": "https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        },
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Líderes europeus confrontam Putin sobre a guerra na Ucrânia no G20",
+              "link": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Guerra Russo-Ucraniana",
+          "artigo_original": "Russia–Ukraine war",
+          "data": "2026-12-14",
+          "visualizacoes_dia": 2,
+          "media_dias_anteriores": 1,
+          "variacao_pct": 100,
+          "link": "https://pt.wikipedia.org/wiki/Guerra_Russo-Ucraniana"
+        }
+      ]
+    },
+    {
+      "tema": "Investigação do ataque de 7 de outubro em Israel",
+      "descricao": "Comissão de inquérito analisa decisões de segurança após o ataque de Hamas.",
+      "divergencia_de_enquadramento": "NYT e SMH focam na investigação interna; DW menciona aprovação do novo governo israelense para o inquérito.",
+      "n_veiculos": 3,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "smh",
+        "dw"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Israel inicia investigação sobre o 7 de outubro, incluindo ações de Netanyahu",
+              "link": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html"
+            }
+          ]
+        },
+        {
+          "slug": "smh",
+          "nome": "The Sydney Morning Herald (SMH)",
+          "manchetes": [
+            {
+              "titulo": "Comissão de Inquérito sobre o Ataque de 7 de Outubro em Israel",
+              "link": "https://www.smh.com.au/world/middle-east/what-to-know-about-israel-s-new-commission-of-inquiry-into-the-october-7-attack-20261215-p61mg0.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            }
+          ]
+        },
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "Novo governo de Israel aprova investigação sobre ataques de Hamas",
+              "link": "https://www.dw.com/en/israel-s-new-government-approves-inquiry-into-october-7-hamas-attacks/a-80225193?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Guerra de Gaza",
+          "artigo_original": "2023 Israel–Hamas war",
+          "data": "2026-12-14",
+          "visualizacoes_dia": 26,
+          "media_dias_anteriores": 28,
+          "variacao_pct": -7,
+          "link": "https://pt.wikipedia.org/wiki/Guerra_de_Gaza"
+        }
+      ]
+    },
+    {
+      "tema": "Incidentes no Estreito de Hormuz",
+      "descricao": "Vários eventos envolvendo navios e ataques na região estratégica do Oriente Médio.",
+      "divergencia_de_enquadramento": "RT relata desaparecimento de marinheiros indianos e ataque saudita no Iêmen; Al Jazeera cobre acidente com navio de LNG do Qatar; CGTN relata incêndio em petroleiros iranianos; RT também destaca ataque saudita contra Houthis.",
+      "n_veiculos": 3,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "rt",
+        "aj",
+        "cgtn"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "hindu",
+        "afn",
+        "infobae"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Dois marinheiros indianos desaparecem após ataque ao navio no Estreito de Hormuz",
+              "link": "https://rt-english.com/india/650139-indian-sailors-missing-hormuz/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            },
+            {
+              "titulo": "Ataque aéreo da Arábia Saudita mata sete em hospital no Iêmen – Houthis",
+              "link": "https://rt-english.com/news/650168-saudi-airstrike-kills-seven-houthi-hospital/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Carro de LNG do Qatar atingido por objeto não identificado no Estreito de Hormuz",
+              "link": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "slug": "cgtn",
+          "nome": "CGTN (China)",
+          "manchetes": [
+            {
+              "titulo": "Irã relata incêndio em três petroleiros no Estreito de Hormuz após colisão com minas",
+              "link": "https://news.cgtn.com/news/2026-12-15/Iran-say-3-more-oilers-ablaze-in-Strait-of-Hormuz-after-hitting-mines-1SSTBUQa9e8/p.html"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Estreito de Ormuz",
+          "artigo_original": "Strait of Hormuz",
+          "data": "2026-12-14",
+          "visualizacoes_dia": 1040,
+          "media_dias_anteriores": 1090,
+          "variacao_pct": -5,
+          "link": "https://pt.wikipedia.org/wiki/Estreito_de_Ormuz"
+        }
+      ]
+    },
+    {
+      "tema": "Terremoto na China",
+      "descricao": "Sismo no noroeste da China deixa pelo menos 62 mortos.",
+      "divergencia_de_enquadramento": "NYT relata o número de vítimas e a resposta de resgate; Guardian destaca as condições de frio extremo para os socorristas.",
+      "n_veiculos": 2,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "the_guardian"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Terremoto na China Noroeste mata pelo menos 62 pessoas",
+              "link": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html"
+            }
+          ]
+        },
+        {
+          "slug": "the_guardian",
+          "nome": "The Guardian",
+          "manchetes": [
+            {
+              "titulo": "Terremoto na China mata pelo menos 62, resgatadores buscam sobreviventes em temperaturas subzero",
+              "link": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    }
+  ],
+  "temas_subcobertos": [
+    {
+      "tema": "Emergência médica na Coreia do Sul",
+      "por_que_importa": "Problemas no novo sistema de triagem podem afetar a resposta a emergências de saúde em um país tecnologicamente avançado.",
+      "n_veiculos": 1,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "new_york_times"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Chamadas de Emergência na Coreia do Sul ainda não chegam aos pacientes",
+              "link": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    },
+    {
+      "tema": "Violência sexual na RDC",
+      "por_que_importa": "A escalada de abusos sexuais tem implicações graves de direitos humanos e estabilidade regional.",
+      "n_veiculos": 1,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "the_guardian"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "the_guardian",
+          "nome": "The Guardian",
+          "manchetes": [
+            {
+              "titulo": "Sobreviventes lutam por ajuda enquanto violência sexual aumenta na RDC",
+              "link": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    }
+  ],
+  "fontes": [
+    {
+      "slug": "new_york_times",
+      "nome": "The New York Times"
+    },
+    {
+      "slug": "the_guardian",
+      "nome": "The Guardian"
+    },
+    {
+      "slug": "rt",
+      "nome": "Russia Today"
+    },
+    {
+      "slug": "scmp",
+      "nome": "South China Morning Post"
+    },
+    {
+      "slug": "st",
+      "nome": "The Straits Times"
+    },
+    {
+      "slug": "mt",
+      "nome": "The Moscow Times"
+    },
+    {
+      "slug": "smh",
+      "nome": "The Sydney Morning Herald (SMH)"
+    },
+    {
+      "slug": "dw",
+      "nome": "Deutsche Welle"
+    },
+    {
+      "slug": "f24",
+      "nome": "France 24"
+    },
+    {
+      "slug": "aj",
+      "nome": "Al Jazeera"
+    },
+    {
+      "slug": "hindu",
+      "nome": "The Hindu"
+    },
+    {
+      "slug": "afn",
+      "nome": "Africanews"
+    },
+    {
+      "slug": "infobae",
+      "nome": "Infobae (América Latina)"
+    },
+    {
+      "slug": "cgtn",
+      "nome": "CGTN (China)"
+    }
+  ],
+  "fontes_brasil": [
+    {
+      "slug": "brasil",
+      "nome": "Brasil"
+    }
+  ],
+  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 14 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
+  "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
+  "uso_tokens": {
+    "total": 21234,
+    "editor": 7182,
+    "por_fonte": {
+      "new_york_times": 927,
+      "the_guardian": 864,
+      "rt": 878,
+      "scmp": 869,
+      "st": 817,
+      "mt": 847,
+      "smh": 897,
+      "dw": 970,
+      "f24": 982,
+      "aj": 946,
+      "hindu": 944,
+      "afn": 873,
+      "infobae": 1058,
+      "cgtn": 881,
+      "brasil": 1299
+    }
+  }
+}
