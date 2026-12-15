@@ -1,11 +1,110 @@
 {
   "slug": "brasil",
   "nome": "Brasil",
-  "edicao": "2026-12-14",
-  "gerado_em": "2026-12-14T09:00:59.960Z",
+  "edicao": "2026-12-15",
+  "gerado_em": "2026-12-15T09:01:01.164Z",
   "artigos": [
     {
-      "id": "brasil-2026-12-14-06-01",
+      "id": "brasil-2026-12-15-06-01",
+      "titulo": "Dólar sobe 0,40% e fecha a R$ 5,77 com pressão externa",
+      "resumo": "O dólar fechou em alta nesta segunda-feira (14), acompanhando a valorização da moeda estadunidense no mercado internacional. A bolsa brasileira teve mais um pregão de perdas, pressionada principalment...",
+      "imagem": "https://imagens.ebc.com.br/Thsrc1ErYS-NQJw33qt7dWKt4h0=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/dolar_moeda_0803221206.jpg?itok=NR5wYB3s",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa",
+      "publicado_em": "2026-12-14T22:44:00.000Z",
+      "fonte": "Agência Brasil"
+    },
+    {
+      "id": "brasil-2026-12-15-06-02",
+      "titulo": "Setor de livros movimentou R$ 4 bi de massa salarial em 2025, diz CBL",
+      "resumo": "A segunda edição do estudo Relevância e Impacto do Setor do Livro no Brasil, divulgada pela Câmara Brasileira do Livro (CBL), mostrou que o setor editorial e livreiro gerava 73.818 empregos formais at...",
+      "imagem": "https://imagens.ebc.com.br/v9FUGJ4_p7QcYdorZkTqz22XZcA=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/09/04/_int0121_0.jpg?itok=3D3ukqic",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-de-livros-movimentou-r-4-bi-de-massa-salarial-em-2025-diz-cbl",
+      "publicado_em": "2026-12-14T22:07:00.000Z",
+      "fonte": "Agência Brasil"
+    },
+    {
+      "id": "brasil-2026-12-15-06-03",
+      "titulo": "Lei da Dosimetria pode reduzir em mais da metade as penas de dois em cada três condenados no STF",
+      "resumo": "A Lei da Dosimetria pode reduzir em mais da metade as penas de 65,6% dos condenados por envolvimento nos atos de 8 de Janeiro e na trama golpista, o equivalente a cerca de dois em cada três casos, no ...",
+      "imagem": "https://www.estadao.com.br/resizer/v2/BQUA2IX445IG3P7O4WRPYAYHRY.jpg?auth=a50d0a3e25563c6fc83f6de0dcfb15330ad98d877535d2c8d885929271a4333e&smart=true&width=1000",
+      "link": "https://www.estadao.com.br/politica/lei-da-dosimetria-pode-reduzir-em-mais-da-metade-as-penas-de-dois-em-cada-tres-condenados/",
+      "publicado_em": "2026-12-15T08:30:00.000Z",
+      "fonte": "O Estado de S. Paulo"
+    },
+    {
+      "id": "brasil-2026-12-15-06-04",
+      "titulo": "Servidores relatam surpresa e avaliam ir ao STF contra trava de gastos com pessoal aprovada em PEC",
+      "resumo": "As entidades que representam os servidores públicos foram pegas de surpresa a regra que limita o crescimento dos gastos com pessoal , aprovada na PEC (Proposta de Emenda à Constituição) do ajuste fisc...",
+      "imagem": "https://f.i.uol.com.br/fotografia/2026/12/12/17971193086b1ddd4c6e43c_1797119308_3x2_rt.jpg",
+      "link": "https://www1.folha.uol.com.br/mercado/2026/12/servidores-relatam-surpresa-e-avaliam-ir-ao-stf-contra-trava-de-gastos-com-pessoal-aprovada-em-pec.shtml",
+      "publicado_em": "2026-12-15T07:00:00.000Z",
+      "fonte": "Folha de S.Paulo"
+    },
+    {
+      "id": "brasil-2026-12-15-06-05",
+      "titulo": "Trabalhador fica só com 15% do valor da indústria de superchip de IA",
+      "resumo": "De cada R$ 100 gerados pela cadeia de produção dos superchips de inteligência artificial (IA), pouco menos de R$ 15 ficam com os trabalhadores, enquanto R$ 68 viram lucro da principal empresa fabrican...",
+      "imagem": "https://imagens.ebc.com.br/8p5FfWd6vGjEM_UeKZSi8Qais8k=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/14/toms7572.jpg?itok=QFifj3HY",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabalhador-fica-so-com-15-do-valor-da-industria-de-superchip-de-ia",
+      "publicado_em": "2026-12-14T21:05:00.000Z",
+      "fonte": "Agência Brasil"
+    },
+    {
+      "id": "brasil-2026-12-15-06-06",
+      "titulo": "Acordo de US$ 11 bi expõe batalha do Japão pela consolidação da cadeia de fornecimento de chips",
+      "resumo": "Um acordo de US$ 11 bilhões (R$ 63,4 bi) no setor de materiais para semicondutores expôs os desafios de consolidar uma das indústrias mais estratégicas do Japão , em meio à crescente pressão da China ...",
+      "imagem": "https://f.i.uol.com.br/fotografia/2026/12/14/17973015826b20a54ec4573_1797301582_3x2_rt.jpg",
+      "link": "https://c-level.folha.uol.com.br/negocios/2026/12/acordo-de-us-11-bi-expoe-batalha-do-japao-pela-consolidacao-da-cadeia-de-fornecimento-de-chips.shtml",
+      "publicado_em": "2026-12-15T07:00:00.000Z",
+      "fonte": "Folha de S.Paulo"
+    },
+    {
+      "id": "brasil-2026-12-15-06-07",
+      "titulo": "Alckmin vai conversar com Lula sobre projeto de combate aos supersalários, dizem líderes do governo",
+      "resumo": "BRASÍLIA - Os líderes do governo na Câmara, Paulo Pimenta (PT-RS), e no Congresso, Randolfe Rodrigues (PT-AP), afirmaram nesta segunda-feira, 14, que o Executivo ainda avalia quando enviará o projeto ...",
+      "imagem": "https://www.estadao.com.br/resizer/v2/QK65JKN5RREEXN727IUOIPGJMI.jpg?auth=b0a8673423009ad87c92432c78155807ac16255d0c0ea26ba12b31006c3fc0a7&smart=true&width=1000",
+      "link": "https://www.estadao.com.br/economia/alckmin-vai-conversar-com-lula-sobre-projeto-de-combate-aos-supersalarios-dizem-lideres-do-governo/",
+      "publicado_em": "2026-12-15T01:00:51.000Z",
+      "fonte": "O Estado de S. Paulo"
+    },
+    {
+      "id": "brasil-2026-12-15-06-08",
+      "titulo": "Como o projeto de lei das big techs pode rever a ação morosa do Cade, que tanto custa ao Brasil?",
+      "resumo": "Aprovado na Câmara, o PL 4.675/2025 chega ao Senado. Ele permite ao Conselho Administrativo de Defesa Econômica (Cade) designar grandes plataformas digitais como agentes de relevância sistêmica e, dep...",
+      "imagem": "https://www.estadao.com.br/resizer/v2/HEWJ2TJ6RBBFTC7XS7IG4SF3WE.jpg?auth=ad9a04ebcf37a2b352498c15c493dd6c329b9294c794c95655b701f4bc5460fd&smart=true&width=1000",
+      "link": "https://www.estadao.com.br/economia/como-o-projeto-de-lei-das-big-techs-pode-rever-a-acao-morosa-do-cade-que-tanto-custa-ao-brasil/",
+      "publicado_em": "2026-12-15T01:00:00.000Z",
+      "fonte": "O Estado de S. Paulo"
+    },
+    {
+      "id": "brasil-2026-12-15-06-09",
+      "titulo": "Clientes reclamam de produtos trocados na Amazon; veja o passo a passo para resolver",
+      "resumo": "A bancária Sheila Trovo, 47, aproveitou as ofertas da Black Friday em 23 de novembro para comprar um celular de R$ 4.700 à vista pelo aplicativo da Amazon. No dia seguinte, ao abrir a encomenda, diz q...",
+      "imagem": "https://f.i.uol.com.br/fotografia/2022/02/11/1644594620620685bc5ccc2_1644594620_3x2_rt.jpg",
+      "link": "https://www1.folha.uol.com.br/mercado/2026/12/clientes-reclamam-de-produtos-trocados-na-amazon-veja-o-passo-a-passo-para-resolver.shtml",
+      "publicado_em": "2026-12-15T07:00:00.000Z",
+      "fonte": "Folha de S.Paulo"
+    },
+    {
+      "id": "brasil-2026-12-15-06-10",
+      "titulo": "Mercado financeiro eleva previsão da inflação para 5,2% este ano",
+      "resumo": "A previsão do mercado financeiro para o Índice Nacional de Preços ao Consumidor Amplo (IPCA), referência oficial da inflação no país, passou de 5,18% para 5,2% este ano. A estimativa está no Boletim F...",
+      "imagem": "https://imagens.ebc.com.br/0KN7IARqDMTbD09D3d5EkSzcU48=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/banco_central_economia_0413202009.jpg?itok=QdbVS1tk",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano",
+      "publicado_em": "2026-12-14T15:05:00.000Z",
+      "fonte": "Agência Brasil"
+    },
+    {
+      "id": "brasil-2026-12-15-06-11",
+      "titulo": "Gol negocia empréstimo de ao menos R$ 2 bilhões com o governo",
+      "resumo": "A companhia aérea Gol negocia recursos com linhas de crédito criadas pelo governo para dar suporte ao setor, para evitar uma nova recuperação judicial ou mesmo a extrajudicial, apurou a Coluna . A lin...",
+      "imagem": "https://www.estadao.com.br/resizer/v2/XHNKCPVTNREXHJFTKDL25OFRSM.jpg?auth=77ff27ba513deab6c107a0340d7b98d635c0ae93458bca814b6d8026a18a5aa9&smart=true&width=1000",
+      "link": "https://www.estadao.com.br/economia/coluna-da-broad/gol-negocia-emprestimo-de-ao-menos-r-2-bilhoes-com-o-governo/",
+      "publicado_em": "2026-12-15T01:00:00.000Z",
+      "fonte": "O Estado de S. Paulo"
+    },
+    {
+      "id": "brasil-2026-12-15-06-12",
       "titulo": "China habilita mais sete frigoríficos brasileiros para exportação",
       "resumo": "A China autorizou mais sete estabelecimentos brasileiros a exportar carnes para o mercado asiático. O anúncio foi feito na última sexta-feira (11) pela Administração-Geral de Aduanas da China (GACC) e...",
       "imagem": "https://imagens.ebc.com.br/xnpy9OqHttpLdS7WCgeg_8eJ6zk=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/03/13/d8d51559-7e12-4cb4-9174-efda21e786a6_0.jpeg?itok=jeJbMGul",
@@ -14,175 +113,67 @@
       "fonte": "Agência Brasil"
     },
     {
-      "id": "brasil-2026-12-14-06-02",
-      "titulo": "CGU e GSI negam acesso a informações de visitas de Roberta Luchsinger no governo Lula",
-      "resumo": "BRASÍLIA - A Controladoria-Geral da União (CGU) e o Gabinete de Segurança Institucional impuseram sigilo sobre informações que, se reveladas, detalhariam a atuação da lobista Roberta Luchsinger no gov...",
-      "imagem": "https://www.estadao.com.br/resizer/v2/44S77AM67VAOBKRPJWIPESI2CM.jpg?auth=f6a67c99a1d1013244f56236200dfc7e3e2e27c2a50c9ea6bb5206c796b01ab8&smart=true&width=1000",
-      "link": "https://www.estadao.com.br/politica/cgu-e-gsi-negam-acesso-a-informacoes-de-visitas-de-roberta-luchsinger-no-governo-lula/",
-      "publicado_em": "2026-12-14T08:30:00.000Z",
+      "id": "brasil-2026-12-15-06-13",
+      "titulo": "Ariel tem aval para emitir letras de seguro e mira R$ 550 milhões em operações",
+      "resumo": "A Superintendência de Seguros Privados (Susep) concedeu à Ariel SSPE a licença definitiva para operar como uma Sociedade Seguradora de Propósito Específico. O movimento abre caminho para emissão de Le...",
+      "imagem": "https://www.estadao.com.br/resizer/v2/D2FJCIME7VGSTB3GSQR6GC6MU4.jpg?auth=a01bf3ad8328d6cd1c863e39ef640f861ea1682a8b829e6e3583c72e20458095&smart=true&width=1000",
+      "link": "https://www.estadao.com.br/economia/coluna-da-broad/ariel-tem-aval-para-emitir-letras-de-seguro-e-mira-r-550-milhoes-em-operacoes/",
+      "publicado_em": "2026-12-15T00:59:00.000Z",
       "fonte": "O Estado de S. Paulo"
     },
     {
-      "id": "brasil-2026-12-14-06-03",
-      "titulo": "Críticas ao governo Lula dominam debate sobre ajuste fiscal nas redes",
-      "resumo": "O governo Lula inicia a semana pressionado na economia.",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/12/11/17970116106b1c389a3a8ec_1797011610_3x2_rt.jpg",
-      "link": "https://www1.folha.uol.com.br/colunas/encaminhado-com-frequencia/2026/12/criticas-ao-governo-lula-dominam-debate-sobre-ajuste-fiscal-nas-redes.shtml",
-      "publicado_em": "2026-12-14T07:00:00.000Z",
-      "fonte": "Folha de S.Paulo"
-    },
-    {
-      "id": "brasil-2026-12-14-06-04",
-      "titulo": "Funttel destina R$ 1,43 bilhão à inovação em telecomunicações",
-      "resumo": "Projetos de telemedicina, aportes em data centers (centros de dados) e investimento na comunicação direta entre objetos pela internet. Essas são algumas das iniciativas beneficiadas pelos investimento...",
-      "imagem": "https://imagens.ebc.com.br/IfCPzwc-PcEayabXXSz8p2RzDEE=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/telemedicina_1901220146.jpg?itok=zlCPhqXI",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/funttel-destina-r-143-bilhao-inovacao-em-telecomunicacoes",
-      "publicado_em": "2026-12-13T12:30:00.000Z",
-      "fonte": "Agência Brasil"
-    },
-    {
-      "id": "brasil-2026-12-14-06-05",
-      "titulo": "BCE deve encerrar ano turbulento com terceiro aumento de juros",
-      "resumo": "O Banco Central Europeu (BCE) deve encerrar um ano turbulento com mais um aumento na taxa de juros na quinta-feira (17), buscando combater a inflação elevada enquanto se prepara para uma mudança de li...",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/12/13/17971767106b1ebd86bacdb_1797176710_3x2_rt.jpg",
-      "link": "https://www1.folha.uol.com.br/mercado/2026/12/bce-deve-encerrar-ano-turbulento-com-terceiro-aumento-de-juros.shtml",
-      "publicado_em": "2026-12-14T07:00:00.000Z",
-      "fonte": "Folha de S.Paulo"
-    },
-    {
-      "id": "brasil-2026-12-14-06-06",
-      "titulo": "Novo ‘bug do milênio’? Empresas temem caos operacional na estreia da reforma tributária em janeiro",
-      "resumo": "As empresas temem que a entrada em vigor da reforma tributária cause problemas operacionais na virada do ano. O receio de parte das empresas é enfrentar uma espécie de ‘bug do milênio’ tributário, com...",
-      "imagem": "https://www.estadao.com.br/resizer/v2/3GAMR7RW7NDP5HMKWQPKPK2OLQ.jpg?auth=4120cba1727fe0ed3ad7d4099a2dbffa086af1923836eface096e4455f6dd693&smart=true&width=1000",
-      "link": "https://www.estadao.com.br/economia/novo-bug-do-milenio-empresas-temem-caos-operacional-na-estreia-da-reforma-tributaria-em-janeiro/",
-      "publicado_em": "2026-12-14T08:30:00.000Z",
+      "id": "brasil-2026-12-15-06-14",
+      "titulo": "Orçamento 2027: Governo propõe reduzir verbas de Pé-de-Meia, Farmácia Popular e custeio após PEC",
+      "resumo": "BRASÍLIA — O governo do presidente Luiz Inácio Lula da Silva (PT) propôs a redução de R$ 17,9 bilhões em gastos no Orçamento de 2027 após a aprovação da Proposta de Emenda à Constituição (PEC) do ajus...",
+      "imagem": "https://www.estadao.com.br/resizer/v2/TTQPIFDDBNA2HMVM44JTX7BQ4Y.jpg?auth=a5200905de1eee635662aa19d13bb9b6e5df9e1fd03f91265fe4a84f196eb218&smart=true&width=1000",
+      "link": "https://www.estadao.com.br/economia/orcamento-2027-governo-propoe-reduzir-verbas-de-pe-de-meia-farmacia-popular-e-custeio-apos-pec/",
+      "publicado_em": "2026-12-15T00:15:10.000Z",
       "fonte": "O Estado de S. Paulo"
     },
     {
-      "id": "brasil-2026-12-14-06-07",
-      "titulo": "Governo pede ao STF rejeição de ações contra jornada 5X2",
-      "resumo": "A Advocacia-Geral da União (AGU) enviou, neste sábado (12), ao Supremo Tribunal Federal (STF) manifestações do presidente Luiz Inácio Lula da Silva sobre a ação de inconstitucionalidade (nº 8.051) pro...",
-      "imagem": "https://imagens.ebc.com.br/Tv5L6wLFJ9CMEY4yAHYcDLKSKo4=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/12/55704548554_66f40f0d9b_o.jpg?itok=nnizC9_x",
-      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2",
-      "publicado_em": "2026-12-12T16:46:00.000Z",
-      "fonte": "Agência Brasil"
-    },
-    {
-      "id": "brasil-2026-12-14-06-08",
-      "titulo": "Negociações sobre IA entre EUA e China emperram antes de encontro de Trump e Xi",
-      "resumo": "As negociações entre Estados Unidos e China sobre inteligência artificial registram poucos avanços às vésperas do encontro entre Donald Trump e Xi Jinping , previsto para esta semana. O impasse se som...",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/11/19/17951230576aff6771f23e0_1795123057_3x2_rt.jpg",
-      "link": "https://c-level.folha.uol.com.br/ia/2026/12/negociacoes-sobre-ia-entre-eua-e-china-emperram-antes-de-encontro-de-trump-e-xi.shtml",
-      "publicado_em": "2026-12-14T07:00:00.000Z",
+      "id": "brasil-2026-12-15-06-15",
+      "titulo": "Pressão fiscal e economia fraca afastam Brasil do grau de investimento, dizem agências",
+      "resumo": "O pacote fiscal anunciado pelo governo e aprovado pelo Congresso nesta sexta-feira (11) é insuficiente para estabilizar a dívida pública, e o Brasil, por enquanto, está na direção contrária do caminho...",
+      "imagem": "https://f.i.uol.com.br/fotografia/2023/02/27/167751994563fcec493a6d0_1677519945_3x2_rt.jpg",
+      "link": "https://www1.folha.uol.com.br/mercado/2026/12/pressao-fiscal-e-economia-fraca-afastam-brasil-do-grau-de-investimento-dizem-agencias.shtml",
+      "publicado_em": "2026-12-15T02:00:00.000Z",
       "fonte": "Folha de S.Paulo"
     },
     {
-      "id": "brasil-2026-12-14-06-09",
-      "titulo": "Dino antecipa voto e propõe manter início da 5x2 no dia 16, com jornada de 8h24 durante transição",
-      "resumo": "BRASÍLIA — O ministro Flávio Dino , do Supremo Tribunal Federal (STF) , antecipou seu voto sobre as ações que questionam a escala de trabalho 5x2 e reafirmou o início da transição da redução da jornad...",
-      "imagem": "https://www.estadao.com.br/resizer/v2/TASP3WRBAVHHPEMO5NZ6AGFBKE.jpg?auth=707621e2d49542e2f29d26cef8ad9dea19a2c4f14de8bec1b9e3df937b4c925c&smart=true&width=1000",
-      "link": "https://www.estadao.com.br/economia/dino-antecipa-voto-e-propoe-manter-inicio-da-5x2-no-dia-16-com-jornada-de-8h24-durante-transicao/",
-      "publicado_em": "2026-12-13T21:16:56.000Z",
+      "id": "brasil-2026-12-15-06-16",
+      "titulo": "AGU pede que afastamento de diretor-geral da PF seja julgado no plenário do STF",
+      "resumo": "BRASÍLIA - A Advocacia-Geral da União (AGU) pediu ao ministro do Supremo Tribunal Federal (STF) Edson Fachin que leve para o plenário da Corte a votação sobre o afastamento do diretor-geral da Polícia...",
+      "imagem": "https://www.estadao.com.br/resizer/v2/ETXVZCRYBVCQ7I5FRYCWBZ2GAU.JPG?auth=5cf3585c8704a378e3cb5d06503f91f728e5d11d6a12615e3933d9f9a9002f0e&smart=true&width=1000",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/agu-pede-que-afastamento-de-diretor-geral-da-pf-seja-julgado-no-plenario-do-stf/",
+      "publicado_em": "2026-12-14T23:18:22.000Z",
       "fonte": "O Estado de S. Paulo"
     },
     {
-      "id": "brasil-2026-12-14-06-10",
-      "titulo": "Lula contesta pedidos de adiamento da escala 5x2",
-      "resumo": "O presidente Luiz Inácio Lula da Silva criticou, neste sábado (12), os pedidos de adiamento para a entrada em vigor da jornada de trabalho 5x2 (cinco dias trabalhados com dois dias de descanso), que s...",
-      "imagem": "https://imagens.ebc.com.br/ey6iXnL6D8gZ5gp39oZfiuVi6iw=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/12/55704364526_feeddba1cd_o.jpg?itok=IF1R7b3I",
-      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2",
-      "publicado_em": "2026-12-12T16:26:00.000Z",
-      "fonte": "Agência Brasil"
-    },
-    {
-      "id": "brasil-2026-12-14-06-11",
-      "titulo": "O novo ministro da Fazenda fará o possível, não o necessário; as escolhas serão difíceis",
-      "resumo": "Nos últimos 40 anos, o Ministério da Fazenda foi comandado por quatro engenheiros, sete advogados, sete economistas, dois sociólogos e um médico (alguns titulares tinham mais de uma formação). Será a ...",
-      "imagem": "https://www.estadao.com.br/resizer/v2/EESJTR355BCBRIJLCVCD6KSVWY.jpg?auth=e008794360a0bafd3b8d6cc7b9442a77954a11fe2e900f44322e3ca92939518f&smart=true&width=1000",
-      "link": "https://www.estadao.com.br/economia/luis-eduardo-assis/o-novo-ministro-da-fazenda-fara-o-possivel-nao-o-necessario-as-escolhas-serao-dificeis/",
-      "publicado_em": "2026-12-13T20:00:00.000Z",
+      "id": "brasil-2026-12-15-06-17",
+      "titulo": "STF adia julgamento de ação contra ex-ministro Juscelino Filho por desvio de emendas",
+      "resumo": "O Supremo Tribunal Federal (STF) adiou nesta segunda-feira, 14, a análise da denúncia contra o deputado federal e ex-ministro das Comunicações Juscelino Filho (PSDB-MA) por suspeita de desvio de emend...",
+      "imagem": "https://www.estadao.com.br/resizer/v2/OTAUB4Q4CFG57GTR7MU5BCF2SU.jpg?auth=63aa18bc43ca94243326170b0a2b4235f81d26d7db0a5f9f0db1bc75456fe0c5&smart=true&width=1000",
+      "link": "https://www.estadao.com.br/politica/stf-adia-julgamento-acao-ex-ministro-juscelino-filho-desvio-emendas-nprp/",
+      "publicado_em": "2026-12-14T23:07:07.000Z",
       "fonte": "O Estado de S. Paulo"
     },
     {
-      "id": "brasil-2026-12-14-06-12",
-      "titulo": "Lula defende aprovação de ajuste fiscal e nega redução de benefícios",
-      "resumo": "O presidente Luiz Inácio Lula da Silva defendeu, neste sábado (12), a proposta de emenda constitucional (PEC) do ajuste fiscal, aprovada em segundo turno pela Câmara dos Deputados na sexta-feira (11)....",
-      "imagem": "https://imagens.ebc.com.br/_4HntQEqSrrAbcCTdATT8kGvXi8=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/12/55704548439_7685e3bd6c_o.jpg?itok=awkTn93e",
-      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios",
-      "publicado_em": "2026-12-12T16:06:00.000Z",
-      "fonte": "Agência Brasil"
-    },
-    {
-      "id": "brasil-2026-12-14-06-13",
-      "titulo": "Entenda o que muda com o pacote de ajuste fiscal",
-      "resumo": "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143/2026 , que estabelece mecanismos de contenção de despesas públicas quando a dívida aumenta em relação ao Produto Inter...",
-      "imagem": "https://imagens.ebc.com.br/9UXysmYMdoscZXVYIkncIimWnz0=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf0993_1.jpg?itok=BQBuSoJl",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal",
-      "publicado_em": "2026-12-12T13:00:00.000Z",
-      "fonte": "Agência Brasil"
-    },
-    {
-      "id": "brasil-2026-12-14-06-14",
-      "titulo": "Sete tribunais descumprem regra do CNJ sobre divulgação nominal do salário de juízes",
-      "resumo": "Sete tribunais de Justiça descumpriram as regras de transparência estabelecidas pelo CNJ (Conselho Nacional de Justiça) ao não divulgar a lista nominal com salários de juízes e desembargadores , dific...",
-      "imagem": "https://f.i.uol.com.br/fotografia/2023/08/10/169170414364d55b4fb7faa_1691704143_3x2_rt.jpg",
-      "link": "https://www1.folha.uol.com.br/poder/2026/12/sete-tribunais-descumprem-regra-do-cnj-sobre-divulgacao-nominal-do-salario-de-juizes.shtml",
-      "publicado_em": "2026-12-14T02:00:00.000Z",
+      "id": "brasil-2026-12-15-06-18",
+      "titulo": "PEC permite a governo adiar pagamentos de precatórios, e críticos falam em 'fura-fila' para concessionárias",
+      "resumo": "A PEC do ajuste fiscal criou mecanismos que permitem ao governo suspender pagamentos de precatórios , negociar descontos com credores e adiar a quitação de dívidas judiciais após uma avaliação de conf...",
+      "imagem": "https://f.i.uol.com.br/fotografia/2026/12/11/17970250776b1c6d3523922_1797025077_3x2_rt.jpg",
+      "link": "https://www1.folha.uol.com.br/mercado/2026/12/pec-permite-a-governo-adiar-pagamentos-de-precatorios-e-criticos-falam-em-fura-fila-para-concessionarias.shtml",
+      "publicado_em": "2026-12-15T02:00:00.000Z",
       "fonte": "Folha de S.Paulo"
     },
     {
-      "id": "brasil-2026-12-14-06-15",
-      "titulo": "Com R$ 550 bilhões em dívidas a vencer até 2028, empresas enfrentarão crédito mais caro e restrito",
-      "resumo": "Empresas brasileiras enfrentarão uma onda pesada de refinanciamento nos próximos anos, em um cenário de juros altos e maior aversão a risco. O total de dívidas a vencer em 2027 e 2028, período em que ...",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/06/05/17807134866a23880eb04d4_1780713486_3x2_rt.jpg",
-      "link": "https://c-level.folha.uol.com.br/financas/2026/12/com-r-550-bilhoes-em-dividas-a-vencer-ate-2028-empresas-enfrentarao-credito-mais-caro-e-restrito.shtml",
-      "publicado_em": "2026-12-14T02:00:00.000Z",
-      "fonte": "Folha de S.Paulo"
-    },
-    {
-      "id": "brasil-2026-12-14-06-16",
-      "titulo": "Alessandro Vieira vê ‘acordão' entre Poderes para evitar punições de ministros do STF no caso Master",
-      "resumo": "O senador Alessandro Vieira (MDB-SE) afirma que há uma articulação entre setores dos Três Poderes para evitar a responsabilização de envolvidos no caso Banco Master , nas fraudes do INSS e nos desvios...",
-      "imagem": "https://www.estadao.com.br/resizer/v2/IL2HQWYHOJJRRIOYTVHSF5MZG4.jpg?quality=80&auth=23bfd8ef81cca01527ce5b69bb4caf2260dfccd97b736a2608a0c3def97ea6f9&width=1200&height=630&smart=true",
-      "link": "https://www.estadao.com.br/politica/alessandro-vieira-ve-acordao-entre-poderes-para-evitar-punicoes-de-ministros-do-stf-no-caso-master/",
-      "publicado_em": "2026-12-13T15:09:46.000Z",
+      "id": "brasil-2026-12-15-06-19",
+      "titulo": "O herói improvável do fiscal",
+      "resumo": "O Senador Renan Calheiros deixa um histórico de medidas importantes para as contas públicas. Esta coluna será contraintuitiva para alguns leitores, tão acostumados ao retrato que a imprensa faz de par...",
+      "imagem": "https://www.estadao.com.br/resizer/v2/NPSNP5NCNNB5TDBLQV2N6M77LY.jpg?auth=ea2f0ab0de9acfabacfc0bafba299db3ad36d1dbced186dffd742a70a2096ab3&smart=true&width=1000",
+      "link": "https://www.estadao.com.br/economia/pedro-fernando-nery/o-heroi-improvavel-do-fiscal/",
+      "publicado_em": "2026-12-14T23:00:00.000Z",
       "fonte": "O Estado de S. Paulo"
-    },
-    {
-      "id": "brasil-2026-12-14-06-17",
-      "titulo": "Saída de jovens do mercado de trabalho para estudar pode elevar produtividade, diz economista",
-      "resumo": "Os jovens brasileiros estão participando menos do mercado de trabalho do que antes da pandemia, mas há um lado positivo nesse movimento: muitos deixaram de trabalhar ou procurar emprego para estudar, ...",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/12/13/17971647786b1e8eea647b9_1797164778_3x2_rt.jpg",
-      "link": "https://www1.folha.uol.com.br/mercado/2026/12/saida-de-jovens-do-mercado-de-trabalho-para-estudar-pode-elevar-produtividade-diz-economista.shtml",
-      "publicado_em": "2026-12-14T02:00:00.000Z",
-      "fonte": "Folha de S.Paulo"
-    },
-    {
-      "id": "brasil-2026-12-14-06-18",
-      "titulo": "Nova tributação reduz vantagem de títulos incentivados, mas investimentos seguem competitivos",
-      "resumo": "Novas emissões de títulos de renda fixa atualmente isentos, como LCIs (Letras de Crédito Imobiliário) e LCAs (Letras de Crédito do Agronegócio ), adquiridos por pessoas físicas, passarão a sofrer a in...",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/07/24/17849341446a63ef00302cd_1784934144_3x2_rt.jpg",
-      "link": "https://www1.folha.uol.com.br/mercado/2026/12/nova-tributacao-reduz-vantagem-de-titulos-incentivados-mas-investimentos-seguem-competitivos.shtml",
-      "publicado_em": "2026-12-14T02:00:00.000Z",
-      "fonte": "Folha de S.Paulo"
-    },
-    {
-      "id": "brasil-2026-12-14-06-19",
-      "titulo": "Número de investidores em ETFs na B3 chega a 1 milhão e quase dobra em quatro anos",
-      "resumo": "O número de investidores em ETFs (Exchange Traded Funds) na B3 ultrapassou 1 milhão em novembro de 2026, quase o dobro dos 536 mil registrados em dezembro de 2022. No mesmo período, o estoque investid...",
-      "imagem": "https://f.i.uol.com.br/fotografia/2024/07/16/172114292566968e8d1f3d8_1721142925_3x2_rt.jpg",
-      "link": "https://www1.folha.uol.com.br/mercado/2026/12/numero-de-investidores-em-etfs-na-b3-chega-a-1-milhao-e-quase-dobra-em-quatro-anos.shtml",
-      "publicado_em": "2026-12-14T02:00:00.000Z",
-      "fonte": "Folha de S.Paulo"
-    },
-    {
-      "id": "brasil-2026-12-14-06-20",
-      "titulo": "Grandes produtores tomaram 85% dos recursos do Move Agrícola, linha do governo para máquinas agrícolas",
-      "resumo": "Grandes produtores rurais abocanharam a maior parte dos recursos públicos destinados à linha de crédito para aquisição de máquinas agrícolas lançada pelo governo Luiz Inácio Lula da Silva (PT), segund...",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/12/13/17971705556b1ea57bd0659_1797170555_3x2_rt.jpg",
-      "link": "https://c-level.folha.uol.com.br/agro/2026/12/grandes-produtores-tomaram-85-dos-recursos-do-move-agricola-linha-do-governo-para-maquinas-agricolas.shtml",
-      "publicado_em": "2026-12-14T02:00:00.000Z",
-      "fonte": "Folha de S.Paulo"
     }
   ]
 }
