@@ -1,32 +1,64 @@
 {
   "slug": "dw",
   "nome": "Deutsche Welle",
-  "edicao": "2026-12-14",
-  "gerado_em": "2026-12-14T09:00:07.889Z",
+  "edicao": "2026-12-15",
+  "gerado_em": "2026-12-15T09:00:09.753Z",
   "artigos": [
     {
-      "id": "dw-2026-12-14-06-01",
-      "titulo": "Reino Unido culpa Rússia por ataque cibernético ao setor energético",
-      "resumo": "Ataque cibernético rastreado ao setor energético britânico, atribuído a Rússia.",
-      "imagem": null,
-      "link": "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-xml-mrss",
-      "publicado_em": "2026-12-14T08:50:00.000Z"
+      "id": "dw-2026-12-15-06-01",
+      "titulo": "Alemanha: Primeiro-ministro de extrema-direita define agenda",
+      "resumo": "Ulrich Siegmund, primeiro-ministro do AfD, irá apresentar sua agenda",
+      "imagem": "https://static.dw.com/image/80164932_6.jpg",
+      "link": "https://www.dw.com/en/germany-news-far-right-state-premier-to-set-out-agenda/live-80226710?maca=en-rss-en-all-1573-xml-mrss",
+      "publicado_em": "2026-12-15T08:32:00.000Z"
     },
     {
-      "id": "dw-2026-12-14-06-02",
-      "titulo": "Alemanha pede a Xi que ajude a encerrar conflito na Ucrânia",
-      "resumo": "Chanceler Merz convoca presidente chinês para intervir na crise ucraniana.",
-      "imagem": "https://static.dw.com/image/80214799_6.jpg",
-      "link": "https://www.dw.com/en/germany-news-merz-calls-on-xi-to-help-end-ukraine-conflict/live-80214903?maca=en-rss-en-all-1573-xml-mrss",
-      "publicado_em": "2026-12-14T07:32:00.000Z"
+      "id": "dw-2026-12-15-06-02",
+      "titulo": "Índia e EUA assinam acordo comercial interino",
+      "resumo": "Índia e EUA firmaram pacto intermediário visando 500 bilhões de dólares até 2030",
+      "imagem": "https://static.dw.com/image/80225742_6.jpg",
+      "link": "https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-all-1573-xml-mrss",
+      "publicado_em": "2026-12-15T06:46:00.000Z"
     },
     {
-      "id": "dw-2026-12-14-06-03",
-      "titulo": "G20: Líderes reforçam diplomacia antes de início da cúpula",
+      "id": "dw-2026-12-15-06-03",
+      "titulo": "Novo governo de Israel aprova investigação sobre ataques de Hamas",
+      "resumo": "Primeiro-ministro Gadi Eisenkot cumpriu demanda de investigação",
+      "imagem": "https://static.dw.com/image/80212799_6.jpg",
+      "link": "https://www.dw.com/en/israel-s-new-government-approves-inquiry-into-october-7-hamas-attacks/a-80225193?maca=en-rss-en-all-1573-xml-mrss",
+      "publicado_em": "2026-12-15T06:26:00.000Z"
+    },
+    {
+      "id": "dw-2026-12-15-06-04",
+      "titulo": "Cúpula do G20: Merz critica Rússia pela guerra na Ucrânia",
       "resumo": "",
-      "imagem": "https://static.dw.com/image/80214833_6.jpg",
-      "link": "https://www.dw.com/en/g20-world-leaders-double-down-on-diplomacy-before-summit-begins/live-80214236?maca=en-rss-en-all-1573-xml-mrss",
-      "publicado_em": "2026-12-14T01:51:00.000Z"
+      "imagem": "https://static.dw.com/image/80226086_6.jpg",
+      "link": "https://www.dw.com/en/g20-summit-germany-s-merz-calls-out-russia-over-ukraine-war/live-80214236?maca=en-rss-en-all-1573-xml-mrss",
+      "publicado_em": "2026-12-14T20:58:00.000Z"
+    },
+    {
+      "id": "dw-2026-12-15-06-05",
+      "titulo": "Rússia confirma três cessar-fires de Natal e Ano Novo na Ucrânia",
+      "resumo": "",
+      "imagem": "https://static.dw.com/image/80221826_6.jpg",
+      "link": "https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-xml-mrss",
+      "publicado_em": "2026-12-14T16:26:00.000Z"
+    },
+    {
+      "id": "dw-2026-12-15-06-06",
+      "titulo": "UE mira unidade iraniana por ataques a supermercados franceses",
+      "resumo": "",
+      "imagem": "https://static.dw.com/image/79647807_6.jpg",
+      "link": "https://www.dw.com/en/eu-targets-iranian-unit-over-french-supermarket-hacks/a-80220810?maca=en-rss-en-all-1573-xml-mrss",
+      "publicado_em": "2026-12-14T14:24:00.000Z"
+    },
+    {
+      "id": "dw-2026-12-15-06-07",
+      "titulo": "Atiradores matam dois trabalhadores da campanha de vacina contra pólio no Paquistão",
+      "resumo": "",
+      "imagem": "https://static.dw.com/image/80218955_6.jpg",
+      "link": "https://www.dw.com/en/gunmen-kill-2-workers-conducting-polio-vaccine-campaign-in-pakistan/a-80219409?maca=en-rss-en-all-1573-xml-mrss",
+      "publicado_em": "2026-12-14T12:43:00.000Z"
     }
   ]
 }
