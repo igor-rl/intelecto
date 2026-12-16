@@ -1,0 +1,479 @@
+{
+  "nome": "Intelecto News",
+  "atualizado_em": "2026-12-16T06:01:00-03:00",
+  "edicao": "2026-12-16",
+  "itens_urgentes": {},
+  "capa": {
+    "categoria_nome": "O que marcou o dia?",
+    "titulo": "Cúpula do G20 expõe divergências entre EUA, China e Rússia enquanto a guerra na Ucrânia permanece em foco",
+    "subtitulo": "Enquanto líderes ocidentais e russos disputam narrativas sobre o G20, crises como a explosão em mina indiana e a violência nas Caraíbas recebem pouca atenção",
+    "resumo": "A reunião do G20 foi o ponto central da cobertura jornalística de hoje, aparecendo em veículos de todas as regiões analisadas. O New York Times destaca que o presidente dos EUA, Donald Trump, encerrou a cúpula criticando o presidente ucraniano Zelensky e jantou com Xi Jinping, sugerindo um tom de confrontação bilateral. O The Straits Times e o Deutsche Welle apontam que a declaração final, conhecida como Doral, omitiu a Ucrânia, reforçando a percepção de que o bloco ocidental está relutante em abordar o conflito. Já a RT e a Moscow Times apresentam a cúpula como um espaço onde a Rússia ainda vê valor estratégico, denunciando o que chamam de \"serviço de lábios\" da Ocidente em relação à paz na Ucrânia. O South China Morning Post e a CGTN enfatizam a agenda de comércio e energia, citando a proposta chinesa de abundância energética compartilhada e a vantagem da China em 2027, enquanto o Al Jazeera relata a rejeição da regulação de IA no G20 por parte da Argentina, alinhada à postura de Trump. Essa variedade de enquadramentos revela como cada bloco privilegia seus interesses: o Ocidente foca em corrupção e clima, a Rússia destaca sua relevância geopolítica, e a China promove a cooperação econômica. \nAlém do G20, a guerra na Ucrânia continua a ser abordada por diferentes lentes. O New York Times menciona a crítica de Trump a Zelensky, a RT relata um pedido direto de Trump ao presidente ucraniano para realizar eleições, e a CGTN traz a declaração de Zelenskyy de que renunciará se a Rússia cessar as hostilidades. A Moscow Times relata a troca de prisioneiros, enquanto a Africanews descreve um ataque a uma estação de ônibus em Kiev, ilustrando a persistência do conflito nos noticiários. \nEm contraste, temas como a explosão em mina de carvão na Índia aparecem apenas em duas manchetes – RT e Al Jazeera – indicando baixa prioridade nas agendas ocidentais. Da mesma forma, a violência de gangues no Haiti, reportada exclusivamente pela France 24, recebe pouca cobertura entre os demais veículos. \nO panorama de hoje demonstra como a mesma cúpula pode ser interpretada como palco de diplomacia econômica, arena de disputa geopolítica ou oportunidade para críticas internas, ao passo que crises humanitárias fora do eixo EUA‑Europa permanecem marginalizadas. O leitor é convidado a comparar esses olhares para entender melhor as prioridades e os vieses que moldam a informação global.",
+    "fonte": "Intelecto News · Redação",
+    "publicado_em": "2026-12-16T06:01:00-03:00",
+    "link": null,
+    "imagem": null
+  },
+  "temas_principais": [
+    {
+      "tema": "Cúpula do G20",
+      "descricao": "Encontro de líderes das maiores economias, marcado por críticas de Trump, encontro com Xi e divergências sobre Ucrânia e regulação de IA.",
+      "divergencia_de_enquadramento": "O NYT enfatiza o jantar entre Trump e Xi como sinal de aproximação, enquanto a RT denuncia a postura ocidental como discurso vazio. O SCMP e a CGTN destacam a agenda comercial e energética da China, já o The Straits Times aponta a falta de entrega de ajuda à Ucrânia. O DW ressalta a omissão da Ucrânia na declaração final, refletindo uma crítica ao foco ocidental.",
+      "impacto": "Tensões comerciais entre EUA e China, debates sobre regulação de IA e percepção de enfraquecimento da cooperação ocidental sobre a Ucrânia.",
+      "n_veiculos": 8,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "rt",
+        "scmp",
+        "dw",
+        "aj",
+        "hindu",
+        "afn",
+        "smh"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "the_guardian",
+        "st",
+        "mt",
+        "f24",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Trump encerra cúpula do G20 criticando Zelensky e janta com Xi",
+              "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit"
+            }
+          ]
+        },
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Rússia ainda acredita no valor do G20",
+              "link": "https://rt-english.com/news/650205-russia-still-believes-in-g20/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            },
+            {
+              "titulo": "Ocidente presta apenas 'serviço de lábios' à paz na Ucrânia",
+              "link": "https://rt-english.com/russia/650191-west-ukraine-peace-lip-service-okeefe/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        },
+        {
+          "slug": "scmp",
+          "nome": "South China Morning Post",
+          "manchetes": [
+            {
+              "titulo": "Resumo do G20: jantar Xi-Trump e Declaração Doral",
+              "link": "https://www.scmp.com/news/china/diplomacy/article/3378280/g20-summit-day-2-highlights-xi-trump-dinner-doral-declaration-minus-brazil-and-more"
+            },
+            {
+              "titulo": "Declaração Doral do G20",
+              "link": "https://www.scmp.com/plus/news/china/diplomacy/article/3378289/g20-doral-declaration"
+            }
+          ]
+        },
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "G20 não menciona Ucrânia na declaração final de Doral",
+              "link": "https://www.dw.com/en/g20-no-mention-of-ukraine-in-final-doral-declaration/live-80214236?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Argentina rejeita regulação de IA no G20, apoia postura de Trump",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "Líderes do G-20 adotam Declaração de Doral",
+              "link": "https://www.thehindu.com/news/international/g-20-leaders-adopt-doral-declaration-urge-deregulation-freer-trade-and-counter-terrorism-action/article71821162.ece"
+            }
+          ]
+        },
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "Cúpula do G20 termina com líderes divididos sobre clima, comércio e regulação de IA",
+              "link": "http://www.africanews.com/2026/12/16/g20-summit-ends-with-leaders-divided-on-climate-trade-and-ai-regulation/"
+            }
+          ]
+        },
+        {
+          "slug": "smh",
+          "nome": "The Sydney Morning Herald (SMH)",
+          "manchetes": [
+            {
+              "titulo": "Trump acusa corrupção no G20",
+              "link": "https://www.smh.com.au/world/north-america/listen-to-me-trump-rages-at-g20-as-corruption-questions-hit-home-20261216-p61n0t.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            },
+            {
+              "titulo": "Trump se irrita com o G20 sobre corrupção",
+              "link": "https://www.smh.com.au/world/listen-to-me-there-is-no-corruption-from-me-trump-rages-at-g20-20261216-p61n0p.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            },
+            {
+              "titulo": "Trump apoia Putin após G20, questiona invasão da Ucrânia",
+              "link": "https://www.smh.com.au/world/north-america/trump-sides-with-putin-after-g20-doesn-t-know-if-invasion-of-ukraine-was-justified-20261216-p61mrt.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "G20",
+          "artigo_original": "G20",
+          "data": "2026-12-15",
+          "visualizacoes_dia": 114516,
+          "media_dias_anteriores": 20718,
+          "variacao_pct": 453,
+          "link": "https://pt.wikipedia.org/wiki/G20"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Relações internacionais",
+          "artigo_original": "International relations",
+          "data": "2026-12-15",
+          "visualizacoes_dia": 340,
+          "media_dias_anteriores": 369,
+          "variacao_pct": -8,
+          "link": "https://pt.wikipedia.org/wiki/Rela%C3%A7%C3%B5es_internacionais"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Inteligência artificial",
+          "artigo_original": "Artificial intelligence",
+          "data": "2026-12-15",
+          "visualizacoes_dia": 15683,
+          "media_dias_anteriores": 13154,
+          "variacao_pct": 19,
+          "link": "https://pt.wikipedia.org/wiki/Intelig%C3%AAncia_artificial"
+        }
+      ]
+    },
+    {
+      "tema": "Conflito na Ucrânia",
+      "descricao": "Continua a gerar cobertura diversa, envolvendo críticas de Trump, trocas de prisioneiros e ataques a infraestrutura.",
+      "divergencia_de_enquadramento": "A RT apresenta Trump como interlocutor direto de Zelensky, enquanto o NYT destaca a crítica de Trump ao líder ucraniano. A CGTN traz a disposição de Zelenskyy de renunciar, e a Moscow Times foca na troca de prisioneiros como gesto de boa‑fé. O DW menciona a ausência da Ucrânia na declaração do G20, sugerindo marginalização diplomática.",
+      "impacto": "Pressões sobre acordos de paz, sanções econômicas e movimentação de prisioneiros entre Rússia e Ucrânia.",
+      "n_veiculos": 7,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "rt",
+        "dw",
+        "cgtn",
+        "mt",
+        "afn",
+        "infobae"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "the_guardian",
+        "scmp",
+        "st",
+        "smh",
+        "f24",
+        "aj",
+        "hindu"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Trump encerra cúpula do G20 criticando Zelensky e janta com Xi",
+              "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit"
+            }
+          ]
+        },
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Trump pede a Zelensky que realize eleições na Ucrânia",
+              "link": "https://rt-english.com/news/650207-trump-zelensky-hold-elections/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            },
+            {
+              "titulo": "Ocidente presta apenas 'serviço de lábios' à paz na Ucrânia",
+              "link": "https://rt-english.com/russia/650191-west-ukraine-peace-lip-service-okeefe/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        },
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "Trump questiona interesse de Zelensky em acordo de paz com a Rússia",
+              "link": "https://www.dw.com/en/ukraine-trump-questions-zelenskyy-s-interest-in-russia-peace-deal/live-80226795?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        },
+        {
+          "slug": "cgtn",
+          "nome": "CGTN (China)",
+          "manchetes": [
+            {
+              "titulo": "Zelenskyy diz que está pronto para renunciar se a Rússia parar o conflito",
+              "link": "https://news.cgtn.com/news/2026-12-16/news-1SUp1BLaKas/p.html"
+            }
+          ]
+        },
+        {
+          "slug": "mt",
+          "nome": "The Moscow Times",
+          "manchetes": [
+            {
+              "titulo": "Rússia e Ucrânia iniciam troca significativa de prisioneiros",
+              "link": "https://www.themoscowtimes.com/2026/12/15/russia-and-ukraine-begin-major-prisoner-exchange-a812524"
+            },
+            {
+              "titulo": "Indoctrinação russa de crianças ucranianas viola lei internacional, diz investigação da ONU",
+              "link": "https://www.themoscowtimes.com/2026/12/15/russian-indoctrination-of-ukrainian-children-violates-international-law-un-probe-a812533"
+            },
+            {
+              "titulo": "Empresa russa usou IA para atrair homens estrangeiros a lutar na Ucrânia",
+              "link": "https://www.themoscowtimes.com/2026/12/15/russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say-a812536"
+            }
+          ]
+        },
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "Ucrânia: Estação de ônibus destruída testemunha mais ataque de Rússia em Kiev",
+              "link": "http://www.africanews.com/2026/12/16/ukraine-a-shattered-bus-stop-bears-witness-to-russias-latest-attack-on-kyiv/"
+            }
+          ]
+        },
+        {
+          "slug": "infobae",
+          "nome": "Infobae (América Latina)",
+          "manchetes": [
+            {
+              "titulo": "Zelensky se reúne con Macron em Paris para avançar em sistema europeu de defesa antimisiles",
+              "link": "https://www.infobae.com/america/mundo/2026/12/16/zelensky-se-reune-con-macron-en-paris-para-avanzar-en-un-sistema-europeo-de-defensa-antimisiles-ante-los-ataques-de-rusia/"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Ucrânia",
+          "artigo_original": "Ukraine",
+          "data": "2026-12-15",
+          "visualizacoes_dia": 6637,
+          "media_dias_anteriores": 5530,
+          "variacao_pct": 20,
+          "link": "https://pt.wikipedia.org/wiki/Ucr%C3%A2nia"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Guerra Russo-Ucraniana",
+          "artigo_original": "Russia–Ukraine war",
+          "data": "2026-12-15",
+          "visualizacoes_dia": 1,
+          "media_dias_anteriores": 1,
+          "variacao_pct": 0,
+          "link": "https://pt.wikipedia.org/wiki/Guerra_Russo-Ucraniana"
+        }
+      ]
+    }
+  ],
+  "temas_subcobertos": [
+    {
+      "tema": "Explosão em mina de carvão na Índia",
+      "por_que_importa": "O acidente causou dezenas de mortes, mas aparece apenas em duas manchetes, indicando baixa prioridade nas agendas globais.",
+      "n_veiculos": 2,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "rt",
+        "aj"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Número de mortos aumenta após explosão em mina de carvão na Índia",
+              "link": "https://rt-english.com/india/650220-india-mine-blast-deaths/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Morte de 18 pessoas em explosão de mina de carvão na Índia",
+              "link": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    },
+    {
+      "tema": "Violência de gangues no Haiti",
+      "por_que_importa": "Três soldados mortos em confrontos com gangues refletem uma crise humanitária que recebeu cobertura restrita.",
+      "n_veiculos": 1,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "f24"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Três soldados salvadores mortos em confrontos com gangues no Haiti",
+              "link": "https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    }
+  ],
+  "fontes": [
+    {
+      "slug": "new_york_times",
+      "nome": "The New York Times"
+    },
+    {
+      "slug": "the_guardian",
+      "nome": "The Guardian"
+    },
+    {
+      "slug": "rt",
+      "nome": "Russia Today"
+    },
+    {
+      "slug": "scmp",
+      "nome": "South China Morning Post"
+    },
+    {
+      "slug": "st",
+      "nome": "The Straits Times"
+    },
+    {
+      "slug": "mt",
+      "nome": "The Moscow Times"
+    },
+    {
+      "slug": "smh",
+      "nome": "The Sydney Morning Herald (SMH)"
+    },
+    {
+      "slug": "dw",
+      "nome": "Deutsche Welle"
+    },
+    {
+      "slug": "f24",
+      "nome": "France 24"
+    },
+    {
+      "slug": "aj",
+      "nome": "Al Jazeera"
+    },
+    {
+      "slug": "hindu",
+      "nome": "The Hindu"
+    },
+    {
+      "slug": "afn",
+      "nome": "Africanews"
+    },
+    {
+      "slug": "infobae",
+      "nome": "Infobae (América Latina)"
+    },
+    {
+      "slug": "cgtn",
+      "nome": "CGTN (China)"
+    }
+  ],
+  "fontes_brasil": [
+    {
+      "slug": "brasil",
+      "nome": "Brasil"
+    }
+  ],
+  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 14 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
+  "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
+  "uso_tokens": {
+    "total": 21447,
+    "editor": 6912,
+    "por_fonte": {
+      "new_york_times": 1036,
+      "the_guardian": 920,
+      "rt": 864,
+      "scmp": 962,
+      "st": 757,
+      "mt": 1017,
+      "smh": 1080,
+      "dw": 894,
+      "f24": 870,
+      "aj": 947,
+      "hindu": 891,
+      "afn": 931,
+      "infobae": 1058,
+      "cgtn": 864,
+      "brasil": 1444
+    }
+  }
+}
