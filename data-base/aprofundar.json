@@ -1,6 +1,6 @@
 {
-  "edicao": "2026-12-15",
-  "gerado_em": "2026-12-15T23:25:16.590Z",
+  "edicao": "2026-12-16",
+  "gerado_em": "2026-12-16T03:25:15.550Z",
   "grupos": {
     "entender": [
       {
@@ -136,22 +136,22 @@
         "posicao": 4
       },
       {
-        "titulo": "Café Com Deus Pai | Podcast oficial",
-        "link": "https://podcasts.apple.com/br/podcast/caf%C3%A9-com-deus-pai-podcast-oficial/id1715521195?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "Junior Rostirola · Religião e espiritualidade",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c8/6f/65/c86f6539-6362-4581-b44c-49afe8ed9263/mza_10814374570282812992.jpeg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 5
-      },
-      {
         "titulo": "Inteligência Ltda.",
         "link": "https://podcasts.apple.com/br/podcast/intelig%C3%AAncia-ltda/id1566207871?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
         "resumo": "Rogério Vilela · Entrevistas cômicas",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/41/8e/e8/418ee807-c149-96f6-bf81-c379538c1571/mza_9306777545034514338.jpg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 5
+      },
+      {
+        "titulo": "Café Com Deus Pai | Podcast oficial",
+        "link": "https://podcasts.apple.com/br/podcast/caf%C3%A9-com-deus-pai-podcast-oficial/id1715521195?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "Junior Rostirola · Religião e espiritualidade",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c8/6f/65/c86f6539-6362-4581-b44c-49afe8ed9263/mza_10814374570282812992.jpeg/300x300bb.png",
         "idioma": "pt",
         "posicao": 6
       },
@@ -200,21 +200,69 @@
     ],
     "tecnologia": [
       {
+        "titulo": "Astra consegue identificar a escrita apenas pelo movimento da sua mão",
+        "link": "https://tecnoblog.net/noticias/astra-consegue-identificar-a-escrita-apenas-pelo-movimento-da-sua-mao/",
+        "fonte": "Tecnoblog",
+        "publicado_em": "2026-12-16T02:28:57.000Z",
+        "resumo": "Usuários repercutem nova capacidade do modelo da OpenAI na internet. Versão foi anunciada no último dia 11 de dezembro. Astra consegue identificar a escrita apenas pelo movimento da sua mão",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/captura-de-tela-2026-12-15-212716-1060x616.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Fala AI: Tetris pode atrapalhar IAs que tentam invadir sistemas",
+        "link": "https://olhardigital.com.br/2026/12/15/colunistas/fala-ai-tetris-pode-atrapalhar-ias-que-tentam-invadir-sistemas/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-16T02:03:45.000Z",
+        "resumo": "Roberto Pena Spinelli, colunista do Olhar Digital News, explica como uma ferramenta incomum pode combater ciberataques impulsionados por IA",
+        "imagem": null,
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Nvidia: Jensen Huang admite outros relacionamentos com estrangeiras em depoimento",
+        "link": "https://olhardigital.com.br/2026/12/15/pro/nvidia-jensen-huang-admite-outros-relacionamentos-com-estrangeiras-em-depoimento/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-16T01:43:15.000Z",
+        "resumo": "Revelação levou parlamentares estadunidenses a questionarem se os relacionamentos poderiam ter exposto o executivo a chantagem ou à pressão de serviços de inteligência de outros países",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/54489843330_a68f42a306_3k-1024x683.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Tarifas de Trump apenas redirecionam a dependência dos EUA à China",
+        "link": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china",
+        "fonte": "South China Morning Post · Tech",
+        "publicado_em": "2026-12-16T01:30:07.000Z",
+        "resumo": "As tarifas de Donald Trump, presidente dos EUA, tinham como objetivo trazer fábricas para casa, reduzir o déficit comercial dos EUA e aliviar a influência da China na economia americana. Os últimos números contam uma história mais complicada. Em outubro, os EU",
+        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/15/6d4d14b4-d310-4486-aec5-e2bc88bb6423_ec3e6bca.jpg?itok=2lPHRQa0&v=1797297558",
+        "idioma": "pt",
+        "titulo_original": "Trump tariffs merely rerouted US dependence on China",
+        "traduzido": true,
+        "resumo_original": "US President Donald Trump’s tariffs were meant to bring factories home, narrow the US trade deficit and loosen China’s grip on the US economy. The latest figures tell a more complicated story. In October, US…"
+      },
+      {
+        "titulo": "EUA querem investir R$ 275 bilhões em infraestrutura de IA para uso militar",
+        "link": "https://olhardigital.com.br/2026/12/15/inteligencia-artificial/eua-querem-investir-r-275-bilhoes-em-infraestrutura-de-ia-para-uso-militar/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-16T00:38:12.000Z",
+        "resumo": "Dinheiro seria usado para contratar serviços de plataformas comerciais e construir centros de dados protegidos",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/11/pentagono-1024x683.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Windows dá adeus a BIOS dos anos 1980",
+        "link": "https://tecnoblog.net/noticias/windows-da-adeus-a-bios-dos-anos-1980/",
+        "fonte": "Tecnoblog",
+        "publicado_em": "2026-12-15T23:22:47.000Z",
+        "resumo": "Mudança começa a ser testada em janeiro de 2027 e não afeta instalações atuais. Windows dá adeus a BIOS dos anos 1980",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2025/05/Capa-TBR-BIOS-1060x596.png",
+        "idioma": "pt"
+      },
+      {
         "titulo": "Engenheiro usa agente de IA para fazer faculdade inteira e ganha diploma sem estudar",
         "link": "https://canaltech.com.br/inteligencia-artificial/engenheiro-usa-agente-de-ia-para-fazer-faculdade-inteira-e-ganha-diploma-sem-estudar/",
         "fonte": "Canaltech",
         "publicado_em": "2026-12-15T23:02:00.000Z",
         "resumo": "Engenheiro usa agente de IA para fazer faculdade inteira e ganha diploma sem estudar O engenheiro de software Riley Walz conseguiu um diploma de ensino superior sem estudar para uma &uacute;nica prova. Para…",
         "imagem": "https://tl.ctcdn.com.br/3-K7cGu3DbIZNvaNvYqisXHxAjI=/1200x675/smart/filters:format(webp):quality(85)/a127e339-feac-4f36-b0f9-05f4730f8a27.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Passageiros da Gol recebem cobranças falsas pelo WhatsApp após vazamento de dados",
-        "link": "https://olhardigital.com.br/2026/12/15/seguranca/passageiros-da-gol-recebem-cobrancas-falsas-pelo-whatsapp-apos-vazamento-de-dados/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-15T22:36:17.000Z",
-        "resumo": "Segundo a Gol, o incidente foi identificado em 10 de dezembro e atingiu passageiros com bilhetes ativos para voos futuros",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/11/ransomware-1024x682.jpg",
         "idioma": "pt"
       },
       {
@@ -227,7 +275,7 @@
         "idioma": "pt"
       },
       {
-        "titulo": "À medida que a corrida de IA entre EUA e China se intensifica, Beijing está feliz em ser o segundo violino?",
+        "titulo": "À medida que a corrida de IA entre EUA e China se intensifica, Beijing está feliz em tocar o segundo violino?",
         "link": "https://www.scmp.com/tech/tech-war/article/3378162/us-china-ai-race-heats-beijing-happy-playing-second-fiddle",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-15T22:00:15.000Z",
@@ -248,24 +296,6 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Gol confirma vazamento de dados de passageiros e alerta para golpes",
-        "link": "https://olhardigital.com.br/2026/12/15/seguranca/gol-confirma-vazamento-de-dados-de-passageiros-e-alerta-para-golpes/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-15T21:31:39.000Z",
-        "resumo": "Incidente ocorreu em 10 de dezembro e expôs informações como CPF, telefone e dados de reservas; companhia afirma que senhas e dados financeiros não foram comprometidos",
-        "imagem": null,
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Lula critica G20 por ignorar mudanças climáticas: “Contramão da realidade”",
-        "link": "https://olhardigital.com.br/2026/12/15/ciencia-e-espaco/lula-critica-g20-por-ignorar-mudancas-climaticas-contramao-da-realidade/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-15T21:16:47.000Z",
-        "resumo": "Segundo presidente brasileiro, esta é a primeira vez em 18 anos que o encontro dos líderes das maiores economias do mundo deixa o tema de fora",
-        "imagem": null,
-        "idioma": "pt"
-      },
-      {
         "titulo": "Gol sofre ataque cibernético; hacker acessou CPF de clientes",
         "link": "https://tecnoblog.net/noticias/gol-sofre-ataque-cibernetico-hacker-acessou-cpf-de-clientes/",
         "fonte": "Tecnoblog",
@@ -281,33 +311,6 @@
         "publicado_em": "2026-12-15T21:00:00.000Z",
         "resumo": "Por que a SpaceX decidiu destruir mil satélites Starlink na atmosfera da Terra? A SpaceX est&aacute; se preparando para tirar cerca de mil sat&eacute;lites Starlink da &oacute;rbita da Terra . A decis&atilde;o…",
         "imagem": "https://tl.ctcdn.com.br/gqFbIwcW2pxhk62d9YfAfrUfxnU=/1200x675/smart/filters:format(webp):quality(85)/efc2444b-4b14-4e37-8171-2a7b90ceac99.png",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Como a reforma tributária muda o custo de um erro de cadastro",
-        "link": "https://mittechreview.com.br/como-a-reforma-tributaria-muda-o-custo-de-um-erro-de-cadastro/",
-        "fonte": "MIT Technology Review Brasil",
-        "publicado_em": "2026-12-15T19:15:13.000Z",
-        "resumo": "Falhas que antes geravam retrabalho podem agora afetar o dinheiro disponível para a operação.",
-        "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Apple começa a vender os primeiros Mac Minis montados nos EUA",
-        "link": "https://tecnoblog.net/noticias/apple-comeca-a-vender-os-primeiros-mac-minis-montados-nos-eua/",
-        "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-15T18:37:40.000Z",
-        "resumo": "As entregas estão previstas para a semana de 21 de dezembro. A fábrica de Houston cuida da montagem final e recebe peças de fornecedores de vários países. Apple começa a vender os primeiros Mac Minis montados…",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/apple-mac-mini-hero_big-jpg-large_2x-edited-1.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "“IA para Todos”: Coreia do Sul dá agentes para 52 milhões de pessoas",
-        "link": "https://tecnoblog.net/noticias/ia-para-todos-coreia-do-sul-da-agentes-para-52-milhoes-de-pessoas/",
-        "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-15T18:12:58.000Z",
-        "resumo": "Assistentes gratuitos ajudam a reservar passagens, emitir certidões e consultar benefícios públicos. “IA para Todos”: Coreia do Sul dá agentes para 52 milhões de pessoas",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2023/06/ia-2.png",
         "idioma": "pt"
       }
     ],
@@ -480,7 +483,7 @@
         "resumo_original": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological…"
       },
       {
-        "titulo": "600 anos de pesquisa coletiva sobre felicidade apontam para um segredo surpreendentemente simples",
+        "titulo": "600 anos de pesquisa coletiva sobre felicidade apontam um segredo surpreendentemente simples",
         "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-11-30T12:25:06.000Z",
@@ -738,9 +741,9 @@
     "mit": 10,
     "scmp_tech": 32,
     "canaltech": 15,
-    "tecnoblog": 21,
-    "olhardigital": 4,
+    "tecnoblog": 22,
+    "olhardigital": 8,
     "agenciabrasil_cultura": 10,
-    "traducao": "9/9"
+    "traducao": "11/11"
   }
 }
