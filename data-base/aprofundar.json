@@ -1,6 +1,6 @@
 {
   "edicao": "2026-12-16",
-  "gerado_em": "2026-12-16T03:25:15.550Z",
+  "gerado_em": "2026-12-16T07:25:15.558Z",
   "grupos": {
     "entender": [
       {
@@ -156,18 +156,6 @@
         "posicao": 6
       },
       {
-        "titulo": "a notícia",
-        "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "tns · Notícias diárias",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 7,
-        "titulo_original": "the news",
-        "traduzido": true
-      },
-      {
         "titulo": "Calma Urgente",
         "link": "https://podcasts.apple.com/br/podcast/calma-urgente/id1740542729?uo=2",
         "fonte": "Apple Podcasts · Brasil",
@@ -175,7 +163,7 @@
         "resumo": "Calma Urgente · Política",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ba/55/dc/ba55dc03-02a9-3e09-2633-267932fa947d/mza_10010243290063963327.jpg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 8
+        "posicao": 7
       },
       {
         "titulo": "Modus Operandi",
@@ -185,7 +173,19 @@
         "resumo": "Modus Operandi · Crimes verídicos",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/d8/0c/06d80c01-9805-92be-3014-15110a5fa23f/mza_15419489522249389235.jpeg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 9
+        "posicao": 8
+      },
+      {
+        "titulo": "a notícia",
+        "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "tns · Notícias diárias",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 9,
+        "titulo_original": "the news",
+        "traduzido": true
       },
       {
         "titulo": "Flow Podcast",
@@ -199,6 +199,15 @@
       }
     ],
     "tecnologia": [
+      {
+        "titulo": "Nvidia lança modelo de IA que toma decisões sem precisar escrever textos",
+        "link": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/nvidia-lanca-modelo-de-ia-que-toma-decisoes-sem-precisar-escrever-textos/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-16T03:45:02.000Z",
+        "resumo": "Chamado Nemotron 3.5 Decision, o sistema tem 8 bilhões de parâmetros, disponibiliza pesos abertos e pode ser personalizado por desenvolvedores para diferentes aplicações",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/nvidia-4-1024x576.jpg",
+        "idioma": "pt"
+      },
       {
         "titulo": "Astra consegue identificar a escrita apenas pelo movimento da sua mão",
         "link": "https://tecnoblog.net/noticias/astra-consegue-identificar-a-escrita-apenas-pelo-movimento-da-sua-mao/",
@@ -231,21 +240,12 @@
         "link": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-16T01:30:07.000Z",
-        "resumo": "As tarifas de Donald Trump, presidente dos EUA, tinham como objetivo trazer fábricas para casa, reduzir o déficit comercial dos EUA e aliviar a influência da China na economia americana. Os últimos números contam uma história mais complicada. Em outubro, os EU",
+        "resumo": "As tarifas do presidente dos EUA, Donald Trump, tinham como objetivo trazer fábricas para casa, reduzir o déficit comercial dos EUA e aliviar a influência da China na economia americana. Os últimos números contam uma história mais complicada. Em outubro, os EU",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/15/6d4d14b4-d310-4486-aec5-e2bc88bb6423_ec3e6bca.jpg?itok=2lPHRQa0&v=1797297558",
         "idioma": "pt",
         "titulo_original": "Trump tariffs merely rerouted US dependence on China",
         "traduzido": true,
         "resumo_original": "US President Donald Trump’s tariffs were meant to bring factories home, narrow the US trade deficit and loosen China’s grip on the US economy. The latest figures tell a more complicated story. In October, US…"
-      },
-      {
-        "titulo": "EUA querem investir R$ 275 bilhões em infraestrutura de IA para uso militar",
-        "link": "https://olhardigital.com.br/2026/12/15/inteligencia-artificial/eua-querem-investir-r-275-bilhoes-em-infraestrutura-de-ia-para-uso-militar/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-16T00:38:12.000Z",
-        "resumo": "Dinheiro seria usado para contratar serviços de plataformas comerciais e construir centros de dados protegidos",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/11/pentagono-1024x683.jpg",
-        "idioma": "pt"
       },
       {
         "titulo": "Windows dá adeus a BIOS dos anos 1980",
@@ -483,7 +483,7 @@
         "resumo_original": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological…"
       },
       {
-        "titulo": "600 anos de pesquisa coletiva sobre felicidade apontam um segredo surpreendentemente simples",
+        "titulo": "600 anos de pesquisa coletiva sobre felicidade apontam para um segredo surpreendentemente simples",
         "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-11-30T12:25:06.000Z",
@@ -499,7 +499,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-11-25T09:30:54.000Z",
-        "resumo": "Uma nova teoria sugere que o cérebro pode codificar e recuperar memórias quimicamente em vez de depender apenas de sinais elétricos. Pesquisadores propõem que interações entre células cerebrais e suas moléculas…",
+        "resumo": "Uma nova teoria sugere que o cérebro pode codificar e recuperar memórias quimicamente, em vez de depender apenas de sinais elétricos. Pesquisadores propõem que interações entre células cerebrais e suas moléculas…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "What is a thought made of? Why human consciousness may be beyond AI’s reach",
@@ -739,10 +739,10 @@
     "drauzio": 30,
     "sciencedaily": 60,
     "mit": 10,
-    "scmp_tech": 32,
+    "scmp_tech": 30,
     "canaltech": 15,
     "tecnoblog": 22,
-    "olhardigital": 8,
+    "olhardigital": 9,
     "agenciabrasil_cultura": 10,
     "traducao": "11/11"
   }
