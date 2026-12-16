@@ -1,6 +1,6 @@
 {
   "edicao": "2026-12-16",
-  "gerado_em": "2026-12-16T07:25:15.558Z",
+  "gerado_em": "2026-12-16T11:25:14.518Z",
   "grupos": {
     "entender": [
       {
@@ -156,16 +156,6 @@
         "posicao": 6
       },
       {
-        "titulo": "Calma Urgente",
-        "link": "https://podcasts.apple.com/br/podcast/calma-urgente/id1740542729?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "Calma Urgente · Política",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ba/55/dc/ba55dc03-02a9-3e09-2633-267932fa947d/mza_10010243290063963327.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 7
-      },
-      {
         "titulo": "Modus Operandi",
         "link": "https://podcasts.apple.com/br/podcast/modus-operandi/id1492958937?uo=2",
         "fonte": "Apple Podcasts · Brasil",
@@ -173,19 +163,7 @@
         "resumo": "Modus Operandi · Crimes verídicos",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/d8/0c/06d80c01-9805-92be-3014-15110a5fa23f/mza_15419489522249389235.jpeg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 8
-      },
-      {
-        "titulo": "a notícia",
-        "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "tns · Notícias diárias",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 9,
-        "titulo_original": "the news",
-        "traduzido": true
+        "posicao": 7
       },
       {
         "titulo": "Flow Podcast",
@@ -195,18 +173,82 @@
         "resumo": "Grupo Flow · Autoajuda",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/53/bf/39/53bf396b-7722-39c3-334b-44250289d6da/mza_8108217580151050881.jpg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 10
+        "posicao": 8
+      },
+      {
+        "titulo": "Calma Urgente",
+        "link": "https://podcasts.apple.com/br/podcast/calma-urgente/id1740542729?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "Calma Urgente · Política",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ba/55/dc/ba55dc03-02a9-3e09-2633-267932fa947d/mza_10010243290063963327.jpg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 9
+      },
+      {
+        "titulo": "a notícia",
+        "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "tns · Notícias diárias",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 10,
+        "titulo_original": "the news",
+        "traduzido": true
       }
     ],
     "tecnologia": [
       {
-        "titulo": "Nvidia lança modelo de IA que toma decisões sem precisar escrever textos",
-        "link": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/nvidia-lanca-modelo-de-ia-que-toma-decisoes-sem-precisar-escrever-textos/",
+        "titulo": "Investimento em IA da China quadrupla em 2026, ultrapassa finanças como principal setor de capital",
+        "link": "https://www.scmp.com/tech/tech-trends/article/3378322/chinas-ai-investment-quadruples-2026-overtakes-finance-top-sector-capital",
+        "fonte": "South China Morning Post · Tech",
+        "publicado_em": "2026-12-16T10:00:31.000Z",
+        "resumo": "Investimento no setor de inteligência artificial e software da China mais que quadruplou nos primeiros oito meses de 2026, atingindo US$34,6 bilhões, superando a União Europeia, mas ainda ficando muito atrás de…",
+        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/08c02805-03c4-4b1c-b7bf-0e0c585e84b7_c26a95f6.jpg?itok=um0rDBnh&v=1797412820",
+        "idioma": "pt",
+        "titulo_original": "China’s AI investment quadruples in 2026, overtakes finance as top sector for capital",
+        "traduzido": true,
+        "resumo_original": "Investment in China’s artificial intelligence and software sector more than quadrupled in the first eight months of 2026 to US$34.6 billion, outpacing the European Union but still trailing far behind the…"
+      },
+      {
+        "titulo": "Nova espécie de dinossauro é descoberta com garras extremamente preservadas",
+        "link": "https://olhardigital.com.br/2026/12/16/ciencia-e-espaco/nova-especie-de-dinossauro-e-descoberta-com-garras-extremamente-preservadas/",
         "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-16T03:45:02.000Z",
-        "resumo": "Chamado Nemotron 3.5 Decision, o sistema tem 8 bilhões de parâmetros, disponibiliza pesos abertos e pode ser personalizado por desenvolvedores para diferentes aplicações",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/nvidia-4-1024x576.jpg",
+        "publicado_em": "2026-12-16T08:10:00.000Z",
+        "resumo": "Fóssil encontrado na Mongólia também revelou detalhes dos braços curtos do predador e ajuda a basear estudos sobre a evolução dos dinossauros",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/Thumbs-Arquivo-Compartilhvel-26-1-1024x576.png",
         "idioma": "pt"
+      },
+      {
+        "titulo": "PSG x Mamelodi Sundowns: onde assistir, horário e escalações da final da Copa Intercontinental",
+        "link": "https://olhardigital.com.br/2026/12/16/internet-e-redes-sociais/psg-x-mamelodi-sundowns-onde-assistir-horario-e-escalacoes-da-final-da-copa-intercontinental/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-16T08:00:00.000Z",
+        "resumo": "Confira onde assistir e escalações de PSG e Mamelodi Sundowns; partida vale pela grande final da Copa Intercontinental",
+        "imagem": null,
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Lua hoje: confira a fase da Lua desta quarta-feira 16/12/2026",
+        "link": "https://olhardigital.com.br/2026/12/16/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-desta-quarta-feira-16-12-2026/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-16T07:54:00.000Z",
+        "resumo": "Em qual fase a Lua está hoje, 16 de dezembro de 2026? Confira e veja o calendário completo do mês",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2022/07/fases-da-Lua-1024x186.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Investidores reavaliam avaliação da Nvidia após queda de 50% nas ações desde o recorde histórico",
+        "link": "https://www.scmp.com/tech/tech-trends/article/3378294/investors-reassess-nvidia-valuation-after-shares-tumble-50-all-time-high",
+        "fonte": "South China Morning Post · Tech",
+        "publicado_em": "2026-12-16T07:53:42.000Z",
+        "resumo": "Investidores estão reavaliando agressivamente a avaliação da Nvidia, pois uma queda de 50% no preço das ações do fabricante de chips de IA elimina cerca de US$2,9 trilhões em valor de mercado em meio a questões do Congresso…",
+        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/b014a87e-34cc-4dbd-8ac5-c962b57b15f2_fd832fe0.jpg?itok=qGDtANm_&v=1797407621",
+        "idioma": "pt",
+        "titulo_original": "Investors reassess Nvidia valuation after shares tumble 50% from all-time high",
+        "traduzido": true,
+        "resumo_original": "Investors are aggressively reassessing Nvidia’s valuation as a 50 per cent plunge in the artificial intelligence chipmaker’s share price wipes out about US$2.9 trillion in market value amid congressional…"
       },
       {
         "titulo": "Astra consegue identificar a escrita apenas pelo movimento da sua mão",
@@ -218,29 +260,11 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Fala AI: Tetris pode atrapalhar IAs que tentam invadir sistemas",
-        "link": "https://olhardigital.com.br/2026/12/15/colunistas/fala-ai-tetris-pode-atrapalhar-ias-que-tentam-invadir-sistemas/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-16T02:03:45.000Z",
-        "resumo": "Roberto Pena Spinelli, colunista do Olhar Digital News, explica como uma ferramenta incomum pode combater ciberataques impulsionados por IA",
-        "imagem": null,
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Nvidia: Jensen Huang admite outros relacionamentos com estrangeiras em depoimento",
-        "link": "https://olhardigital.com.br/2026/12/15/pro/nvidia-jensen-huang-admite-outros-relacionamentos-com-estrangeiras-em-depoimento/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-16T01:43:15.000Z",
-        "resumo": "Revelação levou parlamentares estadunidenses a questionarem se os relacionamentos poderiam ter exposto o executivo a chantagem ou à pressão de serviços de inteligência de outros países",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/54489843330_a68f42a306_3k-1024x683.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Tarifas de Trump apenas redirecionam a dependência dos EUA à China",
+        "titulo": "Tarifas de Trump apenas redirecionaram a dependência dos EUA em relação à China",
         "link": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-16T01:30:07.000Z",
-        "resumo": "As tarifas do presidente dos EUA, Donald Trump, tinham como objetivo trazer fábricas para casa, reduzir o déficit comercial dos EUA e aliviar a influência da China na economia americana. Os últimos números contam uma história mais complicada. Em outubro, os EU",
+        "resumo": "As tarifas do presidente dos EUA, Donald Trump, tinham como objetivo trazer fábricas para casa, reduzir o déficit comercial dos EUA e aliviar o controle da China sobre a economia dos EUA. Os últimos números contam uma história mais complicada. Em outubro, os E",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/15/6d4d14b4-d310-4486-aec5-e2bc88bb6423_ec3e6bca.jpg?itok=2lPHRQa0&v=1797297558",
         "idioma": "pt",
         "titulo_original": "Trump tariffs merely rerouted US dependence on China",
@@ -275,18 +299,6 @@
         "idioma": "pt"
       },
       {
-        "titulo": "À medida que a corrida de IA entre EUA e China se intensifica, Beijing está feliz em tocar o segundo violino?",
-        "link": "https://www.scmp.com/tech/tech-war/article/3378162/us-china-ai-race-heats-beijing-happy-playing-second-fiddle",
-        "fonte": "South China Morning Post · Tech",
-        "publicado_em": "2026-12-15T22:00:15.000Z",
-        "resumo": "Na corrida de alto risco entre EUA e China pela supremacia em inteligência artificial, muitos em Silicon Valley e Washington têm julgado a vitória por um marco elusivo: qual país será o primeiro a alcançar…",
-        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/15/6a06b40d-b8b2-4942-ba48-0a801d796f9e_4a8135a8.jpg?itok=eq3Q0yvo&v=1797325856",
-        "idioma": "pt",
-        "titulo_original": "As the US-China AI race heats up, is Beijing happy playing second fiddle?",
-        "traduzido": true,
-        "resumo_original": "In the high-stakes US-China race for artificial intelligence supremacy, many in Silicon Valley and Washington have long judged victory by one elusive milestone: which country will be first to achieve…"
-      },
-      {
         "titulo": "Depois da RTX 3060, crise de chips pode trazer de volta a RTX 3070 Ti",
         "link": "https://canaltech.com.br/hardware/depois-da-rtx-3060-crise-de-chips-pode-trazer-de-volta-a-rtx-3070-ti/",
         "fonte": "Canaltech",
@@ -303,18 +315,18 @@
         "resumo": "Companhia aérea diz que o acesso, identificado em 10 de dezembro, atingiu também dados de reserva e de contato, mas não senhas nem cartões de crédito. Gol sofre ataque cibernético; hacker acessou CPF de…",
         "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/img_7489.jpeg",
         "idioma": "pt"
-      },
-      {
-        "titulo": "Por que a SpaceX decidiu destruir mil satélites Starlink na atmosfera da Terra?",
-        "link": "https://canaltech.com.br/ciencia-e-espaco/por-que-a-spacex-decidiu-destruir-mil-satelites-starlink-na-atmosfera-da-terra/",
-        "fonte": "Canaltech",
-        "publicado_em": "2026-12-15T21:00:00.000Z",
-        "resumo": "Por que a SpaceX decidiu destruir mil satélites Starlink na atmosfera da Terra? A SpaceX est&aacute; se preparando para tirar cerca de mil sat&eacute;lites Starlink da &oacute;rbita da Terra . A decis&atilde;o…",
-        "imagem": "https://tl.ctcdn.com.br/gqFbIwcW2pxhk62d9YfAfrUfxnU=/1200x675/smart/filters:format(webp):quality(85)/efc2444b-4b14-4e37-8171-2a7b90ceac99.png",
-        "idioma": "pt"
       }
     ],
     "ciencia": [
+      {
+        "titulo": "Arqueólogos desenterram piso original da maior igreja da Núbia medieval, no Sudão",
+        "link": "https://super.abril.com.br/historia/arqueologos-desenterram-piso-original-da-maior-igreja-da-nubia-medieval-no-sudao/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-16T09:00:20.000Z",
+        "resumo": "A equipe também encontrou uma escadaria de 11 metros que leva ao piso do sítio arqueológico da Grande Igreja de Jesus, na margem leste do rio Nilo.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_desenterrando-catedral-sudao_site-CAPA.jpg",
+        "idioma": "pt"
+      },
       {
         "titulo": "INCT conta histórias de autoconstrução com relatos de quem bateu a própria laje",
         "link": "https://jornal.usp.br/diversidade/inct-conta-historias-de-autoconstrucao-com-relatos-de-quem-bateu-a-propria-laje/",
@@ -358,15 +370,6 @@
         "publicado_em": "2026-12-14T10:00:01.000Z",
         "resumo": "Entenda o que é a sequência e onde esse padrão matemático surge na natureza, na arte e na arquitetura.",
         "imagem": "https://super.abril.com.br/wp-content/uploads/2021/07/Arquivo-O-que-e-a-sequencia-de-Fibonacci.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Cachorra cria novo recorde para o Guinness: o animal que consegue colocar mais prendedores no varal",
-        "link": "https://super.abril.com.br/mundo-estranho/cachorra-cria-novo-recorde-para-o-guinness-o-animal-que-consegue-colocar-mais-prendedores-no-varal/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-13T23:05:43.000Z",
-        "resumo": "A labradora Java mora nos EUA e é especialista em truques: sabe realizar mais de 200 comandos. Confira.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/ME_cachorra-pendura-roupa_site-CAPA.jpg",
         "idioma": "pt"
       },
       {
@@ -483,11 +486,11 @@
         "resumo_original": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological…"
       },
       {
-        "titulo": "600 anos de pesquisa coletiva sobre felicidade apontam para um segredo surpreendentemente simples",
+        "titulo": "600 anos de pesquisa coletiva sobre felicidade apontam um segredo surpreendentemente simples",
         "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-11-30T12:25:06.000Z",
-        "resumo": "Com base em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relacionamentos pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Suas descobertas sugerem que…",
+        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relacionamentos pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Seus achados sugerem que…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "600 years of collective happiness research points to one surprisingly simple secret",
@@ -508,6 +511,15 @@
       }
     ],
     "saude": [
+      {
+        "titulo": "Febre de propósito? Sapos e lagartos buscam se aquecer quando ficam doentes",
+        "link": "https://super.abril.com.br/ciencia/febre-de-proposito-sapos-e-lagartos-buscam-se-aquecer-quando-ficam-doentes/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-16T10:00:33.000Z",
+        "resumo": "Experimentos com termômetros presos ao corpo dos animais mostram que eles escolhem onde ficar para enfrentar a doença, desde que o ambiente permita.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/lagarto-tropidurus-psammonastes-termometro-experimento.jpg",
+        "idioma": "pt"
+      },
       {
         "titulo": "O que é ser humano na era digital? – Além do Normal",
         "link": "https://drauziovarella.uol.com.br/podcasts/alem-do-normal/o-que-e-ser-humano-na-era-digital/",
@@ -569,15 +581,6 @@
         "publicado_em": "2026-12-15T10:33:22.000Z",
         "resumo": "Pesquisa com 1.288 jovens de São Paulo e Porto Alegre revela que quadros abaixo do limiar diagnóstico já elevam risco de abandono escolar e idas ao pronto-socorro; maioria não recebe tratamento",
         "imagem": "https://jornal.usp.br/wp-content/uploads/2026/12/20261208_sofrimento-1024x538.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Quase 30% dos jovens sofrem com a saúde mental, aponta estudo global",
-        "link": "https://super.abril.com.br/saude/quase-30-dos-jovens-sofrem-com-a-saude-mental-aponta-estudo-global/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-15T10:00:40.000Z",
-        "resumo": "Pesquisa com mais de 53 mil participantes em 92 países mostra que pessoas de 18 a 25 anos têm piores indicadores de estabilidade emocional",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/jovens-saude-mental-einstein-527839.jpg",
         "idioma": "pt"
       },
       {
@@ -740,10 +743,10 @@
     "sciencedaily": 60,
     "mit": 10,
     "scmp_tech": 30,
-    "canaltech": 15,
+    "canaltech": 14,
     "tecnoblog": 22,
-    "olhardigital": 9,
+    "olhardigital": 7,
     "agenciabrasil_cultura": 10,
-    "traducao": "11/11"
+    "traducao": "13/13"
   }
 }
