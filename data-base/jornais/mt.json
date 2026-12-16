@@ -1,56 +1,64 @@
 {
   "slug": "mt",
   "nome": "The Moscow Times",
-  "edicao": "2026-12-15",
-  "gerado_em": "2026-12-15T09:00:23.975Z",
+  "edicao": "2026-12-16",
+  "gerado_em": "2026-12-16T09:00:24.175Z",
   "artigos": [
     {
-      "id": "mt-2026-12-15-06-01",
-      "titulo": "Rússia e Ucrânia realizarão grande troca de prisioneiros de guerra na Bielorrússia",
-      "resumo": "Mais de 3.000 prisioneiros de guerra serão libertados em troca na Bielorrússia.",
-      "imagem": "https://static.themoscowtimes.com/image/article_1360/07/v-zelenskiy-official-2025-05-23-17-48-37.jpg",
-      "link": "https://www.themoscowtimes.com/2026/12/15/russia-and-ukraine-to-hold-major-pow-exchange-in-belarus-this-week-a812524",
+      "id": "mt-2026-12-16-06-01",
+      "titulo": "Empresa russa usou IA para atrair homens estrangeiros a lutar na Ucrânia",
+      "resumo": "Campanha visou pessoas economicamente vulneráveis em até 20 países",
+      "imagem": "https://static.themoscowtimes.com/image/article_1360/88/TASS_67896831.jpg",
+      "link": "https://www.themoscowtimes.com/2026/12/15/russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say-a812536",
+      "publicado_em": "2026-12-15T17:55:25.000Z"
+    },
+    {
+      "id": "mt-2026-12-16-06-02",
+      "titulo": "Agências de espionagem europeias realizam ciberataques secretos contra a Rússia",
+      "resumo": "Rede codinome Legoland atacou infraestrutura russa",
+      "imagem": "https://static.themoscowtimes.com/image/article_1360/f7/795e335514ddc053201b85c7955ec44b-1776354212-extra-large.jpg",
+      "link": "https://www.themoscowtimes.com/2026/12/15/european-spy-agencies-carry-out-covert-cyberattacks-against-russia-de-volkskrant-a812535",
+      "publicado_em": "2026-12-15T17:31:47.000Z"
+    },
+    {
+      "id": "mt-2026-12-16-06-03",
+      "titulo": "Indoctrinação russa de crianças ucranianas viola lei internacional, diz investigação da ONU",
+      "resumo": "Rússia comete crime de perseguição contra humanidade",
+      "imagem": "https://static.themoscowtimes.com/image/article_1360/05/United_Nations_Office_at_Geneva_Flags.jpg",
+      "link": "https://www.themoscowtimes.com/2026/12/15/russian-indoctrination-of-ukrainian-children-violates-international-law-un-probe-a812533",
+      "publicado_em": "2026-12-15T16:28:38.000Z"
+    },
+    {
+      "id": "mt-2026-12-16-06-04",
+      "titulo": "Kremlin afirma que crítica europeia a Putin no G20 demonstra recusa em comprometer-se",
+      "resumo": "",
+      "imagem": "https://static.themoscowtimes.com/image/article_1360/8d/2026-12-14t165901z-63923450-rc2s7pa1a1so-rtrmadp-3-g20-summi.jpg",
+      "link": "https://www.themoscowtimes.com/2026/12/15/kremlin-says-europes-criticism-of-putin-at-g20-shows-its-refusal-to-compromise-a812528",
+      "publicado_em": "2026-12-15T11:37:20.000Z"
+    },
+    {
+      "id": "mt-2026-12-16-06-05",
+      "titulo": "Rússia e Ucrânia iniciam troca significativa de prisioneiros",
+      "resumo": "",
+      "imagem": "https://static.themoscowtimes.com/image/article_1360/b0/photo-2026-12-15-18-26-43.jpg",
+      "link": "https://www.themoscowtimes.com/2026/12/15/russia-and-ukraine-begin-major-prisoner-exchange-a812524",
       "publicado_em": "2026-12-15T08:37:37.000Z"
     },
     {
-      "id": "mt-2026-12-15-06-02",
+      "id": "mt-2026-12-16-06-06",
+      "titulo": "Rússia amplia cessar-fogo de férias na Ucrânia para incluir Natal de 25 de dezembro",
+      "resumo": "",
+      "imagem": "https://static.themoscowtimes.com/image/article_1360/d7/2026-12-06t175121z-1725540302-rc2h2pa4gxl4-rtrmadp-3-christm.jpg",
+      "link": "https://www.themoscowtimes.com/2026/12/14/russia-expands-holiday-ceasefire-in-ukraine-to-cover-dec-25-christmas-a812521",
+      "publicado_em": "2026-12-14T13:52:12.000Z"
+    },
+    {
+      "id": "mt-2026-12-16-06-07",
       "titulo": "Kremlin aguarda resposta dos EUA à proposta de fundo conjunto de reconstrução da Ucrânia",
-      "resumo": "O Kremlin espera resposta dos EUA sobre o fundo de reconstrução da Ucrânia.",
+      "resumo": "",
       "imagem": "https://static.themoscowtimes.com/image/article_1360/0a/2026-12-10t114724z-1144487860-rc2x4pawgezb-rtrmadp-3-russia.jpg",
       "link": "https://www.themoscowtimes.com/2026/12/14/kremlin-awaits-us-response-to-proposal-for-joint-ukraine-reconstruction-fund-a812520",
       "publicado_em": "2026-12-14T13:30:15.000Z"
-    },
-    {
-      "id": "mt-2026-12-15-06-03",
-      "titulo": "Zelensky pede aos aliados que não ignorem os ataques intensificados da Rússia na Ucrânia",
-      "resumo": "",
-      "imagem": "https://static.themoscowtimes.com/image/article_1360/ff/photo-2026-12-13-14-32-32.jpg",
-      "link": "https://www.themoscowtimes.com/2026/12/13/ukraines-zelensky-urges-allies-not-to-ignore-intensifying-russian-attacks-a812515",
-      "publicado_em": "2026-12-13T13:43:13.000Z"
-    },
-    {
-      "id": "mt-2026-12-15-06-04",
-      "titulo": "FSB mata duas pessoas acusadas de planejar ataques terroristas na Kabardino-Balkária",
-      "resumo": "",
-      "imagem": "https://static.themoscowtimes.com/image/article_1360/fc/66374498-png-copy.jpg",
-      "link": "https://www.themoscowtimes.com/2026/12/14/fsb-kills-2-people-accused-of-plotting-terror-attacks-in-kabardino-balkaria-a812519",
-      "publicado_em": "2026-12-14T11:58:26.000Z"
-    },
-    {
-      "id": "mt-2026-12-15-06-05",
-      "titulo": "Putin defende invasão da Ucrânia como ‘autodeterminação’ no discurso do G20",
-      "resumo": "",
-      "imagem": "https://static.themoscowtimes.com/image/article_1360/6b/afp-20261214-e2h38vy-v1-midres-776603215.jpg",
-      "link": "https://www.themoscowtimes.com/2026/12/14/putin-defends-ukraine-invasion-as-self-determination-in-g20-speech-a812516",
-      "publicado_em": "2026-12-14T08:56:55.000Z"
-    },
-    {
-      "id": "mt-2026-12-15-06-06",
-      "titulo": "Putin afirma que Rússia colocou o míssil nuclear Sarmat em serviço operacional",
-      "resumo": "",
-      "imagem": "https://static.themoscowtimes.com/image/article_1360/eb/TASS_27968624.jpg",
-      "link": "https://www.themoscowtimes.com/2026/12/13/putin-says-russia-has-put-sarmat-nuclear-missile-into-operational-service-tass-a812514",
-      "publicado_em": "2026-12-13T09:19:32.000Z"
     }
   ]
 }
