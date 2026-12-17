@@ -1,0 +1,498 @@
+{
+  "nome": "Intelecto News",
+  "atualizado_em": "2026-12-17T06:01:00-03:00",
+  "edicao": "2026-12-17",
+  "itens_urgentes": {},
+  "capa": {
+    "categoria_nome": "O que marcou o dia?",
+    "titulo": "Troca de prisioneiros e novos confrontos intensificam a guerra na Ucrânia",
+    "subtitulo": "Enquanto Ocidente e Rússia anunciam acordos de troca, ataques em Síria e crises regionais permanecem nas sombras da cobertura internacional",
+    "resumo": "A manchete mais recorrente entre os veículos analisados hoje gira em torno da guerra na Ucrânia. O Moscow Times relata a segunda rodada de troca de prisioneiros entre Rússia e Ucrânia, enquanto a Africanews destaca que a operação envolveu mil detidos, a maior desde o início do conflito. Ambas as fontes enfatizam o aspecto humanitário da negociação, mas diferem na ênfase: o Moscow Times menciona a iniciativa como parte da estratégia de Putin, já a Africanews sublinha a pressão internacional por soluções rápidas. Em paralelo, o Deutsche Welle aponta que a Ucrânia pretende ampliar a mobilização de tropas, sinalizando que a troca não encerra a escalada militar. \n\nOutros veículos trazem à tona incidentes ligados ao conflito. O New York Times registra a morte de quatro pacificadores israelenses em fogo sírio, enquanto a RT descreve o bombardeio israelense que matou quatro policiais da ONU na Síria, e a Al Jazeera relata a morte de guardas da ONU em ataque semelhante. Cada fonte adota um tom distinto: o NYT foca na vulnerabilidade dos pacificadores, a RT destaca a responsabilidade israelense, e a AJ enfatiza a violência contra forças de paz. \n\nTemas menos presentes nas manchetes ocidentais incluem a crise energética no Irã, citada pelo New York Times e Infobae, e a grave situação no Haiti, abordada pelo NYT, The Guardian e Africanews, mas ausente em veículos como o SCMP ou o Straits Times. Da mesma forma, acordos comerciais como o tratado UE‑Índia (France 24, CGTN) e a proposta de bloqueio de chips entre EUA e China (RT, SCMP) recebem pouca atenção nos jornais ocidentais tradicionais. \n\nO panorama demonstra como diferentes blocos midiáticos priorizam narrativas distintas: o Ocidente destaca a mobilização ucraniana e a violência em áreas de conflito, enquanto a imprensa russa enfatiza acordos de troca e acusações contra Israel. Ao mesmo tempo, questões como a crise de energia no Irã ou acordos comerciais globais ficam relegadas a poucos veículos. Essa pluralidade de enfoques convida o leitor a comparar as versões e perceber quais histórias ganham destaque e quais permanecem à margem da atenção global.",
+    "fonte": "Intelecto News · Redação",
+    "publicado_em": "2026-12-17T06:01:00-03:00",
+    "link": null,
+    "imagem": null
+  },
+  "temas_principais": [
+    {
+      "tema": "Guerra na Ucrânia",
+      "descricao": "Troca de prisioneiros e intensificação da mobilização militar marcam a escalada do conflito.",
+      "divergencia_de_enquadramento": "O Moscow Times apresenta a troca como gesto humanitário dentro da estratégia de Putin; a Africanews enfatiza a pressão internacional; o Deutsche Welle foca na decisão ucraniana de ampliar a mobilização; o New York Times relata a morte de pacificadores israelenses na Síria, enquanto a RT culpa Israel pelo bombardeio que matou policiais da ONU, e a Al Jazeera destaca a violência contra guardas da ONU.",
+      "impacto": "A troca de mil prisioneiros pode aliviar pressões diplomáticas e influenciar negociações de cessar-fogo.",
+      "n_veiculos": 5,
+      "n_analisados": 13,
+      "fontes_que_cobriram": [
+        "mt",
+        "afn",
+        "dw",
+        "rt",
+        "aj"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "scmp",
+        "st",
+        "f24",
+        "hindu",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "mt",
+          "nome": "The Moscow Times",
+          "manchetes": [
+            {
+              "titulo": "Rússia e Ucrânia iniciam segundo dia de troca de prisioneiros de guerra",
+              "link": "https://www.themoscowtimes.com/2026/12/16/russia-and-ukraine-begin-second-day-of-major-pow-exchange-a812538"
+            }
+          ]
+        },
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "Rússia e Ucrânia trocam 1.000 prisioneiros em maior troca da guerra",
+              "link": "http://www.africanews.com/2026/12/16/russia-and-ukraine-exchange-1000-prisoners-in-largest-swap-of-nearly-five-year-war/"
+            }
+          ]
+        },
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "Ucrânia busca intensificar mobilização apesar do cansaço de guerra",
+              "link": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        },
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Bombardeio israelense mata quatro policiais de paz da ONU na Síria",
+              "link": "https://rt-english.com/news/650256-israel-kills-un-peacekeepers-syria/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Negrão pede investigação após ataque israelense que matou guardas da ONU na Síria",
+              "link": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Guerra Russo-Ucraniana",
+          "artigo_original": "Russia–Ukraine war",
+          "data": "2026-12-16",
+          "visualizacoes_dia": 3,
+          "media_dias_anteriores": 1,
+          "variacao_pct": 200,
+          "link": "https://pt.wikipedia.org/wiki/Guerra_Russo-Ucraniana"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Troca de prisioneiros",
+          "artigo_original": "Prisoner exchange",
+          "data": "2026-12-16",
+          "visualizacoes_dia": 233,
+          "media_dias_anteriores": 84,
+          "variacao_pct": 177,
+          "link": "https://pt.wikipedia.org/wiki/Troca_de_prisioneiros"
+        }
+      ]
+    },
+    {
+      "tema": "Crise no Haiti",
+      "descricao": "Violência de gangues e repressão estatal geram centenas de mortos e deslocados.",
+      "divergencia_de_enquadramento": "O New York Times destaca a fuga de milhares após ataques de gangues; o The Guardian relata quase 300 mortos em operação de segurança; a Africanews aponta para repressão que deixa centenas de mortos e pede investigação da ONU; o Infobae menciona mais de 30 mil deslocados, focando no impacto humanitário.",
+      "impacto": "Instabilidade pode agravar fluxos migratórios e pressionar ajuda internacional.",
+      "n_veiculos": 3,
+      "n_analisados": 13,
+      "fontes_que_cobriram": [
+        "the_guardian",
+        "afn",
+        "infobae"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "the_guardian",
+          "nome": "The Guardian",
+          "manchetes": [
+            {
+              "titulo": "Quase 300 mortos em operação de segurança contra gangues haitianas em Carrefour",
+              "link": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour"
+            }
+          ]
+        },
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "Repressão no Haiti deixa centenas mortos, ONU pede investigação",
+              "link": "http://www.africanews.com/2026/12/16/haiti-crackdown-leaves-hundreds-dead-un-urges-investigation/"
+            }
+          ]
+        },
+        {
+          "slug": "infobae",
+          "nome": "Infobae (América Latina)",
+          "manchetes": [
+            {
+              "titulo": "ONU contabiliza mais de 30.000 deslocados em Haiti",
+              "link": "https://www.infobae.com/america/america-latina/2026/12/17/la-onu-cifro-en-mas-de-30000-los-desplazados-por-la-violencia-en-dos-comunas-claves-de-haiti/"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Haiti",
+          "artigo_original": "Haiti",
+          "data": "2026-12-16",
+          "visualizacoes_dia": 3934,
+          "media_dias_anteriores": 3503,
+          "variacao_pct": 12,
+          "link": "https://pt.wikipedia.org/wiki/Haiti"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Quadrilha (crime)",
+          "artigo_original": "Gang violence",
+          "data": "2026-12-16",
+          "visualizacoes_dia": 19,
+          "media_dias_anteriores": 23,
+          "variacao_pct": -17,
+          "link": "https://pt.wikipedia.org/wiki/Quadrilha_(crime)"
+        }
+      ]
+    },
+    {
+      "tema": "Ataques em Síria",
+      "descricao": "Bombardeios israelenses matam policiais da ONU e guardas de paz.",
+      "divergencia_de_enquadramento": "O New York Times foca na morte de pacificadores israelenses; a RT culpa Israel pelos mortos da ONU; a Al Jazeera destaca a morte de guardas da ONU, apontando para a violência contra forças de paz.",
+      "n_veiculos": 2,
+      "n_analisados": 13,
+      "fontes_que_cobriram": [
+        "rt",
+        "aj"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "scmp",
+        "st",
+        "mt",
+        "dw",
+        "f24",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Bombardeio israelense mata quatro policiais de paz da ONU na Síria",
+              "link": "https://rt-english.com/news/650256-israel-kills-un-peacekeepers-syria/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Negrão pede investigação após ataque israelense que matou guardas da ONU na Síria",
+              "link": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Guerra Civil Síria",
+          "artigo_original": "Syrian civil war",
+          "data": "2026-12-16",
+          "visualizacoes_dia": 1942,
+          "media_dias_anteriores": 2364,
+          "variacao_pct": -18,
+          "link": "https://pt.wikipedia.org/wiki/Guerra_Civil_S%C3%ADria"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Relações entre Israel e Síria",
+          "artigo_original": "Israel–Syria relations",
+          "data": "2026-12-16",
+          "visualizacoes_dia": 59,
+          "media_dias_anteriores": 49,
+          "variacao_pct": 20,
+          "link": "https://pt.wikipedia.org/wiki/Rela%C3%A7%C3%B5es_entre_Israel_e_S%C3%ADria"
+        }
+      ]
+    },
+    {
+      "tema": "Relações EUA‑China em tecnologia",
+      "descricao": "Proposta de bloqueio de guerra de chips entre os dois países gera debate nos congressos.",
+      "divergencia_de_enquadramento": "A RT relata um acordo entre Xi e Trump para encerrar a guerra de chips, apresentando cooperação; o SCMP descreve a oferta dos EUA para impedir surpresa de Pequim, enfatizando resistência legislativa.",
+      "n_veiculos": 2,
+      "n_analisados": 13,
+      "fontes_que_cobriram": [
+        "rt",
+        "scmp"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "st",
+        "mt",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Xi e Trump concordam em encerrar a guerra de chips",
+              "link": "https://rt-english.com/business/650232-us-china-semiconductors-cooperation/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        },
+        {
+          "slug": "scmp",
+          "nome": "South China Morning Post",
+          "manchetes": [
+            {
+              "titulo": "Oferta dos EUA para impedir surpresa de Pequim em conflito com Taiwan atrasa no Congresso",
+              "link": "https://www.scmp.com/news/china/military/article/3378458/us-bid-deny-beijing-element-surprise-taiwan-conflict-stalls-congress"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Relações entre China e Estados Unidos",
+          "artigo_original": "China–United States relations",
+          "data": "2026-12-16",
+          "visualizacoes_dia": 327,
+          "media_dias_anteriores": 297,
+          "variacao_pct": 10,
+          "link": "https://pt.wikipedia.org/wiki/Rela%C3%A7%C3%B5es_entre_China_e_Estados_Unidos"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Semicondutor",
+          "artigo_original": "Semiconductor",
+          "data": "2026-12-16",
+          "visualizacoes_dia": 852,
+          "media_dias_anteriores": 728,
+          "variacao_pct": 17,
+          "link": "https://pt.wikipedia.org/wiki/Semicondutor"
+        }
+      ]
+    }
+  ],
+  "temas_subcobertos": [
+    {
+      "tema": "Acordo comercial UE‑Índia",
+      "por_que_importa": "Representa um dos maiores pactos de livre comércio, com implicações para cadeias de suprimentos globais, mas recebe pouca atenção nos veículos ocidentais tradicionais.",
+      "n_veiculos": 2,
+      "n_analisados": 13,
+      "fontes_que_cobriram": [
+        "f24",
+        "cgtn"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "dw",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "EU, India sign 'mother of all trade deals'.",
+              "link": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals"
+            }
+          ]
+        },
+        {
+          "slug": "cgtn",
+          "nome": "CGTN (China)",
+          "manchetes": [
+            {
+              "titulo": "UE e Índia assinam acordo de livre comércio",
+              "link": "https://news.cgtn.com/news/2026-12-17/EU-India-sign-free-trade-agreement-1SWmMFZ5ims/p.html"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    },
+    {
+      "tema": "Resgate de tanque em Djibuti",
+      "por_que_importa": "Ilustra desafios de segurança marítima no estreito de Bab el‑Mandeb, relevante para rotas comerciais, mas quase ausente na cobertura internacional.",
+      "n_veiculos": 1,
+      "n_analisados": 13,
+      "fontes_que_cobriram": [
+        "st"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "scmp",
+        "mt",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "st",
+          "nome": "The Straits Times",
+          "manchetes": [
+            {
+              "titulo": "Djibuti recupera 19 pessoas de tanque afundado, busca continua",
+              "link": "https://www.straitstimes.com/world/middle-east/djibouti-says-19-rescued-from-tanker-off-its-coast-search-for-7-continues"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    }
+  ],
+  "fontes": [
+    {
+      "slug": "new_york_times",
+      "nome": "The New York Times"
+    },
+    {
+      "slug": "the_guardian",
+      "nome": "The Guardian"
+    },
+    {
+      "slug": "rt",
+      "nome": "Russia Today"
+    },
+    {
+      "slug": "scmp",
+      "nome": "South China Morning Post"
+    },
+    {
+      "slug": "st",
+      "nome": "The Straits Times"
+    },
+    {
+      "slug": "mt",
+      "nome": "The Moscow Times"
+    },
+    {
+      "slug": "dw",
+      "nome": "Deutsche Welle"
+    },
+    {
+      "slug": "f24",
+      "nome": "France 24"
+    },
+    {
+      "slug": "aj",
+      "nome": "Al Jazeera"
+    },
+    {
+      "slug": "hindu",
+      "nome": "The Hindu"
+    },
+    {
+      "slug": "afn",
+      "nome": "Africanews"
+    },
+    {
+      "slug": "infobae",
+      "nome": "Infobae (América Latina)"
+    },
+    {
+      "slug": "cgtn",
+      "nome": "CGTN (China)"
+    }
+  ],
+  "fontes_brasil": [
+    {
+      "slug": "brasil",
+      "nome": "Brasil"
+    }
+  ],
+  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 13 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
+  "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
+  "uso_tokens": {
+    "total": 20474,
+    "editor": 6970,
+    "por_fonte": {
+      "new_york_times": 943,
+      "the_guardian": 872,
+      "rt": 872,
+      "scmp": 986,
+      "st": 830,
+      "mt": 1036,
+      "dw": 883,
+      "f24": 1034,
+      "aj": 976,
+      "hindu": 830,
+      "afn": 932,
+      "infobae": 1133,
+      "cgtn": 925,
+      "brasil": 1252
+    }
+  }
+}
