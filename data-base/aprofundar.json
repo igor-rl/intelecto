@@ -1,6 +1,6 @@
 {
   "edicao": "2026-12-17",
-  "gerado_em": "2026-12-17T15:25:16.946Z",
+  "gerado_em": "2026-12-17T19:25:21.550Z",
   "grupos": {
     "entender": [
       {
@@ -126,22 +126,22 @@
         "posicao": 3
       },
       {
-        "titulo": "NerdCast",
-        "link": "https://podcasts.apple.com/br/podcast/nerdcast/id381816509?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "Jovem Nerd · Comédia",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4c/7a/65/4c7a6515-85e9-cf2a-5342-5f11cfce9a0f/mza_17837230665868506995.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 4
-      },
-      {
         "titulo": "Café Com Deus Pai | Podcast oficial",
         "link": "https://podcasts.apple.com/br/podcast/caf%C3%A9-com-deus-pai-podcast-oficial/id1715521195?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
         "resumo": "Junior Rostirola · Religião e espiritualidade",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c8/6f/65/c86f6539-6362-4581-b44c-49afe8ed9263/mza_10814374570282812992.jpeg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 4
+      },
+      {
+        "titulo": "NerdCast",
+        "link": "https://podcasts.apple.com/br/podcast/nerdcast/id381816509?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "Jovem Nerd · Comédia",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4c/7a/65/4c7a6515-85e9-cf2a-5342-5f11cfce9a0f/mza_17837230665868506995.jpg/300x300bb.png",
         "idioma": "pt",
         "posicao": 5
       },
@@ -168,24 +168,14 @@
         "traduzido": true
       },
       {
-        "titulo": "Flow Podcast",
-        "link": "https://podcasts.apple.com/br/podcast/flow-podcast/id1466327128?uo=2",
+        "titulo": "Rádio Novelo Apresenta",
+        "link": "https://podcasts.apple.com/br/podcast/r%C3%A1dio-novelo-apresenta/id1653631116?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
-        "resumo": "Grupo Flow · Autoajuda",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/53/bf/39/53bf396b-7722-39c3-334b-44250289d6da/mza_8108217580151050881.jpg/300x300bb.png",
+        "resumo": "Rádio Novelo · Documentário",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/69/79/41/697941cc-5756-52cb-dc85-ffd744ef2575/mza_10022474217742725422.png/300x300bb.png",
         "idioma": "pt",
         "posicao": 8
-      },
-      {
-        "titulo": "Modus Operandi",
-        "link": "https://podcasts.apple.com/br/podcast/modus-operandi/id1492958937?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "Modus Operandi · Crimes verídicos",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/d8/0c/06d80c01-9805-92be-3014-15110a5fa23f/mza_15419489522249389235.jpeg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 9
       },
       {
         "titulo": "Medo e Delírio em Brasília",
@@ -195,80 +185,99 @@
         "resumo": "Central 3 Podcasts · Política",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/13/52/78/1352781f-450b-277b-8197-c4bbdee09e32/mza_7750582131290757040.jpg/300x300bb.png",
         "idioma": "pt",
+        "posicao": 9
+      },
+      {
+        "titulo": "Flow Podcast",
+        "link": "https://podcasts.apple.com/br/podcast/flow-podcast/id1466327128?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "Grupo Flow · Autoajuda",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/53/bf/39/53bf396b-7722-39c3-334b-44250289d6da/mza_8108217580151050881.jpg/300x300bb.png",
+        "idioma": "pt",
         "posicao": 10
       }
     ],
     "tecnologia": [
       {
-        "titulo": "Anna’s Archive será encerrado após ação contra o site",
-        "link": "https://tecnoblog.net/noticias/annas-archive-sera-encerrado-apos-acao-contra-o-site/",
-        "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-17T15:20:39.000Z",
-        "resumo": "Biblioteca digital gratuita perdeu acesso aos servidores e à maior parte das doações. Anna’s Archive será encerrado após ação contra o site",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/captura-de-tela-2026-12-17-121447-edited-1060x596.png",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "“P*to com a OpenAI”: assinantes se revoltam com ChatGPT após mudança",
-        "link": "https://tecnoblog.net/noticias/pto-com-a-openai-assinantes-se-revoltam-com-chatgpt-apos-mudanca/",
-        "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-17T15:14:56.000Z",
-        "resumo": "Chats mais avançados passam a dividir cota com o Codex, ferramenta de programação da empresa. Em novembro, a OpenAI já previa que assinantes mais intensivos seriam impactados. “P*to com a OpenAI”: assinantes…",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/capa-chatgpt-revolta-1060x596.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "ChatGPT agora controla o computador; entenda os riscos envolvidos",
-        "link": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/chatgpt-agora-controla-o-computador-entenda-os-riscos-envolvidos/",
+        "titulo": "Google critica pressa do Congresso em aprovar regras para IA e big techs",
+        "link": "https://olhardigital.com.br/2026/12/17/pro/google-critica-pressa-do-congresso-em-aprovar-regras-para-ia-e-big-techs/",
         "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-17T14:34:28.000Z",
-        "resumo": "A ferramenta da OpenAI pode facilitar o uso do computador, mas erros de execução e o armazenamento de transcrições levantam dúvidas",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/skydive-chatgpt-entry-point-1024x576.jpg",
+        "publicado_em": "2026-12-17T18:56:21.000Z",
+        "resumo": "Empresa afirma que votações aceleradas podem afastar investimentos, prejudicar pequenos negócios e colocar em risco acordos comerciais com mais de 170 veículos de imprensa",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/google-1024x683.jpg",
         "idioma": "pt"
       },
       {
-        "titulo": "Meta Muse agora cria vídeos com múltiplas cenas",
-        "link": "https://tecnoblog.net/noticias/meta-muse-agora-cria-videos-com-multiplas-cenas/",
+        "titulo": "Google passa a exigir login para mostrar mais resultados na busca",
+        "link": "https://tecnoblog.net/noticias/google-passa-a-exigir-login-para-mostrar-mais-resultados-na-busca/",
         "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-17T14:31:33.000Z",
-        "resumo": "Muse Video 2 gera clipes de até 30 segundos com áudio sincronizado e permite editar cenas por comandos de texto. Meta Muse agora cria vídeos com múltiplas cenas",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/meta-muse-portugues-3-edited-1060x645.jpg",
+        "publicado_em": "2026-12-17T18:52:09.000Z",
+        "resumo": "Três primeiras páginas continuam abertas, mas acesso à quarta exige entrar na conta. Segundo o Google, exigência busca combater a coleta automatizada. Google passa a exigir login para mostrar mais resultados…",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/06/capas-novos-icones-google-2026-12-1060x596.png",
         "idioma": "pt"
       },
       {
-        "titulo": "Adobe agora permite desativar a IA generativa do Photoshop e do Lightroom",
-        "link": "https://canaltech.com.br/software/adobe-agora-permite-desativar-a-ia-generativa-do-photoshop-e-do-lightroom/",
+        "titulo": "PL dos Mercados Digitais: entenda o projeto aprovado pelo Senado que mira em big techs",
+        "link": "https://olhardigital.com.br/2026/12/17/pro/pl-dos-mercados-digitais-entenda-o-projeto-aprovado-pelo-senado-que-mira-em-big-techs/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-17T18:25:24.000Z",
+        "resumo": "Projeto que cria regras de concorrência para big techs e dá mais poder ao Cade e segue para sanção presidencial; entenda o que ele propõe",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/Ecossistema-digital-1024x576.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "China vai adotar identidade digital individual para robôs",
+        "link": "https://tecnoblog.net/noticias/china-vai-adotar-identidade-digital-individual-para-robos/",
+        "fonte": "Tecnoblog",
+        "publicado_em": "2026-12-17T18:20:58.000Z",
+        "resumo": "Novo padrão nacional estabelece um código único de 20 caracteres para cada robô. China vai adotar identidade digital individual para robôs",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/07/img_1689-1060x554.webp",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Por que há asteroides parecidos com bonecos de neve no espaço? Estudo explica",
+        "link": "https://canaltech.com.br/ciencia-e-espaco/por-que-ha-asteroides-parecidos-com-bonecos-de-neve-no-espaco-estudo-explica/",
         "fonte": "Canaltech",
-        "publicado_em": "2026-12-17T14:01:00.000Z",
-        "resumo": "Adobe agora permite desativar a IA generativa do Photoshop e do Lightroom A Adobe lan&ccedil;ou nesta quarta-feira (16) uma configura&ccedil;&atilde;o que permite aos usu&aacute;rios do Photoshop e do…",
-        "imagem": "https://tl.ctcdn.com.br/U2PYm9xmPKLv9iXpJnhnK87RHDc=/1200x675/smart/filters:format(webp):quality(85)/6acf49e8-41e8-460b-9ab5-abc0a98bbb20.jpg",
+        "publicado_em": "2026-12-17T18:00:10.000Z",
+        "resumo": "Por que há asteroides parecidos com bonecos de neve no espaço? Estudo explica As regi&otilde;es mais distantes do nosso Sistema Solar guardam objetos para l&aacute; de curiosos — &eacute; o caso de asteroides…",
+        "imagem": "https://tl.ctcdn.com.br/b-rP9a1PM5Jo1PkwW6lQTS5PCEU=/1200x675/smart/filters:format(webp):quality(85)/5f0ff169-344f-415c-ac25-f237327cc122.png",
         "idioma": "pt"
       },
       {
-        "titulo": "França retoma projeto para barrar redes a menores de 15 anos",
-        "link": "https://olhardigital.com.br/2026/12/17/internet-e-redes-sociais/franca-retoma-projeto-para-barrar-redes-a-menores-de-15-anos/",
+        "titulo": "Conheça a brasileira que vai ajudar a NASA a descobrir novos mundos",
+        "link": "https://olhardigital.com.br/2026/12/17/ciencia-e-espaco/conheca-a-brasileira-que-vai-ajudar-a-nasa-a-descobrir-novos-mundos/",
         "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-17T13:44:35.000Z",
-        "resumo": "A proposta prevê contas abertas pelos pais para jovens de 13 a 15 anos e medidas contra rolagem infinita e vídeos automáticos",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2025/12/Crianca-usando-celular-1024x576.jpg",
+        "publicado_em": "2026-12-17T17:58:41.000Z",
+        "resumo": "Astrofísica brasileira prepara o telescópio Roman para encontrar exoplanetas com microlentes gravitacionais e inteligência artificial",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/Stela-Ishitani-Silva-NASA-1-1024x788.jpg",
         "idioma": "pt"
       },
       {
-        "titulo": "Redes viciantes: União Europeia multa TikTok em R$ 12 bilhões",
-        "link": "https://olhardigital.com.br/2026/12/17/internet-e-redes-sociais/ue-multa-tiktok-em-e-191-bi-por-recursos-ligados-a-dependencia/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-17T13:21:54.000Z",
-        "resumo": "A decisão europeia exige que o TikTok reveja funções do aplicativo, como a rolagem infinita e reprodução automática, e apresente um plano de mudanças até maio, sob risco de novas multas",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/tiktok-rolagem-infinita-1024x576.jpg",
+        "titulo": "Claro entra no Muse: agente de IA já marca técnico e ativa roaming",
+        "link": "https://tecnoblog.net/noticias/claro-no-muse-agente-de-ia-marca-tecnico-e-ajuda-no-roaming/",
+        "fonte": "Tecnoblog",
+        "publicado_em": "2026-12-17T17:30:24.000Z",
+        "resumo": "Liberação é gradual e começa nesta quinta-feira. Rival Vivo apostou em outro caminho e está no ChatGPT desde setembro. Claro entra no Muse: agente de IA já marca técnico e ativa roaming",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/capa-muse-usando-claro.jpg",
         "idioma": "pt"
       },
       {
-        "titulo": "Google passa a exigir login após 3 páginas de busca no modo anônimo",
-        "link": "https://canaltech.com.br/apps/google-passa-a-exigir-login-apos-3-paginas-de-busca-no-modo-anonimo/",
+        "titulo": "Nova IA da Meta transforma uma foto em vídeo cinematográfico para Stories do Instagram",
+        "link": "https://canaltech.com.br/inteligencia-artificial/nova-ia-da-meta-transforma-uma-foto-em-video-cinematografico-para-stories-do-instagram/",
         "fonte": "Canaltech",
-        "publicado_em": "2026-12-17T12:30:45.000Z",
-        "resumo": "Google passa a exigir login após 3 páginas de busca no modo anônimo O Google come&ccedil;ou a exigir que os usu&aacute;rios fa&ccedil;am login em uma conta para acessar resultados de pesquisa a partir da…",
-        "imagem": "https://tl.ctcdn.com.br/wHS3Lw9nhshQMJqhYtvg0Ggc3tU=/1200x675/smart/filters:format(webp):quality(85)/473a6d1c-ab4f-408c-b83e-7128b3e08bd2.png",
+        "publicado_em": "2026-12-17T17:00:55.000Z",
+        "resumo": "Nova IA da Meta transforma uma foto em vídeo cinematográfico para Stories do Instagram A Meta anunciou dois novos modelos de intelig&ecirc;ncia artificial para cria&ccedil;&atilde;o e edi&ccedil;&atilde;o de…",
+        "imagem": "https://tl.ctcdn.com.br/aumYfZU8NYuz83Rg6j-3kZqj-6o=/1200x675/smart/filters:format(webp):quality(85)/ef6bd46e-32b3-4deb-beeb-b5134ba4b0e1.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Celular chinês promete fotos com visual de cinema e bateria de sobra",
+        "link": "https://canaltech.com.br/smartphone/celular-chines-promete-fotos-com-visual-de-cinema-e-bateria-de-sobra/",
+        "fonte": "Canaltech",
+        "publicado_em": "2026-12-17T16:55:06.000Z",
+        "resumo": "Celular chinês promete fotos com visual de cinema e bateria de sobra A chinesa Vivo lan&ccedil;ou nesta quinta-feira (17), na &Iacute;ndia, o Vivo V80 FE. O celular aposta em recursos de fotografia…",
+        "imagem": "https://tl.ctcdn.com.br/moLiT7x3LwFY6UihaOSg9KFRx94=/1200x675/smart/filters:format(webp):quality(85)/dbea485f-b446-4af5-b677-90949a8a2afb.png",
         "idioma": "pt"
       },
       {
@@ -276,7 +285,7 @@
         "link": "https://www.scmp.com/tech/tech-war/article/3378490/hygon-bets-new-gpu-software-compatibility-power-chinas-10-trillion-parameter-ai-push",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-17T12:30:13.000Z",
-        "resumo": "O fabricante chinês de chips de IA Hygon Information Technology aposta que seu recém-lançado processador DCU-4G e a compatibilidade com software mainstream ajudarão a escalar o treinamento de inteligência artificial doméstico…",
+        "resumo": "O fabricante chinês de chips de IA, Hygon Information Technology, aposta que seu recém-lançado processador DCU-4G e a compatibilidade com softwares mainstream ajudarão a escalar o treinamento de inteligência artificial doméstica…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/011a18e1-ab1b-479c-a5a8-93b971356d68_e65cf950.jpg?itok=6OrtcNkK&v=1797500637",
         "idioma": "pt",
         "titulo_original": "Hygon bets on new GPU, software compatibility to power China’s 10-trillion-parameter AI push",
@@ -284,11 +293,11 @@
         "resumo_original": "Chinese AI chipmaker Hygon Information Technology is betting that its newly unveiled DCU-4G processor and compatibility with mainstream software will help scale domestic artificial intelligence training…"
       },
       {
-        "titulo": "Restrições dos EUA à pesquisa de criptografia de IA criam \"buraco negro\" para a China: cientista quântico",
+        "titulo": "Restrições dos EUA à pesquisa em criptografia de IA criam \"buraco negro\" para a China: cientista quântico",
         "link": "https://www.scmp.com/tech/tech-trends/article/3378502/us-curbs-ai-cryptography-research-create-black-hole-china-quantum-scientist",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-17T12:00:09.000Z",
-        "resumo": "As restrições dos EUA à pesquisa de criptografia assistida por inteligência artificial criaram um \"buraco negro\" para cientistas chineses que buscam entender ameaças emergentes à cibersegurança, um principal cientista quântico chinês…",
+        "resumo": "As restrições dos EUA à pesquisa em criptografia assistida por inteligência artificial criaram um \"buraco negro\" para cientistas chineses que buscam entender ameaças emergentes à cibersegurança, um principal cientista quântico chinês…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/426f8502-ccf2-4bcb-a24d-361f66edaebd_e9dc33b1.jpg?itok=e0Qt6h48&v=1797504193",
         "idioma": "pt",
         "titulo_original": "US curbs on AI cryptography research create ‘black hole’ for China: quantum scientist",
@@ -296,7 +305,7 @@
         "resumo_original": "US restrictions on artificial intelligence-assisted cryptography research have created a “black hole” for Chinese scientists seeking to understand emerging threats to cybersecurity, a leading Chinese quantum…"
       },
       {
-        "titulo": "Investimentos em IA na China aumentam em meio à corrida tecnológica dos EUA",
+        "titulo": "Investimentos em IA da China aumentam em meio à corrida tecnológica dos EUA",
         "link": "https://www.scmp.com/plus/tech/tech-trends/article/3378485/china-ai-investments-surge-amid-us-technology-race",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-17T09:23:59.000Z",
@@ -306,18 +315,18 @@
         "titulo_original": "China AI investments surge amid US technology race",
         "traduzido": true,
         "resumo_original": "A fourfold investment surge in Chinese artificial intelligence (AI) and software companies has done little to close a gap with the United States, hindering efforts in an increasingly competitive technology…"
-      },
-      {
-        "titulo": "Quatro tecnologias quase revolucionárias que vão moldar 2027",
-        "link": "https://mittechreview.com.br/quatro-tecnologias-quase-revolucionarias-2027/",
-        "fonte": "MIT Technology Review Brasil",
-        "publicado_em": "2026-12-17T09:00:44.000Z",
-        "resumo": "Não é fácil conquistar um lugar em nossa lista anual das 10 Tecnologias Revolucionárias. Estas ficaram por pouco de fora da seleção, mas provavelmente terão grande impacto em breve.",
-        "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
-        "idioma": "pt"
       }
     ],
     "ciencia": [
+      {
+        "titulo": "Série “Rios Voadores”: Floresta urbana conserva a diversidade genética e ameniza o calor em Ribeirão Preto",
+        "link": "https://jornal.usp.br/campus-ribeirao-preto/serie-rios-voadores-floresta-urbana-conserva-a-diversidade-genetica-e-ameniza-o-calor-em-ribeirao-preto/",
+        "fonte": "Jornal da USP",
+        "publicado_em": "2026-12-17T17:23:34.000Z",
+        "resumo": "No quinto episódio da série da Rádio USP Ribeirão Preto, Antônio Justino da Silva conta como foi formada a floresta do campus da USP e destaca a importância do banco genético para a recuperação de outras áreas…",
+        "imagem": "https://jornal.usp.br/wp-content/uploads/2026/11/20261117_arvore-se-1024x538.jpg",
+        "idioma": "pt"
+      },
       {
         "titulo": "Lúpulo cultivado na USP revela potencial de produção em clima tropical",
         "link": "https://jornal.usp.br/campus-ribeirao-preto/lupulo-cultivado-na-usp-revela-potencial-de-producao-em-clima-tropical/",
@@ -420,21 +429,30 @@
     ],
     "comportamento": [
       {
+        "titulo": "Qual a sua relação com a Super? Responda à pesquisa e ganhe três meses de assinatura digital",
+        "link": "https://super.abril.com.br/sociedade/qual-a-sua-relacao-com-a-super-responda-a-pesquisa-e-ganhe-tres-meses-de-assinatura-digital/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-17T19:04:19.000Z",
+        "resumo": "Vocês sempre nos fazem perguntas. Agora, é a nossa vez.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_pesquisa-super-40-anos_site.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Como o cacique Raoni se tornou famoso no mundo todo?",
+        "link": "https://super.abril.com.br/sociedade/como-o-cacique-raoni-se-tornou-famoso-no-mundo-todo/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-17T16:00:52.000Z",
+        "resumo": "O líder indígena foi protagonista de um documentário indicado ao Oscar e participou de uma turnê mundial com o roqueiro Sting. Entenda como tudo isso aconteceu.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_cacique-raoni_site.jpg",
+        "idioma": "pt"
+      },
+      {
         "titulo": "Nada de “pão do Toni”: entenda a verdadeira origem do panetone",
         "link": "https://super.abril.com.br/historia/nada-de-pao-do-toni-entenda-a-verdadeira-origem-do-panetone/",
         "fonte": "Superinteressante",
         "publicado_em": "2026-12-17T15:00:23.000Z",
         "resumo": "Originário do norte da Itália, prato ganhou o mundo (em particular, a América do Sul).",
         "imagem": "https://super.abril.com.br/wp-content/uploads/2026/04/SI_486_Oraculo_Panetone.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Machosfera: como funciona o mercado bilionário que promove ódio às mulheres",
-        "link": "https://super.abril.com.br/sociedade/machosfera-como-funciona-o-mercado-bilionario-que-promove-o-odio-as-mulheres/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-17T12:01:59.000Z",
-        "resumo": "Entenda como influenciadores se aproveitam de vulnerabilidades de homens jovens para lucrar.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Machosfera.jpg",
         "idioma": "pt"
       },
       {
@@ -474,15 +492,6 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Da periferia de Belém, ativista de 17 anos lidera debates sobre clima",
-        "link": "https://super.abril.com.br/sociedade/da-periferia-de-belem-ativista-de-17-anos-lidera-debates-sobre-clima/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-15T19:00:13.000Z",
-        "resumo": "Conheça João do Clima, jovem paraense que é conselheiro do Unicef e ativista global",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/joao-do-clima-ativista-belem.jpg",
-        "idioma": "pt"
-      },
-      {
         "titulo": "A psicologia por trás do fascínio com os vídeos de espremidas de espinhas",
         "link": "https://theconversation.com/a-psicologia-por-tras-do-fascinio-com-os-videos-de-espremidas-de-espinhas-298319",
         "fonte": "The Conversation Brasil",
@@ -501,7 +510,7 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Crânios antigos desafiam décadas de pensamento sobre evolução humana",
+        "titulo": "Crânios antigos desafiam décadas de pensamento sobre a evolução humana",
         "link": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-01T01:32:12.000Z",
@@ -517,7 +526,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-11-30T12:25:06.000Z",
-        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relacionamentos pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Seus achados sugerem que…",
+        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relações pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Seus achados sugerem que…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "600 years of collective happiness research points to one surprisingly simple secret",
@@ -538,6 +547,24 @@
       }
     ],
     "saude": [
+      {
+        "titulo": "Mulheres podem passar até 7 anos com dor antes do diagnóstico de endometriose no intestino",
+        "link": "https://drauziovarella.uol.com.br/mulher/ginecologia/mulheres-podem-passar-ate-7-anos-com-dor-antes-do-diagnostico-de-endometriose-no-intestino/",
+        "fonte": "Drauzio Varella",
+        "publicado_em": "2026-12-17T18:00:00.000Z",
+        "resumo": "A endometriose intestinal pode atingir até 670 mil mulheres no Brasil e levar sete anos para ser diagnosticada. Conheça o segundo tipo mais comum da doença. The post Mulheres podem passar até 7 anos com dor…",
+        "imagem": null,
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Como uma vacina promete reduzir risco de retorno do melanoma",
+        "link": "https://super.abril.com.br/saude/como-uma-vacina-promete-reduzir-risco-de-retorno-do-melanoma/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-17T17:00:12.000Z",
+        "resumo": "Terapia experimental a partir das características genéticas do tumor dos pacientes reduziu em 42% o risco de recidiva ou morte quando combinada a imunoterapia",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/vacina-melanoma-einstein-528024.jpg",
+        "idioma": "pt"
+      },
       {
         "titulo": "Testes genéticos que avaliam o risco de doenças são atraentes, mas prematuros: o desafio estatístico dos índices de risco poligênicos",
         "link": "https://theconversation.com/testes-geneticos-que-avaliam-o-risco-de-doencas-sao-atraentes-mas-prematuros-o-desafio-estatistico-dos-indices-de-risco-poligenicos-298570",
@@ -602,30 +629,12 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Da extração de siso ao implante: conheça 8 cirurgias odontológicas",
-        "link": "https://drauziovarella.uol.com.br/odontologia/da-extracao-de-siso-ao-implante-conheca-8-cirurgias-odontologicas/",
-        "fonte": "Drauzio Varella",
-        "publicado_em": "2026-12-16T18:00:44.000Z",
-        "resumo": "Intervenções podem tratar doenças, substituir dentes perdidos e corrigir alterações na boca e nos ossos da face. The post Da extração de siso ao implante: conheça 8 cirurgias odontológicas first appeared on…",
-        "imagem": null,
-        "idioma": "pt"
-      },
-      {
         "titulo": "Febre de propósito? Sapos e lagartos buscam se aquecer quando ficam doentes",
         "link": "https://super.abril.com.br/ciencia/febre-de-proposito-sapos-e-lagartos-buscam-se-aquecer-quando-ficam-doentes/",
         "fonte": "Superinteressante",
         "publicado_em": "2026-12-16T10:00:33.000Z",
         "resumo": "Experimentos com termômetros presos ao corpo dos animais mostram que eles escolhem onde ficar para enfrentar a doença, desde que o ambiente permita.",
         "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/lagarto-tropidurus-psammonastes-termometro-experimento.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Como acabar com um câncer: o plano para eliminar as doenças causadas pelo HPV",
-        "link": "https://super.abril.com.br/saude/como-acabar-com-um-cancer-o-plano-para-eliminar-as-doencas-causadas-pelo-hpv/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-15T17:00:48.000Z",
-        "resumo": "Quase todo mundo vai ter contato com o vírus HPV ao longo da vida. Ele provoca 700 mil casos de cânceres em mulheres e homens a cada ano. A boa notícia: eles podem ser evitados.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_HPV.jpg",
         "idioma": "pt"
       },
       {
@@ -648,6 +657,15 @@
       }
     ],
     "cultura": [
+      {
+        "titulo": "“Pau Brasil”: o centenário da ousadia poética de Oswald de Andrade",
+        "link": "https://jornal.usp.br/cultura/pau-brasil-o-centenario-da-ousadia-poetica-de-oswald-de-andrade/",
+        "fonte": "Jornal da USP",
+        "publicado_em": "2026-12-17T16:50:03.000Z",
+        "resumo": "Organizado pela pesquisadora Gênese Andrade, edição traz versão fac-similar do livro do poeta modernista e as críticas que ele recebeu \"no calor da hora\"",
+        "imagem": "https://jornal.usp.br/wp-content/uploads/2020/12/20201211_Oswald_de_Andrade-1024x538.jpg",
+        "idioma": "pt"
+      },
       {
         "titulo": "Biblioteca da USP em Pirassununga ganha mural que relaciona arte e conhecimento",
         "link": "https://jornal.usp.br/universidade/biblioteca-da-usp-em-pirassununga-ganha-mural-que-relaciona-arte-e-conhecimento/",
@@ -673,15 +691,6 @@
         "publicado_em": "2026-12-17T10:32:00.000Z",
         "resumo": "O Livro dos Heróis e Heroínas do Estado do Rio de Janeiro ganhou, pela primeira vez, uma versão física, que ficará em exposição permanente no Palácio Tiradentes, no centro da da cidade do Rio de Janeiro, a…",
         "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Pluralidade, um substantivo que define o bairro da Liberdade",
-        "link": "https://jornal.usp.br/radio-usp/pluralidade-um-substantivo-que-define-o-bairro-da-liberdade/",
-        "fonte": "Jornal da USP",
-        "publicado_em": "2026-12-17T10:13:13.000Z",
-        "resumo": "Raquel Rolnik fala hoje (17) da exposição \"Liberdade: bairro plural\", em cartaz no Museu do Ipiranga (Museu Paulista da USP), aberta até 31 de janeiro de 2027 e com entrada franca",
-        "imagem": "https://jornal.usp.br/wp-content/uploads/2023/03/pasta-dos-20230313_raquel--1024x1024.jpg",
         "idioma": "pt"
       },
       {
@@ -764,15 +773,15 @@
     "super": 50,
     "super_cultura": 6,
     "fapesp": 19,
-    "usp": 12,
+    "usp": 14,
     "conversation": 19,
     "drauzio": 30,
     "sciencedaily": 60,
     "mit": 10,
     "scmp_tech": 30,
-    "canaltech": 14,
-    "tecnoblog": 23,
-    "olhardigital": 3,
+    "canaltech": 12,
+    "tecnoblog": 27,
+    "olhardigital": 5,
     "agenciabrasil_cultura": 9,
     "traducao": "13/13"
   }
