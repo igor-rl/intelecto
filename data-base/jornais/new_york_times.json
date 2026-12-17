@@ -1,72 +1,64 @@
 {
   "slug": "new_york_times",
   "nome": "The New York Times",
-  "edicao": "2026-12-16",
-  "gerado_em": "2026-12-16T09:00:01.883Z",
+  "edicao": "2026-12-17",
+  "gerado_em": "2026-12-17T09:00:04.573Z",
   "artigos": [
     {
-      "id": "new_york_times-2026-12-16-06-01",
-      "titulo": "Trump encerra cúpula do G20 criticando Zelensky e janta com Xi",
-      "resumo": "O presidente dos EUA criticou o presidente ucraniano e jantou com o presidente chinês, encerrando a cúpula.",
-      "imagem": "https://static01.nyt.com/images/2026/12/15/multimedia/15g20-live-promo730p-hmgj/15g20-live-promo730p-hmgj-mediumSquareAt3X.jpg",
-      "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-      "publicado_em": "2026-12-16T08:48:18.000Z"
+      "id": "new_york_times-2026-12-17-06-01",
+      "titulo": "Irã fecha fábricas e escolas por crise energética",
+      "resumo": "Crise energética afeta produção e serviços públicos",
+      "imagem": "https://static01.nyt.com/images/2026/12/15/multimedia/15iran-energy-01-cklf/15iran-energy-01-cklf-mediumSquareAt3X.jpg",
+      "link": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+      "publicado_em": "2026-12-16T14:54:07.000Z"
     },
     {
-      "id": "new_york_times-2026-12-16-06-02",
-      "titulo": "Rússia e Ucrânia trocam recorde de prisioneiros de guerra",
-      "resumo": "A troca envolve mais de 3.000 prisioneiros, marcando o maior intercâmbio de combatentes entre os dois países.",
-      "imagem": "https://static01.nyt.com/images/2026/12/15/multimedia/15Russia-ukraine-exchange-01-gtql/15Russia-ukraine-exchange-01-gtql-mediumSquareAt3X.jpg",
-      "link": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
-      "publicado_em": "2026-12-15T21:50:06.000Z"
+      "id": "new_york_times-2026-12-17-06-02",
+      "titulo": "Eisenkot condena ataques a árabes em protestos em Israel",
+      "resumo": "Primeiro-ministro critica violência em Jerusalém",
+      "imagem": "https://static01.nyt.com/images/2026/12/16/multimedia/16israel-violence-kpjc/16israel-violence-kpjc-mediumSquareAt3X.jpg",
+      "link": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+      "publicado_em": "2026-12-17T03:24:27.000Z"
     },
     {
-      "id": "new_york_times-2026-12-16-06-03",
-      "titulo": "Reino Unido ordena investigação após vazamento de memorando do embaixador Trump",
-      "resumo": "O memorando descreve a relação entre o Reino Unido e os EUA, levando a uma investigação oficial.",
-      "imagem": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-uk-ambassador-1-qtvf/15int-uk-ambassador-1-qtvf-mediumSquareAt3X.jpg",
-      "link": "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html",
-      "publicado_em": "2026-12-15T18:50:11.000Z"
+      "id": "new_york_times-2026-12-17-06-03",
+      "titulo": "Milhares fogem do Haiti após ataque de gangues",
+      "resumo": "Operação anti-gangues falha, população busca refúgio",
+      "imagem": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-haiti-flee-kfgp/16int-haiti-flee-kfgp-mediumSquareAt3X.jpg",
+      "link": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
+      "publicado_em": "2026-12-16T20:51:08.000Z"
     },
     {
-      "id": "new_york_times-2026-12-16-06-04",
-      "titulo": "Agricultura cubana entra em colapso após sanções dos EUA",
+      "id": "new_york_times-2026-12-17-06-04",
+      "titulo": "Quatro pacificadores israelenses mortos em fogo no sul da Síria",
+      "resumo": "",
+      "imagem": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-Israel-Golan-jthl/16int-Israel-Golan-jthl-mediumSquareAt3X.jpg",
+      "link": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
+      "publicado_em": "2026-12-16T21:15:51.000Z"
+    },
+    {
+      "id": "new_york_times-2026-12-17-06-05",
+      "titulo": "Embaixadores de Trump observam troca de prisioneiros Rússia-Ucrânia",
+      "resumo": "",
+      "imagem": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-ukraine-prisoners-01-jhmf/16dc-ukraine-prisoners-01-jhmf-mediumSquareAt3X-v2.jpg",
+      "link": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
+      "publicado_em": "2026-12-16T23:18:04.000Z"
+    },
+    {
+      "id": "new_york_times-2026-12-17-06-06",
+      "titulo": "Agricultura cubana entra em colapso por sanções dos EUA",
       "resumo": "",
       "imagem": "https://static01.nyt.com/images/2026/12/15/world/15int-cuba-food/15int-cuba-food-mediumSquareAt3X.jpg",
       "link": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
       "publicado_em": "2026-12-15T16:29:07.000Z"
     },
     {
-      "id": "new_york_times-2026-12-16-06-05",
-      "titulo": "Homem que fugiu para os EUA por perseguição religiosa enfrenta retorno à Eritreia",
+      "id": "new_york_times-2026-12-17-06-07",
+      "titulo": "Econômia cubana já está em processo de tomada pelos EUA",
       "resumo": "",
-      "imagem": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-eritrea-deportation-1-ltwq/15int-eritrea-deportation-1-ltwq-mediumSquareAt3X.jpg",
-      "link": "https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html",
-      "publicado_em": "2026-12-15T18:26:50.000Z"
-    },
-    {
-      "id": "new_york_times-2026-12-16-06-06",
-      "titulo": "Doze mineiros desaparecem após explosão mortal na Índia",
-      "resumo": "",
-      "imagem": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-india-mine-hcmz/14int-india-mine-hcmz-mediumSquareAt3X.jpg",
-      "link": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html",
-      "publicado_em": "2026-12-14T18:31:39.000Z"
-    },
-    {
-      "id": "new_york_times-2026-12-16-06-07",
-      "titulo": "Segundo choque da China alerta Europa sobre impacto econômico",
-      "resumo": "",
-      "imagem": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-europe-china-01-qtwc/11int-europe-china-01-qtwc-mediumSquareAt3X.jpg",
-      "link": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
-      "publicado_em": "2026-12-15T00:22:51.000Z"
-    },
-    {
-      "id": "new_york_times-2026-12-16-06-08",
-      "titulo": "Irã rico em gás enfrenta crise de inverno devido à falta de energia",
-      "resumo": "",
-      "imagem": "https://static01.nyt.com/images/2026/12/15/multimedia/15iran-energy-01-cklf/15iran-energy-01-cklf-mediumSquareAt3X.jpg",
-      "link": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
-      "publicado_em": "2026-12-16T05:01:07.000Z"
+      "imagem": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-cuba-depend-clwb/16int-cuba-depend-clwb-mediumSquareAt3X.jpg",
+      "link": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
+      "publicado_em": "2026-12-16T20:51:12.000Z"
     }
   ]
 }
