@@ -1,6 +1,6 @@
 {
   "edicao": "2026-12-17",
-  "gerado_em": "2026-12-17T19:25:21.550Z",
+  "gerado_em": "2026-12-17T23:25:41.948Z",
   "grupos": {
     "entender": [
       {
@@ -136,22 +136,22 @@
         "posicao": 4
       },
       {
-        "titulo": "NerdCast",
-        "link": "https://podcasts.apple.com/br/podcast/nerdcast/id381816509?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "Jovem Nerd · Comédia",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4c/7a/65/4c7a6515-85e9-cf2a-5342-5f11cfce9a0f/mza_17837230665868506995.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 5
-      },
-      {
         "titulo": "Inteligência Ltda.",
         "link": "https://podcasts.apple.com/br/podcast/intelig%C3%AAncia-ltda/id1566207871?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
         "resumo": "Rogério Vilela · Entrevistas cômicas",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/41/8e/e8/418ee807-c149-96f6-bf81-c379538c1571/mza_9306777545034514338.jpg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 5
+      },
+      {
+        "titulo": "NerdCast",
+        "link": "https://podcasts.apple.com/br/podcast/nerdcast/id381816509?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "Jovem Nerd · Comédia",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4c/7a/65/4c7a6515-85e9-cf2a-5342-5f11cfce9a0f/mza_17837230665868506995.jpg/300x300bb.png",
         "idioma": "pt",
         "posicao": 6
       },
@@ -188,96 +188,105 @@
         "posicao": 9
       },
       {
-        "titulo": "Flow Podcast",
-        "link": "https://podcasts.apple.com/br/podcast/flow-podcast/id1466327128?uo=2",
+        "titulo": "TICARACATICAST",
+        "link": "https://podcasts.apple.com/br/podcast/ticaracaticast/id1578114483?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
-        "resumo": "Grupo Flow · Autoajuda",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/53/bf/39/53bf396b-7722-39c3-334b-44250289d6da/mza_8108217580151050881.jpg/300x300bb.png",
+        "resumo": "TICARACATICAST - BOLA E CARIOCA · Entrevistas cômicas",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/b1/d8/d2/b1d8d2b8-4ac2-3f70-fa06-cc4936fe3a80/mza_692331806189956406.png/300x300bb.png",
         "idioma": "pt",
         "posicao": 10
       }
     ],
     "tecnologia": [
       {
-        "titulo": "Google critica pressa do Congresso em aprovar regras para IA e big techs",
-        "link": "https://olhardigital.com.br/2026/12/17/pro/google-critica-pressa-do-congresso-em-aprovar-regras-para-ia-e-big-techs/",
+        "titulo": "Claude ganha tradução em tempo real e novos comandos de voz",
+        "link": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/claude-ganha-traducao-em-tempo-real-e-novos-comandos-de-voz/",
         "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-17T18:56:21.000Z",
-        "resumo": "Empresa afirma que votações aceleradas podem afastar investimentos, prejudicar pequenos negócios e colocar em risco acordos comerciais com mais de 170 veículos de imprensa",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/google-1024x683.jpg",
+        "publicado_em": "2026-12-17T22:37:06.000Z",
+        "resumo": "Atualização amplia o número de idiomas compatíveis com o chatbot e permite que usuários ditem textos em diferentes aplicativos e executem tarefas por meio de comandos falados",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/claude-1024x682.jpg",
         "idioma": "pt"
       },
       {
-        "titulo": "Google passa a exigir login para mostrar mais resultados na busca",
-        "link": "https://tecnoblog.net/noticias/google-passa-a-exigir-login-para-mostrar-mais-resultados-na-busca/",
+        "titulo": "Google lança Gemini Titanium, IA dedicada à cibersegurança e defesa contra hackers",
+        "link": "https://canaltech.com.br/inteligencia-artificial/google-lanca-gemini-titanium-ia-dedicada-a-ciberseguranca-e-defesa-contra-hackers/",
+        "fonte": "Canaltech",
+        "publicado_em": "2026-12-17T21:30:00.000Z",
+        "resumo": "Google lança Gemini Titanium, IA dedicada à cibersegurança e defesa contra hackers O Google lan&ccedil;ou nesta quarta-feira (16) o Gemini Titanium , modelo de intelig&ecirc;ncia artificial (IA) especializado…",
+        "imagem": "https://tl.ctcdn.com.br/m0OHh6IfwUgE58WeTcR8SSSP7hM=/1200x675/smart/filters:format(webp):quality(85)/1b01f808-ac6a-495e-930b-ffb80bfd101e.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Como baixar o Windows 10 (arquivo ISO ou instalador no pen drive)",
+        "link": "https://tecnoblog.net/responde/como-baixar-o-windows-10-de-graca/",
         "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-17T18:52:09.000Z",
-        "resumo": "Três primeiras páginas continuam abertas, mas acesso à quarta exige entrar na conta. Segundo o Google, exigência busca combater a coleta automatizada. Google passa a exigir login para mostrar mais resultados…",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/06/capas-novos-icones-google-2026-12-1060x596.png",
+        "publicado_em": "2026-12-17T21:29:27.000Z",
+        "resumo": "Conheça os meios oficiais para o download do Windows 10 diretamente de fontes da Microsoft e sem necessidade de aplicativos de terceiros Como baixar o Windows 10 (arquivo ISO ou instalador no pen drive)",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2025/08/img_3617-1060x596.jpg",
         "idioma": "pt"
       },
       {
-        "titulo": "PL dos Mercados Digitais: entenda o projeto aprovado pelo Senado que mira em big techs",
-        "link": "https://olhardigital.com.br/2026/12/17/pro/pl-dos-mercados-digitais-entenda-o-projeto-aprovado-pelo-senado-que-mira-em-big-techs/",
+        "titulo": "Por que planetas podem \"enganar\" telescópios e criar sinais falsos de vida",
+        "link": "https://canaltech.com.br/ciencia-e-espaco/por-que-planetas-podem-enganar-telescopios-e-criar-sinais-falsos-de-vida/",
+        "fonte": "Canaltech",
+        "publicado_em": "2026-12-17T21:00:00.000Z",
+        "resumo": "Por que planetas podem \"enganar\" telescópios e criar sinais falsos de vida O sistema Trappist-1 &eacute; um dos “queridinhos” dos estudos sobre vida fora do Sistema Solar, e n&atilde;o &eacute; sem motivo:…",
+        "imagem": "https://tl.ctcdn.com.br/xOZgjGOMgRv5MKEYb3nlyG6-5bc=/1200x675/smart/filters:format(webp):quality(85)/8444c90c-2ed5-42d7-b93c-324fdcc1e2f7.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Meta é alvo de denúncia no Brasil por impor atalhos do Muse no WhatsApp",
+        "link": "https://tecnoblog.net/noticias/meta-e-alvo-de-denuncia-no-brasil-por-impor-atalhos-do-muse-no-whatsapp/",
+        "fonte": "Tecnoblog",
+        "publicado_em": "2026-12-17T20:39:54.000Z",
+        "resumo": "Organização CTRL+Z acionou a Senacon e pede opção para ocultar o agente no WhatsApp e Instagram. Meta é alvo de denúncia no Brasil por impor atalhos do Muse no WhatsApp",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/capa-tbr-muse.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Satélites identificam incêndios escondidos na Amazônia brasileira",
+        "link": "https://olhardigital.com.br/2026/12/17/ciencia-e-espaco/satelites-identificam-incendios-escondidos-na-amazonia-brasileira/",
         "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-17T18:25:24.000Z",
-        "resumo": "Projeto que cria regras de concorrência para big techs e dá mais poder ao Cade e segue para sanção presidencial; entenda o que ele propõe",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/Ecossistema-digital-1024x576.jpg",
+        "publicado_em": "2026-12-17T20:38:58.000Z",
+        "resumo": "Imagens captadas por equipamentos da NASA revelam queimadas pequenas ou de baixa temperatura na região de Santarém (PA), que podem escapar dos sistemas convencionais de detecção",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/04/landsat-9-nasa-1024x640.jpeg",
         "idioma": "pt"
       },
       {
-        "titulo": "China vai adotar identidade digital individual para robôs",
-        "link": "https://tecnoblog.net/noticias/china-vai-adotar-identidade-digital-individual-para-robos/",
-        "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-17T18:20:58.000Z",
-        "resumo": "Novo padrão nacional estabelece um código único de 20 caracteres para cada robô. China vai adotar identidade digital individual para robôs",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/07/img_1689-1060x554.webp",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Por que há asteroides parecidos com bonecos de neve no espaço? Estudo explica",
-        "link": "https://canaltech.com.br/ciencia-e-espaco/por-que-ha-asteroides-parecidos-com-bonecos-de-neve-no-espaco-estudo-explica/",
+        "titulo": "Projeto aprovado nos EUA quer refletir luz solar na Terra com espelhos gigantes no espaço",
+        "link": "https://canaltech.com.br/ciencia-e-espaco/projeto-aprovado-nos-eua-quer-refletir-luz-solar-na-terra-com-espelhos-gigantes-no-espaco/",
         "fonte": "Canaltech",
-        "publicado_em": "2026-12-17T18:00:10.000Z",
-        "resumo": "Por que há asteroides parecidos com bonecos de neve no espaço? Estudo explica As regi&otilde;es mais distantes do nosso Sistema Solar guardam objetos para l&aacute; de curiosos — &eacute; o caso de asteroides…",
-        "imagem": "https://tl.ctcdn.com.br/b-rP9a1PM5Jo1PkwW6lQTS5PCEU=/1200x675/smart/filters:format(webp):quality(85)/5f0ff169-344f-415c-ac25-f237327cc122.png",
+        "publicado_em": "2026-12-17T20:00:09.000Z",
+        "resumo": "Projeto aprovado nos EUA quer refletir luz solar na Terra com espelhos gigantes no espaço A empresa espacial Reflect Orbital recebeu aprova&ccedil;&atilde;o da Comiss&atilde;o Federal de…",
+        "imagem": "https://tl.ctcdn.com.br/AVr5KpljBSqYmKuVN40e0iH6fMs=/1200x675/smart/filters:format(webp):quality(85)/d7bdc95e-d0f8-4045-b630-021b496e5a4e.png",
         "idioma": "pt"
       },
       {
-        "titulo": "Conheça a brasileira que vai ajudar a NASA a descobrir novos mundos",
-        "link": "https://olhardigital.com.br/2026/12/17/ciencia-e-espaco/conheca-a-brasileira-que-vai-ajudar-a-nasa-a-descobrir-novos-mundos/",
+        "titulo": "CAR-T no Brasil: 5 conversas sobre o futuro do acesso às terapias avançadas",
+        "link": "https://mittechreview.com.br/car-t-no-brasil-5-conversas-sobre-o-futuro-do-acesso-as-terapias-avancadas/",
+        "fonte": "MIT Technology Review Brasil",
+        "publicado_em": "2026-12-17T20:00:04.000Z",
+        "resumo": "Série especial de podcasts da MIT Technology Review Brasil reúne diferentes perspectivas sobre os avanços científicos, a regulação, o financiamento e os caminhos para que mais pacientes possam se beneficiar da…",
+        "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Qual é o melhor notebook para criadores de conteúdo e designers?",
+        "link": "https://tecnoblog.net/publieditoriais/qual-e-o-melhor-notebook-para-criadores-de-conteudo-e-designers/",
+        "fonte": "Tecnoblog",
+        "publicado_em": "2026-12-17T19:50:00.000Z",
+        "resumo": "Modelo ideal precisa garantir alta performance para edições e tarefas do dia a dia, mas sem deixar a mobilidade de lado. Qual é o melhor notebook para criadores de conteúdo e designers?",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/1-1060x596.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Nvidia: governo Trump prevê indiciamento de Alice Huang, mas Justiça desconhece acusação",
+        "link": "https://olhardigital.com.br/2026/12/17/pro/nvidia-governo-trump-preve-indiciamento-de-alice-huang-mas-justica-desconhece-acusacao/",
         "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-17T17:58:41.000Z",
-        "resumo": "Astrofísica brasileira prepara o telescópio Roman para encontrar exoplanetas com microlentes gravitacionais e inteligência artificial",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/Stela-Ishitani-Silva-NASA-1-1024x788.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Claro entra no Muse: agente de IA já marca técnico e ativa roaming",
-        "link": "https://tecnoblog.net/noticias/claro-no-muse-agente-de-ia-marca-tecnico-e-ajuda-no-roaming/",
-        "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-17T17:30:24.000Z",
-        "resumo": "Liberação é gradual e começa nesta quinta-feira. Rival Vivo apostou em outro caminho e está no ChatGPT desde setembro. Claro entra no Muse: agente de IA já marca técnico e ativa roaming",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/capa-muse-usando-claro.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Nova IA da Meta transforma uma foto em vídeo cinematográfico para Stories do Instagram",
-        "link": "https://canaltech.com.br/inteligencia-artificial/nova-ia-da-meta-transforma-uma-foto-em-video-cinematografico-para-stories-do-instagram/",
-        "fonte": "Canaltech",
-        "publicado_em": "2026-12-17T17:00:55.000Z",
-        "resumo": "Nova IA da Meta transforma uma foto em vídeo cinematográfico para Stories do Instagram A Meta anunciou dois novos modelos de intelig&ecirc;ncia artificial para cria&ccedil;&atilde;o e edi&ccedil;&atilde;o de…",
-        "imagem": "https://tl.ctcdn.com.br/aumYfZU8NYuz83Rg6j-3kZqj-6o=/1200x675/smart/filters:format(webp):quality(85)/ef6bd46e-32b3-4deb-beeb-b5134ba4b0e1.png",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Celular chinês promete fotos com visual de cinema e bateria de sobra",
-        "link": "https://canaltech.com.br/smartphone/celular-chines-promete-fotos-com-visual-de-cinema-e-bateria-de-sobra/",
-        "fonte": "Canaltech",
-        "publicado_em": "2026-12-17T16:55:06.000Z",
-        "resumo": "Celular chinês promete fotos com visual de cinema e bateria de sobra A chinesa Vivo lan&ccedil;ou nesta quinta-feira (17), na &Iacute;ndia, o Vivo V80 FE. O celular aposta em recursos de fotografia…",
-        "imagem": "https://tl.ctcdn.com.br/moLiT7x3LwFY6UihaOSg9KFRx94=/1200x675/smart/filters:format(webp):quality(85)/dbea485f-b446-4af5-b677-90949a8a2afb.png",
+        "publicado_em": "2026-12-17T19:39:49.000Z",
+        "resumo": "Howard Lutnick afirmou que Alice Huang e o marido devem ser formalmente acusados em breve; procurador-geral dos EUA disse não ter conhecimento de uma denúncia iminente",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/howard_lutnick-1024x683.jpg",
         "idioma": "pt"
       },
       {
@@ -285,7 +294,7 @@
         "link": "https://www.scmp.com/tech/tech-war/article/3378490/hygon-bets-new-gpu-software-compatibility-power-chinas-10-trillion-parameter-ai-push",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-17T12:30:13.000Z",
-        "resumo": "O fabricante chinês de chips de IA, Hygon Information Technology, aposta que seu recém-lançado processador DCU-4G e a compatibilidade com softwares mainstream ajudarão a escalar o treinamento de inteligência artificial doméstica…",
+        "resumo": "O fabricante chinês de chips de IA Hygon Information Technology aposta que seu recém-lançado processador DCU-4G e a compatibilidade com software mainstream ajudarão a escalar o treinamento de IA doméstico…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/011a18e1-ab1b-479c-a5a8-93b971356d68_e65cf950.jpg?itok=6OrtcNkK&v=1797500637",
         "idioma": "pt",
         "titulo_original": "Hygon bets on new GPU, software compatibility to power China’s 10-trillion-parameter AI push",
@@ -297,29 +306,26 @@
         "link": "https://www.scmp.com/tech/tech-trends/article/3378502/us-curbs-ai-cryptography-research-create-black-hole-china-quantum-scientist",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-17T12:00:09.000Z",
-        "resumo": "As restrições dos EUA à pesquisa em criptografia assistida por inteligência artificial criaram um \"buraco negro\" para cientistas chineses que buscam entender ameaças emergentes à cibersegurança, um principal cientista quântico chinês…",
+        "resumo": "As restrições dos EUA à pesquisa em criptografia assistida por IA criaram um \"buraco negro\" para cientistas chineses que buscam entender ameaças emergentes à cibersegurança, um principal cientista quântico chinês…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/426f8502-ccf2-4bcb-a24d-361f66edaebd_e9dc33b1.jpg?itok=e0Qt6h48&v=1797504193",
         "idioma": "pt",
         "titulo_original": "US curbs on AI cryptography research create ‘black hole’ for China: quantum scientist",
         "traduzido": true,
         "resumo_original": "US restrictions on artificial intelligence-assisted cryptography research have created a “black hole” for Chinese scientists seeking to understand emerging threats to cybersecurity, a leading Chinese quantum…"
-      },
-      {
-        "titulo": "Investimentos em IA da China aumentam em meio à corrida tecnológica dos EUA",
-        "link": "https://www.scmp.com/plus/tech/tech-trends/article/3378485/china-ai-investments-surge-amid-us-technology-race",
-        "fonte": "South China Morning Post · Tech",
-        "publicado_em": "2026-12-17T09:23:59.000Z",
-        "resumo": "Um aumento quádruplo nos investimentos em empresas chinesas de inteligência artificial (IA) e software fez pouco para reduzir a lacuna com os Estados Unidos, dificultando esforços em uma tecnologia cada vez mais competitiva…",
-        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/4bdc2a5d-71a0-4a42-bb40-18fd1343626e_6f2ce711.jpg?itok=gbQezIsV&v=1797499433",
-        "idioma": "pt",
-        "titulo_original": "China AI investments surge amid US technology race",
-        "traduzido": true,
-        "resumo_original": "A fourfold investment surge in Chinese artificial intelligence (AI) and software companies has done little to close a gap with the United States, hindering efforts in an increasingly competitive technology…"
       }
     ],
     "ciencia": [
       {
-        "titulo": "Série “Rios Voadores”: Floresta urbana conserva a diversidade genética e ameniza o calor em Ribeirão Preto",
+        "titulo": "Cortes em ossos encontrados na França desafiam percepção de que neandertais eram canibais",
+        "link": "https://super.abril.com.br/ciencia/cortes-em-ossos-encontrados-na-franca-desafiam-percepcao-de-que-neandertais-eram-canibais/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-17T22:41:22.000Z",
+        "resumo": "Na caverna de Les Pradelles, marcas feitas em humanos eram diferentes das usadas para extrair carne de animais.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_neandertais-retiravam-carne-mortos_site-CAPA.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Série “Rios Voadores”: floresta urbana conserva a diversidade genética e ameniza o calor em Ribeirão Preto",
         "link": "https://jornal.usp.br/campus-ribeirao-preto/serie-rios-voadores-floresta-urbana-conserva-a-diversidade-genetica-e-ameniza-o-calor-em-ribeirao-preto/",
         "fonte": "Jornal da USP",
         "publicado_em": "2026-12-17T17:23:34.000Z",
@@ -334,15 +340,6 @@
         "publicado_em": "2026-12-17T12:35:44.000Z",
         "resumo": "Estudo analisou duas variedades da planta cultivada em Ribeirão Preto e identificou 55 substâncias nos óleos voláteis, compostos importantes para o aroma da cerveja",
         "imagem": "https://jornal.usp.br/wp-content/uploads/2026/11/20261124_destacada-1024x538.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "José Manuel Santos: “O Brasil é um gigante não ‘pela própria natureza’, mas por dois tratados entre Portugal e Espanha”",
-        "link": "https://revistapesquisa.fapesp.br/jose-manuel-santos-o-brasil-e-um-gigante-nao-pela-propria-natureza-mas-por-dois-tratados-com-a-espanha/",
-        "fonte": "Pesquisa FAPESP",
-        "publicado_em": "2026-12-17T11:57:43.000Z",
-        "resumo": "Em projeto com financiamento da FAPESP, o historiador busca em arquivos espanhóis as marcas da Espanha na formação brasileira",
-        "imagem": null,
         "idioma": "pt"
       },
       {
@@ -382,39 +379,12 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Arqueólogos desenterram piso original da maior igreja da Núbia medieval, no Sudão",
-        "link": "https://super.abril.com.br/historia/arqueologos-desenterram-piso-original-da-maior-igreja-da-nubia-medieval-no-sudao/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-16T09:00:20.000Z",
-        "resumo": "A equipe também encontrou uma escadaria de 11 metros que leva ao piso do sítio arqueológico da Grande Igreja de Jesus, na margem leste do rio Nilo.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_desenterrando-catedral-sudao_site-CAPA.jpg",
-        "idioma": "pt"
-      },
-      {
         "titulo": "Como evitar o “Climacídio”: a luta para que os efeitos desiguais das mudanças climáticas não se transformem em tragédia",
         "link": "https://theconversation.com/como-evitar-o-climacidio-a-luta-para-que-os-efeitos-desiguais-das-mudancas-climaticas-nao-se-transformem-em-tragedia-298806",
         "fonte": "The Conversation Brasil",
         "publicado_em": "2026-12-11T12:13:39.000Z",
         "resumo": "A juventude periférica já compreende que as mudanças climáticas atingem de maneira desigual diferentes áreas e grupos sociais. A luta agora é para que o poder público aja antes que o risco se transforme em…",
         "imagem": "https://images.theconversation.com/files/777828/original/file-20261210-76-hb98nl.jpg?ixlib=rb-4.1.1&rect=31%2C0%2C3335%2C2223&q=45&auto=format&w=1050&h=700&fit=crop",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Fotografias de borboletas e peixes na Amazônia são premiadas pela Royal Society",
-        "link": "https://revistapesquisa.fapesp.br/fotografias-de-borboletas-e-peixes-na-amazonia-sao-premiadas-pela-royal-society/",
-        "fonte": "Pesquisa FAPESP",
-        "publicado_em": "2026-12-10T11:57:28.000Z",
-        "resumo": "Fotografias de borboletas e peixes na Amazônia são premiadas pela Royal Society",
-        "imagem": null,
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Calor de hoje já condena parte do gelo do planeta e vai elevar nível do mar, dizem relatórios",
-        "link": "https://revistapesquisa.fapesp.br/relatorios-tracam-cenarios-para-o-recuo-das-areas-congeladas-do-planeta/",
-        "fonte": "Pesquisa FAPESP",
-        "publicado_em": "2026-12-09T12:03:38.000Z",
-        "resumo": "Aquecimento global vai superar 1,5 °C, mas tempo acima desse limite pode definir perdas de gelo",
-        "imagem": "https://revistapesquisa.fapesp.br/wp-content/uploads/2026/12/RPF-criosfera-modulo-brasileiro-2026-12-1140.webp",
         "idioma": "pt"
       },
       {
@@ -474,15 +444,6 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Adolescentes da Fundação CASA conquistam medalhas em Olimpíada de Biologia Sintética",
-        "link": "https://jornal.usp.br/diversidade/adolescentes-da-fundacao-casa-conquistam-medalhas-em-olimpiada-de-biologia-sintetica/",
-        "fonte": "Jornal da USP",
-        "publicado_em": "2026-12-16T18:31:06.000Z",
-        "resumo": "Equipe de biologia sintética da USP preparou para a competição 362 jovens em cumprimento de medida socioeducativa",
-        "imagem": "https://jornal.usp.br/wp-content/uploads/2026/12/20261216_fundacaocasa-1024x538.jpg",
-        "idioma": "pt"
-      },
-      {
         "titulo": "Obrigação social de ser feliz: o que o fim do ano faz com nossas emoções?",
         "link": "https://theconversation.com/obrigacao-social-de-ser-feliz-o-que-o-fim-do-ano-faz-com-nossas-emocoes-298959",
         "fonte": "The Conversation Brasil",
@@ -510,7 +471,7 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Crânios antigos desafiam décadas de pensamento sobre a evolução humana",
+        "titulo": "Crânios antigos desafiam décadas de pensamento sobre evolução humana",
         "link": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-01T01:32:12.000Z",
@@ -526,7 +487,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-11-30T12:25:06.000Z",
-        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relações pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Seus achados sugerem que…",
+        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relações pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Suas descobertas sugerem que…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "600 years of collective happiness research points to one surprisingly simple secret",
@@ -547,6 +508,15 @@
       }
     ],
     "saude": [
+      {
+        "titulo": "Mpox: por que não temos uma política de vacinação em massa?",
+        "link": "https://drauziovarella.uol.com.br/coluna-da-mariana-varella/mpox-por-que-nao-temos-uma-politica-de-vacinacao-em-massa/",
+        "fonte": "Drauzio Varella",
+        "publicado_em": "2026-12-17T20:07:20.000Z",
+        "resumo": "Ministério da Saúde relata dificuldades para adquirir mais doses da vacina contra a mpox. OMS não recomenda vacinação em massa. Saiba mais na coluna de Mariana Varella. The post Mpox: por que não temos uma…",
+        "imagem": null,
+        "idioma": "pt"
+      },
       {
         "titulo": "Mulheres podem passar até 7 anos com dor antes do diagnóstico de endometriose no intestino",
         "link": "https://drauziovarella.uol.com.br/mulher/ginecologia/mulheres-podem-passar-ate-7-anos-com-dor-antes-do-diagnostico-de-endometriose-no-intestino/",
@@ -611,24 +581,6 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Exercício físico contra a ansiedade: entenda o que acontece no cérebro",
-        "link": "https://drauziovarella.uol.com.br/atividade-fisica/exercicio-fisico-contra-a-ansiedade-entenda-o-que-acontece-no-cerebro/",
-        "fonte": "Drauzio Varella",
-        "publicado_em": "2026-12-16T19:00:00.000Z",
-        "resumo": "A geração Z está mais ansiosa e menos ativa? Entenda a relação entre exercício físico e saúde mental. The post Exercício físico contra a ansiedade: entenda o que acontece no cérebro first appeared on Portal…",
-        "imagem": null,
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Pesquisadores da USP recebem a Medalha de Mérito Oswaldo Cruz",
-        "link": "https://jornal.usp.br/universidade/pesquisadores-da-usp-recebem-a-medalha-do-merito-oswaldo-cruz/",
-        "fonte": "Jornal da USP",
-        "publicado_em": "2026-12-16T18:21:23.000Z",
-        "resumo": "Seis pesquisadores da USP foram contemplados com a medalha, que será entregue nesta quinta, dia 17 de dezembro, às 9h, no Salão Nobre do Palácio do Planalto, na Praça dos Três Poderes, em Brasília",
-        "imagem": "https://jornal.usp.br/wp-content/uploads/2026/12/20261210_00_medalha_merito_oswaldo_cruz.jpg",
-        "idioma": "pt"
-      },
-      {
         "titulo": "Febre de propósito? Sapos e lagartos buscam se aquecer quando ficam doentes",
         "link": "https://super.abril.com.br/ciencia/febre-de-proposito-sapos-e-lagartos-buscam-se-aquecer-quando-ficam-doentes/",
         "fonte": "Superinteressante",
@@ -647,16 +599,49 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Pressão 12 por 8 já é hipertensão? Conheça novas diretrizes",
-        "link": "https://revistapesquisa.fapesp.br/pressao-12-por-8-ja-e-hipertensao-conheca-novas-diretrizes/",
-        "fonte": "Pesquisa FAPESP",
-        "publicado_em": "2026-12-14T11:57:53.000Z",
-        "resumo": "Pressão 12 por 8 já é hipertensão? Conheça novas diretrizes",
+        "titulo": "Cientistas ligam alimentos infantis populares a ansiedade, agressão e hiperatividade",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261208005155.htm",
+        "fonte": "ScienceDaily",
+        "publicado_em": "2026-12-10T12:43:24.000Z",
+        "resumo": "Crianças que consomem mais alimentos ultra-processados aos três anos têm maior probabilidade de experimentar ansiedade, agressão, hiperatividade e outras dificuldades comportamentais aos cinco anos. Pesquisadores descobriram que mesmo modesta…",
         "imagem": null,
-        "idioma": "pt"
+        "idioma": "pt",
+        "titulo_original": "Scientists link popular childhood foods to anxiety, aggression, and hyperactivity",
+        "traduzido": true,
+        "resumo_original": "Children who consume more ultra-processed foods at age three are more likely to experience anxiety, aggression, hyperactivity, and other behavioral difficulties by age five. Researchers found that even modest…"
+      },
+      {
+        "titulo": "O segredo para melhor estimulação cerebral pode estar tudo no timing",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261208005153.htm",
+        "fonte": "ScienceDaily",
+        "publicado_em": "2026-12-10T12:34:34.000Z",
+        "resumo": "Pesquisadores descobriram que a atividade contínua do cérebro contém pistas importantes sobre como ele responderá à estimulação elétrica. Sincronizar a estimulação com padrões específicos de atividade cerebral poderia fazer…",
+        "imagem": null,
+        "idioma": "pt",
+        "titulo_original": "The secret to better brain stimulation may be all in the timing",
+        "traduzido": true,
+        "resumo_original": "Researchers have discovered that the brain’s ongoing activity holds important clues to how it will respond to electrical stimulation. Timing stimulation to specific brain activity patterns could make…"
       }
     ],
     "cultura": [
+      {
+        "titulo": "Réveillon da Paulista terá shows de Joelma, Alcione, Péricles e Jão",
+        "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/reveillon-da-paulista-tera-shows-de-joelma-alcione-pericles-e-jao",
+        "fonte": "Agência Brasil",
+        "publicado_em": "2026-12-17T23:06:00.000Z",
+        "resumo": "O Réveillon da Avenida Paulista, em São Paulo, terá 14 horas de shows gratuitos e 16 minutos de queima de fogos silenciosos. A festa terá início às 7h da manhã do dia 31 de dezembro, com a apresentação da…",
+        "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Seleção TV Brasil 2027 é lançado em Salvador com R$ 70 milhões do FSA",
+        "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/selecao-tv-brasil-2027-e-lancado-em-salvador-com-r-70-milhoes-do-fsa",
+        "fonte": "Agência Brasil",
+        "publicado_em": "2026-12-17T22:22:00.000Z",
+        "resumo": "As crianças brasileiras estão no centro da segunda edição do Seleção TV Brasil. O edital, lançado nesta quinta-feira (17) no NordesteLAB, em Salvador (BA), vai destinar R$ 70 milhões do Fundo Setorial do…",
+        "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+        "idioma": "pt"
+      },
       {
         "titulo": "“Pau Brasil”: o centenário da ousadia poética de Oswald de Andrade",
         "link": "https://jornal.usp.br/cultura/pau-brasil-o-centenario-da-ousadia-poetica-de-oswald-de-andrade/",
@@ -694,15 +679,6 @@
         "idioma": "pt"
       },
       {
-        "titulo": "TV Brasil passa a exibir Caminhos da Reportagem aos sábados",
-        "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-passa-exibir-caminhos-da-reportagem-aos-sabados",
-        "fonte": "Agência Brasil",
-        "publicado_em": "2026-12-16T18:29:00.000Z",
-        "resumo": "Vencedor do Prêmio Vladimir Herzog deste ano , o Caminhos da Reportagem vai ganhar mais um dia na grade da TV Brasil a partir desta semana. O programa passará a ser exibido aos sábados, às 19h, com reprise nas…",
-        "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-        "idioma": "pt"
-      },
-      {
         "titulo": "Duna Parte 3: As principais diferenças entre o livro e o novo filme",
         "link": "https://super.abril.com.br/cultura/duna-parte-3-as-principais-diferencas-entre-o-livro-e-o-novo-filme/",
         "fonte": "Superinteressante",
@@ -730,15 +706,6 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Feito Pipa fica fora da lista de pré-selecionados ao Oscar 2027",
-        "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/feito-pipa-fica-fora-da-lista-de-pre-selecionados-ao-oscar-2027",
-        "fonte": "Agência Brasil",
-        "publicado_em": "2026-12-15T20:43:00.000Z",
-        "resumo": "O filme brasileiro Feito Pipa ficou fora da lista de pré-selecionados na categoria de Melhor Filme Internacional no Oscar 2027. A lista traz a pré-seleção do brasileiro Adolpho Veloso, diretor de fotografia de…",
-        "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-        "idioma": "pt"
-      },
-      {
         "titulo": "Pesquisadores defendem regras para compartilhamento dos benefícios do patrimônio genético",
         "link": "https://theconversation.com/pesquisadores-defendem-regras-para-compartilhamento-dos-beneficios-do-patrimonio-genetico-298410",
         "fonte": "The Conversation Brasil",
@@ -755,34 +722,25 @@
         "resumo": "Os desabamentos de casarões históricos no Rio de Janeiro - entre eles o da casa onde viveu o pintor Cândido Portinari - expõem a falta de políticas de financiamento capazes de tornar a recuperação do…",
         "imagem": "https://counter.theconversation.com/content/298710/count.gif",
         "idioma": "pt"
-      },
-      {
-        "titulo": "Leitura da Fuvest, Sophia de Mello Breyner cantou o Brasil",
-        "link": "https://revistapesquisa.fapesp.br/leitura-da-fuvest-sophia-de-mello-breyner-cantou-o-brasil/",
-        "fonte": "Pesquisa FAPESP",
-        "publicado_em": "2026-11-30T11:57:31.000Z",
-        "resumo": "Poeta portuguesa foi amiga de João Cabral de Melo Neto e dedicou ao país uma seção do livro Geografia",
-        "imagem": "https://revistapesquisa.fapesp.br/wp-content/uploads/2026/11/RPF-poeta-sophia-paginas-2026-11-1140-1.webp",
-        "idioma": "pt"
       }
     ]
   },
   "fontes_ok": {
     "atualidades": 12,
     "podcasts": 12,
-    "super": 50,
+    "super": 49,
     "super_cultura": 6,
-    "fapesp": 19,
-    "usp": 14,
+    "fapesp": "erro: timeout of 25000ms exceeded",
+    "usp": 12,
     "conversation": 19,
     "drauzio": 30,
     "sciencedaily": 60,
     "mit": 10,
     "scmp_tech": 30,
     "canaltech": 12,
-    "tecnoblog": 27,
+    "tecnoblog": 29,
     "olhardigital": 5,
     "agenciabrasil_cultura": 9,
-    "traducao": "13/13"
+    "traducao": "15/15"
   }
 }
