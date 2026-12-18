@@ -1,0 +1,490 @@
+{
+  "nome": "Intelecto News",
+  "atualizado_em": "2026-12-18T06:01:00-03:00",
+  "edicao": "2026-12-18",
+  "itens_urgentes": {},
+  "capa": {
+    "categoria_nome": "O que marcou o dia?",
+    "titulo": "Conflito Rússia-Ucrânia domina as manchetes globais",
+    "subtitulo": "Enquanto ocidentais e russos enfatizam diferentes riscos e responsabilidades, outras crises como a de Gaza ou as inundações na África recebem pouca atenção",
+    "resumo": "O conflito entre Rússia e Ucrânia foi o ponto de convergência mais amplo entre as fontes analisadas. A RT alerta que a OTAN se prepara para uma guerra em larga escala contra a Rússia, enquanto o Moscow Times destaca a expansão de infraestrutura militar nas fronteiras da aliança. O South China Morning Post não aborda o tema, mas o The Straits Times relata ataques ucranianos à ponte da Crimeia, e a France 24 registra um ataque ucraniano a outra ponte em Moscou. O New York Times, por sua vez, não traz o conflito, focando em acordos de segurança em Gaza. Essa divergência mostra como cada bloco enfatiza ou minimiza a ameaça russa: a mídia russa apresenta a NATO como agressora, a ocidental destaca ações ucranianas e a chinesa permanece ausente. \nAlém do front europeu, outras questões ganharam destaque limitado. O New York Times e a Al Jazeera cobrem o aumento dos gastos militares do Japão e a elevação da taxa de juros, refletindo preocupações sobre a China, mas não há menção ao mesmo assunto em fontes como a RT ou a DW. A mesma disparidade aparece na cobertura da nova força policial em Gaza, relatada apenas pelo New York Times e The Guardian, enquanto a maioria dos veículos ocidentais foca em temas de segurança interna ou energia. \nUm tema quase ausente entre as principais manchetes foi o programa de cursos gratuitos de inteligência artificial para 40 mil trabalhadores, mencionado exclusivamente pelo South China Morning Post. Essa ausência evidencia um ponto cego da grande imprensa ocidental, que raramente destaca iniciativas de capacitação tecnológica em países asiáticos. \nEm síntese, o panorama de hoje revela como diferentes blocos midiáticos enquadram o mesmo conflito de maneiras contrastantes, ao mesmo tempo que deixam de lado questões de desenvolvimento humano e ambiental que afetam milhões. O leitor é convidado a comparar essas perspectivas para formar sua própria compreensão dos eventos globais.",
+    "fonte": "Intelecto News · Redação",
+    "publicado_em": "2026-12-18T06:01:00-03:00",
+    "link": null,
+    "imagem": null
+  },
+  "temas_principais": [
+    {
+      "tema": "Conflito Rússia-Ucrânia",
+      "descricao": "Escalada militar e retóricas entre Moscou, Kiev e a OTAN, com sanções e ataques a infraestruturas.",
+      "divergencia_de_enquadramento": "RT apresenta a OTAN como agressora preparando guerra; Moscow Times enfatiza expansão militar russa; South Times relata ataques ucranianos a pontes, sugerindo agressão ucraniana; France 24 destaca a ação ucraniana contra Moscou; Infobae foca na resposta de Zelensky e apoio europeu, enquanto Hindu relata um ataque ucraniano em território ocupado.",
+      "impacto": "Sanções da UE contra a Rússia, risco de confrontos ampliados na região, impacto nos mercados de energia europeia.",
+      "n_veiculos": 6,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "rt",
+        "mt",
+        "st",
+        "f24",
+        "hindu",
+        "infobae"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "scmp",
+        "smh",
+        "dw",
+        "aj",
+        "afn",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "OTAN prepara-se para guerra em larga escala com Rússia",
+              "link": "https://rt-english.com/russia/650289-nato-preparing-war-russia/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            },
+            {
+              "titulo": "Três civis mortos em ataque ucraniano a minibus na Rússia – chefe regional",
+              "link": "https://rt-english.com/russia/650301-luagnsk-strike-bus-ukraine/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        },
+        {
+          "slug": "mt",
+          "nome": "The Moscow Times",
+          "manchetes": [
+            {
+              "titulo": "Ataque com drone feriu 5 em Ryazan enquanto ataques russos matam 8 na Ucrânia",
+              "link": "https://www.themoscowtimes.com/2026/12/17/drone-attack-injures-5-in-ryazan-as-russian-attacks-kill-8-in-ukraine-a812549"
+            }
+          ]
+        },
+        {
+          "slug": "st",
+          "nome": "The Straits Times",
+          "manchetes": [
+            {
+              "titulo": "Ataques da Ucrânia na Ponte de Crimeia, declara oficial instalado em Moscou",
+              "link": "https://www.straitstimes.com/world/europe/ukraine-attacks-crimean-bridge-moscow-installed-official-says"
+            }
+          ]
+        },
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Ucrânia ataca ponte de Moscou para a Crimeia",
+              "link": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says"
+            }
+          ]
+        },
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "Ataque ucraniano mata três em território ocupado, segundo autoridades pró-russas",
+              "link": "https://www.thehindu.com/news/international/ukrainian-strike-kills-3-in-occupied-territory-pro-russian-authorities/article71830108.ece"
+            }
+          ]
+        },
+        {
+          "slug": "infobae",
+          "nome": "Infobae (América Latina)",
+          "manchetes": [
+            {
+              "titulo": "Zelensky agradece apoio europeu no G20 e destaca unidade em torno da Ucrânia",
+              "link": "https://www.infobae.com/america/mundo/2026/12/18/zelensky-agradecio-el-respaldo-europeo-en-el-g20-y-destaco-la-unidad-en-torno-a-ucrania-el-apoyo-fue-muy-fuerte/"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Guerra Russo-Ucraniana",
+          "artigo_original": "Russia-Ukraine war",
+          "data": "2026-12-17",
+          "visualizacoes_dia": 1,
+          "media_dias_anteriores": 5,
+          "variacao_pct": -80,
+          "link": "https://pt.wikipedia.org/wiki/Guerra_Russo-Ucraniana"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Organização do Tratado do Atlântico Norte",
+          "artigo_original": "NATO",
+          "data": "2026-12-17",
+          "visualizacoes_dia": 2900,
+          "media_dias_anteriores": 3275,
+          "variacao_pct": -11,
+          "link": "https://pt.wikipedia.org/wiki/Organiza%C3%A7%C3%A3o_do_Tratado_do_Atl%C3%A2ntico_Norte"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Sanção",
+          "artigo_original": "Sanctions",
+          "data": "2026-12-17",
+          "visualizacoes_dia": 3,
+          "media_dias_anteriores": 3,
+          "variacao_pct": 0,
+          "link": "https://pt.wikipedia.org/wiki/San%C3%A7%C3%A3o"
+        }
+      ]
+    },
+    {
+      "tema": "Inundações e deslizamentos na América Latina",
+      "descricao": "Desastres naturais causam mortes e deslocamentos, gerando litígios e respostas de emergência.",
+      "divergencia_de_enquadramento": "Guardian destaca litígio climático contra empresa alemã; AFN relata mortes em Dar es Salaam; DW foca no deslizamento nos Andes peruanos e nas operações de busca.",
+      "n_veiculos": 3,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "the_guardian",
+        "afn",
+        "dw"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "f24",
+        "aj",
+        "hindu",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "the_guardian",
+          "nome": "The Guardian",
+          "manchetes": [
+            {
+              "titulo": "Peruanos que vivem em risco de inundação iniciam litígio climático contra empresa energética alemã",
+              "link": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company"
+            }
+          ]
+        },
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "Tanzânia: bairros de Dar es Salaam inundados, morte de cinco pessoas",
+              "link": "http://www.africanews.com/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five/"
+            }
+          ]
+        },
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "Deslizamento de terra nos Andes peruanos causa mortes e destruição",
+              "link": "https://www.dw.com/en/mudslide-in-peruvian-andes-causes-death-and-destruction/a-80260655?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Inundação",
+          "artigo_original": "Flood",
+          "data": "2026-12-17",
+          "visualizacoes_dia": 241,
+          "media_dias_anteriores": 260,
+          "variacao_pct": -7,
+          "link": "https://pt.wikipedia.org/wiki/Inunda%C3%A7%C3%A3o"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Deslizamento de terra",
+          "artigo_original": "Landslide",
+          "data": "2026-12-17",
+          "visualizacoes_dia": 177,
+          "media_dias_anteriores": 149,
+          "variacao_pct": 19,
+          "link": "https://pt.wikipedia.org/wiki/Deslizamento_de_terra"
+        }
+      ]
+    },
+    {
+      "tema": "Gastos militares e política econômica do Japão",
+      "descricao": "Aumento do orçamento de defesa e elevação da taxa de juros, refletindo tensões com a China.",
+      "divergencia_de_enquadramento": "NYT destaca o aumento dos gastos como resposta à China; Al Jazeera foca na alta da taxa de juros como medida contra a inflação impulsionada por IA, sem mencionar a China.",
+      "impacto": "Orçamento de defesa de US$ 410 bilhões, potencial impacto nas cadeias de suprimentos regionais.",
+      "n_veiculos": 2,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "aj"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Japão aumenta gastos militares para US$ 410 bilhões com atenção à China",
+              "link": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Japão aumenta taxa de juros ao nível mais alto desde 1995",
+              "link": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Japão",
+          "artigo_original": "Japan",
+          "data": "2026-12-17",
+          "visualizacoes_dia": 9439,
+          "media_dias_anteriores": 9393,
+          "variacao_pct": 0,
+          "link": "https://pt.wikipedia.org/wiki/Jap%C3%A3o"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Relações entre China e Japão",
+          "artigo_original": "China–Japan relations",
+          "data": "2026-12-17",
+          "visualizacoes_dia": 167,
+          "media_dias_anteriores": 183,
+          "variacao_pct": -9,
+          "link": "https://pt.wikipedia.org/wiki/Rela%C3%A7%C3%B5es_entre_China_e_Jap%C3%A3o"
+        }
+      ]
+    },
+    {
+      "tema": "Treinamento de força policial em Gaza",
+      "descricao": "Acordo entre Trump e Egito para criar nova força policial civil em Gaza.",
+      "divergencia_de_enquadramento": "NYT relata o acordo como iniciativa de segurança; The Guardian enfatiza a controvérsia política e a participação de Trump, sugerindo motivação diplomática.",
+      "n_veiculos": 2,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "the_guardian"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Trump e Egito firmam acordo para treinar nova força policial em Gaza",
+              "link": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html"
+            }
+          ]
+        },
+        {
+          "slug": "the_guardian",
+          "nome": "The Guardian",
+          "manchetes": [
+            {
+              "titulo": "Egito treinará nova força policial em Gaza após acordo com a Junta de Paz de Trump",
+              "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Faixa de Gaza",
+          "artigo_original": "Gaza Strip",
+          "data": "2026-12-17",
+          "visualizacoes_dia": 1421,
+          "media_dias_anteriores": 2034,
+          "variacao_pct": -30,
+          "link": "https://pt.wikipedia.org/wiki/Faixa_de_Gaza"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Polícia",
+          "artigo_original": "Police",
+          "data": "2026-12-17",
+          "visualizacoes_dia": 509,
+          "media_dias_anteriores": 507,
+          "variacao_pct": 0,
+          "link": "https://pt.wikipedia.org/wiki/Pol%C3%ADcia"
+        }
+      ]
+    }
+  ],
+  "temas_subcobertos": [
+    {
+      "tema": "Cursos gratuitos de IA para trabalhadores",
+      "por_que_importa": "Iniciativa de capacitação tecnológica que pode reduzir desigualdades de habilidades, mas recebeu cobertura apenas de um veículo asiático.",
+      "n_veiculos": 1,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "scmp"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "scmp",
+          "nome": "South China Morning Post",
+          "manchetes": [
+            {
+              "titulo": "Mais de 40.000 trabalhadores receberão cursos gratuitos de IA",
+              "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378608/over-40000-workers-get-free-ai-courses-under-rebranded-retraining-body"
+            },
+            {
+              "titulo": "China recorre à IA para combater fraudes e deepfakes",
+              "link": "https://www.scmp.com/tech/tech-trends/article/3378574/china-turns-ai-fight-fraud-deep-fakes-scammers-exploit-same-tech"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    }
+  ],
+  "fontes": [
+    {
+      "slug": "new_york_times",
+      "nome": "The New York Times"
+    },
+    {
+      "slug": "the_guardian",
+      "nome": "The Guardian"
+    },
+    {
+      "slug": "rt",
+      "nome": "Russia Today"
+    },
+    {
+      "slug": "scmp",
+      "nome": "South China Morning Post"
+    },
+    {
+      "slug": "st",
+      "nome": "The Straits Times"
+    },
+    {
+      "slug": "mt",
+      "nome": "The Moscow Times"
+    },
+    {
+      "slug": "smh",
+      "nome": "The Sydney Morning Herald (SMH)"
+    },
+    {
+      "slug": "dw",
+      "nome": "Deutsche Welle"
+    },
+    {
+      "slug": "f24",
+      "nome": "France 24"
+    },
+    {
+      "slug": "aj",
+      "nome": "Al Jazeera"
+    },
+    {
+      "slug": "hindu",
+      "nome": "The Hindu"
+    },
+    {
+      "slug": "afn",
+      "nome": "Africanews"
+    },
+    {
+      "slug": "infobae",
+      "nome": "Infobae (América Latina)"
+    },
+    {
+      "slug": "cgtn",
+      "nome": "CGTN (China)"
+    }
+  ],
+  "fontes_brasil": [
+    {
+      "slug": "brasil",
+      "nome": "Brasil"
+    }
+  ],
+  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 14 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
+  "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
+  "uso_tokens": {
+    "total": 21568,
+    "editor": 6995,
+    "por_fonte": {
+      "new_york_times": 956,
+      "the_guardian": 960,
+      "rt": 1105,
+      "scmp": 1026,
+      "st": 822,
+      "mt": 979,
+      "smh": 822,
+      "dw": 909,
+      "f24": 915,
+      "aj": 895,
+      "hindu": 855,
+      "afn": 936,
+      "infobae": 1107,
+      "cgtn": 905,
+      "brasil": 1381
+    }
+  }
+}
