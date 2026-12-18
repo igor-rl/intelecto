@@ -1,160 +1,96 @@
 {
   "nome": "Intelecto News",
-  "atualizado_em": "2026-12-17T06:01:00-03:00",
-  "edicao": "2026-12-17",
+  "atualizado_em": "2026-12-18T06:01:00-03:00",
+  "edicao": "2026-12-18",
   "itens_urgentes": {},
   "capa": {
     "categoria_nome": "O que marcou o dia?",
-    "titulo": "Troca de prisioneiros e novos confrontos intensificam a guerra na Ucrânia",
-    "subtitulo": "Enquanto Ocidente e Rússia anunciam acordos de troca, ataques em Síria e crises regionais permanecem nas sombras da cobertura internacional",
-    "resumo": "A manchete mais recorrente entre os veículos analisados hoje gira em torno da guerra na Ucrânia. O Moscow Times relata a segunda rodada de troca de prisioneiros entre Rússia e Ucrânia, enquanto a Africanews destaca que a operação envolveu mil detidos, a maior desde o início do conflito. Ambas as fontes enfatizam o aspecto humanitário da negociação, mas diferem na ênfase: o Moscow Times menciona a iniciativa como parte da estratégia de Putin, já a Africanews sublinha a pressão internacional por soluções rápidas. Em paralelo, o Deutsche Welle aponta que a Ucrânia pretende ampliar a mobilização de tropas, sinalizando que a troca não encerra a escalada militar. \n\nOutros veículos trazem à tona incidentes ligados ao conflito. O New York Times registra a morte de quatro pacificadores israelenses em fogo sírio, enquanto a RT descreve o bombardeio israelense que matou quatro policiais da ONU na Síria, e a Al Jazeera relata a morte de guardas da ONU em ataque semelhante. Cada fonte adota um tom distinto: o NYT foca na vulnerabilidade dos pacificadores, a RT destaca a responsabilidade israelense, e a AJ enfatiza a violência contra forças de paz. \n\nTemas menos presentes nas manchetes ocidentais incluem a crise energética no Irã, citada pelo New York Times e Infobae, e a grave situação no Haiti, abordada pelo NYT, The Guardian e Africanews, mas ausente em veículos como o SCMP ou o Straits Times. Da mesma forma, acordos comerciais como o tratado UE‑Índia (France 24, CGTN) e a proposta de bloqueio de chips entre EUA e China (RT, SCMP) recebem pouca atenção nos jornais ocidentais tradicionais. \n\nO panorama demonstra como diferentes blocos midiáticos priorizam narrativas distintas: o Ocidente destaca a mobilização ucraniana e a violência em áreas de conflito, enquanto a imprensa russa enfatiza acordos de troca e acusações contra Israel. Ao mesmo tempo, questões como a crise de energia no Irã ou acordos comerciais globais ficam relegadas a poucos veículos. Essa pluralidade de enfoques convida o leitor a comparar as versões e perceber quais histórias ganham destaque e quais permanecem à margem da atenção global.",
+    "titulo": "Conflito Rússia-Ucrânia domina as manchetes globais",
+    "subtitulo": "Enquanto ocidentais e russos enfatizam diferentes riscos e responsabilidades, outras crises como a de Gaza ou as inundações na África recebem pouca atenção",
+    "resumo": "O conflito entre Rússia e Ucrânia foi o ponto de convergência mais amplo entre as fontes analisadas. A RT alerta que a OTAN se prepara para uma guerra em larga escala contra a Rússia, enquanto o Moscow Times destaca a expansão de infraestrutura militar nas fronteiras da aliança. O South China Morning Post não aborda o tema, mas o The Straits Times relata ataques ucranianos à ponte da Crimeia, e a France 24 registra um ataque ucraniano a outra ponte em Moscou. O New York Times, por sua vez, não traz o conflito, focando em acordos de segurança em Gaza. Essa divergência mostra como cada bloco enfatiza ou minimiza a ameaça russa: a mídia russa apresenta a NATO como agressora, a ocidental destaca ações ucranianas e a chinesa permanece ausente. \nAlém do front europeu, outras questões ganharam destaque limitado. O New York Times e a Al Jazeera cobrem o aumento dos gastos militares do Japão e a elevação da taxa de juros, refletindo preocupações sobre a China, mas não há menção ao mesmo assunto em fontes como a RT ou a DW. A mesma disparidade aparece na cobertura da nova força policial em Gaza, relatada apenas pelo New York Times e The Guardian, enquanto a maioria dos veículos ocidentais foca em temas de segurança interna ou energia. \nUm tema quase ausente entre as principais manchetes foi o programa de cursos gratuitos de inteligência artificial para 40 mil trabalhadores, mencionado exclusivamente pelo South China Morning Post. Essa ausência evidencia um ponto cego da grande imprensa ocidental, que raramente destaca iniciativas de capacitação tecnológica em países asiáticos. \nEm síntese, o panorama de hoje revela como diferentes blocos midiáticos enquadram o mesmo conflito de maneiras contrastantes, ao mesmo tempo que deixam de lado questões de desenvolvimento humano e ambiental que afetam milhões. O leitor é convidado a comparar essas perspectivas para formar sua própria compreensão dos eventos globais.",
     "fonte": "Intelecto News · Redação",
-    "publicado_em": "2026-12-17T06:01:00-03:00",
+    "publicado_em": "2026-12-18T06:01:00-03:00",
     "link": null,
     "imagem": null
   },
   "temas_principais": [
     {
-      "tema": "Guerra na Ucrânia",
-      "descricao": "Troca de prisioneiros e intensificação da mobilização militar marcam a escalada do conflito.",
-      "divergencia_de_enquadramento": "O Moscow Times apresenta a troca como gesto humanitário dentro da estratégia de Putin; a Africanews enfatiza a pressão internacional; o Deutsche Welle foca na decisão ucraniana de ampliar a mobilização; o New York Times relata a morte de pacificadores israelenses na Síria, enquanto a RT culpa Israel pelo bombardeio que matou policiais da ONU, e a Al Jazeera destaca a violência contra guardas da ONU.",
-      "impacto": "A troca de mil prisioneiros pode aliviar pressões diplomáticas e influenciar negociações de cessar-fogo.",
-      "n_veiculos": 5,
-      "n_analisados": 13,
+      "tema": "Conflito Rússia-Ucrânia",
+      "descricao": "Escalada militar e retóricas entre Moscou, Kiev e a OTAN, com sanções e ataques a infraestruturas.",
+      "divergencia_de_enquadramento": "RT apresenta a OTAN como agressora preparando guerra; Moscow Times enfatiza expansão militar russa; South Times relata ataques ucranianos a pontes, sugerindo agressão ucraniana; France 24 destaca a ação ucraniana contra Moscou; Infobae foca na resposta de Zelensky e apoio europeu, enquanto Hindu relata um ataque ucraniano em território ocupado.",
+      "impacto": "Sanções da UE contra a Rússia, risco de confrontos ampliados na região, impacto nos mercados de energia europeia.",
+      "n_veiculos": 6,
+      "n_analisados": 14,
       "fontes_que_cobriram": [
-        "mt",
-        "afn",
-        "dw",
         "rt",
-        "aj"
+        "mt",
+        "st",
+        "f24",
+        "hindu",
+        "infobae"
       ],
       "sem_manchete_sobre_o_tema": [
         "new_york_times",
         "the_guardian",
         "scmp",
-        "st",
-        "f24",
-        "hindu",
-        "infobae",
+        "smh",
+        "dw",
+        "aj",
+        "afn",
         "cgtn"
       ],
       "manchetes_por_veiculo": [
-        {
-          "slug": "mt",
-          "nome": "The Moscow Times",
-          "manchetes": [
-            {
-              "titulo": "Rússia e Ucrânia iniciam segundo dia de troca de prisioneiros de guerra",
-              "link": "https://www.themoscowtimes.com/2026/12/16/russia-and-ukraine-begin-second-day-of-major-pow-exchange-a812538"
-            }
-          ]
-        },
-        {
-          "slug": "afn",
-          "nome": "Africanews",
-          "manchetes": [
-            {
-              "titulo": "Rússia e Ucrânia trocam 1.000 prisioneiros em maior troca da guerra",
-              "link": "http://www.africanews.com/2026/12/16/russia-and-ukraine-exchange-1000-prisoners-in-largest-swap-of-nearly-five-year-war/"
-            }
-          ]
-        },
-        {
-          "slug": "dw",
-          "nome": "Deutsche Welle",
-          "manchetes": [
-            {
-              "titulo": "Ucrânia busca intensificar mobilização apesar do cansaço de guerra",
-              "link": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-all-1573-xml-mrss"
-            }
-          ]
-        },
         {
           "slug": "rt",
           "nome": "Russia Today",
           "manchetes": [
             {
-              "titulo": "Bombardeio israelense mata quatro policiais de paz da ONU na Síria",
-              "link": "https://rt-english.com/news/650256-israel-kills-un-peacekeepers-syria/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+              "titulo": "OTAN prepara-se para guerra em larga escala com Rússia",
+              "link": "https://rt-english.com/russia/650289-nato-preparing-war-russia/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            },
+            {
+              "titulo": "Três civis mortos em ataque ucraniano a minibus na Rússia – chefe regional",
+              "link": "https://rt-english.com/russia/650301-luagnsk-strike-bus-ukraine/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
             }
           ]
         },
         {
-          "slug": "aj",
-          "nome": "Al Jazeera",
+          "slug": "mt",
+          "nome": "The Moscow Times",
           "manchetes": [
             {
-              "titulo": "Negrão pede investigação após ataque israelense que matou guardas da ONU na Síria",
-              "link": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss"
-            }
-          ]
-        }
-      ],
-      "atencao": [
-        {
-          "fonte": "Wikipédia",
-          "artigo": "Guerra Russo-Ucraniana",
-          "artigo_original": "Russia–Ukraine war",
-          "data": "2026-12-16",
-          "visualizacoes_dia": 3,
-          "media_dias_anteriores": 1,
-          "variacao_pct": 200,
-          "link": "https://pt.wikipedia.org/wiki/Guerra_Russo-Ucraniana"
-        },
-        {
-          "fonte": "Wikipédia",
-          "artigo": "Troca de prisioneiros",
-          "artigo_original": "Prisoner exchange",
-          "data": "2026-12-16",
-          "visualizacoes_dia": 233,
-          "media_dias_anteriores": 84,
-          "variacao_pct": 177,
-          "link": "https://pt.wikipedia.org/wiki/Troca_de_prisioneiros"
-        }
-      ]
-    },
-    {
-      "tema": "Crise no Haiti",
-      "descricao": "Violência de gangues e repressão estatal geram centenas de mortos e deslocados.",
-      "divergencia_de_enquadramento": "O New York Times destaca a fuga de milhares após ataques de gangues; o The Guardian relata quase 300 mortos em operação de segurança; a Africanews aponta para repressão que deixa centenas de mortos e pede investigação da ONU; o Infobae menciona mais de 30 mil deslocados, focando no impacto humanitário.",
-      "impacto": "Instabilidade pode agravar fluxos migratórios e pressionar ajuda internacional.",
-      "n_veiculos": 3,
-      "n_analisados": 13,
-      "fontes_que_cobriram": [
-        "the_guardian",
-        "afn",
-        "infobae"
-      ],
-      "sem_manchete_sobre_o_tema": [
-        "new_york_times",
-        "rt",
-        "scmp",
-        "st",
-        "mt",
-        "dw",
-        "f24",
-        "aj",
-        "hindu",
-        "cgtn"
-      ],
-      "manchetes_por_veiculo": [
-        {
-          "slug": "the_guardian",
-          "nome": "The Guardian",
-          "manchetes": [
-            {
-              "titulo": "Quase 300 mortos em operação de segurança contra gangues haitianas em Carrefour",
-              "link": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour"
+              "titulo": "Ataque com drone feriu 5 em Ryazan enquanto ataques russos matam 8 na Ucrânia",
+              "link": "https://www.themoscowtimes.com/2026/12/17/drone-attack-injures-5-in-ryazan-as-russian-attacks-kill-8-in-ukraine-a812549"
             }
           ]
         },
         {
-          "slug": "afn",
-          "nome": "Africanews",
+          "slug": "st",
+          "nome": "The Straits Times",
           "manchetes": [
             {
-              "titulo": "Repressão no Haiti deixa centenas mortos, ONU pede investigação",
-              "link": "http://www.africanews.com/2026/12/16/haiti-crackdown-leaves-hundreds-dead-un-urges-investigation/"
+              "titulo": "Ataques da Ucrânia na Ponte de Crimeia, declara oficial instalado em Moscou",
+              "link": "https://www.straitstimes.com/world/europe/ukraine-attacks-crimean-bridge-moscow-installed-official-says"
+            }
+          ]
+        },
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Ucrânia ataca ponte de Moscou para a Crimeia",
+              "link": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says"
+            }
+          ]
+        },
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "Ataque ucraniano mata três em território ocupado, segundo autoridades pró-russas",
+              "link": "https://www.thehindu.com/news/international/ukrainian-strike-kills-3-in-occupied-territory-pro-russian-authorities/article71830108.ece"
             }
           ]
         },
@@ -163,8 +99,8 @@
           "nome": "Infobae (América Latina)",
           "manchetes": [
             {
-              "titulo": "ONU contabiliza mais de 30.000 deslocados em Haiti",
-              "link": "https://www.infobae.com/america/america-latina/2026/12/17/la-onu-cifro-en-mas-de-30000-los-desplazados-por-la-violencia-en-dos-comunas-claves-de-haiti/"
+              "titulo": "Zelensky agradece apoio europeu no G20 e destaca unidade em torno da Ucrânia",
+              "link": "https://www.infobae.com/america/mundo/2026/12/18/zelensky-agradecio-el-respaldo-europeo-en-el-g20-y-destaco-la-unidad-en-torno-a-ucrania-el-apoyo-fue-muy-fuerte/"
             }
           ]
         }
@@ -172,42 +108,133 @@
       "atencao": [
         {
           "fonte": "Wikipédia",
-          "artigo": "Haiti",
-          "artigo_original": "Haiti",
-          "data": "2026-12-16",
-          "visualizacoes_dia": 3934,
-          "media_dias_anteriores": 3503,
-          "variacao_pct": 12,
-          "link": "https://pt.wikipedia.org/wiki/Haiti"
+          "artigo": "Guerra Russo-Ucraniana",
+          "artigo_original": "Russia-Ukraine war",
+          "data": "2026-12-17",
+          "visualizacoes_dia": 1,
+          "media_dias_anteriores": 5,
+          "variacao_pct": -80,
+          "link": "https://pt.wikipedia.org/wiki/Guerra_Russo-Ucraniana"
         },
         {
           "fonte": "Wikipédia",
-          "artigo": "Quadrilha (crime)",
-          "artigo_original": "Gang violence",
-          "data": "2026-12-16",
-          "visualizacoes_dia": 19,
-          "media_dias_anteriores": 23,
-          "variacao_pct": -17,
-          "link": "https://pt.wikipedia.org/wiki/Quadrilha_(crime)"
+          "artigo": "Organização do Tratado do Atlântico Norte",
+          "artigo_original": "NATO",
+          "data": "2026-12-17",
+          "visualizacoes_dia": 2900,
+          "media_dias_anteriores": 3275,
+          "variacao_pct": -11,
+          "link": "https://pt.wikipedia.org/wiki/Organiza%C3%A7%C3%A3o_do_Tratado_do_Atl%C3%A2ntico_Norte"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Sanção",
+          "artigo_original": "Sanctions",
+          "data": "2026-12-17",
+          "visualizacoes_dia": 3,
+          "media_dias_anteriores": 3,
+          "variacao_pct": 0,
+          "link": "https://pt.wikipedia.org/wiki/San%C3%A7%C3%A3o"
         }
       ]
     },
     {
-      "tema": "Ataques em Síria",
-      "descricao": "Bombardeios israelenses matam policiais da ONU e guardas de paz.",
-      "divergencia_de_enquadramento": "O New York Times foca na morte de pacificadores israelenses; a RT culpa Israel pelos mortos da ONU; a Al Jazeera destaca a morte de guardas da ONU, apontando para a violência contra forças de paz.",
-      "n_veiculos": 2,
-      "n_analisados": 13,
+      "tema": "Inundações e deslizamentos na América Latina",
+      "descricao": "Desastres naturais causam mortes e deslocamentos, gerando litígios e respostas de emergência.",
+      "divergencia_de_enquadramento": "Guardian destaca litígio climático contra empresa alemã; AFN relata mortes em Dar es Salaam; DW foca no deslizamento nos Andes peruanos e nas operações de busca.",
+      "n_veiculos": 3,
+      "n_analisados": 14,
       "fontes_que_cobriram": [
-        "rt",
-        "aj"
+        "the_guardian",
+        "afn",
+        "dw"
       ],
       "sem_manchete_sobre_o_tema": [
         "new_york_times",
-        "the_guardian",
+        "rt",
         "scmp",
         "st",
         "mt",
+        "smh",
+        "f24",
+        "aj",
+        "hindu",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "the_guardian",
+          "nome": "The Guardian",
+          "manchetes": [
+            {
+              "titulo": "Peruanos que vivem em risco de inundação iniciam litígio climático contra empresa energética alemã",
+              "link": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company"
+            }
+          ]
+        },
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "Tanzânia: bairros de Dar es Salaam inundados, morte de cinco pessoas",
+              "link": "http://www.africanews.com/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five/"
+            }
+          ]
+        },
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "Deslizamento de terra nos Andes peruanos causa mortes e destruição",
+              "link": "https://www.dw.com/en/mudslide-in-peruvian-andes-causes-death-and-destruction/a-80260655?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Inundação",
+          "artigo_original": "Flood",
+          "data": "2026-12-17",
+          "visualizacoes_dia": 241,
+          "media_dias_anteriores": 260,
+          "variacao_pct": -7,
+          "link": "https://pt.wikipedia.org/wiki/Inunda%C3%A7%C3%A3o"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Deslizamento de terra",
+          "artigo_original": "Landslide",
+          "data": "2026-12-17",
+          "visualizacoes_dia": 177,
+          "media_dias_anteriores": 149,
+          "variacao_pct": 19,
+          "link": "https://pt.wikipedia.org/wiki/Deslizamento_de_terra"
+        }
+      ]
+    },
+    {
+      "tema": "Gastos militares e política econômica do Japão",
+      "descricao": "Aumento do orçamento de defesa e elevação da taxa de juros, refletindo tensões com a China.",
+      "divergencia_de_enquadramento": "NYT destaca o aumento dos gastos como resposta à China; Al Jazeera foca na alta da taxa de juros como medida contra a inflação impulsionada por IA, sem mencionar a China.",
+      "impacto": "Orçamento de defesa de US$ 410 bilhões, potencial impacto nas cadeias de suprimentos regionais.",
+      "n_veiculos": 2,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "aj"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
         "dw",
         "f24",
         "hindu",
@@ -217,12 +244,12 @@
       ],
       "manchetes_por_veiculo": [
         {
-          "slug": "rt",
-          "nome": "Russia Today",
+          "slug": "new_york_times",
+          "nome": "The New York Times",
           "manchetes": [
             {
-              "titulo": "Bombardeio israelense mata quatro policiais de paz da ONU na Síria",
-              "link": "https://rt-english.com/news/650256-israel-kills-un-peacekeepers-syria/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+              "titulo": "Japão aumenta gastos militares para US$ 410 bilhões com atenção à China",
+              "link": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html"
             }
           ]
         },
@@ -231,8 +258,8 @@
           "nome": "Al Jazeera",
           "manchetes": [
             {
-              "titulo": "Negrão pede investigação após ataque israelense que matou guardas da ONU na Síria",
-              "link": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss"
+              "titulo": "Japão aumenta taxa de juros ao nível mais alto desde 1995",
+              "link": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss"
             }
           ]
         }
@@ -240,41 +267,42 @@
       "atencao": [
         {
           "fonte": "Wikipédia",
-          "artigo": "Guerra Civil Síria",
-          "artigo_original": "Syrian civil war",
-          "data": "2026-12-16",
-          "visualizacoes_dia": 1942,
-          "media_dias_anteriores": 2364,
-          "variacao_pct": -18,
-          "link": "https://pt.wikipedia.org/wiki/Guerra_Civil_S%C3%ADria"
+          "artigo": "Japão",
+          "artigo_original": "Japan",
+          "data": "2026-12-17",
+          "visualizacoes_dia": 9439,
+          "media_dias_anteriores": 9393,
+          "variacao_pct": 0,
+          "link": "https://pt.wikipedia.org/wiki/Jap%C3%A3o"
         },
         {
           "fonte": "Wikipédia",
-          "artigo": "Relações entre Israel e Síria",
-          "artigo_original": "Israel–Syria relations",
-          "data": "2026-12-16",
-          "visualizacoes_dia": 59,
-          "media_dias_anteriores": 49,
-          "variacao_pct": 20,
-          "link": "https://pt.wikipedia.org/wiki/Rela%C3%A7%C3%B5es_entre_Israel_e_S%C3%ADria"
+          "artigo": "Relações entre China e Japão",
+          "artigo_original": "China–Japan relations",
+          "data": "2026-12-17",
+          "visualizacoes_dia": 167,
+          "media_dias_anteriores": 183,
+          "variacao_pct": -9,
+          "link": "https://pt.wikipedia.org/wiki/Rela%C3%A7%C3%B5es_entre_China_e_Jap%C3%A3o"
         }
       ]
     },
     {
-      "tema": "Relações EUA‑China em tecnologia",
-      "descricao": "Proposta de bloqueio de guerra de chips entre os dois países gera debate nos congressos.",
-      "divergencia_de_enquadramento": "A RT relata um acordo entre Xi e Trump para encerrar a guerra de chips, apresentando cooperação; o SCMP descreve a oferta dos EUA para impedir surpresa de Pequim, enfatizando resistência legislativa.",
+      "tema": "Treinamento de força policial em Gaza",
+      "descricao": "Acordo entre Trump e Egito para criar nova força policial civil em Gaza.",
+      "divergencia_de_enquadramento": "NYT relata o acordo como iniciativa de segurança; The Guardian enfatiza a controvérsia política e a participação de Trump, sugerindo motivação diplomática.",
       "n_veiculos": 2,
-      "n_analisados": 13,
+      "n_analisados": 14,
       "fontes_que_cobriram": [
-        "rt",
-        "scmp"
+        "new_york_times",
+        "the_guardian"
       ],
       "sem_manchete_sobre_o_tema": [
-        "new_york_times",
-        "the_guardian",
+        "rt",
+        "scmp",
         "st",
         "mt",
+        "smh",
         "dw",
         "f24",
         "aj",
@@ -285,22 +313,22 @@
       ],
       "manchetes_por_veiculo": [
         {
-          "slug": "rt",
-          "nome": "Russia Today",
+          "slug": "new_york_times",
+          "nome": "The New York Times",
           "manchetes": [
             {
-              "titulo": "Xi e Trump concordam em encerrar a guerra de chips",
-              "link": "https://rt-english.com/business/650232-us-china-semiconductors-cooperation/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+              "titulo": "Trump e Egito firmam acordo para treinar nova força policial em Gaza",
+              "link": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html"
             }
           ]
         },
         {
-          "slug": "scmp",
-          "nome": "South China Morning Post",
+          "slug": "the_guardian",
+          "nome": "The Guardian",
           "manchetes": [
             {
-              "titulo": "Oferta dos EUA para impedir surpresa de Pequim em conflito com Taiwan atrasa no Congresso",
-              "link": "https://www.scmp.com/news/china/military/article/3378458/us-bid-deny-beijing-element-surprise-taiwan-conflict-stalls-congress"
+              "titulo": "Egito treinará nova força policial em Gaza após acordo com a Junta de Paz de Trump",
+              "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
             }
           ]
         }
@@ -308,88 +336,43 @@
       "atencao": [
         {
           "fonte": "Wikipédia",
-          "artigo": "Relações entre China e Estados Unidos",
-          "artigo_original": "China–United States relations",
-          "data": "2026-12-16",
-          "visualizacoes_dia": 327,
-          "media_dias_anteriores": 297,
-          "variacao_pct": 10,
-          "link": "https://pt.wikipedia.org/wiki/Rela%C3%A7%C3%B5es_entre_China_e_Estados_Unidos"
+          "artigo": "Faixa de Gaza",
+          "artigo_original": "Gaza Strip",
+          "data": "2026-12-17",
+          "visualizacoes_dia": 1421,
+          "media_dias_anteriores": 2034,
+          "variacao_pct": -30,
+          "link": "https://pt.wikipedia.org/wiki/Faixa_de_Gaza"
         },
         {
           "fonte": "Wikipédia",
-          "artigo": "Semicondutor",
-          "artigo_original": "Semiconductor",
-          "data": "2026-12-16",
-          "visualizacoes_dia": 852,
-          "media_dias_anteriores": 728,
-          "variacao_pct": 17,
-          "link": "https://pt.wikipedia.org/wiki/Semicondutor"
+          "artigo": "Polícia",
+          "artigo_original": "Police",
+          "data": "2026-12-17",
+          "visualizacoes_dia": 509,
+          "media_dias_anteriores": 507,
+          "variacao_pct": 0,
+          "link": "https://pt.wikipedia.org/wiki/Pol%C3%ADcia"
         }
       ]
     }
   ],
   "temas_subcobertos": [
     {
-      "tema": "Acordo comercial UE‑Índia",
-      "por_que_importa": "Representa um dos maiores pactos de livre comércio, com implicações para cadeias de suprimentos globais, mas recebe pouca atenção nos veículos ocidentais tradicionais.",
-      "n_veiculos": 2,
-      "n_analisados": 13,
+      "tema": "Cursos gratuitos de IA para trabalhadores",
+      "por_que_importa": "Iniciativa de capacitação tecnológica que pode reduzir desigualdades de habilidades, mas recebeu cobertura apenas de um veículo asiático.",
+      "n_veiculos": 1,
+      "n_analisados": 14,
       "fontes_que_cobriram": [
-        "f24",
-        "cgtn"
+        "scmp"
       ],
       "sem_manchete_sobre_o_tema": [
         "new_york_times",
         "the_guardian",
         "rt",
-        "scmp",
         "st",
         "mt",
-        "dw",
-        "aj",
-        "hindu",
-        "afn",
-        "infobae"
-      ],
-      "manchetes_por_veiculo": [
-        {
-          "slug": "f24",
-          "nome": "France 24",
-          "manchetes": [
-            {
-              "titulo": "EU, India sign 'mother of all trade deals'.",
-              "link": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals"
-            }
-          ]
-        },
-        {
-          "slug": "cgtn",
-          "nome": "CGTN (China)",
-          "manchetes": [
-            {
-              "titulo": "UE e Índia assinam acordo de livre comércio",
-              "link": "https://news.cgtn.com/news/2026-12-17/EU-India-sign-free-trade-agreement-1SWmMFZ5ims/p.html"
-            }
-          ]
-        }
-      ],
-      "atencao": []
-    },
-    {
-      "tema": "Resgate de tanque em Djibuti",
-      "por_que_importa": "Ilustra desafios de segurança marítima no estreito de Bab el‑Mandeb, relevante para rotas comerciais, mas quase ausente na cobertura internacional.",
-      "n_veiculos": 1,
-      "n_analisados": 13,
-      "fontes_que_cobriram": [
-        "st"
-      ],
-      "sem_manchete_sobre_o_tema": [
-        "new_york_times",
-        "the_guardian",
-        "rt",
-        "scmp",
-        "mt",
+        "smh",
         "dw",
         "f24",
         "aj",
@@ -400,12 +383,16 @@
       ],
       "manchetes_por_veiculo": [
         {
-          "slug": "st",
-          "nome": "The Straits Times",
+          "slug": "scmp",
+          "nome": "South China Morning Post",
           "manchetes": [
             {
-              "titulo": "Djibuti recupera 19 pessoas de tanque afundado, busca continua",
-              "link": "https://www.straitstimes.com/world/middle-east/djibouti-says-19-rescued-from-tanker-off-its-coast-search-for-7-continues"
+              "titulo": "Mais de 40.000 trabalhadores receberão cursos gratuitos de IA",
+              "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378608/over-40000-workers-get-free-ai-courses-under-rebranded-retraining-body"
+            },
+            {
+              "titulo": "China recorre à IA para combater fraudes e deepfakes",
+              "link": "https://www.scmp.com/tech/tech-trends/article/3378574/china-turns-ai-fight-fraud-deep-fakes-scammers-exploit-same-tech"
             }
           ]
         }
@@ -437,6 +424,10 @@
     {
       "slug": "mt",
       "nome": "The Moscow Times"
+    },
+    {
+      "slug": "smh",
+      "nome": "The Sydney Morning Herald (SMH)"
     },
     {
       "slug": "dw",
@@ -473,26 +464,27 @@
       "nome": "Brasil"
     }
   ],
-  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 13 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
+  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 14 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
   "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
   "uso_tokens": {
-    "total": 20474,
-    "editor": 6970,
+    "total": 21568,
+    "editor": 6995,
     "por_fonte": {
-      "new_york_times": 943,
-      "the_guardian": 872,
-      "rt": 872,
-      "scmp": 986,
-      "st": 830,
-      "mt": 1036,
-      "dw": 883,
-      "f24": 1034,
-      "aj": 976,
-      "hindu": 830,
-      "afn": 932,
-      "infobae": 1133,
-      "cgtn": 925,
-      "brasil": 1252
+      "new_york_times": 956,
+      "the_guardian": 960,
+      "rt": 1105,
+      "scmp": 1026,
+      "st": 822,
+      "mt": 979,
+      "smh": 822,
+      "dw": 909,
+      "f24": 915,
+      "aj": 895,
+      "hindu": 855,
+      "afn": 936,
+      "infobae": 1107,
+      "cgtn": 905,
+      "brasil": 1381
     }
   }
 }
