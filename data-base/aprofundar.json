@@ -1,6 +1,6 @@
 {
   "edicao": "2026-12-18",
-  "gerado_em": "2026-12-18T07:25:18.994Z",
+  "gerado_em": "2026-12-18T11:25:17.754Z",
   "grupos": {
     "entender": [
       {
@@ -176,16 +176,6 @@
         "posicao": 8
       },
       {
-        "titulo": "Modus Operandi",
-        "link": "https://podcasts.apple.com/br/podcast/modus-operandi/id1492958937?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "Modus Operandi · Crimes verídicos",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/d8/0c/06d80c01-9805-92be-3014-15110a5fa23f/mza_15419489522249389235.jpeg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 9
-      },
-      {
         "titulo": "Flow Podcast",
         "link": "https://podcasts.apple.com/br/podcast/flow-podcast/id1466327128?uo=2",
         "fonte": "Apple Podcasts · Brasil",
@@ -193,23 +183,73 @@
         "resumo": "Grupo Flow · Autoajuda",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/53/bf/39/53bf396b-7722-39c3-334b-44250289d6da/mza_8108217580151050881.jpg/300x300bb.png",
         "idioma": "pt",
+        "posicao": 9
+      },
+      {
+        "titulo": "Modus Operandi",
+        "link": "https://podcasts.apple.com/br/podcast/modus-operandi/id1492958937?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "Modus Operandi · Crimes verídicos",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/d8/0c/06d80c01-9805-92be-3014-15110a5fa23f/mza_15419489522249389235.jpeg/300x300bb.png",
+        "idioma": "pt",
         "posicao": 10
       }
     ],
     "tecnologia": [
       {
-        "titulo": "Rift erupts in Washington over decision to spare China’s DeepSeek, CXMT from blacklist",
+        "titulo": "Caso Theranos: Elizabeth Holmes pede anulação de condenação por fraude nos EUA",
+        "link": "https://olhardigital.com.br/2026/12/18/pro/caso-theranos-elizabeth-holmes-pede-anulacao-de-condenacao-por-fraude-nos-eua/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-18T10:40:24.000Z",
+        "resumo": "Condenada por fraude contra investidores, Holmes cumpre pena desde 2023 e contesta o julgamento com alegações sobre arquivos na nuvem",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/elizabeth-holmes-1024x788.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Ferramenta online monitora encontros próximos entre satélites Starlink",
+        "link": "https://olhardigital.com.br/2026/12/18/ciencia-e-espaco/ferramenta-online-monitora-encontros-proximos-entre-satelites-starlink/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-18T09:35:00.000Z",
+        "resumo": "Satélites Starlink fizeram 207.152 manobras em seis meses. Ferramenta mostra aproximações que chegam a apenas 200 metros",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/starlink-crash-viewer-1024x602.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Resumo do OD: cerco contra as redes sociais; processo contra Musk; vendem-se conversas com IA",
+        "link": "https://olhardigital.com.br/2026/12/18/pro/resumo-do-od-cerco-contra-as-redes-sociais-processo-contra-musk-vendem-se-conversas-com-ia/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-18T09:02:29.000Z",
+        "resumo": "Confira o resumo do dia para começar sua sexta-feira",
+        "imagem": null,
+        "idioma": "pt"
+      },
+      {
+        "titulo": "China recorre à IA para combater fraudes e deep fakes enquanto golpistas exploram a mesma tecnologia",
+        "link": "https://www.scmp.com/tech/tech-trends/article/3378574/china-turns-ai-fight-fraud-deep-fakes-scammers-exploit-same-tech",
+        "fonte": "South China Morning Post · Tech",
+        "publicado_em": "2026-12-18T07:30:08.000Z",
+        "resumo": "A China intensifica sua luta contra golpes online generalizados mobilizando seus operadoras de telefonia móvel e gigantes da internet – e recorrendo à inteligência artificial para combater a própria tecnologia que tem alimentado o…",
+        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/4d778f87-4a0b-4375-b07e-fcdecc57bda1_51089161.jpg?itok=aBJg6N2F&v=1797572224",
+        "idioma": "pt",
+        "titulo_original": "China turns to AI to fight fraud, deep fakes as scammers exploit same tech",
+        "traduzido": true,
+        "resumo_original": "China is stepping up its fight against rampant online scams by mobilising its mobile carriers and internet giants – and turning to artificial intelligence to combat the very technology that has fuelled the…"
+      },
+      {
+        "titulo": "Ruptura em Washington sobre decisão de poupar a DeepSeek e a CXMT da China da lista negra",
         "link": "https://www.scmp.com/tech/tech-war/article/3378577/rift-erupts-washington-over-decision-spare-chinas-deepseek-cxmt-blacklist",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-18T06:00:07.000Z",
-        "resumo": "A equipe de comércio da administração Trump bloqueou planos de colocar o fabricante chinês de chips de memória ChangXin Memory Technologies (CXMT) e o desenvolvedor de inteligência artificial DeepSeek em uma lista negra de exportação dos EUA durante o comércio",
+        "resumo": "A equipe de comércio da administração Trump bloqueou planos de colocar a fabricante chinesa de chips de memória ChangXin Memory Technologies (CXMT) e o desenvolvedor de IA DeepSeek em uma lista negra de exportação dos EUA durante o comércio…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/d30a222e-04c2-49e5-a0b5-3fdef387fe99_c0e213f6.jpg?itok=yd8rmGPl&v=1797572660",
         "idioma": "pt",
-        "resumo_original": "The Trump administration’s trade team blocked plans to put Chinese memory chipmaker ChangXin Memory Technologies (CXMT) and artificial intelligence developer DeepSeek on a US export blacklist during trade…",
-        "traduzido": true
+        "titulo_original": "Rift erupts in Washington over decision to spare China’s DeepSeek, CXMT from blacklist",
+        "traduzido": true,
+        "resumo_original": "The Trump administration’s trade team blocked plans to put Chinese memory chipmaker ChangXin Memory Technologies (CXMT) and artificial intelligence developer DeepSeek on a US export blacklist during trade…"
       },
       {
-        "titulo": "Interface cérebro-computador da China avança, colocando-a à frente na corrida tecnológica",
+        "titulo": "Avanços na interface cérebro-computador da China a colocam à frente na corrida tecnológica",
         "link": "https://www.scmp.com/plus/news/china/science/article/3378543/chinas-brain-computer-interface-gains-put-it-ahead-tech-race",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-18T04:15:06.000Z",
@@ -219,45 +259,6 @@
         "titulo_original": "China’s brain-computer interface gains put it ahead in tech race",
         "traduzido": true,
         "resumo_original": "Developments in brain-computer interfaces this year have improved lives in China and cemented its leadership in the emerging technology. Patients began receiving NEO, the world’s first brain implant approved…"
-      },
-      {
-        "titulo": "Fabricante chinês de chips Rayson dispara 52% no debut em Hong Kong após levantar US$129 milhões",
-        "link": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
-        "fonte": "South China Morning Post · Tech",
-        "publicado_em": "2026-12-18T03:17:14.000Z",
-        "resumo": "Fabricante independente de memória embarcada Rayson Hi-Tech disparou até 52% em seu debut em Hong Kong na sexta-feira após levantar HK$1,01 bilhão (US$129 milhões) em sua oferta pública inicial. As ações…",
-        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/8623d152-06f7-4c56-9a33-6ff4f7107a05_dba34cf2.jpg?itok=qi6u46qh&v=1797563822",
-        "idioma": "pt",
-        "titulo_original": "Chinese chipmaker Rayson soars 52% in Hong Kong debut after raising US$129 million",
-        "traduzido": true,
-        "resumo_original": "Chinese independent embedded memory maker Rayson Hi-Tech surged as much as 52 per cent in its Hong Kong debut on Friday after raising HK$1.01 billion (US$129 million) in its initial public offering. The shares…"
-      },
-      {
-        "titulo": "Google ignorou alertas internos ao levar Gemini a crianças, aponta denúncia",
-        "link": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/google-ignorou-alertas-internos-ao-levar-gemini-a-criancas-aponta-denuncia/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-18T02:01:56.000Z",
-        "resumo": "Informações aparecem em uma denúncia apresentada pela FTC, que acusa a companhia de violar regras de proteção à privacidade infantil",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/gemini-1-1024x575.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Meta é denunciada por incluir Muse no WhatsApp e Instagram sem autorização",
-        "link": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/meta-e-denunciada-por-incluir-muse-no-whatsapp-e-instagram-sem-autorizacao/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-18T01:34:31.000Z",
-        "resumo": "CTRL+Z denunciou empresa à Senacon por exibir seu agente de IA nas redes sem oferecer aos usuários uma opção simples para recusar ou ocultar a ferramenta",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/Destaque-Muse-da-Meta-1024x576.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Saúde começa a distribuir vacina contra mpox e pede mais doses",
-        "link": "https://olhardigital.com.br/2026/12/17/medicina-e-saude/saude-comeca-a-distribuir-vacina-contra-mpox-e-pede-mais-doses/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-17T23:47:05.000Z",
-        "resumo": "Primeira remessa terá 13.120 unidades, destinadas a 18 estados",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/02/mpox-1024x576.jpg",
-        "idioma": "pt"
       },
       {
         "titulo": "Google lança Gemini Titanium, IA dedicada à cibersegurança e defesa contra hackers",
@@ -316,6 +317,24 @@
     ],
     "ciencia": [
       {
+        "titulo": "Recuperação do financiamento da Ciência no Brasil também deve assegurar a equidade regional",
+        "link": "https://theconversation.com/recuperacao-do-financiamento-da-ciencia-no-brasil-tambem-deve-assegurar-a-equidade-regional-299034",
+        "fonte": "The Conversation Brasil",
+        "publicado_em": "2026-12-18T10:05:18.000Z",
+        "resumo": "Recuperação do financiamento é uma conquista, mas verdadeiro êxito da política científica brasileira não será medido apenas pelos bilhões investidos, e sim pela capacidade de transformar a geografia histórica…",
+        "imagem": "https://counter.theconversation.com/content/299034/count.gif",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Pão-de-índio preservado por quase 800 anos na Amazônia desafia mitos coloniais",
+        "link": "https://super.abril.com.br/ciencia/pao-de-indio-preservado-por-quase-800-anos-na-amazonia-desafia-mitos-coloniais/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-18T10:00:07.000Z",
+        "resumo": "Análise de vestígios arqueológicos mostra que povos amazônicos dominavam técnicas de fermentação e estocagem sob o solo no século 13; achado ilumina debates atuais sobre soberania alimentar e desmatamento",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/20261211_pao-de-indio.jpg",
+        "idioma": "pt"
+      },
+      {
         "titulo": "Cortes em ossos encontrados na França desafiam percepção de que neandertais eram canibais",
         "link": "https://super.abril.com.br/ciencia/cortes-em-ossos-encontrados-na-franca-desafiam-percepcao-de-que-neandertais-eram-canibais/",
         "fonte": "Superinteressante",
@@ -358,15 +377,6 @@
         "publicado_em": "2026-12-17T09:00:25.000Z",
         "resumo": "Apesar de ser um mamífero, o rato-toupeira-pelado compartilha algumas características com os anfíbios. Entenda por quê.",
         "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_-rato-respira-pela-pele_site.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Primeiro panda adulto totalmente branco é avistado na natureza",
-        "link": "https://super.abril.com.br/ciencia/primeiro-panda-adulto-totalmente-branco-e-avistado-na-natureza/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-16T22:00:42.000Z",
-        "resumo": "No Parque Nacional do Panda Gigante, na China, animal sem manchas pretas avistado em 2019 é o primeiro a chegar à vida adulta.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_panda-branco-adulto_site-CAPA.jpg",
         "idioma": "pt"
       },
       {
@@ -413,18 +423,18 @@
         "resumo": "Aquecimento global vai superar 1,5 °C, mas tempo acima desse limite pode definir perdas de gelo",
         "imagem": "https://revistapesquisa.fapesp.br/wp-content/uploads/2026/12/RPF-criosfera-modulo-brasileiro-2026-12-1140.webp",
         "idioma": "pt"
-      },
-      {
-        "titulo": "Acompanhe o projeto que dá voz à Ciência brasileira que o Brasil ainda precisa conhecer",
-        "link": "https://theconversation.com/acompanhe-o-projeto-que-da-voz-a-ciencia-brasileira-que-o-brasil-ainda-precisa-conhecer-298696",
-        "fonte": "The Conversation Brasil",
-        "publicado_em": "2026-12-08T20:20:45.000Z",
-        "resumo": "O projeto Saberes do Brasil é uma série de artigos doThe Conversation Brasil que apresentam estudos sobre a defesa das nossas terras, florestas, cursos d'água, recursos minerais, povos originários e demais…",
-        "imagem": "https://counter.theconversation.com/content/298696/count.gif",
-        "idioma": "pt"
       }
     ],
     "comportamento": [
+      {
+        "titulo": "A luta contra a violência de gênero sob o governo de ultradireita de Milei na Argentina",
+        "link": "https://theconversation.com/a-luta-contra-a-violencia-de-genero-sob-o-governo-de-ultradireita-de-milei-na-argentina-298184",
+        "fonte": "The Conversation Brasil",
+        "publicado_em": "2026-12-18T10:05:47.000Z",
+        "resumo": "Ativistas enfrentam cortes de programas de assistência e desmonte de políticas públicas, mas mantêm mobilização e criam iniciativas de autoproteção para responder à ausência de garantias mínimas do Estado",
+        "imagem": "https://images.theconversation.com/files/775693/original/file-20261202-62-m1kgjx.jpg?ixlib=rb-4.1.1&rect=0%2C170%2C4079%2C2719&q=45&auto=format&w=1050&h=700&fit=crop",
+        "idioma": "pt"
+      },
       {
         "titulo": "Qual a sua relação com a Super? Responda à pesquisa e ganhe três meses de assinatura digital",
         "link": "https://super.abril.com.br/sociedade/qual-a-sua-relacao-com-a-super-responda-a-pesquisa-e-ganhe-tres-meses-de-assinatura-digital/",
@@ -471,16 +481,7 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Um ano após restrição de redes sociais para menores de 16 anos na Austrália, estudo mostra que maioria dos adolescentes ainda navega nelas",
-        "link": "https://theconversation.com/um-ano-apos-restricao-de-redes-sociais-para-menores-de-16-anos-na-australia-estudo-mostra-que-maioria-dos-adolescentes-ainda-navega-nelas-298592",
-        "fonte": "The Conversation Brasil",
-        "publicado_em": "2026-12-08T17:07:06.000Z",
-        "resumo": "Um novo estudo que analisa o impacto das restrições às redes sociais implementadas pela Austrália — as primeiras do mundo — mostra que as grandes plataformas de tecnologia não estão fazendo o suficiente para…",
-        "imagem": "https://images.theconversation.com/files/776835/original/file-20261127-102-js8ybn.jpg?ixlib=rb-4.1.1&rect=0%2C0%2C4936%2C3290&q=45&auto=format&w=1050&h=700&fit=crop",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Crânios antigos desafiam décadas de pensamento sobre evolução humana",
+        "titulo": "Crânios antigos desafiam décadas de pensamento sobre a evolução humana",
         "link": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-01T01:32:12.000Z",
@@ -496,7 +497,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-11-30T12:25:06.000Z",
-        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relações pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Suas descobertas sugerem que…",
+        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relacionamentos pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Seus achados sugerem que…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "600 years of collective happiness research points to one surprisingly simple secret",
@@ -740,19 +741,19 @@
   "fontes_ok": {
     "atualidades": 12,
     "podcasts": 12,
-    "super": 49,
+    "super": 48,
     "super_cultura": 6,
     "fapesp": 19,
     "usp": 9,
-    "conversation": 19,
+    "conversation": 17,
     "drauzio": 30,
     "sciencedaily": 60,
     "mit": 10,
-    "scmp_tech": 30,
-    "canaltech": 12,
+    "scmp_tech": 29,
+    "canaltech": 11,
     "tecnoblog": 29,
-    "olhardigital": 7,
+    "olhardigital": 8,
     "agenciabrasil_cultura": 9,
-    "traducao": "11/12"
+    "traducao": "12/12"
   }
 }
