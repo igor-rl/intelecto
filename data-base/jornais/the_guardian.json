@@ -1,56 +1,48 @@
 {
   "slug": "the_guardian",
   "nome": "The Guardian",
-  "edicao": "2026-12-18",
-  "gerado_em": "2026-12-18T09:00:04.573Z",
+  "edicao": "2026-12-19",
+  "gerado_em": "2026-12-19T09:00:04.563Z",
   "artigos": [
     {
-      "id": "the_guardian-2026-12-18-06-01",
-      "titulo": "Egito treinará nova força policial em Gaza após acordo com a Junta de Paz de Trump",
-      "resumo": "Nova força policial civil visa fortalecer segurança em Gaza",
+      "id": "the_guardian-2026-12-19-06-01",
+      "titulo": "Guiné Equatorial pode enviar homem deportado pelos EUA de volta à Eritreia",
+      "resumo": "O ex-refugiado Filimon Ghirmay foi deportado apesar de buscar asilo nos EUA, alerta ONU.",
+      "imagem": "https://i.guim.co.uk/img/media/7ed364a2f3e83f4e855b77a14807ebc4f3a06742/336_0_3363_2691/master/3363.jpg?width=700&quality=85&auto=format&fit=max&s=0075f295cc08cd2ed4e8158716f86d31",
+      "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+      "publicado_em": "2026-12-18T20:06:26.000Z"
+    },
+    {
+      "id": "the_guardian-2026-12-19-06-02",
+      "titulo": "Egito treinará nova força policial em Gaza após acordo com a Mesa de Paz de Trump",
+      "resumo": "A criação de uma força policial civil visa fortalecer a segurança na região.",
       "imagem": "https://i.guim.co.uk/img/media/201c8da3f7a8f8c23c8643b952a134efead41671/222_0_3999_3198/master/3999.jpg?width=700&quality=85&auto=format&fit=max&s=9190e82e327dd497036a1642b79a85fb",
       "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
       "publicado_em": "2026-12-17T21:58:47.000Z"
     },
     {
-      "id": "the_guardian-2026-12-18-06-02",
-      "titulo": "Diplomatas britânicos pedem liberação de relatório da ONU sobre o papel dos Emirados Árabes Unidos na guerra civil do Sudão",
-      "resumo": "Relatório destaca envolvimento dos Emirados Árabes Unidos em conflitos no Sudão",
-      "imagem": "https://i.guim.co.uk/img/media/6543c67ade280cd9f818c910ff14d9b431b42eaa/598_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=fb66cdb02b94f7e9420fdd1a750fbca9",
-      "link": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-      "publicado_em": "2026-12-16T16:31:39.000Z"
-    },
-    {
-      "id": "the_guardian-2026-12-18-06-03",
+      "id": "the_guardian-2026-12-19-06-03",
       "titulo": "ICC busca prisão de dois oficiais venezuelanos por crimes contra a humanidade",
-      "resumo": "Corte Internacional de Justiça emitiu mandados de prisão contra oficiais venezuelanos",
+      "resumo": "",
       "imagem": "https://i.guim.co.uk/img/media/dab6e6b50126053aa674795b479e15264c9785e0/772_0_3658_2926/master/3658.jpg?width=700&quality=85&auto=format&fit=max&s=60d213736f8c960453431f89a1c77a2b",
       "link": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
       "publicado_em": "2026-12-17T19:21:42.000Z"
     },
     {
-      "id": "the_guardian-2026-12-18-06-04",
-      "titulo": "Advogado de Maduro pede ao juiz americano que conceda imunidade ao ex-presidente venezuelano",
+      "id": "the_guardian-2026-12-19-06-04",
+      "titulo": "Advogado de Maduro pede imunidade ao ex-presidente venezuelano em tribunal dos EUA",
       "resumo": "",
       "imagem": "https://i.guim.co.uk/img/media/c52384bf5d8dfddb331c0fccdc9e88f1a667dfb1/390_0_3903_3123/master/3903.jpg?width=700&quality=85&auto=format&fit=max&s=084c96f456820b23e75f94d1f1545925",
       "link": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
       "publicado_em": "2026-12-17T17:52:54.000Z"
     },
     {
-      "id": "the_guardian-2026-12-18-06-05",
-      "titulo": "Peruanos que vivem em risco de inundação iniciam litígio climático contra empresa energética alemã",
+      "id": "the_guardian-2026-12-19-06-05",
+      "titulo": "Trump alerta presidente sul-coreano que tropas americanas serão retiradas se déficit comercial não diminuir",
       "resumo": "",
-      "imagem": "https://i.guim.co.uk/img/media/334e4edd2b3406dee47ad8ca2c0cfb9dfc4abde9/570_0_5840_4672/master/5840.jpg?width=700&quality=85&auto=format&fit=max&s=f8391fd10c527d6f54e36202d0f34143",
-      "link": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
-      "publicado_em": "2026-12-17T05:00:05.000Z"
-    },
-    {
-      "id": "the_guardian-2026-12-18-06-06",
-      "titulo": "EUA afirma que China citou Trump de forma imprecisa após comentários que provocaram indignação em Taiwan",
-      "resumo": "",
-      "imagem": "https://i.guim.co.uk/img/media/86680c4249b667ca7b33d93262604760372b43a8/229_0_1554_1244/master/1554.jpg?width=700&quality=85&auto=format&fit=max&s=2d5e4aba785f7d4ac65b3b3773fb4353",
-      "link": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
-      "publicado_em": "2026-12-18T03:33:59.000Z"
+      "imagem": "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=700&quality=85&auto=format&fit=max&s=035c8264c7bd245970e1ae9093e3379b",
+      "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "publicado_em": "2026-12-19T01:17:07.000Z"
     }
   ]
 }
