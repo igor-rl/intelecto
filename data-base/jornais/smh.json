@@ -1,32 +1,48 @@
 {
   "slug": "smh",
   "nome": "The Sydney Morning Herald (SMH)",
-  "edicao": "2026-12-18",
-  "gerado_em": "2026-12-18T09:00:52.878Z",
+  "edicao": "2026-12-19",
+  "gerado_em": "2026-12-19T09:00:50.434Z",
   "artigos": [
     {
-      "id": "smh-2026-12-18-06-01",
-      "titulo": "Rússia e Ucrânia: Lavrov em Mar-a-Lago enquanto Ucrânia enfrenta crise",
-      "resumo": "Lavrov participou de evento em Mar-a-Lago, enquanto Ucrânia permanece em situação de conflito",
-      "imagem": "https://static.ffx.io/images/$zoom_0.5516%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/9f024e23c1e8fc489ac8ac4cf1aa3cbc706721de",
-      "link": "https://www.smh.com.au/world/north-america/while-russia-s-lavrov-partied-at-mar-a-lago-ukraine-was-camped-out-on-the-street-20261217-p61n42.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-      "publicado_em": "2026-12-17T00:53:04.000Z"
-    },
-    {
-      "id": "smh-2026-12-18-06-02",
-      "titulo": "Trump propõe exportar mais chips para China, acordo com Xi",
-      "resumo": "Trump indica intenção de aumentar exportação de chips para China, conforme reunião com Xi",
-      "imagem": "https://static.ffx.io/images/$zoom_0.28988188608776844%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_246%2C$y_253/t_crop_custom/q_86%2Cf_auto/cd648412fb7b2ba5abbe48dcd24eb3a6991ce029",
-      "link": "https://www.smh.com.au/world/north-america/trump-is-willing-to-export-more-chips-to-china-after-dinner-with-xi-20261217-p61n49.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-      "publicado_em": "2026-12-17T00:29:16.000Z"
-    },
-    {
-      "id": "smh-2026-12-18-06-03",
-      "titulo": "Netanyahu reduz reputação de Israel, busca reconquistar aliados",
-      "resumo": "",
+      "id": "smh-2026-12-19-06-01",
+      "titulo": "Netanyahu traz reputação de Israel ao ponto mais baixo, mas pode reconquistar aliados",
+      "resumo": "O ex-primeiro-ministro israelense enfrenta críticas internas e externas, mas busca restaurar relações diplomáticas",
       "imagem": "https://static.ffx.io/images/$zoom_0.6557275541795665%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_415/t_crop_custom/q_86%2Cf_auto/1976060c41cc414c7fc0813800d27f379e717cc1",
       "link": "https://www.smh.com.au/world/middle-east/netanyahu-brought-israel-s-reputation-to-its-lowest-ebb-here-s-how-it-can-win-back-friends-20261218-p61nc1.html?ref=rss&utm_medium=rss&utm_source=rss_world",
       "publicado_em": "2026-12-17T18:00:00.000Z"
+    },
+    {
+      "id": "smh-2026-12-19-06-02",
+      "titulo": "O escândalo de US$ 11 bilhões envolvendo ex-primeiro-ministro revela corrupção em alto escalão",
+      "resumo": "Exposição de obras recuperadas de Picasso expõe corrupção política e escândalo financeiro",
+      "imagem": "https://static.ffx.io/images/$zoom_0.2554%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_71/t_crop_custom/q_86%2Cf_auto/b125809166f0b5e28e1fd8817f4f14dd6950dc9168c8215495a2afcf305ca878",
+      "link": "https://www.smh.com.au/world/asia/is-he-home-the-art-of-an-11b-scandal-and-a-flying-visit-to-an-ex-pm-s-palace-prison-20261219-p61l8l.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+      "publicado_em": "2026-12-19T02:30:00.000Z"
+    },
+    {
+      "id": "smh-2026-12-19-06-03",
+      "titulo": "Terremoto de magnitude 7,2 atinge costa de Japão, ameaça infraestrutura crítica",
+      "resumo": "O terremoto pode desencadear tsunami e afetar cadeias de suprimentos globais",
+      "imagem": "https://static.ffx.io/images/$zoom_0.9532000000000002%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_31/t_crop_custom/q_86%2Ce_sharpen:60%2Cf_auto/ab1291a5ce3d5d7890bc0eb9c18032085bcd2ef360998d70bd474d2f9a16faad",
+      "link": "https://www.smh.com.au/world/asia/magnitude-7-2-earthquake-strikes-off-japan-20261219-p61nob.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+      "publicado_em": "2026-12-18T13:48:47.000Z"
+    },
+    {
+      "id": "smh-2026-12-19-06-04",
+      "titulo": "Dia em que Trump perdeu controle político, marcando fim de era",
+      "resumo": "A perda de Trump sinaliza mudança de poder nos EUA",
+      "imagem": "https://static.ffx.io/images/$zoom_0.9806%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Ce_sharpen:60%2Cf_auto/c46ea00c6d26a7b3419ce0f91fbec79183d34f89fdb70fe5ff243e1c941b048d",
+      "link": "https://www.smh.com.au/world/north-america/the-beginning-of-the-end-the-day-trump-lost-control-20261218-p61nfj.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+      "publicado_em": "2026-12-18T00:33:25.000Z"
+    },
+    {
+      "id": "smh-2026-12-19-06-05",
+      "titulo": "Congresso dos EUA revoga veto de Trump sobre arquivo de Epstein, reforçando controle legislativo",
+      "resumo": "",
+      "imagem": "https://static.ffx.io/images/$zoom_0.1334%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_9/t_crop_custom/q_86%2Cf_auto/ebac17165c6e86b98bb25b458840519c5b027070",
+      "link": "https://www.smh.com.au/world/north-america/trump-vetoes-bill-to-force-the-release-of-additional-epstein-files-20261217-p61ncv.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+      "publicado_em": "2026-12-17T21:35:49.000Z"
     }
   ]
 }
