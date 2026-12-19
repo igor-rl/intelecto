@@ -1,6 +1,6 @@
 {
   "edicao": "2026-12-19",
-  "gerado_em": "2026-12-19T19:25:21.239Z",
+  "gerado_em": "2026-12-19T23:25:16.045Z",
   "grupos": {
     "entender": [
       {
@@ -116,22 +116,22 @@
         "posicao": 2
       },
       {
-        "titulo": "O Assunto",
-        "link": "https://podcasts.apple.com/br/podcast/o-assunto/id1477406521?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "G1 · Notícias",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/1a/07/7b/1a077b7a-9897-08fd-0b34-ca126757736b/mza_659742744913709222.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 3
-      },
-      {
         "titulo": "NerdCast",
         "link": "https://podcasts.apple.com/br/podcast/nerdcast/id381816509?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
         "resumo": "Jovem Nerd · Comédia",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4c/7a/65/4c7a6515-85e9-cf2a-5342-5f11cfce9a0f/mza_17837230665868506995.jpg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 3
+      },
+      {
+        "titulo": "O Assunto",
+        "link": "https://podcasts.apple.com/br/podcast/o-assunto/id1477406521?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "G1 · Notícias",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/1a/07/7b/1a077b7a-9897-08fd-0b34-ca126757736b/mza_659742744913709222.jpg/300x300bb.png",
         "idioma": "pt",
         "posicao": 4
       },
@@ -166,16 +166,6 @@
         "posicao": 7
       },
       {
-        "titulo": "A Hora",
-        "link": "https://podcasts.apple.com/br/podcast/a-hora/id1753993865?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "UOL · Política",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e4/12/ad/e412ad66-2bae-7ea8-92f5-61394ee5362f/mza_3556236056870701979.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 8
-      },
-      {
         "titulo": "Xadrez Verbal",
         "link": "https://podcasts.apple.com/br/podcast/xadrez-verbal/id996967108?uo=2",
         "fonte": "Apple Podcasts · Brasil",
@@ -183,22 +173,48 @@
         "resumo": "Central 3 Podcasts · Notícias",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/76/82/6c/76826c4a-5ae5-d607-4ec8-4a3357d6bacb/mza_9348195562215104921.jpg/300x300bb.png",
         "idioma": "pt",
+        "posicao": 8
+      },
+      {
+        "titulo": "A Hora",
+        "link": "https://podcasts.apple.com/br/podcast/a-hora/id1753993865?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "UOL · Política",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e4/12/ad/e412ad66-2bae-7ea8-92f5-61394ee5362f/mza_3556236056870701979.jpg/300x300bb.png",
+        "idioma": "pt",
         "posicao": 9
       },
       {
-        "titulo": "a notícia",
-        "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
+        "titulo": "Modus Operandi",
+        "link": "https://podcasts.apple.com/br/podcast/modus-operandi/id1492958937?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
-        "resumo": "tns · Notícias diárias",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
+        "resumo": "Modus Operandi · Crimes verídicos",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/d8/0c/06d80c01-9805-92be-3014-15110a5fa23f/mza_15419489522249389235.jpeg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 10,
-        "titulo_original": "the news",
-        "traduzido": true
+        "posicao": 10
       }
     ],
     "tecnologia": [
+      {
+        "titulo": "Falha na missão BepiColombo ameaça operações em Mercúrio",
+        "link": "https://olhardigital.com.br/2026/12/19/ciencia-e-espaco/falha-na-missao-bepicolombo-ameaca-operacoes-em-mercurio/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-19T20:04:01.000Z",
+        "resumo": "Escudo solar que deveria ter sido descartado permanece preso à espaçonave BepiColombo e pode afetar a investigação de Mercúrio pela missão",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2022/06/bepicolombo.webp",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "ChatGPT: como desativar a troca automática de modelos e monitorar seu limite de uso",
+        "link": "https://canaltech.com.br/inteligencia-artificial/chatgpt-como-desativar-troca-automatica-de-modelos-monitorar-limite-uso/",
+        "fonte": "Canaltech",
+        "publicado_em": "2026-12-19T19:30:00.000Z",
+        "resumo": "ChatGPT: como desativar a troca automática de modelos e monitorar seu limite de uso O ChatGPT passou a selecionar automaticamente n&iacute;veis mais avan&ccedil;ados de racioc&iacute;nio para responder a…",
+        "imagem": "https://tl.ctcdn.com.br/3W7jqIkyvuBGZZhFrfyjakvq7DI=/1200x675/smart/filters:format(webp):quality(85)/18446ab6-fd96-4ef4-ad57-251e00fc4358.png",
+        "idioma": "pt"
+      },
       {
         "titulo": "Chuva de meteoros Geminídeas atinge a superfície da Lua – veja imagens",
         "link": "https://olhardigital.com.br/2026/12/19/ciencia-e-espaco/chuva-de-meteoros-geminideas-atinge-a-superficie-da-lua-veja-imagens/",
@@ -245,25 +261,16 @@
         "idioma": "pt"
       },
       {
-        "titulo": "pesquisador chinês usa OpenAI para decifrar matemática de criptografia antes de ser banido",
+        "titulo": "Pesquisador chinês usa OpenAI para decifrar matemática de criptografia antes de ser banido",
         "link": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-19T02:00:13.000Z",
-        "resumo": "Um pesquisador chinês da Universidade de Tsinghua afirma ter usado o mais recente modelo de inteligência artificial da OpenAI para desenvolver um novo método para lidar com a matemática que protege conexões web e transações de bitcoin…",
+        "resumo": "Um pesquisador chinês da Universidade de Tsinghua diz que usou o mais recente modelo de inteligência artificial da OpenAI para desenvolver um novo método para lidar com a matemática que protege conexões web e transações de bitcoin…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/8b9afcff-04d4-4630-a8d8-bfda0e50d30a_91fcd721.jpg?itok=_ESDh__5&v=1797588479",
         "idioma": "pt",
         "titulo_original": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
         "traduzido": true,
         "resumo_original": "A Chinese researcher at Tsinghua University says he used OpenAI’s latest artificial intelligence model to develop a new method for tackling the mathematics that secures web connections and bitcoin transactions…"
-      },
-      {
-        "titulo": "XBOX em 2026: como foi o ano da Microsoft nos videogames",
-        "link": "https://canaltech.com.br/games/xbox-como-foi-ano-2026-videogames/",
-        "fonte": "Canaltech",
-        "publicado_em": "2026-12-18T23:00:00.000Z",
-        "resumo": "XBOX em 2026: como foi o ano da Microsoft nos videogames O XBOX tem passado por anos inst&aacute;veis, para dizer o m&iacute;nimo. A marca come&ccedil;ou muito bem na gera&ccedil;&atilde;o, mas logo foi…",
-        "imagem": "https://tl.ctcdn.com.br/STzuMMdOfpd1v5BY8MWr8HmI8DE=/1200x675/smart/filters:format(webp):quality(85)/fdb4a06b-bc26-40bb-a02e-250310ecad8e.jpg",
-        "idioma": "pt"
       },
       {
         "titulo": "Padrões e inteligência artificial",
@@ -300,18 +307,27 @@
         "resumo": "Ícone do agente de IA Muse aparece até para quem nunca ativou o recurso. Busca pelo assunto disparou mais de 5.000%. As pessoas querem muito tirar este bonequinho do WhatsApp, mas a Meta não deixa",
         "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/capa-muse-no-whatsapp-v2-1060x596.jpg",
         "idioma": "pt"
-      },
-      {
-        "titulo": "Microsoft volta atrás e adia fim do Outlook clássico",
-        "link": "https://tecnoblog.net/noticias/microsoft-volta-atras-e-adia-fim-do-outlook-classico/",
-        "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-18T19:12:19.000Z",
-        "resumo": "A versão clássica para Windows terá suporte até pelo menos 2035. Em janeiro, um botão permitirá abrir o Novo Outlook sem fechar o clássico. Microsoft volta atrás e adia fim do Outlook clássico",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2017/08/outlook-com-2017-1060x596.png",
-        "idioma": "pt"
       }
     ],
     "ciencia": [
+      {
+        "titulo": "Nebulosa Coalsack, buracos negros e a Estação Espacial: veja as fotos da semana da NASA",
+        "link": "https://super.abril.com.br/ciencia/nebulosa-coalsack-buracos-negros-e-a-estacao-espacial-veja-as-fotos-da-semana-da-nasa/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-19T21:30:47.000Z",
+        "resumo": "Ciclones no Oceano Índico, uma garça na Flórida e um par de buracos negros supermassivos estão entre as imagens divulgadas pela agência espacial.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/nasa-semana-northern-coalsack-nebula.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Qual é a diferença entre frango, chester e bruster? Entenda as aves",
+        "link": "https://super.abril.com.br/mundo-estranho/qual-e-a-diferenca-entre-frango-chester-e-bruster-entenda-as-aves/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-19T21:00:19.000Z",
+        "resumo": "Descubra o que muda no peso, no tempo de criação e na carne entre o frango tradicional, o chester e o bruster.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/ME_frango-chester-bruster_site.jpg",
+        "idioma": "pt"
+      },
       {
         "titulo": "Para que servem as amígdalas? Entenda o papel no sistema imunológico",
         "link": "https://super.abril.com.br/mundo-estranho/para-que-servem-as-amigdalas-entenda-o-papel-no-sistema-imunologico/",
@@ -319,24 +335,6 @@
         "publicado_em": "2026-12-19T11:00:17.000Z",
         "resumo": "Descubra para que servem as amígdalas, qual a sua importância para a imunidade e em quais situações a cirurgia de remoção ainda é recomendada por médicos.",
         "imagem": "https://super.abril.com.br/wp-content/uploads/2018/06/amigdalas-home.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Por que a gente come peru no Natal?",
-        "link": "https://super.abril.com.br/mundo-estranho/por-que-a-gente-come-peru-no-natal/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-19T09:00:25.000Z",
-        "resumo": "De uma cabeça de javali medieval a símbolo de fartura: entenda como essa ave se tornou a estrela da ceia natalina.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/ME_comer-peru-no-natal_site.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "O que esperar do El Niño para 2027",
-        "link": "https://super.abril.com.br/ciencia/o-que-esperar-do-el-nino-para-2027/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-18T19:26:45.000Z",
-        "resumo": "O próximo ano pode ser o mais quente da História. Fenômeno deve aumentar o preço da comida e ocasionar mais eventos climáticos extremos.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_o-que-esperar-el-nino_site.jpg",
         "idioma": "pt"
       },
       {
@@ -459,11 +457,11 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Crânios antigos desafiam décadas de pensamento sobre a evolução humana",
+        "titulo": "Crânios antigos desafiam décadas de pensamento sobre evolução humana",
         "link": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-01T01:32:12.000Z",
-        "resumo": "Uma análise extensa de crânios antigos sugere que a evolução de cérebros humanos maiores e rostos menores foi muito menos direta do que os cientistas acreditavam. Mudanças evolutivas aleatórias, biológicas…",
+        "resumo": "Uma análise extensa de crânios antigos sugere que a evolução de cérebros humanos maiores e faces menores foi muito menos direta do que os cientistas acreditavam. Mudanças evolutivas aleatórias, biológicas…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "Ancient skulls challenge decades of thinking about human evolution",
@@ -701,10 +699,10 @@
     "sciencedaily": 60,
     "mit": 10,
     "scmp_tech": 29,
-    "canaltech": 9,
+    "canaltech": 10,
     "tecnoblog": 26,
-    "olhardigital": 2,
+    "olhardigital": 3,
     "agenciabrasil_cultura": 9,
-    "traducao": "9/9"
+    "traducao": "8/8"
   }
 }
