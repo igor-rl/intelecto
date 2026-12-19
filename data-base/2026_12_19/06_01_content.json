@@ -1,0 +1,390 @@
+{
+  "nome": "Intelecto News",
+  "atualizado_em": "2026-12-19T06:01:00-03:00",
+  "edicao": "2026-12-19",
+  "itens_urgentes": {},
+  "capa": {
+    "categoria_nome": "O que marcou o dia?",
+    "titulo": "Estados Unidos aprova venda de armas de US$ 6 bilhões para Israel",
+    "subtitulo": "Enquanto Ocidente destaca a transação, Rússia e China focam em tensões no Ártico e em projetos de influência na África",
+    "resumo": "A principal notícia do dia foi a aprovação, por parte dos Estados Unidos, de um pacote de armas no valor de seis bilhões de dólares destinado a Israel, destacada por veículos como o South China Morning Post, The Hindu e Al Jazeera. Cada um desses meios enfatiza aspectos diferentes: o SCMP coloca a venda no contexto da política de apoio militar a Tel Aviv, o Hindu repete o valor e a escala da transação, enquanto a Al Jazeera a relaciona a uma operação militar israelense na Cisjordânia, sugerindo um vínculo entre o fornecimento de armas e a escalada de violência. Em paralelo, a imprensa russa (RT) e a de Moscou (The Moscow Times) concentram‑se nas movimentações da OTAN no Ártico e nas fronteiras da aliança, alertando para o risco de confrontos e anunciando a expansão de infraestrutura militar russa perto dessas áreas. A cobertura ocidental sobre a questão da OTAN aparece de forma mais limitada, com apenas o New York Times mencionando a luta da Europa contra a “guerra sombria da Rússia”. Outros temas que ganharam destaque foram as protestas na França, relatadas pelo New York Times e pela Infobae, e o ataque ucraniano à ponte da Crimeia, coberto pelo The Moscow Times. Um ponto menos visível foi a proposta da Índia de restringir redes sociais para crianças, presente apenas na Deutsche Welle, e o financiamento chinês de pesquisas de governança na África, mencionado só pelo SCMP. O panorama demonstra como diferentes blocos midiáticos priorizam narrativas que reforçam seus interesses geopolíticos, ao passo que questões como a regulação digital na Índia ou a diplomacia chinesa na África permanecem marginalizadas nos principais veículos ocidentais. O leitor é convidado a comparar esses enfoques para entender melhor as múltiplas dimensões dos eventos globais.",
+    "fonte": "Intelecto News · Redação",
+    "publicado_em": "2026-12-19T06:01:00-03:00",
+    "link": null,
+    "imagem": null
+  },
+  "temas_principais": [
+    {
+      "tema": "Venda de armas EUA-Israel",
+      "descricao": "Estados Unidos aprova pacote de armas de US$ 6 bi para Israel, gerando debate sobre apoio militar ao conflito israelo‑palestino.",
+      "divergencia_de_enquadramento": "SCMP apresenta a venda como parte da política de apoio dos EUA a Israel; The Hindu repete o valor e destaca a dimensão econômica; Al Jazeera liga a aprovação ao aumento de operações militares israelenses na Cisjordânia, sugerindo um efeito de intensificação do conflito.",
+      "impacto": "A transação reforça a capacidade militar de Israel e pode influenciar o equilíbrio de poder no Oriente Médio.",
+      "n_veiculos": 3,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "scmp",
+        "hindu",
+        "aj"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "scmp",
+          "nome": "South China Morning Post",
+          "manchetes": [
+            {
+              "titulo": "Estados Unidos aprovam venda de armas no valor de US$6 bilhões para Israel",
+              "link": "https://www.scmp.com/news/world/united-states-canada/article/3378699/united-states-approves-us6-billion-arms-sales-israel"
+            }
+          ]
+        },
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "EUA aprovam venda de armas no valor de US$ 6 bilhões para Israel",
+              "link": "https://www.thehindu.com/news/international/trump-administration-moved-to-send-7-billion-in-arms-to-israel-report/article71833981.ece"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Israel lança operação militar em grande escala na Cisjordânia ocupada",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Relações entre Estados Unidos e Israel",
+          "artigo_original": "Israel–United States relations",
+          "data": "2026-12-18",
+          "visualizacoes_dia": 199,
+          "media_dias_anteriores": 242,
+          "variacao_pct": -18,
+          "link": "https://pt.wikipedia.org/wiki/Rela%C3%A7%C3%B5es_entre_Estados_Unidos_e_Israel"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Indústria bélica",
+          "artigo_original": "Arms trade",
+          "data": "2026-12-18",
+          "visualizacoes_dia": 10,
+          "media_dias_anteriores": 8,
+          "variacao_pct": 25,
+          "link": "https://pt.wikipedia.org/wiki/Ind%C3%BAstria_b%C3%A9lica"
+        }
+      ]
+    },
+    {
+      "tema": "Tensões da OTAN no Ártico",
+      "descricao": "A expansão da presença militar da OTAN no Ártico é apontada como fonte de risco de confrontos com a Rússia.",
+      "divergencia_de_enquadramento": "RT alerta que a presença da OTAN pode levar a conflitos, usando linguagem de alerta; The Moscow Times relata a ordem de Putin de expandir infraestrutura militar perto das fronteiras da OTAN, enfatizando a resposta russa.",
+      "impacto": "Aumenta a percepção de risco geopolítico nas regiões árticas e nas fronteiras da aliança.",
+      "n_veiculos": 2,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "rt",
+        "mt"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "scmp",
+        "st",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Aumento da presença da OTAN no Ártico aumenta tensões – chefe de Estado-Maior da Rússia",
+              "link": "https://rt-english.com/russia/650331-nato-buildup-arctic-drills/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        },
+        {
+          "slug": "mt",
+          "nome": "The Moscow Times",
+          "manchetes": [
+            {
+              "titulo": "Putin ordena expansão de infraestrutura militar perto das fronteiras da OTAN",
+              "link": "https://www.themoscowtimes.com/2026/12/17/putin-orders-military-infrastructure-expansion-near-nato-borders-a812558"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Conselho Ártico",
+          "artigo_original": "Arctic Council",
+          "data": "2026-12-18",
+          "visualizacoes_dia": 76,
+          "media_dias_anteriores": 97,
+          "variacao_pct": -22,
+          "link": "https://pt.wikipedia.org/wiki/Conselho_%C3%81rtico"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Organização do Tratado do Atlântico Norte",
+          "artigo_original": "NATO",
+          "data": "2026-12-18",
+          "visualizacoes_dia": 2662,
+          "media_dias_anteriores": 3128,
+          "variacao_pct": -15,
+          "link": "https://pt.wikipedia.org/wiki/Organiza%C3%A7%C3%A3o_do_Tratado_do_Atl%C3%A2ntico_Norte"
+        }
+      ]
+    },
+    {
+      "tema": "Protestos na França",
+      "descricao": "Manifestantes desafiam o governo francês em meio a crise fiscal e preparação para o Natal.",
+      "divergencia_de_enquadramento": "NYT menciona a crise fiscal e a aprovação do orçamento; Infobae destaca a mobilização de 70 mil agentes e unidades de elite para conter protestos, enfatizando a resposta de segurança.",
+      "n_veiculos": 2,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "infobae"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "França enfrenta protestos e crise fiscal, aprova orçamento de ano eleitoral",
+              "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html"
+            }
+          ]
+        },
+        {
+          "slug": "infobae",
+          "nome": "Infobae (América Latina)",
+          "manchetes": [
+            {
+              "titulo": "França mobiliza 70.000 agentes e unidades de elite para enfrentar novas protestas antes de Natal",
+              "link": "https://www.infobae.com/america/mundo/2026/12/19/francia-moviliza-70000-agentes-y-unidades-de-elite-para-afrontar-nuevas-protestas-antes-de-navidad/"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "França",
+          "artigo_original": "France",
+          "data": "2026-12-18",
+          "visualizacoes_dia": 7056,
+          "media_dias_anteriores": 7707,
+          "variacao_pct": -8,
+          "link": "https://pt.wikipedia.org/wiki/Fran%C3%A7a"
+        }
+      ]
+    }
+  ],
+  "temas_subcobertos": [
+    {
+      "tema": "Regulação de redes sociais na Índia",
+      "por_que_importa": "A proposta de restrição de plataformas digitais para menores tem implicações para a liberdade de expressão e segurança online de jovens em um dos maiores mercados digitais do mundo.",
+      "n_veiculos": 1,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "dw"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "Índia propõe restrições às redes sociais para crianças",
+              "link": "https://www.dw.com/en/india-news-watchdog-proposes-social-media-curbs-for-children/live-80265506?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    },
+    {
+      "tema": "Financiamento chinês de pesquisas de governança na África",
+      "por_que_importa": "Ilustra a estratégia de soft power da China no continente, influenciando políticas de governança e ampliando sua presença econômica.",
+      "n_veiculos": 1,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "scmp"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "scmp",
+          "nome": "South China Morning Post",
+          "manchetes": [
+            {
+              "titulo": "O que o financiamento chinês de pesquisas de governança na África significa para seu poder blando",
+              "link": "https://www.scmp.com/news/china/diplomacy/article/3378662/what-will-chinas-funding-governance-research-africa-mean-its-soft-power"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    }
+  ],
+  "fontes": [
+    {
+      "slug": "new_york_times",
+      "nome": "The New York Times"
+    },
+    {
+      "slug": "the_guardian",
+      "nome": "The Guardian"
+    },
+    {
+      "slug": "rt",
+      "nome": "Russia Today"
+    },
+    {
+      "slug": "scmp",
+      "nome": "South China Morning Post"
+    },
+    {
+      "slug": "st",
+      "nome": "The Straits Times"
+    },
+    {
+      "slug": "mt",
+      "nome": "The Moscow Times"
+    },
+    {
+      "slug": "smh",
+      "nome": "The Sydney Morning Herald (SMH)"
+    },
+    {
+      "slug": "dw",
+      "nome": "Deutsche Welle"
+    },
+    {
+      "slug": "f24",
+      "nome": "France 24"
+    },
+    {
+      "slug": "aj",
+      "nome": "Al Jazeera"
+    },
+    {
+      "slug": "hindu",
+      "nome": "The Hindu"
+    },
+    {
+      "slug": "afn",
+      "nome": "Africanews"
+    },
+    {
+      "slug": "infobae",
+      "nome": "Infobae (América Latina)"
+    },
+    {
+      "slug": "cgtn",
+      "nome": "CGTN (China)"
+    }
+  ],
+  "fontes_brasil": [
+    {
+      "slug": "brasil",
+      "nome": "Brasil"
+    }
+  ],
+  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 14 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
+  "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
+  "uso_tokens": {
+    "total": 21301,
+    "editor": 6933,
+    "por_fonte": {
+      "new_york_times": 1049,
+      "the_guardian": 840,
+      "rt": 992,
+      "scmp": 1010,
+      "st": 863,
+      "mt": 919,
+      "smh": 925,
+      "dw": 876,
+      "f24": 1001,
+      "aj": 827,
+      "hindu": 950,
+      "afn": 832,
+      "infobae": 1118,
+      "cgtn": 839,
+      "brasil": 1327
+    }
+  }
+}
