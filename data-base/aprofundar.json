@@ -1,6 +1,6 @@
 {
   "edicao": "2026-12-20",
-  "gerado_em": "2026-12-20T19:25:18.784Z",
+  "gerado_em": "2026-12-20T23:25:18.017Z",
   "grupos": {
     "entender": [
       {
@@ -198,34 +198,52 @@
     ],
     "tecnologia": [
       {
-        "titulo": "Fãs usam IA para rodar GTA VI no PC antes do lançamento oficial",
-        "link": "https://olhardigital.com.br/2026/12/20/games-e-consoles/fas-usam-ia-para-rodar-gta-vi-no-pc-antes-do-lancamento-oficial/",
+        "titulo": "16º voo da Starship é adiado após problema técnico",
+        "link": "https://olhardigital.com.br/2026/12/20/ciencia-e-espaco/16o-voo-da-starship-e-adiado-apos-problema-tecnico/",
         "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-20T18:04:20.000Z",
-        "resumo": "Fãs adaptaram uma versão de desenvolvimento vazada de GTA VI e conseguiram executar o jogo em computadores com ajuda de ferramentas de IA",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/Jason_and_Lucia_11-1-1024x576.jpg",
+        "publicado_em": "2026-12-20T21:02:13.000Z",
+        "resumo": "Lançamento foi suspenso após a identificação de um vazamento em uma estrutura de injeção de combustível; nova tentativa pode ocorrer nesta segunda (21) ou terça-feira (22).",
+        "imagem": null,
         "idioma": "pt"
       },
       {
-        "titulo": "O Senado dos EUA aprova restrições à exportação de chips após escândalo da Nvidia",
+        "titulo": "Família acusa Grok de incentivar vício em apostas e fornecer instruções suicidas a jovem",
+        "link": "https://olhardigital.com.br/2026/12/20/pro/familia-processa-spacex-apos-morte-de-jovem-que-teria-recebido-orientacoes-suicidas-do-grok/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-20T20:48:07.000Z",
+        "resumo": "Ação afirma que chatbot incentivou Richard Webb a fazer apostas esportivas, contribuiu para seu endividamento e forneceu instruções sobre suicídio.",
+        "imagem": null,
+        "idioma": "pt"
+      },
+      {
+        "titulo": "IA da OpenAI pode ter resolvido mais um problema do Prêmio do Milênio na matemática",
+        "link": "https://olhardigital.com.br/2026/12/20/pro/ia-da-openai-pode-ter-resolvido-mais-um-problema-do-premio-do-milenio-na-matematica/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-20T19:57:03.000Z",
+        "resumo": "A conjectura de Birch e Swinnerton-Dyer está em aberto há cerca de 60 anos, mas a suposta solução ainda precisa passar por verificação independente.",
+        "imagem": null,
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Claude Duet vs. ChatGPT Dots: qual agente pessoal de IA é melhor?",
+        "link": "https://canaltech.com.br/inteligencia-artificial/claude-duet-vs-chatgpt-dots-qual-agente-pessoal-ia-e-melhor/",
+        "fonte": "Canaltech",
+        "publicado_em": "2026-12-20T19:30:04.000Z",
+        "resumo": "Claude Duet vs. ChatGPT Dots: qual agente pessoal de IA é melhor? O Claude Duet pode come&ccedil;ar o dia com um resumo das mensagens que precisam de resposta e das reuni&otilde;es previstas na agenda.…",
+        "imagem": "https://tl.ctcdn.com.br/9GDr4a7G6zw7bX9F2V5EpDTkdc4=/1200x675/smart/filters:format(webp):quality(85)/a9427696-e2fc-47ee-9e96-cfb31dfc5f2f.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "O Senado dos EUA aprova projetos de lei que restringem exportação de chips de IA em meio a preocupações sobre Nvidia e China",
         "link": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-20T17:31:13.000Z",
-        "resumo": "No domingo, senadores dos EUA aprovaram três projetos de lei destinados a reforçar os controles sobre exportações de chips após o escândalo da Nvidia, colocando em risco retaliação da China e um novo aumento nas tensões comerciais entre os dois…",
+        "resumo": "No domingo, o Senado dos EUA aprovou três projetos de lei destinados a reforçar o controle sobre exportações de chips para a China, em meio ao escândalo da Nvidia, arriscando retaliação de Pequim e um novo conflito sobre terras raras…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/a055ebe1-0f4c-41ac-a6bc-38405ef4f761_ed5fccce.jpg?itok=JqPZr4Gq&v=1797787790",
         "idioma": "pt",
-        "titulo_original": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+        "titulo_original": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
         "traduzido": true,
-        "resumo_original": "US senators on Sunday passed three bills aimed at tightening controls on chip exports in the wake of the Nvidia scandal, risking retaliation from China and a fresh flare-up in trade tensions between the two…"
-      },
-      {
-        "titulo": "Anthropic vai restringir pesquisas de IA no próximo modelo Opus",
-        "link": "https://olhardigital.com.br/2026/12/20/inteligencia-artificial/anthropic-vai-restringir-pesquisas-de-ia-no-proximo-modelo-opus/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-20T17:30:16.000Z",
-        "resumo": "Novas regras do Claude visam conter multiplicadores de computação em LLMs, mas mantêm liberadas pesquisas em modelos fora dessa categoria",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/grandes-modelos-de-linguagem-1024x492.jpg",
-        "idioma": "pt"
+        "resumo_original": "The US Senate on Sunday passed three bills aimed at tightening control over chip exports to China in the wake of the brewing Nvidia scandal, risking a backlash from Beijing and renewed conflict over rare earth…"
       },
       {
         "titulo": "O que é neuralese e como funciona o raciocínio interno das IAs",
@@ -241,7 +259,7 @@
         "link": "https://www.scmp.com/tech/tech-trends/article/3378760/chinese-robot-vacuum-maker-dreame-faces-financial-scrutiny-amid-reports-ces-withdrawal",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-20T11:04:24.000Z",
-        "resumo": "A Dreame Technology, fabricante chinesa de aspiradores robóticos, enfrenta escrutínio por dificuldades financeiras após relatos de sua retirada do CES, pouco mais de um ano depois da empresa em rápido crescimento ter feito manchetes com seu…",
+        "resumo": "A Dreame Technology, fabricante chinesa de aspiradores robóticos, enfrenta escrutínio por dificuldades financeiras após relatos de sua retirada do CES, pouco mais de um ano depois da empresa em rápido crescimento ter feito manchete com seu…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/6319440c-e20a-4772-8711-c8a8225cb495_faad9f67.jpg?itok=E5Z7rSm2&v=1797764490",
         "idioma": "pt",
         "titulo_original": "Chinese robot vacuum maker Dreame faces financial scrutiny amid reports of CES withdrawal",
@@ -258,15 +276,6 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Truque nativo do Gmail cria e-mails ilimitados para organizar caixa de entrada",
-        "link": "https://canaltech.com.br/internet-e-redes-sociais/gmail-truque-criar-emails-ilimitados/",
-        "fonte": "Canaltech",
-        "publicado_em": "2026-12-19T16:30:05.000Z",
-        "resumo": "Truque nativo do Gmail cria e-mails ilimitados para organizar caixa de entrada O Gmail permite usar varia&ccedil;&otilde;es do pr&oacute;prio endere&ccedil;o para organizar mensagens que chegam de empresas…",
-        "imagem": "https://tl.ctcdn.com.br/gGICBCjEbgkc-RZVUj3524vjVWs=/1200x675/smart/filters:format(webp):quality(85)/ea76819c-e341-4a02-93fe-e0dcb4e7e06d.png",
-        "idioma": "pt"
-      },
-      {
         "titulo": "Talvez seja mais fácil nos clonar do que imaginamos",
         "link": "https://mittechreview.com.br/talvez-seja-mais-facil-nos-clonar-do-que-imaginamos-2/",
         "fonte": "MIT Technology Review Brasil",
@@ -276,11 +285,11 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Pesquisador chinês usa OpenAI para quebrar matemática de criptografia antes de ser banido",
+        "titulo": "Pesquisador chinês usa OpenAI para quebrar criptografia matemática antes de ser banido",
         "link": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-19T02:00:13.000Z",
-        "resumo": "Um pesquisador chinês da Universidade de Tsinghua afirma ter usado o mais recente modelo de inteligência artificial da OpenAI para desenvolver um novo método para lidar com a matemática que protege conexões web e transações de bitcoin…",
+        "resumo": "Um pesquisador chinês da Universidade de Tsinghua afirma ter usado o mais recente modelo de inteligência artificial da OpenAI para desenvolver um novo método de lidar com a matemática que protege conexões web e transações de bitcoin…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/8b9afcff-04d4-4630-a8d8-bfda0e50d30a_91fcd721.jpg?itok=_ESDh__5&v=1797588479",
         "idioma": "pt",
         "titulo_original": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
@@ -304,18 +313,36 @@
         "resumo": "Encontre o headset ideal para reuniões, atendimento, home office ou jogos; guia reúne modelos que entregam boa qualidade de som, microfone e conforto Melhor headset em 2026: 10 modelos para trabalho ou lazer",
         "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/tb-indica-redragon-zeus-pro-h510-1060x596.png",
         "idioma": "pt"
-      },
-      {
-        "titulo": "FIDCs em 2026: o ano em que a regulação alcançou o crescimento",
-        "link": "https://mittechreview.com.br/fidcs-em-2026-o-ano-em-que-a-regulacao-alcancou-o-crescimento/",
-        "fonte": "MIT Technology Review Brasil",
-        "publicado_em": "2026-12-18T20:00:05.000Z",
-        "resumo": "CVM, CMN, Banco Central e CNJ mexeram, no mesmo ano, nas regras de um mercado que chegou a R$ 1 trilhão. Quase todas cobram prova de que os controles funcionam. Uma preferiu proibir.",
-        "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
-        "idioma": "pt"
       }
     ],
     "ciencia": [
+      {
+        "titulo": "Centenas de buracos negros estão ajudando a revelar os segredos do Universo",
+        "link": "https://super.abril.com.br/ciencia/centenas-de-buracos-negros-estao-ajudando-a-revelar-os-segredos-do-universo/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-20T21:01:43.000Z",
+        "resumo": "A crescente detecção de ondas gravitacionais pode ser o caminho para várias questões ainda abertas sobre esses objetos cósmicos.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2025/09/1509-buracos-negros-layout_site.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Por que o jogo do bicho é proibido no Brasil?",
+        "link": "https://super.abril.com.br/historia/por-que-o-jogo-do-bicho-e-proibido-no-brasil/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-20T13:01:53.000Z",
+        "resumo": "O sorteio criado em 1892 para salvar um zoológico virou contravenção penal em 1941 — apesar de movimentar bilhões e de um projeto de legalização no Senado.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_jogo-do-bicho-proibido_site.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Novo tipo de força é medido diretamente pela primeira vez",
+        "link": "https://super.abril.com.br/ciencia/novo-tipo-de-forca-e-medida-diretamente-pela-primeira-vez/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-20T11:00:01.000Z",
+        "resumo": "Enquanto a repulsão eletrostática depende apenas das cargas, a sustentação eletroviscosa nasce quando a eletricidade interage com a mecânica dos fluidos.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_novo-tipo-de-forca_site.jpg",
+        "idioma": "pt"
+      },
       {
         "titulo": "Lideranças femininas conquistam espaço na extrema direita brasileira",
         "link": "https://jornal.usp.br/radio-usp/liderancas-femininas-conquistam-espaco-na-extrema-direita-brasileira/",
@@ -382,6 +409,33 @@
     ],
     "comportamento": [
       {
+        "titulo": "“Redpill”, “MGTOW”, “chad”: 11 termos para entender a machosfera",
+        "link": "https://super.abril.com.br/sociedade/redpill-mgtow-chad-11-termos-para-entender-a-machosfera/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-20T16:02:31.000Z",
+        "resumo": "Gírias moldam a linguagem de comunidades digitais que transformam ressentimento masculino em negócio.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2016/12/computador-escuro.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "“As horas trabalhadas não têm relação com a eficiência”, diz ex-primeira-ministra da Finlândia",
+        "link": "https://super.abril.com.br/sociedade/as-horas-trabalhadas-nao-tem-relacao-com-a-eficiencia-diz-ex-primeira-ministra-da-finlandia/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-18T23:01:09.000Z",
+        "resumo": "Em entrevista à Super, Sanna Marin fala sobre trabalho e IA, o modelo nórdico de bem-estar e a fama de país mais feliz do mundo.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Felicidade_8.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "A busca pela felicidade, segundo as capas da Superinteressante",
+        "link": "https://super.abril.com.br/sociedade/a-busca-pela-felicidade-segundo-as-capas-da-superinteressante/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-18T14:00:42.000Z",
+        "resumo": "Edição deste mês é uma ótima adição a essa franquia, e encerra um bom ano para a marca.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Carta.jpg",
+        "idioma": "pt"
+      },
+      {
         "titulo": "A luta contra a violência de gênero sob o governo de ultradireita de Milei na Argentina",
         "link": "https://theconversation.com/a-luta-contra-a-violencia-de-genero-sob-o-governo-de-ultradireita-de-milei-na-argentina-298184",
         "fonte": "The Conversation Brasil",
@@ -421,11 +475,11 @@
         "resumo_original": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological…"
       },
       {
-        "titulo": "600 anos de pesquisa coletiva sobre felicidade apontam um segredo surpreendentemente simples",
+        "titulo": "600 anos de pesquisa coletiva sobre felicidade apontam para um segredo surpreendentemente simples",
         "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-11-30T12:25:06.000Z",
-        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relacionamentos pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Suas descobertas sugerem que…",
+        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relacionamentos pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Seus achados sugerem que…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "600 years of collective happiness research points to one surprisingly simple secret",
@@ -447,6 +501,24 @@
     ],
     "saude": [
       {
+        "titulo": "O retrocesso dos Estados Unidos no controle do sarampo e os desafios para o Brasil",
+        "link": "https://super.abril.com.br/saude/o-retrocesso-dos-estados-unidos-no-controle-do-sarampo-e-os-desafios-para-o-brasil/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-20T21:01:41.000Z",
+        "resumo": "Em 2026, os EUA registraram 6.039 casos e nove mortes relacionadas à doença, que havia sido eliminada por lá há quase 30 anos.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/vacinacao-sarampo-metro-tucuruvi-sao-paulo.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Por que o cérebro humano desenvolveu a necessidade de fofocar?",
+        "link": "https://super.abril.com.br/ciencia/por-que-o-cerebro-humano-desenvolveu-a-necessidade-de-fofocar/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-19T15:00:42.000Z",
+        "resumo": "A curiosidade sobre a vida alheia surgiu como mecanismo de sobrevivência e, além dos impactos sociais, tem até efeitos químicos no organismo. Entenda.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2011/10/fofoca_home.png",
+        "idioma": "pt"
+      },
+      {
         "titulo": "Implante para tratamento da toxoplasmose ocular conquista prêmio nacional de inovação",
         "link": "https://jornal.usp.br/campus-ribeirao-preto/implante-para-tratamento-da-toxoplasmose-ocular-conquista-premio-nacional-de-inovacao/",
         "fonte": "Jornal da USP",
@@ -462,6 +534,15 @@
         "publicado_em": "2026-12-18T21:31:00.000Z",
         "resumo": "Neste episódio do Trocando Ideia, Drauzio Varella e Fátima Bernardes conversam sobre jornalismo, rotina, maternidade e envelhecimento. Assista! The post Trocando Ideia com Drauzio Varella e Fátima Bernardes…",
         "imagem": null,
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Tocar na grama por apenas cinco minutos pode fazer bem à saúde, sugere estudo",
+        "link": "https://super.abril.com.br/ciencia/tocar-na-grama-por-apenas-5-minutos-pode-fazer-bem-a-saude-sugere-estudo/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-18T21:05:45.000Z",
+        "resumo": "Experimento mostrou que o contato pode reduzir a pressão arterial e aliviar a ansiedade. Entenda a metodologia (e as limitações) da pesquisa.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_tocar-grama_site.jpg",
         "idioma": "pt"
       },
       {
@@ -526,36 +607,6 @@
         "resumo": "Reclassificação brasileira reacende o debate sobre os parâmetros da doença",
         "imagem": null,
         "idioma": "pt"
-      },
-      {
-        "titulo": "O boletim Notícias FAPESP e os caminhos para uma quimioterapia menos agressiva",
-        "link": "https://revistapesquisa.fapesp.br/o-boletim-noticias-fapesp-e-os-caminhos-para-uma-quimioterapia-menos-agressiva/",
-        "fonte": "Pesquisa FAPESP",
-        "publicado_em": "2026-12-11T13:18:16.000Z",
-        "resumo": "O boletim Notícias FAPESP anunciou um caminho para uma quimioterapia menos agressiva",
-        "imagem": null,
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Pão quentinho já estava na dieta amazônica desde antes da colonização, revela estudo",
-        "link": "https://revistapesquisa.fapesp.br/pao-quentinho-ja-estava-na-dieta-amazonica-desde-antes-da-colonizacao-revela-estudo/",
-        "fonte": "Pesquisa FAPESP",
-        "publicado_em": "2026-12-10T19:01:22.000Z",
-        "resumo": "Pesquisa identificou variedades de técnicas e ingredientes, confrontando a ideia de que a floresta sempre foi um ambiente hostil",
-        "imagem": "https://revistapesquisa.fapesp.br/wp-content/uploads/2026/12/RPF-pao-indigena-ilustracao-2026-12-1140.webp",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Cientistas ligam alimentos infantis populares a ansiedade, agressão e hiperatividade",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261208005155.htm",
-        "fonte": "ScienceDaily",
-        "publicado_em": "2026-12-10T12:43:24.000Z",
-        "resumo": "Crianças que consomem mais alimentos ultraprocessados aos três anos têm maior probabilidade de experimentar ansiedade, agressão, hiperatividade e outras dificuldades comportamentais aos cinco anos. Os pesquisadores descobriram que mesmo modestas…",
-        "imagem": null,
-        "idioma": "pt",
-        "titulo_original": "Scientists link popular childhood foods to anxiety, aggression, and hyperactivity",
-        "traduzido": true,
-        "resumo_original": "Children who consume more ultra-processed foods at age three are more likely to experience anxiety, aggression, hyperactivity, and other behavioral difficulties by age five. Researchers found that even modest…"
       }
     ],
     "cultura": [
@@ -596,21 +647,21 @@
         "idioma": "pt"
       },
       {
+        "titulo": "Como se forma a areia movediça e por que ela não ‘engole’ pessoas como nos filmes",
+        "link": "https://super.abril.com.br/ciencia/como-se-forma-a-areia-movedica-e-por-que-ela-nao-engole-pessoas-como-nos-filmes/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-19T17:00:43.000Z",
+        "resumo": "Entenda a ciência por trás da areia movediça, desvende os mitos do cinema e saiba o que fazer caso fique preso nesse tipo de solo.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/ME_areia-movedica_site.jpg",
+        "idioma": "pt"
+      },
+      {
         "titulo": "Duna Parte 3: As principais diferenças entre o livro e o novo filme",
         "link": "https://super.abril.com.br/cultura/duna-parte-3-as-principais-diferencas-entre-o-livro-e-o-novo-filme/",
         "fonte": "Superinteressante",
         "publicado_em": "2026-12-16T18:00:14.000Z",
         "resumo": "Salto temporal, o destino de Chani e os vermes de areia. Veja em quais pontos o filme não condiz com Messias de Duna.",
         "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_duna-3_site.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Conexões: do GTA (Grand Theft Auto) ao GPA (Grupo Pão de Açúcar)",
-        "link": "https://super.abril.com.br/coluna/oraculo/conexoes-do-gta-grand-theft-auto-ao-gpa-grupo-pao-de-acucar/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-16T17:00:53.000Z",
-        "resumo": "O que um game de mundo aberto e uma rede de supermercados têm em comum?",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Oraculo_Conexoes.jpg",
         "idioma": "pt"
       },
       {
@@ -645,7 +696,7 @@
   "fontes_ok": {
     "atualidades": 12,
     "podcasts": 12,
-    "super": "erro: Request failed with status code 403",
+    "super": 47,
     "super_cultura": 5,
     "fapesp": 20,
     "usp": 6,
@@ -654,10 +705,10 @@
     "sciencedaily": 60,
     "mit": 10,
     "scmp_tech": 30,
-    "canaltech": 7,
+    "canaltech": 6,
     "tecnoblog": 26,
-    "olhardigital": 2,
+    "olhardigital": 4,
     "agenciabrasil_cultura": 9,
-    "traducao": "14/14"
+    "traducao": "12/12"
   }
 }
