@@ -1,64 +1,48 @@
 {
   "slug": "new_york_times",
   "nome": "The New York Times",
-  "edicao": "2026-12-19",
-  "gerado_em": "2026-12-19T09:00:01.562Z",
+  "edicao": "2026-12-20",
+  "gerado_em": "2026-12-20T09:00:01.655Z",
   "artigos": [
     {
-      "id": "new_york_times-2026-12-19-06-01",
-      "titulo": "Tribu Naga indígena devolve restos de ancestrais à Índia pela primeira vez",
-      "resumo": "A tribo Naga, dividida há anos, devolve esqueletos a Índia, marcando reconciliação histórica.",
-      "imagem": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-india-remains-01-btfj/17int-india-remains-01-btfj-mediumSquareAt3X.jpg",
-      "link": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
-      "publicado_em": "2026-12-19T05:01:13.000Z"
+      "id": "new_york_times-2026-12-20-06-01",
+      "titulo": "Explosão em mina na Índia mata mais de 40 pessoas",
+      "resumo": "Mais de 40 mortos em explosão, apesar de avisos de segurança",
+      "imagem": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-india-mine-disaster-ktjp/20int-india-mine-disaster-ktjp-mediumSquareAt3X.jpg",
+      "link": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
+      "publicado_em": "2026-12-20T06:00:07.000Z"
     },
     {
-      "id": "new_york_times-2026-12-19-06-02",
-      "titulo": "França enfrenta protestos e crise fiscal, aprova orçamento de ano eleitoral",
-      "resumo": "O primeiro-ministro Lecornu sobrevive a vários votos de desconfiança, enquanto a França lida com protestos e crise fiscal.",
-      "imagem": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-france-budget-01-vlbz/19int-france-budget-01-vlbz-mediumSquareAt3X.jpg",
+      "id": "new_york_times-2026-12-20-06-02",
+      "titulo": "Milhares protestam contra governo de Eisenkot em Israel",
+      "resumo": "Arrestos de pelo menos 45 pessoas em tumulto com lançamento de pedras",
+      "imagem": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-safrica-immigration-top-photo-qpjl/20int-safrica-immigration-top-photo-qpjl-mediumSquareAt3X.jpg",
+      "link": "https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html",
+      "publicado_em": "2026-12-20T05:01:06.000Z"
+    },
+    {
+      "id": "new_york_times-2026-12-20-06-03",
+      "titulo": "EUA acusam espiões russos de explosões em fábrica sérvia",
+      "resumo": "Desastre misterioso em grande produtor de TNT na Sérvia",
+      "imagem": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg",
+      "link": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+      "publicado_em": "2026-12-19T20:04:12.000Z"
+    },
+    {
+      "id": "new_york_times-2026-12-20-06-04",
+      "titulo": "Polônia afirma que Rússia pagou adolescentes para vandalizar monumentos",
+      "resumo": "",
+      "imagem": "https://static01.nyt.com/images/2026/12/20/multimedia/20poland-sabotage-promo-qpcv/20poland-sabotage-promo-qpcv-mediumSquareAt3X.jpg",
+      "link": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+      "publicado_em": "2026-12-19T18:17:53.000Z"
+    },
+    {
+      "id": "new_york_times-2026-12-20-06-05",
+      "titulo": "França enfrenta protestos e crise fiscal, recebe orçamento de ano de eleição",
+      "resumo": "",
+      "imagem": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-france-budget-01-vlbz/19int-france-budget-01-vlbz-mediumSquareAt3X-v2.jpg",
       "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-      "publicado_em": "2026-12-19T05:01:06.000Z"
-    },
-    {
-      "id": "new_york_times-2026-12-19-06-03",
-      "titulo": "Conflitos noturnos no Líbano testam se o Hezbollah ainda controla a região",
-      "resumo": "O grupo militante, em sua posição mais fraca em uma geração, enfrenta confrontos que questionam seu poder.",
-      "imagem": "https://static01.nyt.com/images/2026/12/10/multimedia/00int-Lebanon-Protest-qzjl/00int-Lebanon-Protest-qzjl-mediumSquareAt3X.jpg",
-      "link": "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
-      "publicado_em": "2026-12-18T10:27:39.000Z"
-    },
-    {
-      "id": "new_york_times-2026-12-19-06-04",
-      "titulo": "Alemanha concede novos poderes às agências de inteligência",
-      "resumo": "",
-      "imagem": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-germany-intel-vtbz/18int-germany-intel-vtbz-mediumSquareAt3X.jpg",
-      "link": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
-      "publicado_em": "2026-12-18T13:58:02.000Z"
-    },
-    {
-      "id": "new_york_times-2026-12-19-06-05",
-      "titulo": "Europa luta para impedir a guerra sombria da Rússia",
-      "resumo": "",
-      "imagem": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-nato-hybrid-kljq/18int-nato-hybrid-kljq-mediumSquareAt3X.jpg",
-      "link": "https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html",
-      "publicado_em": "2026-12-18T09:41:58.000Z"
-    },
-    {
-      "id": "new_york_times-2026-12-19-06-06",
-      "titulo": "Jornalista mexicana obtém justiça contra homem condenado a ordenar tortura",
-      "resumo": "",
-      "imagem": "https://static01.nyt.com/images/2026/12/18/world/18int-mexico-verdict-04/18int-mexico-verdict-04-mediumSquareAt3X-v2.jpg",
-      "link": "https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html",
-      "publicado_em": "2026-12-18T19:21:27.000Z"
-    },
-    {
-      "id": "new_york_times-2026-12-19-06-07",
-      "titulo": "Japão aumenta gastos militares para recorde de US$ 410 bilhões, com olhar atento à China",
-      "resumo": "",
-      "imagem": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-japan-security-zkvq/18int-japan-security-zkvq-mediumSquareAt3X.jpg",
-      "link": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
-      "publicado_em": "2026-12-18T18:51:46.000Z"
+      "publicado_em": "2026-12-19T19:21:34.000Z"
     }
   ]
 }
