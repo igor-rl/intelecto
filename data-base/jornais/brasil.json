@@ -1,137 +1,92 @@
 {
   "slug": "brasil",
   "nome": "Brasil",
-  "edicao": "2026-12-19",
-  "gerado_em": "2026-12-19T09:00:53.152Z",
+  "edicao": "2026-12-20",
+  "gerado_em": "2026-12-20T09:01:05.994Z",
   "artigos": [
     {
-      "id": "brasil-2026-12-19-06-01",
+      "id": "brasil-2026-12-20-06-01",
+      "titulo": "Lula inicia quarto mandato com mais problemas na economia e menos filtro político",
+      "resumo": "BRASÍLIA – O presidente Luiz Inácio Lula da Silva vai iniciar o quarto mandato, em 2027, com o desafio de arrumar a economia, “enfrentar” o Congresso e pôr de pé um plano de segurança pública que seja...",
+      "imagem": "https://www.estadao.com.br/resizer/v2/YR44P2SNZFA2RCZYN73K5FSK7Y.jpg?auth=23fb2be5fbf65cc5e0176fa6a559e0852da9463c03bba5250d20a30cb09dc8c8&smart=true&width=1000",
+      "link": "https://www.estadao.com.br/politica/lula-inicia-quarto-mandato-com-mais-problemas-na-economia-e-menos-filtro-politico/",
+      "publicado_em": "2026-12-20T08:30:00.000Z",
+      "fonte": "O Estado de S. Paulo"
+    },
+    {
+      "id": "brasil-2026-12-20-06-02",
+      "titulo": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
+      "resumo": "O presidente do Conselho Nacional de Justiça (CNJ) e do Supremo Tribunal Federal (STF), ministro Edson Fachin, criou nesta sexta-feira (18) a Câmara de Conformidade de Precatórios, novo órgão que reso...",
+      "imagem": "https://imagens.ebc.com.br/S-LZ4-82uwD2YW59uJOeFooddw8=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/img_7609_1.jpg?itok=Czuz2TJ6",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
+      "publicado_em": "2026-12-19T20:54:00.000Z",
+      "fonte": "Agência Brasil"
+    },
+    {
+      "id": "brasil-2026-12-20-06-03",
+      "titulo": "Reforma tributária, 5x2 e cenário econômico desafiam planejamento das empresas em 2027",
+      "resumo": "Uma conjunção de fatores que combina cenário econômico adverso e mudanças profundas nas legislações tributária e trabalhista contaminou o humor do empresariado brasileiro neste fim de ano e aumentou o...",
+      "imagem": "https://f.i.uol.com.br/fotografia/2026/12/17/17975148416b23e6593fda6_1797514841_3x2_rt.jpg",
+      "link": "https://c-level.folha.uol.com.br/negocios/2026/12/reforma-tributaria-5x2-e-cenario-economico-desafiam-planejamento-das-empresas-em-2027.shtml",
+      "publicado_em": "2026-12-20T02:27:00.000Z",
+      "fonte": "Folha de S.Paulo"
+    },
+    {
+      "id": "brasil-2026-12-20-06-04",
+      "titulo": "Governo aceita aumentar período de testes da reforma tributária",
+      "resumo": "O Ministério da Fazenda informou neste sábado (19) que acolheu o pedido das confederações nacionais representativas de todos os setores econômicos do país para propor ao Supremo Tribunal Federal (STF)...",
+      "imagem": "https://imagens.ebc.com.br/i95sbUNNFZawUfR0btccZAGMck4=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/11/12/_d6a9016.jpg?itok=9RtP8Qj8",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+      "publicado_em": "2026-12-19T20:26:00.000Z",
+      "fonte": "Agência Brasil"
+    },
+    {
+      "id": "brasil-2026-12-20-06-05",
+      "titulo": "A dívida indexada",
+      "resumo": "De tempos em tempos as pessoas procuram um culpado pelos juros elevados no Brasil , na esperança de que o problema possa ser solucionado sem maiores sacrifícios do governo ou da sociedade. A bola da v...",
+      "imagem": "https://f.i.uol.com.br/fotografia/2023/02/27/167751994563fcec493a6d0_1677519945_3x2_rt.jpg",
+      "link": "https://www1.folha.uol.com.br/colunas/samuelpessoa/2026/12/a-divida-indexada.shtml",
+      "publicado_em": "2026-12-20T02:10:00.000Z",
+      "fonte": "Folha de S.Paulo"
+    },
+    {
+      "id": "brasil-2026-12-20-06-06",
+      "titulo": "Lula, na onda azul, mudou de estilo para tratar com Trump",
+      "resumo": "Com a derrota republicana nas eleições americanas, Lula mostrou na reunião do G20 em Miami que mudou de estilo para tratar com Donald Trump . Rebarbou as presepadas do anfitrião e instruiu a delegação...",
+      "imagem": "https://f.i.uol.com.br/fotografia/2026/12/19/17977157806b26f7449df75_1797715780_3x2_rt.jpg",
+      "link": "https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/lula-na-onda-azul-mudou-de-estilo-para-tratar-com-trump.shtml",
+      "publicado_em": "2026-12-20T02:00:00.000Z",
+      "fonte": "Folha de S.Paulo"
+    },
+    {
+      "id": "brasil-2026-12-20-06-07",
       "titulo": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
       "resumo": "O presidente Luiz Inácio Lula da Silva criticou na noite desta sexta-feira (18) o orçamento para 2027, aprovado ontem (17) pelo Congresso Nacional, que prevê verbas de R$ 68,7 bilhões destinadas aos p...",
-      "imagem": "https://imagens.ebc.com.br/hTyHEbsDbiMDpYOh2BuTK5atbZk=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/_int6131-2.jpg?itok=JGBMKn0o",
+      "imagem": "https://imagens.ebc.com.br/dESUayw-RUCVMfj1rGx78LkMPBI=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/19/55717017799_233ce57894_4k-6.jpg?itok=2yFiZsIT",
       "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares",
       "publicado_em": "2026-12-19T01:59:00.000Z",
       "fonte": "Agência Brasil"
     },
     {
-      "id": "brasil-2026-12-19-06-02",
-      "titulo": "Lula diz que governo paulista é ‘plagiador de projetos’ sem mencionar Tarcísio",
-      "resumo": "O presidente Luiz Inácio Lula da Silva (PT) criticou de forma indireta o governador de São Paulo, Tarcísio de Freitas (Republicanos), durante uma cerimônia de entrega de moradias em São Bernardo do Ca...",
-      "imagem": "https://www.estadao.com.br/resizer/v2/VAP2PC24MRGIVHOIVPL7MXB2WE.jpg?auth=a8d0b806a41e21b1af813ec70be9ef3463465e544463329bc4b81b91bd2cbace&smart=true&width=1000",
-      "link": "https://www.estadao.com.br/politica/lula-diz-governo-paulista-plagiar-projetos-sem-mencionar-tarcisio-nprp/",
-      "publicado_em": "2026-12-19T01:12:44.000Z",
-      "fonte": "O Estado de S. Paulo"
-    },
-    {
-      "id": "brasil-2026-12-19-06-03",
-      "titulo": "Lula diz que aumento de emendas é ‘quase um assalto’ e que essa será a ‘primeira briga’ do governo",
-      "resumo": "O presidente Luiz Inácio Lula da Silva (PT) disse nesta sexta-feira, 18, que a primeira briga de seu quarto mandato no Congresso Nacional será a redução das emendas parlamentares, que chegarão a R$ 69...",
-      "imagem": "https://www.estadao.com.br/resizer/v2/4WI4OEBQH5BTTOF4D344PLE7YM.jfif?auth=1e3724f479430392bd98c2411cd7d48b3ca5a344ba218cd9a8a8e83d2053fdf1&smart=true&width=1000",
-      "link": "https://www.estadao.com.br/politica/lula-diz-que-aumento-de-emendas-e-quase-um-assalto-e-que-essa-sera-a-primeira-briga-do-governo/",
-      "publicado_em": "2026-12-19T00:56:25.000Z",
-      "fonte": "O Estado de S. Paulo"
-    },
-    {
-      "id": "brasil-2026-12-19-06-04",
-      "titulo": "Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027",
-      "resumo": "Atualmente acima de R$ 9,5 trilhões e em nível recorde, a Dívida Pública Federal (DPF) deverá somar entre R$ 10,9 trilhões e R$ 11,5 trilhões ao fim do ano de 2027. Os números foram divulgados nesta s...",
-      "imagem": "https://imagens.ebc.com.br/9UXysmYMdoscZXVYIkncIimWnz0=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf0993_1.jpg?itok=BQBuSoJl",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-pode-alcancar-ate-r-115-trilhoes-em-2027",
-      "publicado_em": "2026-12-18T19:05:00.000Z",
-      "fonte": "Agência Brasil"
-    },
-    {
-      "id": "brasil-2026-12-19-06-05",
-      "titulo": "Salário mínimo deve chegar a R$ 1.743 em 2027",
-      "resumo": "O salário mínimo de 2027 deve ficar em R$ 1.743, considerando as regras de reajuste usadas para o piso brasileiro. A projeção leva em conta o Índice Nacional de Preços ao Consumidor (INPC) acumulado d...",
-      "imagem": "https://imagens.ebc.com.br/Sp0dB_n3UXrc7Xudcn4izCWvIgM=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf0979_1.jpg?itok=shbPQkP8",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027",
-      "publicado_em": "2026-12-18T15:43:00.000Z",
-      "fonte": "Agência Brasil"
-    },
-    {
-      "id": "brasil-2026-12-19-06-06",
-      "titulo": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
-      "resumo": "A arrecadação federal somou R$ 253,923 bilhões em novembro, com crescimento real de 6,84% em relação ao mesmo mês de 2025, descontada a inflação. O resultado é o maior registrado para meses de novembr...",
-      "imagem": "https://imagens.ebc.com.br/cYAo9-yOWHyDQvqDb0qXnmUul60=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mcam20022020-2.jpg?itok=l5pN55cv",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
-      "publicado_em": "2026-12-18T14:52:00.000Z",
-      "fonte": "Agência Brasil"
-    },
-    {
-      "id": "brasil-2026-12-19-06-07",
-      "titulo": "Contas externas têm déficit de US$ 4,4 bilhões em novembro",
-      "resumo": "As contas externas brasileiras registraram déficit de US$ 4,4 bilhões em novembro de 2026, acima dos US$ 3,4 bilhões observados no mesmo mês do ano passado. Os dados foram divulgados nesta sexta-feira...",
-      "imagem": "https://imagens.ebc.com.br/GZtGSBGmq139oTZh6pSNyHOkIYc=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/dolar_16.jpg?itok=CoqMjehK",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/contas-externas-tem-deficit-de-us-44-bilhoes-em-novembro",
-      "publicado_em": "2026-12-18T13:27:00.000Z",
-      "fonte": "Agência Brasil"
-    },
-    {
-      "id": "brasil-2026-12-19-06-08",
-      "titulo": "PIB fraco não basta para cortar juros: o ritmo da economia sem pressionar a inflação está diminuindo",
-      "resumo": "O Produto Interno Bruto (PIB) brasileiro recuou 0,4% no terceiro trimestre , a primeira queda desde 2021, e a hipótese de recessão técnica voltou ao debate. Mas há uma mudança que o dado trimestral nã...",
-      "imagem": "https://www.estadao.com.br/resizer/v2/RNP62O2VAVGE5BZ5FLCSZKXOGE.jpeg?auth=5fddcfebfe0555788ef39d32acfd86888ca341137584c5359ce5ac97b5ac938b&smart=true&width=1000",
-      "link": "https://www.estadao.com.br/economia/pib-fraco-nao-basta-para-cortar-juros-o-ritmo-da-economia-sem-pressionar-a-inflacao-esta-diminuindo/",
-      "publicado_em": "2026-12-19T01:00:00.000Z",
-      "fonte": "O Estado de S. Paulo"
-    },
-    {
-      "id": "brasil-2026-12-19-06-09",
-      "titulo": "Dólar cai 0,31% e fecha a semana cotado a R$ 5,65",
-      "resumo": "O mercado financeiro brasileiro encerrou a sexta-feira (18) com movimentos moderados. O dólar caiu cerca de 0,3%, para perto de R$ 5,66, apesar da valorização da moeda estadunidense no exterior. Na bo...",
-      "imagem": "https://imagens.ebc.com.br/XKUdn3ZOvw0vSVOTyJeidSFgv48=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/02/28/2026-02-26t200758z_1_lynxmpem1p1ak_rtroptp_4_dollar-hedging-bny.jpg?itok=rnqunm_M",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-031-e-fecha-semana-cotado-r-565",
-      "publicado_em": "2026-12-18T22:20:00.000Z",
-      "fonte": "Agência Brasil"
-    },
-    {
-      "id": "brasil-2026-12-19-06-10",
-      "titulo": "BTG, empresas e ONGs ambientais pedem a Trabuco secretaria para destravar investimentos verdes",
-      "resumo": "Organizações ambientalistas e empresas entregaram nesta sexta-feira (18) uma carta a Luiz Carlos Trabuco , futuro ministro da Fazenda no quarto governo Lula (PT), com propostas para acelerar investime...",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/12/18/17976231786b258d8a83120_1797623178_3x2_rt.jpg",
-      "link": "https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/btg-empresas-e-ongs-ambientais-pedem-a-trabuco-secretaria-para-destravar-investimentos-verdes.shtml",
-      "publicado_em": "2026-12-19T07:00:00.000Z",
+      "id": "brasil-2026-12-20-06-08",
+      "titulo": "Congressistas enviam R$ 8,1 mihões em emendas Pix para festas de Natal e Ano-Novo",
+      "resumo": "Congressistas destinaram R$ 8,1 milhões em emendas Pix para shows e infraestrutura de festas de Natal e Ano-Novo em 2026, segundo levantamento da Folha com dados do portal Transferegov, plataforma do ...",
+      "imagem": "https://f.i.uol.com.br/fotografia/2026/12/01/17961532416b0f1f9967985_1796153241_3x2_xl.jpg",
+      "link": "https://www1.folha.uol.com.br/poder/2026/12/congressistas-enviam-r-81-mihoes-em-emendas-pix-para-festas-de-natal-e-ano-novo.shtml",
+      "publicado_em": "2026-12-20T02:00:00.000Z",
       "fonte": "Folha de S.Paulo"
     },
     {
-      "id": "brasil-2026-12-19-06-11",
-      "titulo": "Congresso aprova 21 medidas em uma semana diminuindo potência do pacote de ajuste fiscal",
-      "resumo": "BRASÍLIA — “A Câmara dos Deputados , o Congresso Nacional nunca faltou ao Brasil quando se trata de responsabilidade fiscal”, disse o presidente da Câmara, Hugo Motta (Republicanos-PB), no dia 9 de de...",
-      "imagem": "https://www.estadao.com.br/resizer/v2/63ZTTUURY5FBRDYGF432VWQLWY.jpg?auth=d4eb11cc4dbefb01b10a9e1c6549b97c4a9ddc479eb1292494ec8c32853de18d&smart=true&width=1000",
-      "link": "https://www.estadao.com.br/economia/congresso-aprova-21-medidas-em-uma-semana-diminuindo-potencia-do-pacote-de-ajuste-fiscal/",
-      "publicado_em": "2026-12-19T00:42:38.000Z",
+      "id": "brasil-2026-12-20-06-09",
+      "titulo": "Governo Lula publica MP para viabilizar socorro de R$ 3 bilhões da Caixa ao BRB",
+      "resumo": "BRASÍLIA – O presidente Luiz Inácio Lula da Silva assinou, neste sábado, 19, a medida provisória (MP) que cria um regime jurídico transitório para executar o acordo homologado pelo Supremo Tribunal Fe...",
+      "imagem": "https://www.estadao.com.br/resizer/v2/KVE2U3FNBFB5NG2T6ZAGFXSJOE.jpg?auth=d6c0ee4a37f2c0a3b6cfa404d70261ce1237890de67f06463f12beb4594cf460&smart=true&width=1000",
+      "link": "https://www.estadao.com.br/economia/governo-lula-publica-mp-para-viabilizar-socorro-de-r-3-bilhoes-da-caixa-ao-brb/",
+      "publicado_em": "2026-12-19T23:48:23.000Z",
       "fonte": "O Estado de S. Paulo"
     },
     {
-      "id": "brasil-2026-12-19-06-12",
-      "titulo": "Congresso piora expectativas sobre contas públicas com aprovação de pacote de benesses",
-      "resumo": "Na contramão do pacote de ajuste fiscal, o Senado e a Câmara dos Deputados aprovaram em três dias nesta semana uma série de medidas que colocam em xeque o compromisso do Legislativo com o equilíbrio d...",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/12/17/17975553556b24849b34ffb_1797555355_3x2_xl.jpg",
-      "link": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-piora-expectativas-sobre-contas-publicas-com-aprovacao-de-pacote-de-benesses.shtml",
-      "publicado_em": "2026-12-19T02:00:00.000Z",
-      "fonte": "Folha de S.Paulo"
-    },
-    {
-      "id": "brasil-2026-12-19-06-13",
-      "titulo": "Governo entrega 2.254 moradias em dez cidades de oito estados",
-      "resumo": "O governo federal vai entregar, ao longo desta sexta-feira (18), as chaves de 2.254 novas unidades habitacionais a beneficiários dos programas Minha Casa, Minha Vida e Periferia Viva. A cerimônia prin...",
-      "imagem": "https://imagens.ebc.com.br/2cy-Wj9cBnAxCJRZ7e0N2_z6VqI=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_ja_2347_0.jpg?itok=Nl7p54-9",
-      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-entrega-2254-moradias-em-dez-cidades-de-oito-estados",
-      "publicado_em": "2026-12-18T15:41:00.000Z",
-      "fonte": "Agência Brasil"
-    },
-    {
-      "id": "brasil-2026-12-19-06-14",
-      "titulo": "STJ encerra o ano com mais processos que começou e acervo que cresce média de 12% por ano",
-      "resumo": "O Superior Tribunal de Justiça (STJ) encerrou o ano de 2026 com aproximadamente 359,2 mil processos em seu acervo, um crescimento de 12% em relação aos 318,7 mil do fim do ano anterior. Os dados foram...",
-      "imagem": "https://www.estadao.com.br/resizer/v2/XP67TLLKLVFINIA2THLYQPTPR4.jpg?auth=51e9948e619962219118cf62acd9a05efdf6cd4a0ed5d5c402f51f088965d0c0&smart=true&width=1000",
-      "link": "https://www.estadao.com.br/politica/stj-encerra-ano-com-mais-processos-que-comecou-acervo-cresce-media-12-ano-nprp/",
-      "publicado_em": "2026-12-18T21:58:17.000Z",
-      "fonte": "O Estado de S. Paulo"
-    },
-    {
-      "id": "brasil-2026-12-19-06-15",
+      "id": "brasil-2026-12-20-06-10",
       "titulo": "BC limita repasses de dinheiro à noite e nos fins de semana",
       "resumo": "A partir de março, a movimentação de dinheiro durante o período noturno, nos fins de semana e nos feriados terá restrições para prevenir fraudes em transações de pagamento no Brasil. O Banco Central (...",
       "imagem": "https://imagens.ebc.com.br/FsOUn81CA0D9s3Rrvxyw6gHr4Ow=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/real_moeda_dinheiro_mcajr_2904223671.jpg?itok=r5cN9dxx",
@@ -140,40 +95,76 @@
       "fonte": "Agência Brasil"
     },
     {
-      "id": "brasil-2026-12-19-06-16",
-      "titulo": "BC limita transferência de dinheiro recebido à noite em finais de semana e feriados",
-      "resumo": "O Banco Central anunciou, nesta sexta-feira (18), uma norma que estabelece limites para a movimentação de recursos recebidos no turno da noite em finais de semana e feriados.",
-      "imagem": "https://f.i.uol.com.br/fotografia/2023/11/21/1700588960655ceda02789c_1700588960_3x2_rt.jpg",
-      "link": "https://www1.folha.uol.com.br/mercado/2026/12/bc-limita-transferencias-de-dinheiro-recebido-a-noite-em-fins-de-semana-e-feriados.shtml",
-      "publicado_em": "2026-12-19T01:47:00.000Z",
-      "fonte": "Folha de S.Paulo"
-    },
-    {
-      "id": "brasil-2026-12-19-06-17",
-      "titulo": "Resolução do BC limita uso de recursos recebidos à noite e aos finais de semana para evitar fraudes",
-      "resumo": "BRASÍLIA - O Banco Central aprovou nesta sexta-feira, 18, uma resolução que aperfeiçoa as regras de prevenção de fraudes na prestação de serviços de pagamento. O objetivo é ampliar a segurança das tra...",
-      "imagem": "https://www.estadao.com.br/resizer/v2/3EK45BQ6EBJINI4GANKKEVCPFI.jpg?auth=d4e3b1c94d05049e94c41c99df32d87c8da7386d2857df0fbfa76a23f6928b1b&smart=true&width=1000",
-      "link": "https://www.estadao.com.br/economia/resolucao-do-bc-limita-uso-de-recursos-recebidos-a-noite-e-aos-finais-de-semana-para-evitar-fraudes/",
-      "publicado_em": "2026-12-18T22:23:42.000Z",
+      "id": "brasil-2026-12-20-06-11",
+      "titulo": "Adiamento da reforma tributária alivia empresas, mas gera dúvidas constitucionais, diz tributarista",
+      "resumo": "SÃO PAULO - A possibilidade de adiamento por dois meses do início da cobrança dos novos tributos da reforma tributária traz alívio às empresas, mas levanta questionamentos sobre a legalidade da manute...",
+      "imagem": "https://www.estadao.com.br/resizer/v2/TPHZOWT6GVFRDMBVG2LAMVE3MU.jpeg?auth=c4625142b461fcc036358bee6ef03d2dc6943f12e6a40c6ee8763ce80be3141e&smart=true&width=1000",
+      "link": "https://www.estadao.com.br/economia/adiamento-da-reforma-tributaria-alivia-empresas-mas-gera-duvidas-constitucionais-diz-tributarista/",
+      "publicado_em": "2026-12-19T21:12:22.000Z",
       "fonte": "O Estado de S. Paulo"
     },
     {
-      "id": "brasil-2026-12-19-06-18",
-      "titulo": "Governo lança projeto para ampliar cidadania digital em favelas",
-      "resumo": "Moradores de favelas de Fortaleza (CE) vão participar da criação e do aprimoramento de serviços públicos digitais do governo federal. O Ministério da Gestão e da Inovação em Serviços Públicos (MGI) fi...",
-      "imagem": "https://imagens.ebc.com.br/GkWUiN3pIZrGOn6yIJJfE9zcufo=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/favelab.jpeg?itok=1V3w-VkS",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas",
-      "publicado_em": "2026-12-18T23:23:00.000Z",
+      "id": "brasil-2026-12-20-06-12",
+      "titulo": "Dólar cai 0,31% e fecha a semana cotado a R$ 5,65",
+      "resumo": "O mercado financeiro brasileiro encerrou a sexta-feira (18) com movimentos moderados. O dólar caiu cerca de 0,3%, para perto de R$ 5,66, apesar da valorização da moeda estadunidense no exterior. Na bo...",
+      "imagem": "https://imagens.ebc.com.br/XKUdn3ZOvw0vSVOTyJeidSFgv48=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/02/28/2026-02-26t200758z_1_lynxmpem1p1ak_rtroptp_4_dollar-hedging-bny.jpg?itok=rnqunm_M",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-031-e-fecha-semana-cotado-r-565",
+      "publicado_em": "2026-12-18T22:20:00.000Z",
       "fonte": "Agência Brasil"
     },
     {
-      "id": "brasil-2026-12-19-06-19",
-      "titulo": "Lula participa de Natal dos Catadores e Catadoras em São Paulo",
-      "resumo": "A categoria dos catadores de materiais recicláveis se reuniu para a tradicional comemoração de Natal nesta sexta-feira (18) em São Paulo. Compareceram o presidente Luiz Inácio Lula da Silva, além de m...",
-      "imagem": "https://imagens.ebc.com.br/7rMf_RMcqg898X8ASScvjrrO6wA=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/_int6468-7.jpg?itok=mEZGQ3AQ",
-      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-participa-de-natal-dos-catadores-e-catadoras-em-sao-paulo",
-      "publicado_em": "2026-12-18T18:43:00.000Z",
+      "id": "brasil-2026-12-20-06-13",
+      "titulo": "A elevação das expectativas de inflação desafia a política monetária",
+      "resumo": "A Ata do Copom menciona, em dois trechos distintos, a necessidade de manter a taxa de juros constante, ou, na linguagem peculiar do BC , “exige-se uma restrição monetária maior e por mais tempo do que...",
+      "imagem": "https://www.estadao.com.br/resizer/v2/GHAMPPKODVO6BCZ6WPIXUQ7AJQ.png?auth=ab6de99cf009ca3cbcbacc5006f7e5134f73c4412b5c24b0988967cf473d67c1&smart=true&width=1000",
+      "link": "https://www.estadao.com.br/economia/alexandre-schwartsman/a-elevacao-das-expectativas-de-inflacao-desafia-a-politica-monetaria/",
+      "publicado_em": "2026-12-19T20:00:00.000Z",
+      "fonte": "O Estado de S. Paulo"
+    },
+    {
+      "id": "brasil-2026-12-20-06-14",
+      "titulo": "Futuro ministro da Segurança, Alckmin garante firmeza contra o crime",
+      "resumo": "Indicado pelo presidente da República, Luiz Inácio Lula da Silva, para comandar o Ministério da Segurança Pública a partir de 2027, o vice-presidente Geraldo Alckmin sinalizou a intenção de agir com f...",
+      "imagem": "https://imagens.ebc.com.br/vK9wzO7EcJA30NQUdQD3I3xnQcs=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/55715586571_6ff0fa0c8a_6k.jpg?itok=57dgBomu",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime",
+      "publicado_em": "2026-12-18T19:45:00.000Z",
       "fonte": "Agência Brasil"
+    },
+    {
+      "id": "brasil-2026-12-20-06-15",
+      "titulo": "Raízen decide contratar Moelis e Citi para vender unidade de distribuição de combustíveis",
+      "resumo": "A Raízen acertou a contratação dos bancos Moelis & Company e Citigroup para conduzir a venda de seu negócio de distribuição de combustíveis e lubrificantes, segundo duas pessoas familiarizadas com a o...",
+      "imagem": "https://f.i.uol.com.br/fotografia/2026/06/05/17807134866a23880eb04d4_1780713486_3x2_rt.jpg",
+      "link": "https://c-level.folha.uol.com.br/negocios/2026/12/raizen-decide-contratar-moelis-e-citi-para-vender-unidade-de-distribuicao-de-combustiveis.shtml",
+      "publicado_em": "2026-12-19T23:30:00.000Z",
+      "fonte": "Folha de S.Paulo"
+    },
+    {
+      "id": "brasil-2026-12-20-06-16",
+      "titulo": "Ministério da Fazenda aceita acordo e pede ao STF para adiar início da reforma tributária para março",
+      "resumo": "BRASÍLIA - O Ministério da Fazenda afirmou na tarde deste sábado, 19, que aceita proposta de acordo feita por entidades empresariais para adiar por dois meses o início da reforma tributária . A decisã...",
+      "imagem": "https://www.estadao.com.br/resizer/v2/ARTPFHWKF5BZFK42FYTWEAHLUM.jpg?auth=4ad43b5ff356cc21295affcbe7f0bdeb3c8c15ca014bafafead2657e98735219&smart=true&width=1000",
+      "link": "https://www.estadao.com.br/economia/fazenda-aceita-acordo-e-pede-ao-stf-para-adiar-inicio-da-reforma-tributaria-para-marco-de-2027/",
+      "publicado_em": "2026-12-19T18:50:03.000Z",
+      "fonte": "O Estado de S. Paulo"
+    },
+    {
+      "id": "brasil-2026-12-20-06-17",
+      "titulo": "Boletim médico informa que estado de saúde de Sarney é estável",
+      "resumo": "O ex-presidente José Sarney está clinicamente estável na unidade de terapia intensiva do Hospital Sírio-Libanês, que divulgou na tarde desta sexta-feira (18) o primeiro boletim médico desde a transfer...",
+      "imagem": "https://imagens.ebc.com.br/gHNfRHAy49QqxrTSXFRbLnhr8Wg=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/03/18/lula4727.jpg?itok=unK4XJNK",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/boletim-medico-informa-que-estado-de-saude-de-sarney-e-estavel",
+      "publicado_em": "2026-12-18T18:36:00.000Z",
+      "fonte": "Agência Brasil"
+    },
+    {
+      "id": "brasil-2026-12-20-06-18",
+      "titulo": "O que se dizia no Natal de 2014, antes da explosão de crises que nos assombram até hoje",
+      "resumo": "O fantasma de Dilma 2 assombra Lula 4 e também quem se ocupe de modo ponderado de política e economia ou se preocupe com a vida comum, com um mínimo de paz e com a dureza que é ganhar o sustento. O pr...",
+      "imagem": "https://f.i.uol.com.br/fotografia/2026/10/27/17931338186ae10cfad72f9_1793133818_3x2_rt.jpg",
+      "link": "https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/o-que-se-dizia-no-natal-de-2014-antes-da-explosao-de-crises-que-nos-assombram-ate-hoje.shtml",
+      "publicado_em": "2026-12-19T23:10:00.000Z",
+      "fonte": "Folha de S.Paulo"
     }
   ]
 }
