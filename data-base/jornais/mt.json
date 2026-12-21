@@ -1,28 +1,44 @@
 {
   "slug": "mt",
   "nome": "The Moscow Times",
-  "edicao": "2026-12-20",
-  "gerado_em": "2026-12-20T09:00:31.960Z",
+  "edicao": "2026-12-21",
+  "gerado_em": "2026-12-21T09:00:32.747Z",
   "artigos": [
     {
-      "id": "mt-2026-12-20-06-01",
-      "titulo": "Ucrânia afirma ter atingido refinaria de petróleo na região de Krasnodar, Rússia",
-      "resumo": "Ucrânia diz que atingiu refinaria de petróleo na região de Krasnodar, Rússia.",
+      "id": "mt-2026-12-21-06-01",
+      "titulo": "Golpes ucranianos interrompem transporte na ponte da Crimeia",
+      "resumo": "Golpes ucranianos interromperam o transporte na ponte da Crimeia, afetando a logística russa.",
+      "imagem": "https://static.themoscowtimes.com/image/article_1360/b3/TASS_60509379.jpg",
+      "link": "https://www.themoscowtimes.com/2026/12/20/new-ukrainian-strikes-halt-transport-across-crimean-bridge-kyiv-says-a812579",
+      "publicado_em": "2026-12-20T14:51:04.000Z"
+    },
+    {
+      "id": "mt-2026-12-21-06-02",
+      "titulo": "Ucrânia atinge refinaria de petróleo na região de Krasnodar",
+      "resumo": "Ucrânia atacou a refinaria de petróleo Ilsky, visando reduzir a capacidade de produção russa.",
       "imagem": "https://static.themoscowtimes.com/image/article_1360/98/IlskyOilRefinery.webp",
       "link": "https://www.themoscowtimes.com/2026/12/20/ukraine-says-it-hit-oil-refinery-in-southern-russias-krasnodar-region-a812578",
       "publicado_em": "2026-12-20T08:39:51.000Z"
     },
     {
-      "id": "mt-2026-12-20-06-02",
-      "titulo": "Rússia liga inteligência militar GRU a explosões em fábrica na Sérvia",
-      "resumo": "Explosões em fábrica na Sérvia ligadas à inteligência militar russa GRU.",
+      "id": "mt-2026-12-21-06-03",
+      "titulo": "Inteligência russa ligada a explosões na Sérvia",
+      "resumo": "A inteligência militar russa GRU foi vinculada a explosões em uma fábrica sérvia, segundo o NYT.",
       "imagem": "https://static.themoscowtimes.com/image/article_1360/80/2026-12-13t155930z-1519689538-rc2v6paa5t2f-rtrmadp-3-serbia.jpg",
       "link": "https://www.themoscowtimes.com/2026/12/20/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports-a812577",
       "publicado_em": "2026-12-20T08:22:32.000Z"
     },
     {
-      "id": "mt-2026-12-20-06-03",
-      "titulo": "Drones ucranianos supostamente atacam grande fábrica de helicópteros em Rostov-on-Don, Rússia",
+      "id": "mt-2026-12-21-06-04",
+      "titulo": "Sete soldados russos mortos em incêndio no hospital militar de Volgograd",
+      "resumo": "",
+      "imagem": "https://static.themoscowtimes.com/image/article_1360/bc/839655.jpg",
+      "link": "https://www.themoscowtimes.com/2026/12/19/7-russian-soldiers-killed-in-fire-at-volgograd-military-hospital-a812575",
+      "publicado_em": "2026-12-19T13:54:15.000Z"
+    },
+    {
+      "id": "mt-2026-12-21-06-05",
+      "titulo": "Drones ucranianos visam grande fábrica de helicópteros em Rostov",
       "resumo": "",
       "imagem": "https://static.themoscowtimes.com/image/article_1360/68/images-83344f56.jpg",
       "link": "https://www.themoscowtimes.com/2026/12/19/ukrainian-drones-reportedly-target-major-russian-helicopter-plant-in-rostov-on-a812572",
