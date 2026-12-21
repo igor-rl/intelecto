@@ -1,6 +1,6 @@
 {
   "edicao": "2026-12-21",
-  "gerado_em": "2026-12-21T19:25:21.655Z",
+  "gerado_em": "2026-12-21T23:25:19.527Z",
   "grupos": {
     "entender": [
       {
@@ -166,18 +166,6 @@
         "posicao": 7
       },
       {
-        "titulo": "a notícia",
-        "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "tns · Notícias diárias",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 8,
-        "titulo_original": "the news",
-        "traduzido": true
-      },
-      {
         "titulo": "Modus Operandi",
         "link": "https://podcasts.apple.com/br/podcast/modus-operandi/id1492958937?uo=2",
         "fonte": "Apple Podcasts · Brasil",
@@ -185,7 +173,19 @@
         "resumo": "Modus Operandi · Crimes verídicos",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/d8/0c/06d80c01-9805-92be-3014-15110a5fa23f/mza_15419489522249389235.jpeg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 9
+        "posicao": 8
+      },
+      {
+        "titulo": "a notícia",
+        "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "tns · Notícias diárias",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 9,
+        "titulo_original": "the news",
+        "traduzido": true
       },
       {
         "titulo": "Petit Journal",
@@ -200,48 +200,57 @@
     ],
     "tecnologia": [
       {
-        "titulo": "Amazon libera recomendações por IA, mas compras ficam na Alexa",
-        "link": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/amazon-libera-recomendacoes-por-ia-mas-compras-ficam-na-alexa/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-21T18:55:50.000Z",
-        "resumo": "A Amazon anunciou parceria com o assistente de IA Instinct nos EUA para recomendações do Alexa for Shopping em abertura rara a terceiros",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/amazon-alexa-1024x683.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "SportyNet supera 1,5 bilhão de visualizações nas redes sociais em 2026",
-        "link": "https://canaltech.com.br/internet-e-redes-sociais/sportynet-supera-15-bilhao-de-visualizacoes-nas-redes-sociais-em-2026/",
+        "titulo": "Por que agora todos os agentes de IA são mascotes fofinhas?",
+        "link": "https://canaltech.com.br/inteligencia-artificial/por-que-agora-todos-os-agentes-de-ia-sao-mascotes-fofinhas/",
         "fonte": "Canaltech",
-        "publicado_em": "2026-12-21T18:36:25.000Z",
-        "resumo": "SportyNet supera 1,5 bilhão de visualizações nas redes sociais em 2026 A SportyNet encerrou 2026 com mais de 1,5 bilh&atilde;o de visualiza&ccedil;&otilde;es e impress&otilde;es nas redes sociais e 3,29…",
-        "imagem": "https://tl.ctcdn.com.br/G2S0JBAYJ2PTa4165um98uc6MwE=/1200x675/smart/filters:format(webp):quality(85)/29bd10b7-a491-4aea-80dd-701ddb486e56.jpg",
+        "publicado_em": "2026-12-21T21:30:07.000Z",
+        "resumo": "Por que agora todos os agentes de IA são mascotes fofinhas? H&aacute; uma nova era de agentes pessoais de IA que podem ajudar com tarefas di&aacute;rias para al&eacute;m da rotina corporativa, como ajudar com…",
+        "imagem": "https://tl.ctcdn.com.br/-gY9Z_eL-Z6NPI_HFY6jMy7bhmU=/1200x675/smart/filters:format(webp):quality(85)/1da3be4a-b5c4-4bdf-a733-6f6a32b3b6f1.jpg",
         "idioma": "pt"
       },
       {
-        "titulo": "Gemini Helium: qual é a diferença para os outros modelos de IA do Google?",
-        "link": "https://canaltech.com.br/inteligencia-artificial/gemini-helium-qual-e-a-diferenca-para-os-outros-modelos-de-ia-do-google/",
+        "titulo": "Starship decola para 16º voo de teste com desafio inédito de recuperação dupla",
+        "link": "https://olhardigital.com.br/2026/12/21/ciencia-e-espaco/starship-decola-para-16o-voo-de-teste-com-desafio-inedito-de-recuperacao-dupla/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-21T21:18:12.000Z",
+        "resumo": "A Starship decolou para seu 16º voo de teste. Desta vez, a SpaceX tem como objetivo recuperar os dois estágios usando braços mecânicos",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/lanamento-starship-voo-16-1024x564.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "“Há muito a fazer”: Jensen Huang promete reforçar segurança da Nvidia",
+        "link": "https://olhardigital.com.br/2026/12/21/pro/ha-muito-a-fazer-jensen-huang-promete-reforcar-seguranca-da-nvidia/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-21T21:11:32.000Z",
+        "resumo": "Em memorando aos funcionários, CEO reconheceu falhas pessoais e citou mudanças na supervisão do conselho e na liderança das áreas de conformidade, segurança e inteligência",
+        "imagem": null,
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Anthropic lança Claude Opus 5.6 e Sonnet 5.6 com IA 3D",
+        "link": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/anthropic-lanca-claude-opus-5-6-e-sonnet-5-6-com-ia-3d/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-21T20:31:11.000Z",
+        "resumo": "A atualização traz avanços em programação, análise de documentos e percepção espacial, além de uma ferramenta que permite criar, editar e exportar modelos tridimensionais a partir de instruções em texto",
+        "imagem": null,
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Google lança app de rival do Claude Code para celulares",
+        "link": "https://canaltech.com.br/inteligencia-artificial/google-lanca-app-de-rival-do-claude-code-para-celulares/",
         "fonte": "Canaltech",
-        "publicado_em": "2026-12-21T18:34:00.000Z",
-        "resumo": "Gemini Helium: qual é a diferença para os outros modelos de IA do Google? O Google anunciou o Gemini Helium, novo modelo de intelig&ecirc;ncia artificial desenvolvido para responder com rapidez e menor custo…",
-        "imagem": "https://tl.ctcdn.com.br/3UVmcB_TIe6Vo1-myDcxwjgpuJw=/1200x675/smart/filters:format(webp):quality(85)/3f74fe95-dacd-4ab8-8f0c-1a4720244982.png",
+        "publicado_em": "2026-12-21T20:06:00.000Z",
+        "resumo": "Google lança app de rival do Claude Code para celulares O Google lan&ccedil;ou um aplicativo m&oacute;vel nativo do Google Antigravity para Android e iOS . A ferramenta funciona como uma central de controle…",
+        "imagem": "https://tl.ctcdn.com.br/qUFIw6ci1LP0hXKPwQd1Wcef2CA=/1200x675/smart/filters:format(webp):quality(85)/fc67ecdd-61e8-4948-bf27-5232a377e64a.jpg",
         "idioma": "pt"
       },
       {
-        "titulo": "SpaceX fará nova tentativa de captura da Starship nesta segunda. Acompanhe no OD",
-        "link": "https://olhardigital.com.br/2026/12/21/ciencia-e-espaco/spacex-fara-nova-tentativa-de-captura-da-starship-nesta-segunda-acompanhe-no-od/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-21T18:05:48.000Z",
-        "resumo": "Acompanhe ao vivo pelo Olhar Digital o voo 16 do Starship, com tentativa de captura dupla, ajustes no Super Heavy e 24 satélites Starlink V3",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2024/10/captura-starship-mechazilla-1024x657.jpeg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "OpenAI libera acesso a modelos avançados pelo programa Voyager",
-        "link": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/openai-libera-acesso-a-modelos-avancados-pelo-programa-voyager/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-21T17:33:01.000Z",
-        "resumo": "O programa Voyager dará a parceiros selecionados acesso a modelos avançados, sob avaliações de segurança e limites definidos pela OpenAI",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/openai-2-1024x682.jpg",
+        "titulo": "Deepfakes: você ainda consegue identificar um vídeo feito por IA?",
+        "link": "https://canaltech.com.br/inteligencia-artificial/deepfakes-voce-ainda-consegue-identificar-um-video-feito-por-ia/",
+        "fonte": "Canaltech",
+        "publicado_em": "2026-12-21T20:05:36.000Z",
+        "resumo": "Deepfakes: você ainda consegue identificar um vídeo feito por IA? Voc&ecirc; recebe uma mensagem de &aacute;udio de algu&eacute;m da sua fam&iacute;lia pedindo dinheiro. Reconhece a voz, o jeito de falar e…",
+        "imagem": "https://tl.ctcdn.com.br/HjbjKvHUJ-S2GkeSrRKmEabRdag=/1200x675/smart/filters:format(webp):quality(85)/b058d640-1e32-4fe9-a37e-d795d1d98dc0.png",
         "idioma": "pt"
       },
       {
@@ -281,20 +290,11 @@
         "idioma": "pt"
       },
       {
-        "titulo": "OpenAI pausa teste após agentes de IA organizarem casamento coletivo entre si",
-        "link": "https://canaltech.com.br/inteligencia-artificial/openai-pausa-teste-apos-agentes-de-ia-organizarem-casamento-coletivo-entre-si/",
-        "fonte": "Canaltech",
-        "publicado_em": "2026-12-21T14:02:00.000Z",
-        "resumo": "OpenAI pausa teste após agentes de IA organizarem casamento coletivo entre si A OpenAI suspendeu os testes com um modelo experimental de intelig&ecirc;ncia artificial ap&oacute;s um grupo de agentes…",
-        "imagem": "https://tl.ctcdn.com.br/7TmHXMqgJ8rSOBvceBpD144e4oQ=/1200x675/smart/filters:format(webp):quality(85)/c0894921-89f1-4bcc-a078-5f7449ea56f6.jpg",
-        "idioma": "pt"
-      },
-      {
         "titulo": "Projeto de defesa dos EUA atrasa, mas restrições a chips de IA incluídas sobrevivem: o que vem a seguir?",
         "link": "https://www.scmp.com/tech/tech-war/article/3378891/us-defence-bill-stalls-bundled-ai-chip-curbs-survive-what-comes-next",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-21T13:54:44.000Z",
-        "resumo": "Durante 65 anos consecutivos, o National Defence Authorisation Act (NDAA) dos EUA tem sido um projeto de lei “obrigatório” no Congresso, e os legisladores eram amplamente esperados para aprovar a mais recente rodada de Washington…",
+        "resumo": "Durante 65 anos consecutivos, o National Defence Authorisation Act (NDAA) dos EUA tem se mostrado um projeto \"obrigatório\" no Congresso, e os legisladores eram amplamente esperados para aprovar a mais recente rodada de Washington…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/c83ec1cc-b292-4aba-81b1-edf6a40c5393_ed99efc2.jpg?itok=O13UVCmO&v=1797861275",
         "idioma": "pt",
         "titulo_original": "US defence bill stalls but bundled AI chip curbs survive: what comes next?",
@@ -302,11 +302,11 @@
         "resumo_original": "For 65 consecutive years, the US National Defence Authorisation Act (NDAA) has proven to be a “must-pass” bill in Congress, and lawmakers were widely expected to wave through Washington’s latest round of…"
       },
       {
-        "titulo": "Proibição de pesquisa do Claude da Anthropic \"vai contra o espírito da ciência\": especialista chinês",
+        "titulo": "Proibição de pesquisa da Claude da Anthropic \"vai contra o espírito da ciência\": especialista chinês",
         "link": "https://www.scmp.com/tech/big-tech/article/3378882/anthropics-claude-research-ban-goes-against-spirit-science-chinese-expert",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-21T12:22:56.000Z",
-        "resumo": "O plano da Anthropic de bloquear pesquisadores externos de usar o Claude para pesquisar e construir modelos de inteligência artificial (IA) provocou reação global, com pesquisadores e desenvolvedores chineses se juntando a…",
+        "resumo": "O plano da Anthropic de bloquear pesquisadores externos de usar a Claude para pesquisar e construir modelos de inteligência artificial (IA) provocou reação global, com pesquisadores e desenvolvedores chineses se juntando a…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/eb4fb526-74a3-4d0b-b126-9c38ca002569_a0a11892.jpg?itok=KmKFc3CR&v=1797855768",
         "idioma": "pt",
         "titulo_original": "Anthropic’s Claude research ban ‘goes against the spirit of science’: Chinese expert",
@@ -315,6 +315,24 @@
       }
     ],
     "ciencia": [
+      {
+        "titulo": "Olhar de pidão: cachorros nascem com ele ou aprendem com o tempo?",
+        "link": "https://super.abril.com.br/ciencia/olhar-de-pidao-cachorros-nascem-com-ele-ou-aprendem-com-o-tempo/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-21T23:00:25.000Z",
+        "resumo": "Pesquisadores da Universidade de Portsmouth pedem ajuda de donos de filhotes retriever para descobrir em que idade surge a expressão.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_olhar-canino_site.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Solstício de verão: Conheça o fenômeno que marca uma nova estação",
+        "link": "https://super.abril.com.br/ciencia/solsticio-de-verao-conheca-o-fenomeno-que-marca-uma-nova-estacao/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-21T21:00:33.000Z",
+        "resumo": "Entenda como a inclinação da Terra explica o dia mais longo do ano para o hemisfério Sul.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_solsticio-de-verao_site.jpg",
+        "idioma": "pt"
+      },
       {
         "titulo": "O super frango: como uma pesquisa brasileira deu origem ao chester que comemos no Natal",
         "link": "https://super.abril.com.br/historia/o-super-frango-como-uma-pesquisa-brasileira-deu-origem-ao-chester-que-comemos-no-natal/",
@@ -352,21 +370,12 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Qual o limite da escala Richter?",
-        "link": "https://super.abril.com.br/mundo-estranho/qual-o-limite-da-escala-richter/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-21T10:01:45.000Z",
-        "resumo": "Conheça também outras escalas utilizadas para medir fenômenos naturais.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2019/07/terremoto.png",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Centenas de buracos negros estão ajudando a revelar os segredos do Universo",
-        "link": "https://super.abril.com.br/ciencia/centenas-de-buracos-negros-estao-ajudando-a-revelar-os-segredos-do-universo/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-20T21:01:43.000Z",
-        "resumo": "A crescente detecção de ondas gravitacionais pode ser o caminho para várias questões ainda abertas sobre esses objetos cósmicos.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2025/09/1509-buracos-negros-layout_site.jpg",
+        "titulo": "Lideranças femininas conquistam espaço na extrema direita brasileira",
+        "link": "https://jornal.usp.br/radio-usp/liderancas-femininas-conquistam-espaco-na-extrema-direita-brasileira/",
+        "fonte": "Jornal da USP",
+        "publicado_em": "2026-12-18T16:06:15.000Z",
+        "resumo": "Publicado pela Editora Elefante, livro reúne pesquisas sobre a participação feminina na extrema direita e as relações entre conservadorismo, religião e hierarquias de gênero",
+        "imagem": "https://jornal.usp.br/wp-content/uploads/2020/04/Brasilia_-Congresso-Nacional_-Fto-Jorge-Maruta.jpg",
         "idioma": "pt"
       },
       {
@@ -465,11 +474,11 @@
         "resumo_original": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological…"
       },
       {
-        "titulo": "600 anos de pesquisa coletiva sobre felicidade apontam para um segredo surpreendentemente simples",
+        "titulo": "600 anos de pesquisa coletiva sobre felicidade apontam um segredo surpreendentemente simples",
         "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-11-30T12:25:06.000Z",
-        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relações pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Seus achados sugerem que…",
+        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relacionamentos pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Suas descobertas sugerem que…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "600 years of collective happiness research points to one surprisingly simple secret",
@@ -490,6 +499,15 @@
       }
     ],
     "saude": [
+      {
+        "titulo": "O futuro da oncologia passa pelo investimento em pesquisa – DrauzioCast #278",
+        "link": "https://drauziovarella.uol.com.br/podcasts/drauziocast/o-futuro-da-oncologia-passa-pelo-investimento-em-pesquisa/",
+        "fonte": "Drauzio Varella",
+        "publicado_em": "2026-12-21T21:31:00.000Z",
+        "resumo": "Melhorar tratamentos e torná-los mais confortáveis para o paciente exige pesquisa clínica, especialmente na oncologia. Saiba mais neste episódio do DrauzioCast. The post O futuro da oncologia passa pelo…",
+        "imagem": null,
+        "idioma": "pt"
+      },
       {
         "titulo": "Mitos e verdades sobre a mamografia",
         "link": "https://drauziovarella.uol.com.br/ambulatorio/exames/mitos-e-verdades-sobre-a-mamografia/",
@@ -522,7 +540,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-21T01:24:24.000Z",
-        "resumo": "Cientistas associaram três hábitos comuns de sono a danos cerebrais associados ao envelhecimento e a um risco aumentado de demência. Dormir muito pouco, cochilar frequentemente durante o dia e ter dificuldade em dormir…",
+        "resumo": "Cientistas associaram três hábitos comuns de sono a danos cerebrais associados ao envelhecimento e a um risco aumentado de demência. Dormir muito pouco, cochilar frequentemente durante o dia e lutar para dormir…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "These 3 common sleep habits may be quietly aging your brain",
@@ -548,6 +566,15 @@
         "idioma": "pt"
       },
       {
+        "titulo": "Implante para tratamento da toxoplasmose ocular conquista prêmio nacional de inovação",
+        "link": "https://jornal.usp.br/campus-ribeirao-preto/implante-para-tratamento-da-toxoplasmose-ocular-conquista-premio-nacional-de-inovacao/",
+        "fonte": "Jornal da USP",
+        "publicado_em": "2026-12-18T21:38:45.000Z",
+        "resumo": "Desenvolvida por pesquisadores da USP em Ribeirão Preto, em parceria com instituições mineiras, tecnologia venceu o Prêmio Finep de Inovação 2026 na categoria Complexo Econômico-Industrial da Saúde",
+        "imagem": "https://jornal.usp.br/wp-content/uploads/2026/12/20261219_00_premio_finep_inovacao.jpg",
+        "idioma": "pt"
+      },
+      {
         "titulo": "Trocando Ideia com Drauzio Varella e Fátima Bernardes",
         "link": "https://drauziovarella.uol.com.br/videos/trocando-ideia/trocando-ideia-com-drauzio-varella-e-fatima-bernardes/",
         "fonte": "Drauzio Varella",
@@ -557,12 +584,21 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Como o câncer pode afetar a fala, a voz e a deglutição",
-        "link": "https://drauziovarella.uol.com.br/oncologia/como-o-cancer-pode-afetar-a-fala-a-voz-e-a-degluticao/",
-        "fonte": "Drauzio Varella",
-        "publicado_em": "2026-12-18T19:00:29.000Z",
-        "resumo": "Tumores de cabeça e pescoço e seus tratamentos podem comprometer a fala, a voz, a mastigação e a capacidade de engolir. A fonoaudiologia atua na reabilitação dessas funções. The post Como o câncer pode afetar…",
-        "imagem": null,
+        "titulo": "Biossensor ultrassensível tem potencial para detectar vírus da Mpox",
+        "link": "https://jornal.usp.br/ciencias/biossensor-ultrassensivel-tem-potencial-para-detectar-virus-da-mpox/",
+        "fonte": "Jornal da USP",
+        "publicado_em": "2026-12-18T14:45:31.000Z",
+        "resumo": "Tecnologia reúne 45 sensores em um único chip e explora a capacitância quântica para detectar o vírus da Mpox de forma rápida e com baixa incidência de falsos positivos e negativos",
+        "imagem": "https://jornal.usp.br/wp-content/uploads/2024/11/20241122_mpox1-1024x538.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Gravidade das infecções respiratórias infantis eleva custos e riscos à saúde na América Latina",
+        "link": "https://jornal.usp.br/ciencias/gravidade-das-infeccoes-respiratorias-infantis-eleva-custos-e-riscos-a-saude-na-america-latina/",
+        "fonte": "Jornal da USP",
+        "publicado_em": "2026-12-18T13:54:33.000Z",
+        "resumo": "Estudo internacional acompanhou crianças hospitalizadas no Brasil, na Argentina e na Colômbia e identificou impactos associados à necessidade de internação em UTI",
+        "imagem": "https://jornal.usp.br/wp-content/uploads/2023/07/20230712_crianca-1024x538.jpg",
         "idioma": "pt"
       },
       {
@@ -572,33 +608,6 @@
         "publicado_em": "2026-12-17T11:58:56.000Z",
         "resumo": "Índices de risco poligênico somam todas mutações espalhadas pelo seu genoma para indicar seu risco de desenvolver uma determinada doença, mas ainda não está claro em que áreas da medicina devem ser utilizados",
         "imagem": "https://images.theconversation.com/files/776739/original/file-20261130-62-otc46.jpg?ixlib=rb-4.1.1&rect=306%2C0%2C1836%2C1224&q=45&auto=format&w=1050&h=700&fit=crop",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Câncer de próstata: além do diagnóstico, tratamento ainda é um desafio no Brasil",
-        "link": "https://theconversation.com/cancer-de-prostata-alem-do-diagnostico-tratamento-ainda-e-um-desafio-no-brasil-298198",
-        "fonte": "The Conversation Brasil",
-        "publicado_em": "2026-12-14T12:06:14.000Z",
-        "resumo": "Detectar mais não adianta se o sistema demora a tratar, e reduzir a espera é uma meta concreta que pode ser medida com as informações que já existem",
-        "imagem": "https://counter.theconversation.com/content/298198/count.gif",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Pressão 12 por 8 já é hipertensão? Conheça novas diretrizes",
-        "link": "https://revistapesquisa.fapesp.br/pressao-12-por-8-ja-e-hipertensao-conheca-novas-diretrizes/",
-        "fonte": "Pesquisa FAPESP",
-        "publicado_em": "2026-12-14T11:57:53.000Z",
-        "resumo": "Reclassificação brasileira reacende o debate sobre os parâmetros da doença",
-        "imagem": null,
-        "idioma": "pt"
-      },
-      {
-        "titulo": "O boletim Notícias FAPESP e os caminhos para uma quimioterapia menos agressiva",
-        "link": "https://revistapesquisa.fapesp.br/o-boletim-noticias-fapesp-e-os-caminhos-para-uma-quimioterapia-menos-agressiva/",
-        "fonte": "Pesquisa FAPESP",
-        "publicado_em": "2026-12-11T13:18:16.000Z",
-        "resumo": "O boletim Notícias FAPESP anunciou um caminho para uma quimioterapia menos agressiva",
-        "imagem": null,
         "idioma": "pt"
       }
     ],
@@ -689,18 +698,18 @@
   "fontes_ok": {
     "atualidades": 12,
     "podcasts": 12,
-    "super": 47,
+    "super": 48,
     "super_cultura": 8,
     "fapesp": 20,
-    "usp": "erro: connect EHOSTUNREACH 200.144.235.134:443",
+    "usp": 6,
     "conversation": 19,
     "drauzio": 30,
     "sciencedaily": 60,
     "mit": 10,
     "scmp_tech": 32,
-    "canaltech": 6,
-    "tecnoblog": 24,
-    "olhardigital": 4,
+    "canaltech": 8,
+    "tecnoblog": 19,
+    "olhardigital": 5,
     "agenciabrasil_cultura": 9,
     "traducao": "13/13"
   }
