@@ -1,141 +1,37 @@
 {
   "nome": "Intelecto News",
-  "atualizado_em": "2026-12-20T06:01:00-03:00",
-  "edicao": "2026-12-20",
+  "atualizado_em": "2026-12-21T06:01:00-03:00",
+  "edicao": "2026-12-21",
   "itens_urgentes": {},
   "capa": {
-    "categoria_nome": "Conflitos e crises em foco",
-    "titulo": "Ataques à ponte da Crimeia dominam a agenda internacional",
-    "subtitulo": "Enquanto o Ocidente destaca a ameaça russa ao transporte ucraniano, Moscou e aliados apontam para retaliações e outras tensões regionais",
-    "resumo": "A série de ataques à ponte que liga a Crimeia ao continente russo foi o tema mais recorrente entre as manchetes analisadas. A Rússia descreve os incidentes como agressões ucranianas que interrompem o tráfego ferroviário, enquanto veículos ocidentais enfatizam a vulnerabilidade da infraestrutura russa e a escalada do conflito. O RT relata um ataque com 200 mísseis e drones, o The Straits Times menciona um novo bombardeio, o Hindu publica duas versões que destacam a interrupção do tráfego de trens, o France 24 descreve o ataque como “zona de morte” e o Infobae repete a interrupção ferroviária. Em contraste, o New York Times, sem abordar a ponte, foca em protestos internos e acusações de espionagem, mostrando como a cobertura varia conforme o interesse editorial.\n\nOutro ponto de convergência foi a ameaça do ex‑presidente dos EUA de retirar tropas da Coreia do Sul, citada tanto pelo New York Times quanto pela RT, mas com ênfases distintas: o jornal americano enquadra a declaração como parte de uma política de redução de déficit comercial, enquanto a RT a apresenta como pressão sobre a aliança militar. A Straits Times não trouxe o tema, indicando que, entre as cinco primeiras manchetes, ele não recebeu destaque.\n\nTemas menos visíveis surgiram em poucos veículos. O ataque de drones Houthi a uma empresa de gás em Jeddah foi mencionado apenas pela Straits Times (duas vezes) e pelo CGTN, refletindo um foco regional do Oriente Médio. A ameaça de um surto de Ebola recebeu atenção do SMH e da Africanews, mas ficou ausente nos meios ocidentais maiores. Finalmente, a explosão em uma mina na Índia, que matou mais de 40 pessoas, apareceu exclusivamente no New York Times, indicando que questões de segurança laboral na Ásia ainda recebem cobertura limitada fora de alguns veículos de grande circulação.\n\nEssas divergências revelam como diferentes blocos midiáticos priorizam eventos conforme suas linhas editoriais e audiências. O leitor é convidado a comparar as narrativas, observar quais fatos são amplamente divulgados e quais permanecem à margem da grande imprensa.",
+    "categoria_nome": "Geopolítica",
+    "titulo": "Ataques ucranianos à ponte da Crimeia interrompem tráfego e aumentam tensão regional",
+    "subtitulo": "Coberturas ocidentais enfatizam a vulnerabilidade da infraestrutura russa, enquanto veículos alinhados a Moscou apontam para riscos de segurança energética",
+    "resumo": "Na manhã de hoje, diversas redações relataram novos ataques ucranianos contra a ponte que liga a península da Crimeia ao continente russo. O New York Times destacou que os ataques interromperam totalmente o transporte, enquanto o Moscow Times descreveu os golpes como \"interrupções no transporte\" que afetam a logística russa. O Sydney Morning Herald e a Deutsche Welle reforçaram a mesma narrativa, apontando para o impacto imediato no tráfego de veículos e navios. Em contraste, a imprensa russa (RT) não deu destaque a esse episódio, concentrando‑se em acusações de espionagem russa na Sérvia e em declarações sobre o Irã, o que evidencia um enquadramento que privilegia outras frentes de conflito. \n\nOutro ponto de convergência foi a cobertura de ataques dos rebeldes houthis contra portos sauditas e um oleoduto, relatada exclusivamente pela RT, que utilizou termos como \"reivindicam\" e \"aumentam tensões no Golfo\". Nenhum dos veículos ocidentais trouxe a história, revelando um foco editorial diferente. \n\nEventos climáticos também apareceram em destaque, porém de forma segmentada. O Guardian e a Al Jazeera relataram as mortes e os danos causados por chuvas intensas no Equador, vinculadas ao fenômeno El Niño, enquanto outras fontes não mencionaram a tragédia. Da mesma forma, casos de MERS na China foram citados pelo Guardian e pelo Hindu, mas ausentes em veículos focados em política externa ou segurança. \n\nTemas menos visíveis incluíram a preparação de segurança em Bangladesh antes de um possível retorno da primeira‑ministra Hasina, mencionada apenas pela France 24, e a discussão sobre a estratégia da OTAN para 2027, presente somente no Infobae. Essas lacunas ilustram como diferentes blocos midiáticos priorizam ou relegam assuntos conforme suas linhas editoriais. \n\nAo analisar a agenda de hoje, percebe‑se que a ponte da Crimeia funciona como ponto de convergência para narrativas de vulnerabilidade russa, enquanto outras crises – como a dos houthis ou as inundações equatorianas – permanecem confinadas a nichos específicos. O leitor é convidado a comparar esses enfoques e refletir sobre o que permanece fora do radar das grandes manchetes.",
     "fonte": "Intelecto News · Redação",
-    "publicado_em": "2026-12-20T06:01:00-03:00",
+    "publicado_em": "2026-12-21T06:01:00-03:00",
     "link": null,
     "imagem": null
   },
   "temas_principais": [
     {
       "tema": "Ataques à ponte da Crimeia",
-      "descricao": "Ucrânia lança múltiplos ataques à ponte que liga a Crimeia à Rússia, interrompendo o tráfego ferroviário.",
-      "divergencia_de_enquadramento": "RT descreve o ataque como ação ucraniana com mísseis e drones, enfatizando a agressão contra a infraestrutura russa; The Straits Times relata o bombardeio como novo ataque, focando na continuidade da violência; France 24 usa linguagem de zona de morte, sugerindo destruição massiva; Hindu destaca a interrupção do tráfego de trens, apontando consequências civis; Infobae repete a interrupção ferroviária sem adjetivação, mantendo tom factual.",
-      "impacto": "Interrupção do tráfego ferroviário que afeta o transporte de mercadorias e energia entre a Crimeia e o resto da Rússia.",
-      "n_veiculos": 5,
+      "descricao": "Ucrânia lança ataques que interrompem o tráfego na ponte que liga a Crimeia à Rússia continental.",
+      "divergencia_de_enquadramento": "Veículos ocidentais (NYT, SMH, DW) enfatizam a interrupção do transporte e o risco à infraestrutura russa; o Moscow Times descreve o fato como \"interrupções no transporte\" sem atribuir culpa direta; a imprensa russa (RT) não cobre o episódio, focando em outras questões de segurança.",
+      "impacto": "Afeta a logística e o fluxo de energia na região, aumentando a tensão entre Ucrânia e Rússia.",
+      "n_veiculos": 4,
       "n_analisados": 14,
       "fontes_que_cobriram": [
+        "new_york_times",
+        "mt",
+        "smh",
+        "dw"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "the_guardian",
         "rt",
-        "st",
-        "f24",
-        "hindu",
-        "infobae"
-      ],
-      "sem_manchete_sobre_o_tema": [
-        "new_york_times",
-        "the_guardian",
-        "scmp",
-        "mt",
-        "smh",
-        "dw",
-        "aj",
-        "afn",
-        "cgtn"
-      ],
-      "manchetes_por_veiculo": [
-        {
-          "slug": "rt",
-          "nome": "Russia Today",
-          "manchetes": [
-            {
-              "titulo": "Ucrânia ataca Ponte da Crimeia com 200 mísseis e drones",
-              "link": "https://rt-english.com/russia/650362-crimean-bridge-ukraine-drone/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
-            }
-          ]
-        },
-        {
-          "slug": "st",
-          "nome": "The Straits Times",
-          "manchetes": [
-            {
-              "titulo": "Ucrânia realiza novo ataque à ponte da Crimeia, Rússia",
-              "link": "https://www.straitstimes.com/world/europe/ukraine-stages-new-attack-on-crimea-bridge-russia"
-            }
-          ]
-        },
-        {
-          "slug": "f24",
-          "nome": "France 24",
-          "manchetes": [
-            {
-              "titulo": "Ucrânia lança novo ataque em ponte chave para a Crimeia, Rússia afirma",
-              "link": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says"
-            }
-          ]
-        },
-        {
-          "slug": "hindu",
-          "nome": "The Hindu",
-          "manchetes": [
-            {
-              "titulo": "Ucrânia ataca ponte de Crimeia contra a Rússia",
-              "link": "https://www.thehindu.com/news/international/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike/article71831963.ece"
-            },
-            {
-              "titulo": "Ucrânia lança novo ataque à ponte de Crimeia",
-              "link": "https://www.thehindu.com/news/international/ukraine-launches-fresh-attack-on-crimea-bridge-russia/article71837611.ece"
-            }
-          ]
-        },
-        {
-          "slug": "infobae",
-          "nome": "Infobae (América Latina)",
-          "manchetes": [
-            {
-              "titulo": "Ucrânia lança segundo bombardeio sobre ponte da Crimeia, interrompendo tráfego ferroviário",
-              "link": "https://www.infobae.com/america/mundo/2026/12/20/ucrania-lanzo-un-segundo-bombardeo-contra-el-puente-de-crimea-en-menos-de-tres-dias-suspendieron-el-trafico-ferroviario/"
-            }
-          ]
-        }
-      ],
-      "atencao": [
-        {
-          "fonte": "Wikipédia",
-          "artigo": "Ponte da Crimeia",
-          "artigo_original": "Crimean Bridge",
-          "data": "2026-12-19",
-          "visualizacoes_dia": 1613,
-          "media_dias_anteriores": 723,
-          "variacao_pct": 123,
-          "link": "https://pt.wikipedia.org/wiki/Ponte_da_Crimeia"
-        },
-        {
-          "fonte": "Wikipédia",
-          "artigo": "Guerra Russo-Ucraniana",
-          "artigo_original": "Russia-Ukraine conflict",
-          "data": "2026-12-19",
-          "visualizacoes_dia": 0,
-          "media_dias_anteriores": 0,
-          "variacao_pct": null,
-          "link": "https://pt.wikipedia.org/wiki/Guerra_Russo-Ucraniana"
-        }
-      ]
-    },
-    {
-      "tema": "Ameaça de retirada de tropas dos EUA na Coreia do Sul",
-      "descricao": "Donald Trump declara que a presença militar americana na Coreia do Sul pode ser reduzida.",
-      "divergencia_de_enquadramento": "NYT vincula a declaração ao debate sobre déficit comercial, sugerindo motivação econômica; RT apresenta a ameaça como pressão política sobre a aliança militar, usando tom de confronto.",
-      "impacto": "Possível reavaliação da presença estratégica dos EUA na região, afetando a segurança regional.",
-      "n_veiculos": 2,
-      "n_analisados": 14,
-      "fontes_que_cobriram": [
-        "new_york_times",
-        "rt"
-      ],
-      "sem_manchete_sobre_o_tema": [
-        "the_guardian",
         "scmp",
         "st",
-        "mt",
-        "smh",
-        "dw",
         "f24",
         "aj",
         "hindu",
@@ -149,160 +45,38 @@
           "nome": "The New York Times",
           "manchetes": [
             {
-              "titulo": "Polônia afirma que Rússia pagou adolescentes para vandalizar monumentos",
-              "link": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html"
+              "titulo": "Ucrânia lança novos ataques na ponte de Crimeia",
+              "link": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
             }
           ]
         },
         {
-          "slug": "rt",
-          "nome": "Russia Today",
+          "slug": "mt",
+          "nome": "The Moscow Times",
           "manchetes": [
             {
-              "titulo": "Trump ameaça retirar tropas dos EUA da Coreia do Sul",
-              "link": "https://rt-english.com/news/650358-trump-troops-south-korea/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
-            }
-          ]
-        }
-      ],
-      "atencao": [
-        {
-          "fonte": "Wikipédia",
-          "artigo": "Estados Unidos",
-          "artigo_original": "United States",
-          "data": "2026-12-19",
-          "visualizacoes_dia": 20743,
-          "media_dias_anteriores": 27850,
-          "variacao_pct": -26,
-          "link": "https://pt.wikipedia.org/wiki/Estados_Unidos"
-        },
-        {
-          "fonte": "Wikipédia",
-          "artigo": "Coreia do Sul",
-          "artigo_original": "South Korea",
-          "data": "2026-12-19",
-          "visualizacoes_dia": 4582,
-          "media_dias_anteriores": 5348,
-          "variacao_pct": -14,
-          "link": "https://pt.wikipedia.org/wiki/Coreia_do_Sul"
-        }
-      ]
-    },
-    {
-      "tema": "Ataque Houthi a empresa de gás em Jeddah",
-      "descricao": "Drone Houthi atinge instalação de gás na Arábia Saudita, gerando preocupação de segurança marítima.",
-      "divergencia_de_enquadramento": "Straits Times relata o incidente como parte de uma coalizão liderada pela Arábia Saudita contra os Houthi; CGTN destaca a ameaça dos Houthi a todos os portos sauditas, enfatizando a capacidade de retaliação.",
-      "n_veiculos": 2,
-      "n_analisados": 14,
-      "fontes_que_cobriram": [
-        "st",
-        "cgtn"
-      ],
-      "sem_manchete_sobre_o_tema": [
-        "new_york_times",
-        "the_guardian",
-        "rt",
-        "scmp",
-        "mt",
-        "smh",
-        "dw",
-        "f24",
-        "aj",
-        "hindu",
-        "afn",
-        "infobae"
-      ],
-      "manchetes_por_veiculo": [
-        {
-          "slug": "st",
-          "nome": "The Straits Times",
-          "manchetes": [
-            {
-              "titulo": "Coalisão liderada pela Arábia Saudita relata drone houthi atingindo empresa de gás em Jeddah",
-              "link": "https://www.straitstimes.com/world/middle-east/saudi-led-coalition-says-houthi-drone-struck-gas-company-in-jeddah"
-            },
-            {
-              "titulo": "Drone houthi atinge empresa de gás em Jeddah, acordo da coalizão liderada pela Arábia Saudita",
-              "link": "https://www.straitstimes.com/world/middle-east/houthi-drone-hits-jeddah-gas-firm-saudi-led-coalition-says"
+              "titulo": "Golpes ucranianos interrompem transporte na ponte da Crimeia",
+              "link": "https://www.themoscowtimes.com/2026/12/20/new-ukrainian-strikes-halt-transport-across-crimean-bridge-kyiv-says-a812579"
             }
           ]
         },
-        {
-          "slug": "cgtn",
-          "nome": "CGTN (China)",
-          "manchetes": [
-            {
-              "titulo": "Houthis ameaçam atacar todos os portos sauditas do Mar Vermelho em retaliação",
-              "link": "https://news.cgtn.com/news/2026-12-20/Houthis-threaten-to-target-all-Saudi-Red-Sea-ports-in-retaliation-1T1flj9NRQI/p.html"
-            }
-          ]
-        }
-      ],
-      "atencao": [
-        {
-          "fonte": "Wikipédia",
-          "artigo": "Hutis",
-          "artigo_original": "Houthi movement",
-          "data": "2026-12-19",
-          "visualizacoes_dia": 72,
-          "media_dias_anteriores": 84,
-          "variacao_pct": -14,
-          "link": "https://pt.wikipedia.org/wiki/Hutis"
-        },
-        {
-          "fonte": "Wikipédia",
-          "artigo": "Arábia Saudita",
-          "artigo_original": "Saudi Arabia",
-          "data": "2026-12-19",
-          "visualizacoes_dia": 4174,
-          "media_dias_anteriores": 4907,
-          "variacao_pct": -15,
-          "link": "https://pt.wikipedia.org/wiki/Ar%C3%A1bia_Saudita"
-        }
-      ]
-    },
-    {
-      "tema": "Surto de Ebola na África",
-      "descricao": "Alerta da OMS sobre risco de epidemia de Ebola ligado a violência e insegurança.",
-      "divergencia_de_enquadramento": "SMH menciona a proximidade do vírus a megacidades como ameaça iminente; Africanews relaciona o surto ao aumento de guerras e crises humanitárias, apontando causas estruturais.",
-      "n_veiculos": 2,
-      "n_analisados": 14,
-      "fontes_que_cobriram": [
-        "smh",
-        "afn"
-      ],
-      "sem_manchete_sobre_o_tema": [
-        "new_york_times",
-        "the_guardian",
-        "rt",
-        "scmp",
-        "st",
-        "mt",
-        "dw",
-        "f24",
-        "aj",
-        "hindu",
-        "infobae",
-        "cgtn"
-      ],
-      "manchetes_por_veiculo": [
         {
           "slug": "smh",
           "nome": "The Sydney Morning Herald (SMH)",
           "manchetes": [
             {
-              "titulo": "Ebola se aproxima de megacidade, ameaça iminente",
-              "link": "https://www.smh.com.au/world/africa/ebola-inches-towards-a-megacity-and-a-nightmare-looms-20261219-p61njc.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+              "titulo": "Ucrânia interrompe transporte na ponte de Crimeia",
+              "link": "https://www.smh.com.au/world/europe/ukraine-strikes-halt-all-transport-across-crimean-bridge-kyiv-says-20261221-p61nuw.html?ref=rss&utm_medium=rss&utm_source=rss_world"
             }
           ]
         },
         {
-          "slug": "afn",
-          "nome": "Africanews",
+          "slug": "dw",
+          "nome": "Deutsche Welle",
           "manchetes": [
             {
-              "titulo": "Violência e insegurança impulsionam surto de Ebola, alerta chefe da OMS",
-              "link": "http://www.africanews.com/2026/12/20/violence-and-insecurity-driving-ebola-outbreak-who-chief-warns/"
+              "titulo": "Ucrânia afirma que ataques recentes na ponte de Crimeia cortaram totalmente o transporte",
+              "link": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-xml-mrss"
             }
           ]
         }
@@ -310,25 +84,173 @@
       "atencao": [
         {
           "fonte": "Wikipédia",
-          "artigo": "Doença por vírus Ébola",
-          "artigo_original": "Ebola virus disease",
+          "artigo": "Ponte da Crimeia",
+          "artigo_original": "Crimean Bridge",
           "data": "2026-12-19",
-          "visualizacoes_dia": 93,
-          "media_dias_anteriores": 77,
-          "variacao_pct": 21,
-          "link": "https://pt.wikipedia.org/wiki/Doen%C3%A7a_por_v%C3%ADrus_%C3%89bola"
+          "visualizacoes_dia": 1613,
+          "media_dias_anteriores": 751,
+          "variacao_pct": 115,
+          "link": "https://pt.wikipedia.org/wiki/Ponte_da_Crimeia"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Relações entre Rússia e Ucrânia",
+          "artigo_original": "Russia–Ukraine relations",
+          "data": "2026-12-19",
+          "visualizacoes_dia": 129,
+          "media_dias_anteriores": 158,
+          "variacao_pct": -18,
+          "link": "https://pt.wikipedia.org/wiki/Rela%C3%A7%C3%B5es_entre_R%C3%BAssia_e_Ucr%C3%A2nia"
+        }
+      ]
+    },
+    {
+      "tema": "Inundações no Equador",
+      "descricao": "Chuvas intensas associadas ao El Niño provocam alagamentos e mortes no Equador.",
+      "divergencia_de_enquadramento": "O Guardian relata o número de mortos e danos extensos; Al Jazeera destaca o aumento do número de vítimas, reforçando a gravidade humanitária.",
+      "n_veiculos": 2,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "the_guardian",
+        "aj"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "the_guardian",
+          "nome": "The Guardian",
+          "manchetes": [
+            {
+              "titulo": "Ao menos 12 mortos no Equador após chuvas catastróficas alimentadas por El Niño",
+              "link": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Número de mortos aumenta para 19 em inundações no Equador ligadas ao El Niño",
+              "link": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "El Niño-Oscilação do Sul",
+          "artigo_original": "El Niño",
+          "data": "2026-12-19",
+          "visualizacoes_dia": 236,
+          "media_dias_anteriores": 392,
+          "variacao_pct": -40,
+          "link": "https://pt.wikipedia.org/wiki/El_Ni%C3%B1o-Oscila%C3%A7%C3%A3o_do_Sul"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Equador",
+          "artigo_original": "Equador",
+          "data": "2026-12-19",
+          "visualizacoes_dia": 2,
+          "media_dias_anteriores": 3,
+          "variacao_pct": -33,
+          "link": "https://pt.wikipedia.org/wiki/Equador"
+        }
+      ]
+    },
+    {
+      "tema": "Casos de MERS na China",
+      "descricao": "China confirma primeiros casos de MERS desde 2015, incluindo uma morte.",
+      "divergencia_de_enquadramento": "O Guardian apresenta a confirmação como um alerta de saúde pública; o Hindu enfatiza a notificação à OMS e a fatalidade.",
+      "n_veiculos": 2,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "the_guardian",
+        "hindu"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "the_guardian",
+          "nome": "The Guardian",
+          "manchetes": [
+            {
+              "titulo": "China confirma primeiros casos de vírus MERS desde 2015, incluindo uma morte",
+              "link": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death"
+            }
+          ]
+        },
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "China informa OMS sobre primeiros casos de MERS desde 2015, incluindo óbito",
+              "link": "https://www.thehindu.com/news/international/china-tells-who-of-first-mers-cases-since-2015-including-death/article71840161.ece"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Síndrome respiratória do Médio Oriente",
+          "artigo_original": "Middle East respiratory syndrome",
+          "data": "2026-12-19",
+          "visualizacoes_dia": 24,
+          "media_dias_anteriores": 19,
+          "variacao_pct": 26,
+          "link": "https://pt.wikipedia.org/wiki/S%C3%ADndrome_respirat%C3%B3ria_do_M%C3%A9dio_Oriente"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "China",
+          "artigo_original": "China",
+          "data": "2026-12-19",
+          "visualizacoes_dia": 10201,
+          "media_dias_anteriores": 11609,
+          "variacao_pct": -12,
+          "link": "https://pt.wikipedia.org/wiki/China"
         }
       ]
     }
   ],
   "temas_subcobertos": [
     {
-      "tema": "Crise humanitária no Sudão",
-      "por_que_importa": "A guerra no Sudão continua sendo a maior crise humanitária do mundo, mas aparece apenas em uma manchete de Deutsche Welle, indicando baixa visibilidade nos demais veículos.",
+      "tema": "Segurança em Bangladesh antes do retorno de Hasina",
+      "por_que_importa": "A medida reflete instabilidade política e riscos de violência em um país estratégico para a região sul‑asiática, mas recebeu cobertura limitada.",
       "n_veiculos": 1,
       "n_analisados": 14,
       "fontes_que_cobriram": [
-        "dw"
+        "f24"
       ],
       "sem_manchete_sobre_o_tema": [
         "new_york_times",
@@ -338,7 +260,7 @@
         "st",
         "mt",
         "smh",
-        "f24",
+        "dw",
         "aj",
         "hindu",
         "afn",
@@ -347,12 +269,12 @@
       ],
       "manchetes_por_veiculo": [
         {
-          "slug": "dw",
-          "nome": "Deutsche Welle",
+          "slug": "f24",
+          "nome": "France 24",
           "manchetes": [
             {
-              "titulo": "Sudão: guerra continua sendo maior crise humanitária do mundo",
-              "link": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-all-1573-xml-mrss"
+              "titulo": "Bangladesh aperta segurança antes de possível retorno de Hasina após confrontos mortais",
+              "link": "https://www.france24.com/en/asia-pacific/20261221-bangladesh-tightens-security-ahead-of-hasina-s-possible-return-after-deadly-clashes-kill-9"
             }
           ]
         }
@@ -427,24 +349,24 @@
   "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 14 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
   "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
   "uso_tokens": {
-    "total": 21477,
-    "editor": 6812,
+    "total": 20679,
+    "editor": 6819,
     "por_fonte": {
-      "new_york_times": 902,
-      "the_guardian": 853,
-      "rt": 1141,
-      "scmp": 954,
-      "st": 998,
-      "mt": 859,
-      "smh": 1342,
-      "dw": 911,
-      "f24": 923,
-      "aj": 983,
-      "hindu": 894,
-      "afn": 776,
-      "infobae": 1061,
-      "cgtn": 808,
-      "brasil": 1260
+      "new_york_times": 825,
+      "the_guardian": 769,
+      "rt": 920,
+      "scmp": 864,
+      "st": 844,
+      "mt": 800,
+      "smh": 897,
+      "dw": 935,
+      "f24": 860,
+      "aj": 982,
+      "hindu": 976,
+      "afn": 928,
+      "infobae": 1237,
+      "cgtn": 799,
+      "brasil": 1224
     }
   }
 }
