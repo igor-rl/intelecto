@@ -1,0 +1,372 @@
+{
+  "nome": "Intelecto News",
+  "atualizado_em": "2026-12-21T06:01:00-03:00",
+  "edicao": "2026-12-21",
+  "itens_urgentes": {},
+  "capa": {
+    "categoria_nome": "Geopolítica",
+    "titulo": "Ataques ucranianos à ponte da Crimeia interrompem tráfego e aumentam tensão regional",
+    "subtitulo": "Coberturas ocidentais enfatizam a vulnerabilidade da infraestrutura russa, enquanto veículos alinhados a Moscou apontam para riscos de segurança energética",
+    "resumo": "Na manhã de hoje, diversas redações relataram novos ataques ucranianos contra a ponte que liga a península da Crimeia ao continente russo. O New York Times destacou que os ataques interromperam totalmente o transporte, enquanto o Moscow Times descreveu os golpes como \"interrupções no transporte\" que afetam a logística russa. O Sydney Morning Herald e a Deutsche Welle reforçaram a mesma narrativa, apontando para o impacto imediato no tráfego de veículos e navios. Em contraste, a imprensa russa (RT) não deu destaque a esse episódio, concentrando‑se em acusações de espionagem russa na Sérvia e em declarações sobre o Irã, o que evidencia um enquadramento que privilegia outras frentes de conflito. \n\nOutro ponto de convergência foi a cobertura de ataques dos rebeldes houthis contra portos sauditas e um oleoduto, relatada exclusivamente pela RT, que utilizou termos como \"reivindicam\" e \"aumentam tensões no Golfo\". Nenhum dos veículos ocidentais trouxe a história, revelando um foco editorial diferente. \n\nEventos climáticos também apareceram em destaque, porém de forma segmentada. O Guardian e a Al Jazeera relataram as mortes e os danos causados por chuvas intensas no Equador, vinculadas ao fenômeno El Niño, enquanto outras fontes não mencionaram a tragédia. Da mesma forma, casos de MERS na China foram citados pelo Guardian e pelo Hindu, mas ausentes em veículos focados em política externa ou segurança. \n\nTemas menos visíveis incluíram a preparação de segurança em Bangladesh antes de um possível retorno da primeira‑ministra Hasina, mencionada apenas pela France 24, e a discussão sobre a estratégia da OTAN para 2027, presente somente no Infobae. Essas lacunas ilustram como diferentes blocos midiáticos priorizam ou relegam assuntos conforme suas linhas editoriais. \n\nAo analisar a agenda de hoje, percebe‑se que a ponte da Crimeia funciona como ponto de convergência para narrativas de vulnerabilidade russa, enquanto outras crises – como a dos houthis ou as inundações equatorianas – permanecem confinadas a nichos específicos. O leitor é convidado a comparar esses enfoques e refletir sobre o que permanece fora do radar das grandes manchetes.",
+    "fonte": "Intelecto News · Redação",
+    "publicado_em": "2026-12-21T06:01:00-03:00",
+    "link": null,
+    "imagem": null
+  },
+  "temas_principais": [
+    {
+      "tema": "Ataques à ponte da Crimeia",
+      "descricao": "Ucrânia lança ataques que interrompem o tráfego na ponte que liga a Crimeia à Rússia continental.",
+      "divergencia_de_enquadramento": "Veículos ocidentais (NYT, SMH, DW) enfatizam a interrupção do transporte e o risco à infraestrutura russa; o Moscow Times descreve o fato como \"interrupções no transporte\" sem atribuir culpa direta; a imprensa russa (RT) não cobre o episódio, focando em outras questões de segurança.",
+      "impacto": "Afeta a logística e o fluxo de energia na região, aumentando a tensão entre Ucrânia e Rússia.",
+      "n_veiculos": 4,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "mt",
+        "smh",
+        "dw"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Ucrânia lança novos ataques na ponte de Crimeia",
+              "link": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+            }
+          ]
+        },
+        {
+          "slug": "mt",
+          "nome": "The Moscow Times",
+          "manchetes": [
+            {
+              "titulo": "Golpes ucranianos interrompem transporte na ponte da Crimeia",
+              "link": "https://www.themoscowtimes.com/2026/12/20/new-ukrainian-strikes-halt-transport-across-crimean-bridge-kyiv-says-a812579"
+            }
+          ]
+        },
+        {
+          "slug": "smh",
+          "nome": "The Sydney Morning Herald (SMH)",
+          "manchetes": [
+            {
+              "titulo": "Ucrânia interrompe transporte na ponte de Crimeia",
+              "link": "https://www.smh.com.au/world/europe/ukraine-strikes-halt-all-transport-across-crimean-bridge-kyiv-says-20261221-p61nuw.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            }
+          ]
+        },
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "Ucrânia afirma que ataques recentes na ponte de Crimeia cortaram totalmente o transporte",
+              "link": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Ponte da Crimeia",
+          "artigo_original": "Crimean Bridge",
+          "data": "2026-12-19",
+          "visualizacoes_dia": 1613,
+          "media_dias_anteriores": 751,
+          "variacao_pct": 115,
+          "link": "https://pt.wikipedia.org/wiki/Ponte_da_Crimeia"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Relações entre Rússia e Ucrânia",
+          "artigo_original": "Russia–Ukraine relations",
+          "data": "2026-12-19",
+          "visualizacoes_dia": 129,
+          "media_dias_anteriores": 158,
+          "variacao_pct": -18,
+          "link": "https://pt.wikipedia.org/wiki/Rela%C3%A7%C3%B5es_entre_R%C3%BAssia_e_Ucr%C3%A2nia"
+        }
+      ]
+    },
+    {
+      "tema": "Inundações no Equador",
+      "descricao": "Chuvas intensas associadas ao El Niño provocam alagamentos e mortes no Equador.",
+      "divergencia_de_enquadramento": "O Guardian relata o número de mortos e danos extensos; Al Jazeera destaca o aumento do número de vítimas, reforçando a gravidade humanitária.",
+      "n_veiculos": 2,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "the_guardian",
+        "aj"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "the_guardian",
+          "nome": "The Guardian",
+          "manchetes": [
+            {
+              "titulo": "Ao menos 12 mortos no Equador após chuvas catastróficas alimentadas por El Niño",
+              "link": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Número de mortos aumenta para 19 em inundações no Equador ligadas ao El Niño",
+              "link": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "El Niño-Oscilação do Sul",
+          "artigo_original": "El Niño",
+          "data": "2026-12-19",
+          "visualizacoes_dia": 236,
+          "media_dias_anteriores": 392,
+          "variacao_pct": -40,
+          "link": "https://pt.wikipedia.org/wiki/El_Ni%C3%B1o-Oscila%C3%A7%C3%A3o_do_Sul"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Equador",
+          "artigo_original": "Equador",
+          "data": "2026-12-19",
+          "visualizacoes_dia": 2,
+          "media_dias_anteriores": 3,
+          "variacao_pct": -33,
+          "link": "https://pt.wikipedia.org/wiki/Equador"
+        }
+      ]
+    },
+    {
+      "tema": "Casos de MERS na China",
+      "descricao": "China confirma primeiros casos de MERS desde 2015, incluindo uma morte.",
+      "divergencia_de_enquadramento": "O Guardian apresenta a confirmação como um alerta de saúde pública; o Hindu enfatiza a notificação à OMS e a fatalidade.",
+      "n_veiculos": 2,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "the_guardian",
+        "hindu"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "the_guardian",
+          "nome": "The Guardian",
+          "manchetes": [
+            {
+              "titulo": "China confirma primeiros casos de vírus MERS desde 2015, incluindo uma morte",
+              "link": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death"
+            }
+          ]
+        },
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "China informa OMS sobre primeiros casos de MERS desde 2015, incluindo óbito",
+              "link": "https://www.thehindu.com/news/international/china-tells-who-of-first-mers-cases-since-2015-including-death/article71840161.ece"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Síndrome respiratória do Médio Oriente",
+          "artigo_original": "Middle East respiratory syndrome",
+          "data": "2026-12-19",
+          "visualizacoes_dia": 24,
+          "media_dias_anteriores": 19,
+          "variacao_pct": 26,
+          "link": "https://pt.wikipedia.org/wiki/S%C3%ADndrome_respirat%C3%B3ria_do_M%C3%A9dio_Oriente"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "China",
+          "artigo_original": "China",
+          "data": "2026-12-19",
+          "visualizacoes_dia": 10201,
+          "media_dias_anteriores": 11609,
+          "variacao_pct": -12,
+          "link": "https://pt.wikipedia.org/wiki/China"
+        }
+      ]
+    }
+  ],
+  "temas_subcobertos": [
+    {
+      "tema": "Segurança em Bangladesh antes do retorno de Hasina",
+      "por_que_importa": "A medida reflete instabilidade política e riscos de violência em um país estratégico para a região sul‑asiática, mas recebeu cobertura limitada.",
+      "n_veiculos": 1,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "f24"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Bangladesh aperta segurança antes de possível retorno de Hasina após confrontos mortais",
+              "link": "https://www.france24.com/en/asia-pacific/20261221-bangladesh-tightens-security-ahead-of-hasina-s-possible-return-after-deadly-clashes-kill-9"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    }
+  ],
+  "fontes": [
+    {
+      "slug": "new_york_times",
+      "nome": "The New York Times"
+    },
+    {
+      "slug": "the_guardian",
+      "nome": "The Guardian"
+    },
+    {
+      "slug": "rt",
+      "nome": "Russia Today"
+    },
+    {
+      "slug": "scmp",
+      "nome": "South China Morning Post"
+    },
+    {
+      "slug": "st",
+      "nome": "The Straits Times"
+    },
+    {
+      "slug": "mt",
+      "nome": "The Moscow Times"
+    },
+    {
+      "slug": "smh",
+      "nome": "The Sydney Morning Herald (SMH)"
+    },
+    {
+      "slug": "dw",
+      "nome": "Deutsche Welle"
+    },
+    {
+      "slug": "f24",
+      "nome": "France 24"
+    },
+    {
+      "slug": "aj",
+      "nome": "Al Jazeera"
+    },
+    {
+      "slug": "hindu",
+      "nome": "The Hindu"
+    },
+    {
+      "slug": "afn",
+      "nome": "Africanews"
+    },
+    {
+      "slug": "infobae",
+      "nome": "Infobae (América Latina)"
+    },
+    {
+      "slug": "cgtn",
+      "nome": "CGTN (China)"
+    }
+  ],
+  "fontes_brasil": [
+    {
+      "slug": "brasil",
+      "nome": "Brasil"
+    }
+  ],
+  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 14 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
+  "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
+  "uso_tokens": {
+    "total": 20679,
+    "editor": 6819,
+    "por_fonte": {
+      "new_york_times": 825,
+      "the_guardian": 769,
+      "rt": 920,
+      "scmp": 864,
+      "st": 844,
+      "mt": 800,
+      "smh": 897,
+      "dw": 935,
+      "f24": 860,
+      "aj": 982,
+      "hindu": 976,
+      "afn": 928,
+      "infobae": 1237,
+      "cgtn": 799,
+      "brasil": 1224
+    }
+  }
+}
