@@ -1,6 +1,6 @@
 {
-  "edicao": "2026-12-20",
-  "gerado_em": "2026-12-20T23:25:18.017Z",
+  "edicao": "2026-12-21",
+  "gerado_em": "2026-12-21T03:25:15.637Z",
   "grupos": {
     "entender": [
       {
@@ -198,6 +198,15 @@
     ],
     "tecnologia": [
       {
+        "titulo": "Apple vai aplicar marca d’água em fotos editadas com IA",
+        "link": "https://olhardigital.com.br/2026/12/20/pro/apple-vai-aplicar-marca-dagua-em-fotos-editadas-com-ia/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-21T00:28:58.000Z",
+        "resumo": "Recurso do Google DeepMind começou a ser aplicado no iOS 27.2 e pode ser checado gratuitamente.",
+        "imagem": null,
+        "idioma": "pt"
+      },
+      {
         "titulo": "16º voo da Starship é adiado após problema técnico",
         "link": "https://olhardigital.com.br/2026/12/20/ciencia-e-espaco/16o-voo-da-starship-e-adiado-apos-problema-tecnico/",
         "fonte": "Olhar Digital",
@@ -216,15 +225,6 @@
         "idioma": "pt"
       },
       {
-        "titulo": "IA da OpenAI pode ter resolvido mais um problema do Prêmio do Milênio na matemática",
-        "link": "https://olhardigital.com.br/2026/12/20/pro/ia-da-openai-pode-ter-resolvido-mais-um-problema-do-premio-do-milenio-na-matematica/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-20T19:57:03.000Z",
-        "resumo": "A conjectura de Birch e Swinnerton-Dyer está em aberto há cerca de 60 anos, mas a suposta solução ainda precisa passar por verificação independente.",
-        "imagem": null,
-        "idioma": "pt"
-      },
-      {
         "titulo": "Claude Duet vs. ChatGPT Dots: qual agente pessoal de IA é melhor?",
         "link": "https://canaltech.com.br/inteligencia-artificial/claude-duet-vs-chatgpt-dots-qual-agente-pessoal-ia-e-melhor/",
         "fonte": "Canaltech",
@@ -238,12 +238,12 @@
         "link": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-20T17:31:13.000Z",
-        "resumo": "No domingo, o Senado dos EUA aprovou três projetos de lei destinados a reforçar o controle sobre exportações de chips para a China, em meio ao escândalo da Nvidia, arriscando retaliação de Pequim e um novo conflito sobre terras raras…",
+        "resumo": "No domingo, o Senado dos EUA aprovou três projetos de lei destinados a reforçar o controle sobre exportações de chips para a China, em meio ao escândalo da Nvidia, com risco de retaliação de Pequim e renovado conflito sobre minerais raros…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/a055ebe1-0f4c-41ac-a6bc-38405ef4f761_ed5fccce.jpg?itok=JqPZr4Gq&v=1797787790",
         "idioma": "pt",
         "titulo_original": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
         "traduzido": true,
-        "resumo_original": "The US Senate on Sunday passed three bills aimed at tightening control over chip exports to China in the wake of the brewing Nvidia scandal, risking a backlash from Beijing and renewed conflict over rare earth…"
+        "resumo_original": "The US Senate on Sunday passed three bills aimed at tightening control over chip exports to China in the wake of the brewing Nvidia scandal, risking a backlash from Beijing and renewed conflict over rare…"
       },
       {
         "titulo": "O que é neuralese e como funciona o raciocínio interno das IAs",
@@ -696,7 +696,7 @@
   "fontes_ok": {
     "atualidades": 12,
     "podcasts": 12,
-    "super": 47,
+    "super": 46,
     "super_cultura": 5,
     "fapesp": 20,
     "usp": 6,
