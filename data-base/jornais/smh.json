@@ -1,32 +1,48 @@
 {
   "slug": "smh",
   "nome": "The Sydney Morning Herald (SMH)",
-  "edicao": "2026-12-20",
-  "gerado_em": "2026-12-20T09:01:03.059Z",
+  "edicao": "2026-12-21",
+  "gerado_em": "2026-12-21T09:01:02.960Z",
   "artigos": [
     {
-      "id": "smh-2026-12-20-06-01",
+      "id": "smh-2026-12-21-06-01",
+      "titulo": "Ucrânia interrompe transporte na ponte de Crimeia",
+      "resumo": "Ataques de drones e mísseis paralisam tráfego na ponte Kerch, aumentando tensão na região",
+      "imagem": "https://static.ffx.io/images/$zoom_1.1031%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_715/t_crop_custom/q_86%2Cf_auto/45e764baf8c7c5b54df010478fd2d401cd8e3720b0f2282ff0a5338f73f429fa",
+      "link": "https://www.smh.com.au/world/europe/ukraine-strikes-halt-all-transport-across-crimean-bridge-kyiv-says-20261221-p61nuw.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+      "publicado_em": "2026-12-20T21:15:41.000Z"
+    },
+    {
+      "id": "smh-2026-12-21-06-02",
       "titulo": "F-16 romeno derruba drone russo no Mar Negro",
-      "resumo": "Rússia acusada de ataques a drones; F-16 romeno neutraliza ameaça aérea",
+      "resumo": "Operação de defesa aérea romena neutraliza ameaça de drone russo, reforçando segurança regional",
       "imagem": "https://static.ffx.io/images/$zoom_0.7909%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_109/t_crop_custom/q_86%2Cf_auto/599d4fc23787200eb635ead630e669aac2443a71",
       "link": "https://www.smh.com.au/world/europe/romanian-f-16-shoots-down-russian-drone-over-black-sea-20261220-p61ns6.html?ref=rss&utm_medium=rss&utm_source=rss_world",
       "publicado_em": "2026-12-20T01:11:36.000Z"
     },
     {
-      "id": "smh-2026-12-20-06-02",
-      "titulo": "Espiões russos suspeitos de explosões em fábrica sérvia",
-      "resumo": "Investigações apontam sabotagem russa em fábrica sérvia, potencial impacto geopolítico",
+      "id": "smh-2026-12-21-06-03",
+      "titulo": "Espionagem russa suspeita de explosões na fábrica sérvia",
+      "resumo": "Inteligência dos EUA aponta agentes russos como responsáveis por incidentes industriais na Sérvia",
       "imagem": "https://static.ffx.io/images/$zoom_0.3306%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_109/t_crop_custom/q_86%2Cf_auto/886674865970ba6b5f6824b02484fabf1f34edbb",
       "link": "https://www.smh.com.au/world/europe/russian-spies-likely-culprits-of-serbian-factory-explosions-us-intelligence-20261220-p61nrq.html?ref=rss&utm_medium=rss&utm_source=rss_world",
       "publicado_em": "2026-12-19T23:40:50.000Z"
     },
     {
-      "id": "smh-2026-12-20-06-03",
-      "titulo": "Ebola se aproxima de megacidade, ameaça iminente",
-      "resumo": "Ebola avança para megacidade, criando cenário de crise sanitária e humanitária",
-      "imagem": "https://static.ffx.io/images/$zoom_0.32090909090909087%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/29868edde858e57cb02be193c69c5d638c166c06",
-      "link": "https://www.smh.com.au/world/africa/ebola-inches-towards-a-megacity-and-a-nightmare-looms-20261219-p61njc.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-      "publicado_em": "2026-12-18T18:30:00.000Z"
+      "id": "smh-2026-12-21-06-04",
+      "titulo": "Livreiros de Hong Kong enfrentam batalha para manter lojas abertas após buscas policiais",
+      "resumo": "",
+      "imagem": "https://static.ffx.io/images/$zoom_0.332%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_563%2C$y_331/t_crop_custom/q_86%2Cf_auto/42a2c9590e6f740b1d2fd4231ffc340e4cc23d2653b29239a5478c68d2f1e159",
+      "link": "https://www.smh.com.au/world/asia/after-police-raids-hong-kong-s-booksellers-face-uphill-battle-to-keep-doors-open-20261221-p61myl.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+      "publicado_em": "2026-12-21T04:49:48.000Z"
+    },
+    {
+      "id": "smh-2026-12-21-06-05",
+      "titulo": "JD Vance enfrenta protestos de jovens republicanos",
+      "resumo": "",
+      "imagem": "https://static.ffx.io/images/$zoom_0.2523%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_218%2C$y_0/t_crop_custom/q_86%2Cf_auto/a99fad45306af7ea7299633e6af8795923a97e25",
+      "link": "https://www.smh.com.au/world/north-america/jd-vance-heckled-and-booed-as-young-republicans-vent-fury-20261220-p61nrh.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+      "publicado_em": "2026-12-20T03:32:23.000Z"
     }
   ]
 }
