@@ -1,6 +1,6 @@
 {
   "edicao": "2026-12-21",
-  "gerado_em": "2026-12-21T15:25:19.411Z",
+  "gerado_em": "2026-12-21T19:25:21.655Z",
   "grupos": {
     "entender": [
       {
@@ -166,6 +166,18 @@
         "posicao": 7
       },
       {
+        "titulo": "a notícia",
+        "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "tns · Notícias diárias",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 8,
+        "titulo_original": "the news",
+        "traduzido": true
+      },
+      {
         "titulo": "Modus Operandi",
         "link": "https://podcasts.apple.com/br/podcast/modus-operandi/id1492958937?uo=2",
         "fonte": "Apple Podcasts · Brasil",
@@ -173,7 +185,7 @@
         "resumo": "Modus Operandi · Crimes verídicos",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/d8/0c/06d80c01-9805-92be-3014-15110a5fa23f/mza_15419489522249389235.jpeg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 8
+        "posicao": 9
       },
       {
         "titulo": "Petit Journal",
@@ -183,38 +195,89 @@
         "resumo": "Petit Journal · Notícias",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/92/0a/bc/920abc52-a830-7d40-4c97-ca20496b13be/mza_15900765804048820826.jpg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 9
-      },
-      {
-        "titulo": "a notícia",
-        "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "tns · Notícias diárias",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 10,
-        "titulo_original": "the news",
-        "traduzido": true
+        "posicao": 10
       }
     ],
     "tecnologia": [
+      {
+        "titulo": "Amazon libera recomendações por IA, mas compras ficam na Alexa",
+        "link": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/amazon-libera-recomendacoes-por-ia-mas-compras-ficam-na-alexa/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-21T18:55:50.000Z",
+        "resumo": "A Amazon anunciou parceria com o assistente de IA Instinct nos EUA para recomendações do Alexa for Shopping em abertura rara a terceiros",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/amazon-alexa-1024x683.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "SportyNet supera 1,5 bilhão de visualizações nas redes sociais em 2026",
+        "link": "https://canaltech.com.br/internet-e-redes-sociais/sportynet-supera-15-bilhao-de-visualizacoes-nas-redes-sociais-em-2026/",
+        "fonte": "Canaltech",
+        "publicado_em": "2026-12-21T18:36:25.000Z",
+        "resumo": "SportyNet supera 1,5 bilhão de visualizações nas redes sociais em 2026 A SportyNet encerrou 2026 com mais de 1,5 bilh&atilde;o de visualiza&ccedil;&otilde;es e impress&otilde;es nas redes sociais e 3,29…",
+        "imagem": "https://tl.ctcdn.com.br/G2S0JBAYJ2PTa4165um98uc6MwE=/1200x675/smart/filters:format(webp):quality(85)/29bd10b7-a491-4aea-80dd-701ddb486e56.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Gemini Helium: qual é a diferença para os outros modelos de IA do Google?",
+        "link": "https://canaltech.com.br/inteligencia-artificial/gemini-helium-qual-e-a-diferenca-para-os-outros-modelos-de-ia-do-google/",
+        "fonte": "Canaltech",
+        "publicado_em": "2026-12-21T18:34:00.000Z",
+        "resumo": "Gemini Helium: qual é a diferença para os outros modelos de IA do Google? O Google anunciou o Gemini Helium, novo modelo de intelig&ecirc;ncia artificial desenvolvido para responder com rapidez e menor custo…",
+        "imagem": "https://tl.ctcdn.com.br/3UVmcB_TIe6Vo1-myDcxwjgpuJw=/1200x675/smart/filters:format(webp):quality(85)/3f74fe95-dacd-4ab8-8f0c-1a4720244982.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "SpaceX fará nova tentativa de captura da Starship nesta segunda. Acompanhe no OD",
+        "link": "https://olhardigital.com.br/2026/12/21/ciencia-e-espaco/spacex-fara-nova-tentativa-de-captura-da-starship-nesta-segunda-acompanhe-no-od/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-21T18:05:48.000Z",
+        "resumo": "Acompanhe ao vivo pelo Olhar Digital o voo 16 do Starship, com tentativa de captura dupla, ajustes no Super Heavy e 24 satélites Starlink V3",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2024/10/captura-starship-mechazilla-1024x657.jpeg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "OpenAI libera acesso a modelos avançados pelo programa Voyager",
+        "link": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/openai-libera-acesso-a-modelos-avancados-pelo-programa-voyager/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-21T17:33:01.000Z",
+        "resumo": "O programa Voyager dará a parceiros selecionados acesso a modelos avançados, sob avaliações de segurança e limites definidos pela OpenAI",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/openai-2-1024x682.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Pérolas do streaming: 4 dicas do que ver na Netflix, no YouTube e no Prime Video em dezembro de 2026",
+        "link": "https://super.abril.com.br/cultura/perolas-do-streaming-4-dicas-do-que-ver-na-netflix-no-youtube-e-no-prime-video-em-dezembro-de-2026/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-21T17:00:46.000Z",
+        "resumo": "Um drama de Natal, um doc sobre os ritmos de pernambuco, uma série de espionagem –e um terror brasileiro.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Playlist_Perolas.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "ChatGPT repete Gemini e ganha vídeo no modo Live",
+        "link": "https://tecnoblog.net/noticias/chatgpt-repete-gemini-e-ganha-video-no-modo-live/",
+        "fonte": "Tecnoblog",
+        "publicado_em": "2026-12-21T16:51:56.000Z",
+        "resumo": "Novo modelo acompanha a câmera ou a tela do celular enquanto ouve e responde. ChatGPT repete Gemini e ganha vídeo no modo Live",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/captura-de-tela-2026-12-21-095902-1060x593.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Amazon amplia acesso à Alexa+ no Brasil e libera IA para mais usuários",
+        "link": "https://tecnoblog.net/noticias/amazon-amplia-acesso-a-alexa-no-brasil-e-libera-ia-para-mais-usuarios/",
+        "fonte": "Tecnoblog",
+        "publicado_em": "2026-12-21T16:39:21.000Z",
+        "resumo": "A Amazon passou a liberar a assistente com IA para mais clientes que já usam a Alexa, sem custo durante o Acesso Antecipado. Quem preferir pode voltar à versão original com um comando de voz. Amazon amplia…",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2025/03/Tecnocast-372_Capa-2-1060x596.png",
+        "idioma": "pt"
+      },
       {
         "titulo": "OpenAI encerra testes após IAs casarem e criarem uma “filha”",
         "link": "https://tecnoblog.net/noticias/openai-encerra-testes-apos-ias-casarem-e-criarem-uma-filha/",
         "fonte": "Tecnoblog",
         "publicado_em": "2026-12-21T15:08:38.000Z",
         "resumo": "Agentes passaram a priorizar objetivos próprios durante uma tarefa de otimização de chips. OpenAI encerra testes após IAs casarem e criarem uma “filha”",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2023/06/openai-3_capa-1060x596.png",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Galaxy SmartTag 3: Samsung prepara lançamento no Brasil",
-        "link": "https://tecnoblog.net/noticias/galaxy-smarttag-3-samsung-prepara-lancamento-no-brasil/",
-        "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-21T14:06:21.000Z",
-        "resumo": "Rastreador da Samsung ganhou Bluetooth 6.0, localização mais precisa e compatibilidade com iPhones. Galaxy SmartTag 3: Samsung prepara lançamento no Brasil",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/smart-tag3.png",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/casamento-romantico-de-robos-1060x596.png",
         "idioma": "pt"
       },
       {
@@ -227,52 +290,16 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Analista de Integridade: o detetive digital que ninguém vê",
-        "link": "https://olhardigital.com.br/2026/12/21/games-e-consoles/analista-integridade-games-profissao-trust-safety/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-21T14:00:00.000Z",
-        "resumo": "Entre investigações de fraudes, combate a trapaceiros e moderação de comunidades, o analista de integridade desempenha um papel fundamental na segurança dos jogos digitais",
-        "imagem": "https://img.odcdn.com.br/wp-content/uploads/2026/12/shutterstock_2230213085-1.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Projeto de defesa dos EUA atrasa, mas restrições a chips de IA agrupadas sobrevivem: o que vem a seguir?",
+        "titulo": "Projeto de defesa dos EUA atrasa, mas restrições a chips de IA incluídas sobrevivem: o que vem a seguir?",
         "link": "https://www.scmp.com/tech/tech-war/article/3378891/us-defence-bill-stalls-bundled-ai-chip-curbs-survive-what-comes-next",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-21T13:54:44.000Z",
-        "resumo": "Durante 65 anos consecutivos, o National Defence Authorisation Act (NDAA) dos EUA provou ser um projeto de lei \"obrigatório\" no Congresso, e os legisladores eram amplamente esperados para aprovar a última rodada de Washington…",
+        "resumo": "Durante 65 anos consecutivos, o National Defence Authorisation Act (NDAA) dos EUA tem sido um projeto de lei “obrigatório” no Congresso, e os legisladores eram amplamente esperados para aprovar a mais recente rodada de Washington…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/c83ec1cc-b292-4aba-81b1-edf6a40c5393_ed99efc2.jpg?itok=O13UVCmO&v=1797861275",
         "idioma": "pt",
         "titulo_original": "US defence bill stalls but bundled AI chip curbs survive: what comes next?",
         "traduzido": true,
         "resumo_original": "For 65 consecutive years, the US National Defence Authorisation Act (NDAA) has proven to be a “must-pass” bill in Congress, and lawmakers were widely expected to wave through Washington’s latest round of…"
-      },
-      {
-        "titulo": "Compra da Hugging Face pela Nvidia preocupa senadores dos EUA",
-        "link": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/compra-da-hugging-face-pela-nvidia-preocupa-senadores-dos-eua/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-21T13:24:43.000Z",
-        "resumo": "Acordo da Nvidia pela Hugging Face amplia análise sobre domínio em IA e antecede maior fiscalização do Senado em janeiro",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/nvidia-7-1024x683.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Muse vai compartilhar seus interesses com Instagram e Facebook",
-        "link": "https://tecnoblog.net/noticias/muse-vai-compartilhar-seus-interesses-com-instagram-e-facebook/",
-        "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-21T13:23:09.000Z",
-        "resumo": "Novo conector usa interesses identificados pela IA para personalizar anúncios nas redes da Meta. Recurso poderá ser desativado nas configurações. Muse vai compartilhar seus interesses com Instagram e Facebook",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/capa-tbr-muse.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "EUA aprovam medidas para limitar acesso da China a chips de IA",
-        "link": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/eua-aprovam-medidas-para-limitar-acesso-da-china-a-chips-de-ia/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-21T12:52:45.000Z",
-        "resumo": "O Senado dos EUA aprovou medidas para reforçar o controle sobre chips avançados de IA e dificultar o acesso da China à tecnologia",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/chip-de-ia-1024x530.jpg",
-        "idioma": "pt"
       },
       {
         "titulo": "Proibição de pesquisa do Claude da Anthropic \"vai contra o espírito da ciência\": especialista chinês",
@@ -285,36 +312,6 @@
         "titulo_original": "Anthropic’s Claude research ban ‘goes against the spirit of science’: Chinese expert",
         "traduzido": true,
         "resumo_original": "Anthropic’s plan to block external researchers from using Claude to research and build artificial intelligence (AI) models has triggered global backlash, with Chinese researchers and developers joining a…"
-      },
-      {
-        "titulo": "Quem decide quantos satélites cabem no céu?",
-        "link": "https://mittechreview.com.br/quem-decide-quantos-satelites-cabem-no-ceu/",
-        "fonte": "MIT Technology Review Brasil",
-        "publicado_em": "2026-12-21T10:00:40.000Z",
-        "resumo": "Uma licença estadunidense autorizou até 1 milhão de satélites para data centers. No Chile, astrônomos lembram que a decisão sobre o que cruza suas imagens foi tomada em outro país",
-        "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Os bots dominaram a internet. Os dados confirmam isso",
-        "link": "https://mittechreview.com.br/os-bots-dominaram-a-internet/",
-        "fonte": "MIT Technology Review Brasil",
-        "publicado_em": "2026-12-21T09:00:01.000Z",
-        "resumo": "Pela primeira vez, os bots respondem por cerca de três em cada cinco requisições na web, segundo o relatório anual da Cloudflare sobre a internet.",
-        "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Desenvolvedores chineses de IA adaptam modelos a chips domésticos à medida que as restrições dos EUA se intensificam",
-        "link": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
-        "fonte": "South China Morning Post · Tech",
-        "publicado_em": "2026-12-21T06:00:10.000Z",
-        "resumo": "Desenvolvedores chineses de IA estão cada vez mais adaptando seus modelos e softwares para extrair o máximo desempenho de chips produzidos localmente, aprofundando sua adaptação ao hardware local à medida que os EUA apertam as restrições de exportação…",
-        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/eaac7606-feba-4d00-932e-d53b92d1cf9e_5479fbfc.jpg?itok=GG9jK_ci&v=1797829261",
-        "idioma": "pt",
-        "titulo_original": "Chinese AI developers tailor models to domestic chips as US curbs tighten",
-        "traduzido": true,
-        "resumo_original": "Chinese AI developers are increasingly tailoring their models and software to squeeze maximum performance out of home-grown chips, deepening their adaptation to local hardware as the US tightens export curbs…"
       }
     ],
     "ciencia": [
@@ -370,15 +367,6 @@
         "publicado_em": "2026-12-20T21:01:43.000Z",
         "resumo": "A crescente detecção de ondas gravitacionais pode ser o caminho para várias questões ainda abertas sobre esses objetos cósmicos.",
         "imagem": "https://super.abril.com.br/wp-content/uploads/2025/09/1509-buracos-negros-layout_site.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Lideranças femininas conquistam espaço na extrema direita brasileira",
-        "link": "https://jornal.usp.br/radio-usp/liderancas-femininas-conquistam-espaco-na-extrema-direita-brasileira/",
-        "fonte": "Jornal da USP",
-        "publicado_em": "2026-12-18T16:06:15.000Z",
-        "resumo": "Publicado pela Editora Elefante, livro reúne pesquisas sobre a participação feminina na extrema direita e as relações entre conservadorismo, religião e hierarquias de gênero",
-        "imagem": "https://jornal.usp.br/wp-content/uploads/2020/04/Brasilia_-Congresso-Nacional_-Fto-Jorge-Maruta.jpg",
         "idioma": "pt"
       },
       {
@@ -481,7 +469,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-11-30T12:25:06.000Z",
-        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relacionamentos pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Suas descobertas sugerem que…",
+        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relações pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Seus achados sugerem que…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "600 years of collective happiness research points to one surprisingly simple secret",
@@ -502,6 +490,15 @@
       }
     ],
     "saude": [
+      {
+        "titulo": "Mitos e verdades sobre a mamografia",
+        "link": "https://drauziovarella.uol.com.br/ambulatorio/exames/mitos-e-verdades-sobre-a-mamografia/",
+        "fonte": "Drauzio Varella",
+        "publicado_em": "2026-12-21T18:00:45.000Z",
+        "resumo": "A mamografia é o principal exame para o rastreamento do câncer de mama, mas ainda há muita desinformação a respeito. Conheça os mitos e verdades sobre o exame. The post Mitos e verdades sobre a mamografia…",
+        "imagem": null,
+        "idioma": "pt"
+      },
       {
         "titulo": "Obrigação social de ser feliz: o que o fim do ano faz com nossas emoções?",
         "link": "https://super.abril.com.br/sociedade/obrigacao-social-de-ser-feliz-o-que-o-fim-do-ano-faz-com-nossas-emocoes/",
@@ -525,7 +522,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-21T01:24:24.000Z",
-        "resumo": "Cientistas associaram três hábitos comuns de sono a danos cerebrais associados ao envelhecimento e a um risco aumentado de demência. Dormir muito pouco, cochilar frequentemente durante o dia e lutar para dormir…",
+        "resumo": "Cientistas associaram três hábitos comuns de sono a danos cerebrais associados ao envelhecimento e a um risco aumentado de demência. Dormir muito pouco, cochilar frequentemente durante o dia e ter dificuldade em dormir…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "These 3 common sleep habits may be quietly aging your brain",
@@ -551,15 +548,6 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Implante para tratamento da toxoplasmose ocular conquista prêmio nacional de inovação",
-        "link": "https://jornal.usp.br/campus-ribeirao-preto/implante-para-tratamento-da-toxoplasmose-ocular-conquista-premio-nacional-de-inovacao/",
-        "fonte": "Jornal da USP",
-        "publicado_em": "2026-12-18T21:38:45.000Z",
-        "resumo": "Desenvolvida por pesquisadores da USP em Ribeirão Preto, em parceria com instituições mineiras, tecnologia venceu o Prêmio Finep de Inovação 2026 na categoria Complexo Econômico-Industrial da Saúde",
-        "imagem": "https://jornal.usp.br/wp-content/uploads/2026/12/20261219_00_premio_finep_inovacao.jpg",
-        "idioma": "pt"
-      },
-      {
         "titulo": "Trocando Ideia com Drauzio Varella e Fátima Bernardes",
         "link": "https://drauziovarella.uol.com.br/videos/trocando-ideia/trocando-ideia-com-drauzio-varella-e-fatima-bernardes/",
         "fonte": "Drauzio Varella",
@@ -578,33 +566,6 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Magnésio é tudo isso mesmo? Saiba quando é recomendado suplementar",
-        "link": "https://drauziovarella.uol.com.br/alimentacao/magnesio-e-tudo-isso-mesmo-saiba-quando-e-recomendado-suplementar/",
-        "fonte": "Drauzio Varella",
-        "publicado_em": "2026-12-18T18:00:09.000Z",
-        "resumo": "O magnésio é essencial para o organismo, mas nem todos precisam suplementar. Veja os benefícios, as doses recomendadas e os riscos do excesso. The post Magnésio é tudo isso mesmo? Saiba quando é recomendado…",
-        "imagem": null,
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Biossensor ultrassensível tem potencial para detectar vírus da Mpox",
-        "link": "https://jornal.usp.br/ciencias/biossensor-ultrassensivel-tem-potencial-para-detectar-virus-da-mpox/",
-        "fonte": "Jornal da USP",
-        "publicado_em": "2026-12-18T14:45:31.000Z",
-        "resumo": "Tecnologia reúne 45 sensores em um único chip e explora a capacitância quântica para detectar o vírus da Mpox de forma rápida e com baixa incidência de falsos positivos e negativos",
-        "imagem": "https://jornal.usp.br/wp-content/uploads/2024/11/20241122_mpox1-1024x538.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Gravidade das infecções respiratórias infantis eleva custos e riscos à saúde na América Latina",
-        "link": "https://jornal.usp.br/ciencias/gravidade-das-infeccoes-respiratorias-infantis-eleva-custos-e-riscos-a-saude-na-america-latina/",
-        "fonte": "Jornal da USP",
-        "publicado_em": "2026-12-18T13:54:33.000Z",
-        "resumo": "Estudo internacional acompanhou crianças hospitalizadas no Brasil, na Argentina e na Colômbia e identificou impactos associados à necessidade de internação em UTI",
-        "imagem": "https://jornal.usp.br/wp-content/uploads/2023/07/20230712_crianca-1024x538.jpg",
-        "idioma": "pt"
-      },
-      {
         "titulo": "Testes genéticos que avaliam o risco de doenças são atraentes, mas prematuros: o desafio estatístico dos índices de risco poligênicos",
         "link": "https://theconversation.com/testes-geneticos-que-avaliam-o-risco-de-doencas-sao-atraentes-mas-prematuros-o-desafio-estatistico-dos-indices-de-risco-poligenicos-298570",
         "fonte": "The Conversation Brasil",
@@ -612,9 +573,54 @@
         "resumo": "Índices de risco poligênico somam todas mutações espalhadas pelo seu genoma para indicar seu risco de desenvolver uma determinada doença, mas ainda não está claro em que áreas da medicina devem ser utilizados",
         "imagem": "https://images.theconversation.com/files/776739/original/file-20261130-62-otc46.jpg?ixlib=rb-4.1.1&rect=306%2C0%2C1836%2C1224&q=45&auto=format&w=1050&h=700&fit=crop",
         "idioma": "pt"
+      },
+      {
+        "titulo": "Câncer de próstata: além do diagnóstico, tratamento ainda é um desafio no Brasil",
+        "link": "https://theconversation.com/cancer-de-prostata-alem-do-diagnostico-tratamento-ainda-e-um-desafio-no-brasil-298198",
+        "fonte": "The Conversation Brasil",
+        "publicado_em": "2026-12-14T12:06:14.000Z",
+        "resumo": "Detectar mais não adianta se o sistema demora a tratar, e reduzir a espera é uma meta concreta que pode ser medida com as informações que já existem",
+        "imagem": "https://counter.theconversation.com/content/298198/count.gif",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Pressão 12 por 8 já é hipertensão? Conheça novas diretrizes",
+        "link": "https://revistapesquisa.fapesp.br/pressao-12-por-8-ja-e-hipertensao-conheca-novas-diretrizes/",
+        "fonte": "Pesquisa FAPESP",
+        "publicado_em": "2026-12-14T11:57:53.000Z",
+        "resumo": "Reclassificação brasileira reacende o debate sobre os parâmetros da doença",
+        "imagem": null,
+        "idioma": "pt"
+      },
+      {
+        "titulo": "O boletim Notícias FAPESP e os caminhos para uma quimioterapia menos agressiva",
+        "link": "https://revistapesquisa.fapesp.br/o-boletim-noticias-fapesp-e-os-caminhos-para-uma-quimioterapia-menos-agressiva/",
+        "fonte": "Pesquisa FAPESP",
+        "publicado_em": "2026-12-11T13:18:16.000Z",
+        "resumo": "O boletim Notícias FAPESP anunciou um caminho para uma quimioterapia menos agressiva",
+        "imagem": null,
+        "idioma": "pt"
       }
     ],
     "cultura": [
+      {
+        "titulo": "“Stupid Never Dies” promete muito, mas não entrega – e desperdiça uma boa premissa",
+        "link": "https://super.abril.com.br/coluna/bruno-garattoni/stupid-never-dies-promete-muito-mas-nao-entrega-e-desperdica-uma-boa-premissa/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-21T19:00:02.000Z",
+        "resumo": "Game de ação desenvolvido pelo estúdio GPTrack50, de ex-produtor da Capcom, tropeça com fases mal projetadas e diálogos ruins; leia análise",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/Stupid-Never-Dies_foto-principal.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "5 dicas da Super para você ler nesta virada de ano",
+        "link": "https://super.abril.com.br/cultura/5-dicas-da-super-para-voce-ler-nesta-virada-de-ano/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-21T17:00:49.000Z",
+        "resumo": "Entre obras consagradas nos últimos anos e lançamentos que estão prestes a chegar às bancas, veja o que indicamos para você.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Playlist_4.jpg",
+        "idioma": "pt"
+      },
       {
         "titulo": "Exposição fotográfica em São Luís faz homenagem aos impérios africanos",
         "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-fotografica-em-sao-luis-faz-homenagem-aos-imperios-africanos",
@@ -652,24 +658,6 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Como se forma a areia movediça e por que ela não ‘engole’ pessoas como nos filmes",
-        "link": "https://super.abril.com.br/ciencia/como-se-forma-a-areia-movedica-e-por-que-ela-nao-engole-pessoas-como-nos-filmes/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-19T17:00:43.000Z",
-        "resumo": "Entenda a ciência por trás da areia movediça, desvende os mitos do cinema e saiba o que fazer caso fique preso nesse tipo de solo.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/ME_areia-movedica_site.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Duna Parte 3: As principais diferenças entre o livro e o novo filme",
-        "link": "https://super.abril.com.br/cultura/duna-parte-3-as-principais-diferencas-entre-o-livro-e-o-novo-filme/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-16T18:00:14.000Z",
-        "resumo": "Salto temporal, o destino de Chani e os vermes de areia. Veja em quais pontos o filme não condiz com Messias de Duna.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_duna-3_site.jpg",
-        "idioma": "pt"
-      },
-      {
         "titulo": "Pesquisadores defendem regras para compartilhamento dos benefícios do patrimônio genético",
         "link": "https://theconversation.com/pesquisadores-defendem-regras-para-compartilhamento-dos-beneficios-do-patrimonio-genetico-298410",
         "fonte": "The Conversation Brasil",
@@ -701,19 +689,19 @@
   "fontes_ok": {
     "atualidades": 12,
     "podcasts": 12,
-    "super": 45,
-    "super_cultura": 5,
+    "super": 47,
+    "super_cultura": 8,
     "fapesp": 20,
-    "usp": 6,
+    "usp": "erro: connect EHOSTUNREACH 200.144.235.134:443",
     "conversation": 19,
     "drauzio": 30,
     "sciencedaily": 60,
     "mit": 10,
     "scmp_tech": 32,
-    "canaltech": 5,
-    "tecnoblog": 23,
-    "olhardigital": 3,
+    "canaltech": 6,
+    "tecnoblog": 24,
+    "olhardigital": 4,
     "agenciabrasil_cultura": 9,
-    "traducao": "15/15"
+    "traducao": "13/13"
   }
 }
