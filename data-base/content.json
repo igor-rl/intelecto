@@ -1,38 +1,112 @@
 {
   "nome": "Intelecto News",
-  "atualizado_em": "2026-12-21T06:01:00-03:00",
-  "edicao": "2026-12-21",
+  "atualizado_em": "2026-12-22T03:48:00-03:00",
+  "edicao": "2026-12-22",
   "itens_urgentes": {},
   "capa": {
-    "categoria_nome": "Geopolítica",
-    "titulo": "Ataques ucranianos à ponte da Crimeia interrompem tráfego e aumentam tensão regional",
-    "subtitulo": "Coberturas ocidentais enfatizam a vulnerabilidade da infraestrutura russa, enquanto veículos alinhados a Moscou apontam para riscos de segurança energética",
-    "resumo": "Na manhã de hoje, diversas redações relataram novos ataques ucranianos contra a ponte que liga a península da Crimeia ao continente russo. O New York Times destacou que os ataques interromperam totalmente o transporte, enquanto o Moscow Times descreveu os golpes como \"interrupções no transporte\" que afetam a logística russa. O Sydney Morning Herald e a Deutsche Welle reforçaram a mesma narrativa, apontando para o impacto imediato no tráfego de veículos e navios. Em contraste, a imprensa russa (RT) não deu destaque a esse episódio, concentrando‑se em acusações de espionagem russa na Sérvia e em declarações sobre o Irã, o que evidencia um enquadramento que privilegia outras frentes de conflito. \n\nOutro ponto de convergência foi a cobertura de ataques dos rebeldes houthis contra portos sauditas e um oleoduto, relatada exclusivamente pela RT, que utilizou termos como \"reivindicam\" e \"aumentam tensões no Golfo\". Nenhum dos veículos ocidentais trouxe a história, revelando um foco editorial diferente. \n\nEventos climáticos também apareceram em destaque, porém de forma segmentada. O Guardian e a Al Jazeera relataram as mortes e os danos causados por chuvas intensas no Equador, vinculadas ao fenômeno El Niño, enquanto outras fontes não mencionaram a tragédia. Da mesma forma, casos de MERS na China foram citados pelo Guardian e pelo Hindu, mas ausentes em veículos focados em política externa ou segurança. \n\nTemas menos visíveis incluíram a preparação de segurança em Bangladesh antes de um possível retorno da primeira‑ministra Hasina, mencionada apenas pela France 24, e a discussão sobre a estratégia da OTAN para 2027, presente somente no Infobae. Essas lacunas ilustram como diferentes blocos midiáticos priorizam ou relegam assuntos conforme suas linhas editoriais. \n\nAo analisar a agenda de hoje, percebe‑se que a ponte da Crimeia funciona como ponto de convergência para narrativas de vulnerabilidade russa, enquanto outras crises – como a dos houthis ou as inundações equatorianas – permanecem confinadas a nichos específicos. O leitor é convidado a comparar esses enfoques e refletir sobre o que permanece fora do radar das grandes manchetes.",
+    "categoria_nome": "Geopolítica e sanções",
+    "titulo": "Iran intensifica pressões regionais enquanto ocidentais reforçam sanções e defesas",
+    "subtitulo": "Enquanto veículos ocidentais destacam a resposta dos EUA a Irã, meios russos e chineses enfatizam ameaças de bloqueio naval e retaliações regionais",
+    "resumo": "O dia foi marcado por uma série de manchetes que colocam o Irã no centro de tensões regionais e de políticas de sanções. O New York Times relata que Teerã estaria sequestrando receitas petrolíferas para financiar seu aparato militar, apresentando o país como agressor econômico. Em contraste, a CGTN destaca uma ameaça iraniana de romper um bloqueio naval, sugerindo uma postura de resistência contra pressões externas, enquanto a Infobae cobre a reação do Kuwait, que ativou defesas aéreas após um ataque iraniano a um sistema antimisil, reforçando a narrativa de um Irã cada vez mais confrontacional. Essa cobertura divergente evidencia como diferentes blocos de imprensa enquadram o mesmo ator: o Ocidente enfatiza a violação de normas internacionais e a necessidade de respostas defensivas, enquanto a mídia pró‑Pequim sublinha a legitimidade de ações iranianas frente a bloqueios percebidos.\n\nParalelamente, a imprensa ocidental concentra atenção em iniciativas dos Estados Unidos que reforçam sua postura de contenção. O Straits Times anuncia a primeira reunião presencial entre Trump e o primeiro‑ministro israelense Eisenkot, com Irã e Gaza na agenda, e relata a aprovação de uma tarifa de 100% sobre carvão anthracite dos EUA, sinalizando uso de medidas econômicas como ferramenta de pressão. O mesmo veículo relata exercícios militares perto de Guantánamo Bay, enquanto o SMH destaca a tomada dos EUA sobre a economia cubana, indicando uma estratégia de pressão múltipla. Essas manchetes mostram um foco ocidental em ações de poder econômico e militar dos EUA.\n\nEm contraste, temas humanitários recebem pouca atenção nos veículos ocidentais principais. Apenas o The Guardian relata o deslocamento de refugiados etíopes no Quênia, e a Africanews traz à tona a luta de cozinhas comunitárias no Sudão diante da crise de fome, mas não há cobertura desses assuntos nos meios americanos ou europeus listados. Essa disparidade evidencia um ponto cego na agenda da grande imprensa ocidental, que privilegia conflitos geopolíticos e sanções em detrimento de crises humanitárias locais.\n\nA variedade de enquadramentos demonstra como a mesma realidade pode ser narrada de formas distintas, dependendo da linha editorial. O leitor é convidado a comparar as diferentes perspectivas – da denúncia de financiamento de guerra ao relato de resistência a bloqueios – e a refletir sobre quais temas recebem destaque ou ficam à margem nas coberturas diárias.",
     "fonte": "Intelecto News · Redação",
-    "publicado_em": "2026-12-21T06:01:00-03:00",
+    "publicado_em": "2026-12-22T03:48:00-03:00",
     "link": null,
     "imagem": null
   },
   "temas_principais": [
     {
-      "tema": "Ataques à ponte da Crimeia",
-      "descricao": "Ucrânia lança ataques que interrompem o tráfego na ponte que liga a Crimeia à Rússia continental.",
-      "divergencia_de_enquadramento": "Veículos ocidentais (NYT, SMH, DW) enfatizam a interrupção do transporte e o risco à infraestrutura russa; o Moscow Times descreve o fato como \"interrupções no transporte\" sem atribuir culpa direta; a imprensa russa (RT) não cobre o episódio, focando em outras questões de segurança.",
-      "impacto": "Afeta a logística e o fluxo de energia na região, aumentando a tensão entre Ucrânia e Rússia.",
-      "n_veiculos": 4,
-      "n_analisados": 14,
+      "tema": "Iran e sanções regionais",
+      "descricao": "Irã é acusado de sequestrar receitas petrolíferas e de ameaçar bloqueios navais, gerando respostas defensivas de países vizinhos.",
+      "divergencia_de_enquadramento": "O New York Times apresenta Irã como agressor que financia guerra, enquanto a CGTN enfatiza a ameaça de romper bloqueio naval como reação a pressões externas, e a Infobae relata a reação defensiva do Kuwait, focando na segurança regional.",
+      "impacto": "Sanções econômicas e ativação de defesas aéreas regionais são citadas nas manchetes.",
+      "n_veiculos": 3,
+      "n_analisados": 11,
       "fontes_que_cobriram": [
         "new_york_times",
-        "mt",
-        "smh",
-        "dw"
+        "cgtn",
+        "infobae"
       ],
       "sem_manchete_sobre_o_tema": [
         "the_guardian",
         "rt",
-        "scmp",
         "st",
+        "smh",
         "f24",
+        "aj",
+        "hindu",
+        "afn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Irã sequestra riqueza petrolífera para financiar máquina de guerra",
+              "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html"
+            }
+          ]
+        },
+        {
+          "slug": "cgtn",
+          "nome": "CGTN (China)",
+          "manchetes": [
+            {
+              "titulo": "Diplomacia: Irã ameaça romper bloqueio naval",
+              "link": "https://news.cgtn.com/news/2026-12-22/Iran-vows-to-break-US-naval-blockade-in-Strait-of-Hormuz-1T4G2X9sQUg/p.html"
+            }
+          ]
+        },
+        {
+          "slug": "infobae",
+          "nome": "Infobae (América Latina)",
+          "manchetes": [
+            {
+              "titulo": "Kuwait ativa defesas aéreas após ataque iraniano a sistema antimisil",
+              "link": "https://www.infobae.com/america/mundo/2026/12/22/kuwait-activo-sus-defensas-aereas-ante-amenazas-de-misiles-y-drones-tras-un-ataque-de-iran-contra-un-sistema-antimisiles-de-eeuu/"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Irã",
+          "artigo_original": "Iran",
+          "data": "2026-12-21",
+          "visualizacoes_dia": 6167,
+          "media_dias_anteriores": 5704,
+          "variacao_pct": 8,
+          "link": "https://pt.wikipedia.org/wiki/Ir%C3%A3"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Sanção",
+          "artigo_original": "Sanctions",
+          "data": "2026-12-21",
+          "visualizacoes_dia": 2,
+          "media_dias_anteriores": 3,
+          "variacao_pct": -33,
+          "link": "https://pt.wikipedia.org/wiki/San%C3%A7%C3%A3o"
+        }
+      ]
+    },
+    {
+      "tema": "Política externa dos EUA",
+      "descricao": "Estados Unidos adotam medidas econômicas e militares para conter adversários e reforçar alianças.",
+      "divergencia_de_enquadramento": "O Straits Times destaca encontros diplomáticos e tarifas de carvão como demonstração de pressão econômica; o SMH foca na tomada da economia cubana; a France 24 relata leis de exportação de chips para a China, mostrando uma agenda de contenção tecnológica.",
+      "impacto": "Tarifas sobre carvão, venda de helicópteros e restrições de tecnologia são mencionadas como instrumentos de política externa.",
+      "n_veiculos": 3,
+      "n_analisados": 11,
+      "fontes_que_cobriram": [
+        "st",
+        "smh",
+        "f24"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
         "aj",
         "hindu",
         "afn",
@@ -41,22 +115,20 @@
       ],
       "manchetes_por_veiculo": [
         {
-          "slug": "new_york_times",
-          "nome": "The New York Times",
+          "slug": "st",
+          "nome": "The Straits Times",
           "manchetes": [
             {
-              "titulo": "Ucrânia lança novos ataques na ponte de Crimeia",
-              "link": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
-            }
-          ]
-        },
-        {
-          "slug": "mt",
-          "nome": "The Moscow Times",
-          "manchetes": [
+              "titulo": "Trump e Eisenkot se encontrarão pela primeira vez, com Irã e Gaza na agenda",
+              "link": "https://www.straitstimes.com/world/middle-east/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda"
+            },
             {
-              "titulo": "Golpes ucranianos interrompem transporte na ponte da Crimeia",
-              "link": "https://www.themoscowtimes.com/2026/12/20/new-ukrainian-strikes-halt-transport-across-crimean-bridge-kyiv-says-a812579"
+              "titulo": "Trump anuncia tarifa de 100% sobre importação de carvão anthracite dos EUA",
+              "link": "https://www.straitstimes.com/world/united-states/trump-announces-100-tariff-on-us-anthracite-coal-imports-on-national-security-grounds"
+            },
+            {
+              "titulo": "Exército dos EUA realiza exercícios perto de Guantánamo Bay, tensão aumenta",
+              "link": "https://www.straitstimes.com/world/us-military-holds-drills-near-guantanamo-bay-in-cuba-as-tension-rises"
             }
           ]
         },
@@ -65,18 +137,18 @@
           "nome": "The Sydney Morning Herald (SMH)",
           "manchetes": [
             {
-              "titulo": "Ucrânia interrompe transporte na ponte de Crimeia",
-              "link": "https://www.smh.com.au/world/europe/ukraine-strikes-halt-all-transport-across-crimean-bridge-kyiv-says-20261221-p61nuw.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+              "titulo": "A tomada dos EUA na economia cubana já começou",
+              "link": "https://www.smh.com.au/world/north-america/the-us-takeover-of-cuba-s-economy-has-already-begun-20261222-p61o24.html?ref=rss&utm_medium=rss&utm_source=rss_world"
             }
           ]
         },
         {
-          "slug": "dw",
-          "nome": "Deutsche Welle",
+          "slug": "f24",
+          "nome": "France 24",
           "manchetes": [
             {
-              "titulo": "Ucrânia afirma que ataques recentes na ponte de Crimeia cortaram totalmente o transporte",
-              "link": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-xml-mrss"
+              "titulo": "Leis de exportação de chips de IA para China aprovadas nos EUA",
+              "link": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china"
             }
           ]
         }
@@ -84,47 +156,44 @@
       "atencao": [
         {
           "fonte": "Wikipédia",
-          "artigo": "Ponte da Crimeia",
-          "artigo_original": "Crimean Bridge",
-          "data": "2026-12-19",
-          "visualizacoes_dia": 1613,
-          "media_dias_anteriores": 751,
-          "variacao_pct": 115,
-          "link": "https://pt.wikipedia.org/wiki/Ponte_da_Crimeia"
+          "artigo": "Estados Unidos",
+          "artigo_original": "United States",
+          "data": "2026-12-21",
+          "visualizacoes_dia": 23971,
+          "media_dias_anteriores": 26525,
+          "variacao_pct": -10,
+          "link": "https://pt.wikipedia.org/wiki/Estados_Unidos"
         },
         {
           "fonte": "Wikipédia",
-          "artigo": "Relações entre Rússia e Ucrânia",
-          "artigo_original": "Russia–Ukraine relations",
-          "data": "2026-12-19",
-          "visualizacoes_dia": 129,
-          "media_dias_anteriores": 158,
-          "variacao_pct": -18,
-          "link": "https://pt.wikipedia.org/wiki/Rela%C3%A7%C3%B5es_entre_R%C3%BAssia_e_Ucr%C3%A2nia"
+          "artigo": "Economic sanctions",
+          "artigo_original": "Economic sanctions",
+          "data": "2026-12-21",
+          "visualizacoes_dia": 85,
+          "media_dias_anteriores": 99,
+          "variacao_pct": -14,
+          "link": "https://en.wikipedia.org/wiki/Economic_sanctions"
         }
       ]
     },
     {
-      "tema": "Inundações no Equador",
-      "descricao": "Chuvas intensas associadas ao El Niño provocam alagamentos e mortes no Equador.",
-      "divergencia_de_enquadramento": "O Guardian relata o número de mortos e danos extensos; Al Jazeera destaca o aumento do número de vítimas, reforçando a gravidade humanitária.",
-      "n_veiculos": 2,
-      "n_analisados": 14,
+      "tema": "Crises humanitárias na África",
+      "descricao": "Deslocamento de refugiados e escassez de alimentos afetam populações vulneráveis em vários países africanos.",
+      "divergencia_de_enquadramento": "O Guardian relata refugiados etíopes forçados a deixar abrigos escolares, enquanto a Africanews descreve cozinhas comunitárias no Sudão lutando contra a fome; a AJ cobre enchentes no Equador e rebeldes no Congo, ampliando o panorama de crises.",
+      "n_veiculos": 3,
+      "n_analisados": 11,
       "fontes_que_cobriram": [
         "the_guardian",
+        "afn",
         "aj"
       ],
       "sem_manchete_sobre_o_tema": [
         "new_york_times",
         "rt",
-        "scmp",
         "st",
-        "mt",
         "smh",
-        "dw",
         "f24",
         "hindu",
-        "afn",
         "infobae",
         "cgtn"
       ],
@@ -134,8 +203,18 @@
           "nome": "The Guardian",
           "manchetes": [
             {
-              "titulo": "Ao menos 12 mortos no Equador após chuvas catastróficas alimentadas por El Niño",
-              "link": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino"
+              "titulo": "Refugiados etíopes que fogem de combates são instruídos a deixar abrigos escolares no Quênia",
+              "link": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting"
+            }
+          ]
+        },
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "Cozinhas comunitárias no Sudão lutam para sobreviver enquanto guerra e preços de alimentos crescentes aprofundam a crise de fome",
+              "link": "http://www.africanews.com/2026/12/21/sudans-community-kitchens-struggle-to-survive-as-war-and-soaring-food-prices-deepen-hunger/"
             }
           ]
         },
@@ -144,8 +223,12 @@
           "nome": "Al Jazeera",
           "manchetes": [
             {
-              "titulo": "Número de mortos aumenta para 19 em inundações no Equador ligadas ao El Niño",
-              "link": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss"
+              "titulo": "Número de mortos aumenta para 19 em enchentes no Equador",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss"
+            },
+            {
+              "titulo": "Rebeldes liderados por Kabila tomam cidade chave na República Democrática do Congo",
+              "link": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss"
             }
           ]
         }
@@ -153,128 +236,56 @@
       "atencao": [
         {
           "fonte": "Wikipédia",
-          "artigo": "El Niño-Oscilação do Sul",
-          "artigo_original": "El Niño",
-          "data": "2026-12-19",
-          "visualizacoes_dia": 236,
-          "media_dias_anteriores": 392,
-          "variacao_pct": -40,
-          "link": "https://pt.wikipedia.org/wiki/El_Ni%C3%B1o-Oscila%C3%A7%C3%A3o_do_Sul"
+          "artigo": "Refugee crisis",
+          "artigo_original": "Refugee crisis",
+          "data": "2026-12-21",
+          "visualizacoes_dia": 30,
+          "media_dias_anteriores": 31,
+          "variacao_pct": -3,
+          "link": "https://en.wikipedia.org/wiki/Refugee_crisis"
         },
         {
           "fonte": "Wikipédia",
-          "artigo": "Equador",
-          "artigo_original": "Equador",
-          "data": "2026-12-19",
-          "visualizacoes_dia": 2,
-          "media_dias_anteriores": 3,
-          "variacao_pct": -33,
-          "link": "https://pt.wikipedia.org/wiki/Equador"
-        }
-      ]
-    },
-    {
-      "tema": "Casos de MERS na China",
-      "descricao": "China confirma primeiros casos de MERS desde 2015, incluindo uma morte.",
-      "divergencia_de_enquadramento": "O Guardian apresenta a confirmação como um alerta de saúde pública; o Hindu enfatiza a notificação à OMS e a fatalidade.",
-      "n_veiculos": 2,
-      "n_analisados": 14,
-      "fontes_que_cobriram": [
-        "the_guardian",
-        "hindu"
-      ],
-      "sem_manchete_sobre_o_tema": [
-        "new_york_times",
-        "rt",
-        "scmp",
-        "st",
-        "mt",
-        "smh",
-        "dw",
-        "f24",
-        "aj",
-        "afn",
-        "infobae",
-        "cgtn"
-      ],
-      "manchetes_por_veiculo": [
-        {
-          "slug": "the_guardian",
-          "nome": "The Guardian",
-          "manchetes": [
-            {
-              "titulo": "China confirma primeiros casos de vírus MERS desde 2015, incluindo uma morte",
-              "link": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death"
-            }
-          ]
-        },
-        {
-          "slug": "hindu",
-          "nome": "The Hindu",
-          "manchetes": [
-            {
-              "titulo": "China informa OMS sobre primeiros casos de MERS desde 2015, incluindo óbito",
-              "link": "https://www.thehindu.com/news/international/china-tells-who-of-first-mers-cases-since-2015-including-death/article71840161.ece"
-            }
-          ]
-        }
-      ],
-      "atencao": [
-        {
-          "fonte": "Wikipédia",
-          "artigo": "Síndrome respiratória do Médio Oriente",
-          "artigo_original": "Middle East respiratory syndrome",
-          "data": "2026-12-19",
-          "visualizacoes_dia": 24,
-          "media_dias_anteriores": 19,
-          "variacao_pct": 26,
-          "link": "https://pt.wikipedia.org/wiki/S%C3%ADndrome_respirat%C3%B3ria_do_M%C3%A9dio_Oriente"
-        },
-        {
-          "fonte": "Wikipédia",
-          "artigo": "China",
-          "artigo_original": "China",
-          "data": "2026-12-19",
-          "visualizacoes_dia": 10201,
-          "media_dias_anteriores": 11609,
-          "variacao_pct": -12,
-          "link": "https://pt.wikipedia.org/wiki/China"
+          "artigo": "Sudão",
+          "artigo_original": "Sudan",
+          "data": "2026-12-21",
+          "visualizacoes_dia": 2501,
+          "media_dias_anteriores": 2712,
+          "variacao_pct": -8,
+          "link": "https://pt.wikipedia.org/wiki/Sud%C3%A3o"
         }
       ]
     }
   ],
   "temas_subcobertos": [
     {
-      "tema": "Segurança em Bangladesh antes do retorno de Hasina",
-      "por_que_importa": "A medida reflete instabilidade política e riscos de violência em um país estratégico para a região sul‑asiática, mas recebeu cobertura limitada.",
+      "tema": "Cozinhas comunitárias no Sudão",
+      "por_que_importa": "A situação evidencia a combinação de conflito armado e crise alimentar, mas recebe cobertura limitada nos veículos ocidentais principais.",
       "n_veiculos": 1,
-      "n_analisados": 14,
+      "n_analisados": 11,
       "fontes_que_cobriram": [
-        "f24"
+        "afn"
       ],
       "sem_manchete_sobre_o_tema": [
         "new_york_times",
         "the_guardian",
         "rt",
-        "scmp",
         "st",
-        "mt",
         "smh",
-        "dw",
+        "f24",
         "aj",
         "hindu",
-        "afn",
         "infobae",
         "cgtn"
       ],
       "manchetes_por_veiculo": [
         {
-          "slug": "f24",
-          "nome": "France 24",
+          "slug": "afn",
+          "nome": "Africanews",
           "manchetes": [
             {
-              "titulo": "Bangladesh aperta segurança antes de possível retorno de Hasina após confrontos mortais",
-              "link": "https://www.france24.com/en/asia-pacific/20261221-bangladesh-tightens-security-ahead-of-hasina-s-possible-return-after-deadly-clashes-kill-9"
+              "titulo": "Cozinhas comunitárias no Sudão lutam para sobreviver enquanto guerra e preços de alimentos crescentes aprofundam a crise de fome",
+              "link": "http://www.africanews.com/2026/12/21/sudans-community-kitchens-struggle-to-survive-as-war-and-soaring-food-prices-deepen-hunger/"
             }
           ]
         }
@@ -296,24 +307,12 @@
       "nome": "Russia Today"
     },
     {
-      "slug": "scmp",
-      "nome": "South China Morning Post"
-    },
-    {
       "slug": "st",
       "nome": "The Straits Times"
     },
     {
-      "slug": "mt",
-      "nome": "The Moscow Times"
-    },
-    {
       "slug": "smh",
       "nome": "The Sydney Morning Herald (SMH)"
-    },
-    {
-      "slug": "dw",
-      "nome": "Deutsche Welle"
     },
     {
       "slug": "f24",
@@ -346,27 +345,24 @@
       "nome": "Brasil"
     }
   ],
-  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 14 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
+  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 11 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
   "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
   "uso_tokens": {
-    "total": 20679,
-    "editor": 6819,
+    "total": 18085,
+    "editor": 6577,
     "por_fonte": {
-      "new_york_times": 825,
-      "the_guardian": 769,
-      "rt": 920,
-      "scmp": 864,
-      "st": 844,
-      "mt": 800,
-      "smh": 897,
-      "dw": 935,
-      "f24": 860,
-      "aj": 982,
-      "hindu": 976,
-      "afn": 928,
-      "infobae": 1237,
-      "cgtn": 799,
-      "brasil": 1224
+      "new_york_times": 911,
+      "the_guardian": 741,
+      "rt": 967,
+      "st": 807,
+      "smh": 968,
+      "f24": 940,
+      "aj": 875,
+      "hindu": 1036,
+      "afn": 1037,
+      "infobae": 1053,
+      "cgtn": 894,
+      "brasil": 1279
     }
   }
 }
