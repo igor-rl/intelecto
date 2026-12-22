@@ -1,0 +1,436 @@
+{
+  "nome": "Intelecto News",
+  "atualizado_em": "2026-12-22T16:44:00-03:00",
+  "edicao": "2026-12-22",
+  "itens_urgentes": {},
+  "capa": {
+    "categoria_nome": "Conflitos e crises globais em foco",
+    "titulo": "Tensões no Oriente Médio se entrelaçam com disputas de segurança e energia",
+    "subtitulo": "Enquanto a violência entre Israel e Gaza domina manchetes ocidentais, a Rússia, a China e a África trazem narrativas paralelas sobre armamentos, recursos e alianças",
+    "resumo": "O dia foi marcado por uma série de episódios que revelam como diferentes blocos midiáticos enquadram conflitos e crises de forma distinta. No centro da cobertura ocidental, o ataque israelense que matou cinco palestinos em Gaza (aj:0) foi destacado como parte de uma escalada de violência, enquanto o Hindu (hindu:2) relatou incursões israelenses na Cisjordânia, enfatizando a expansão de postos de assentamento. A RT, por sua vez, trouxe a nomeação de Israel de seu primeiro embaixador para Marrocos (rt:2), apresentando a medida como um gesto diplomático de normalização, sem mencionar as hostilidades em Gaza. Essa divergência ilustra como o mesmo ator – Israel – pode ser retratado como agressor ou como agente de paz, dependendo da linha editorial.\n\nOutros temas cruzaram fronteiras: o exército iraniano foi acusado de confiscar riqueza petrolífera para financiar sua máquina de guerra (new_york_times:0), enquanto o Hindu (hindu:3) reportou que o Irã culpa os EUA por um ataque de drone no Iraque, criando uma narrativa de vítima externa. Na Europa, o FMI aprovou US$ 1,6 bilhão para a Ucrânia (st:0), reforçando a percepção de apoio ocidental ao país em guerra, ao passo que a RT alertou Varsóvia sobre “ilusões” referentes ao exclave russo de Kaliningrado (rt:1), sugerindo uma postura de alerta estratégico.\n\nAlguns eventos receberam pouca atenção nos veículos analisados. O desastre de inundação no Nepal (new_york_times:2) e o deslizamento de terra no sul do Peru (st:3) apareceram apenas em um único título, indicando que crises humanitárias fora dos focos geopolíticos tradicionais tendem a ser marginalizadas. Da mesma forma, a explosão em fábrica de explosivos na Sérvia (hindu:1) não foi citada por outras fontes.\n\nEssas sobreposições e lacunas demonstram que a agenda jornalística global ainda privilegia conflitos envolvendo grandes potências e recursos estratégicos, relegando desastres locais a segundo plano. O leitor é convidado a comparar as diferentes leituras e perceber como a escolha de temas e a linguagem empregada moldam a percepção dos acontecimentos mundiais.",
+    "fonte": "Intelecto News · Redação",
+    "publicado_em": "2026-12-22T16:44:00-03:00",
+    "link": null,
+    "imagem": null
+  },
+  "temas_principais": [
+    {
+      "tema": "Conflito Israel-Palestina",
+      "descricao": "Escalada de violência entre Israel e Gaza, com repercussões diplomáticas regionais.",
+      "divergencia_de_enquadramento": "AJ descreve o ataque como mortes palestinas, Hindu foca nas incursões em assentamentos, enquanto RT destaca a nomeação de embaixador como gesto de normalização.",
+      "impacto": "Aumento das tensões regionais e risco de ampliação do conflito.",
+      "n_veiculos": 3,
+      "n_analisados": 11,
+      "fontes_que_cobriram": [
+        "aj",
+        "hindu",
+        "rt"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "st",
+        "smh",
+        "f24",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Ataques israelenses matam cinco palestinos em Gaza",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "Israel realiza incursões na Cisjordânia, desmantela posto de assentamento",
+              "link": "https://www.thehindu.com/news/international/israel-raids-west-bank-refugee-camp-dismantles-settler-outpost/article71846476.ece"
+            }
+          ]
+        },
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Israel nomeia primeiro embaixador para Marrocos",
+              "link": "https://rt-english.com/africa/650456-israel-appoints-first-ambassador-morocco/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Conflito israelo-palestino",
+          "artigo_original": "Israel–Palestine conflict",
+          "data": "2026-12-21",
+          "visualizacoes_dia": 2,
+          "media_dias_anteriores": 2,
+          "variacao_pct": 0,
+          "link": "https://pt.wikipedia.org/wiki/Conflito_israelo-palestino"
+        }
+      ]
+    },
+    {
+      "tema": "Financiamento militar iraniano",
+      "descricao": "Acusações de que o exército iraniano usa recursos petrolíferos para sustentar operações bélicas.",
+      "divergencia_de_enquadramento": "NYT aponta confisco interno de petróleo, Hindu relata acusação iraniana contra os EUA por ataque de drone.",
+      "impacto": "Possível aumento de sanções e pressão sobre o mercado de energia.",
+      "n_veiculos": 2,
+      "n_analisados": 11,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "hindu"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "the_guardian",
+        "rt",
+        "st",
+        "smh",
+        "f24",
+        "aj",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Exército iraniano sequestra riqueza petrolífera para financiar máquina de guerra",
+              "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html"
+            }
+          ]
+        },
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "Irã acusa EUA de ataque de drone raro no Iraque que matou 3 Iranians e um Iraque",
+              "link": "https://www.thehindu.com/news/international/iran-blames-us-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi/article71846462.ece"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Irã",
+          "artigo_original": "Iran",
+          "data": "2026-12-21",
+          "visualizacoes_dia": 6167,
+          "media_dias_anteriores": 5704,
+          "variacao_pct": 8,
+          "link": "https://pt.wikipedia.org/wiki/Ir%C3%A3"
+        }
+      ]
+    },
+    {
+      "tema": "Crise política na Líbia",
+      "descricao": "Disputa sobre liderança militar no leste da Líbia e nomeação de novo chefe do Exército Nacional Líbio.",
+      "divergencia_de_enquadramento": "RT informa nomeação de novo chefe, AFN cobre rejeição de Haftar como chefe do exército leste, mostrando diferentes focos internos.",
+      "impacto": "Instabilidade que afeta fluxos migratórios e segurança regional.",
+      "n_veiculos": 2,
+      "n_analisados": 11,
+      "fontes_que_cobriram": [
+        "rt",
+        "afn"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "st",
+        "smh",
+        "f24",
+        "aj",
+        "hindu",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Exército Nacional Líbio nomeia novo chefe",
+              "link": "https://rt-english.com/africa/650450-libyan-national-army-appoints-new-chief-commander-saddam-haftar/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        },
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "Tripoli rejeita nomeação de Haftar como chefe do exército leste da Líbia",
+              "link": "http://www.africanews.com/2026/12/22/tripoli-rejects-saddam-haftars-appointment-as-head-of-east-libya-army/"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Líbia",
+          "artigo_original": "Libya",
+          "data": "2026-12-21",
+          "visualizacoes_dia": 2990,
+          "media_dias_anteriores": 2568,
+          "variacao_pct": 16,
+          "link": "https://pt.wikipedia.org/wiki/L%C3%ADbia"
+        }
+      ]
+    },
+    {
+      "tema": "Exportação de chips e tecnologia",
+      "descricao": "Tensões entre EUA e China sobre controle de tecnologia de semicondutores.",
+      "divergencia_de_enquadramento": "SMH relata ameaça chinesa de retaliação, France 24 analisa escândalo da Nvidia e aprovação de lei de controle de exportação nos EUA.",
+      "impacto": "Possíveis restrições comerciais e impacto nas cadeias de suprimentos de tecnologia.",
+      "n_veiculos": 2,
+      "n_analisados": 11,
+      "fontes_que_cobriram": [
+        "smh",
+        "f24"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "st",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "smh",
+          "nome": "The Sydney Morning Herald (SMH)",
+          "manchetes": [
+            {
+              "titulo": "China ameaça 'medidas de retaliação' por restrições de exportação de chips dos EUA",
+              "link": "https://www.smh.com.au/world/north-america/china-threatens-countermeasures-over-us-chip-export-restrictions-20261223-p61ocs.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            }
+          ]
+        },
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Como o escândalo da Nvidia abalou os EUA na corrida de IA com a China",
+              "link": "https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china"
+            },
+            {
+              "titulo": "Congresso dos EUA aprova lei de controle de exportação de chips da Nvidia",
+              "link": "https://www.france24.com/en/video/20261222-nvidia-scandal-us-congress-passes-bill-tightening-chip-export-controls"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Semicondutor",
+          "artigo_original": "Semiconductor",
+          "data": "2026-12-21",
+          "visualizacoes_dia": 692,
+          "media_dias_anteriores": 699,
+          "variacao_pct": -1,
+          "link": "https://pt.wikipedia.org/wiki/Semicondutor"
+        }
+      ]
+    }
+  ],
+  "temas_subcobertos": [
+    {
+      "tema": "Desastre de inundação no Nepal",
+      "por_que_importa": "Afeta milhares de pessoas e evidencia vulnerabilidade a desastres climáticos na região do Himalaia.",
+      "n_veiculos": 1,
+      "n_analisados": 11,
+      "fontes_que_cobriram": [
+        "new_york_times"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "the_guardian",
+        "rt",
+        "st",
+        "smh",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Desastre de inundação no Nepal deixa vítimas órfãs",
+              "link": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    },
+    {
+      "tema": "Deslizamento de terra no sul do Peru",
+      "por_que_importa": "Causa mortes e destaca riscos geológicos em áreas de mineração e assentamento.",
+      "n_veiculos": 1,
+      "n_analisados": 11,
+      "fontes_que_cobriram": [
+        "st"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "smh",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "st",
+          "nome": "The Straits Times",
+          "manchetes": [
+            {
+              "titulo": "Deslizamento de terra no sul do Peru mata pelo menos 23 pessoas",
+              "link": "https://www.straitstimes.com/world/landslide-in-southern-peru-kills-at-least-23-people"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    },
+    {
+      "tema": "Explosão em fábrica de explosivos na Sérvia",
+      "por_que_importa": "Eleva preocupações sobre segurança industrial e possíveis impactos ambientais.",
+      "n_veiculos": 1,
+      "n_analisados": 11,
+      "fontes_que_cobriram": [
+        "hindu"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "st",
+        "smh",
+        "f24",
+        "aj",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "Número de mortos aumenta para 20 após explosões na fábrica de explosivos na Sérvia",
+              "link": "https://www.thehindu.com/news/international/death-toll-from-serbias-explosives-factory-blasts-climbs-to-20/article71846521.ece"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    }
+  ],
+  "fontes": [
+    {
+      "slug": "new_york_times",
+      "nome": "The New York Times"
+    },
+    {
+      "slug": "the_guardian",
+      "nome": "The Guardian"
+    },
+    {
+      "slug": "rt",
+      "nome": "Russia Today"
+    },
+    {
+      "slug": "st",
+      "nome": "The Straits Times"
+    },
+    {
+      "slug": "smh",
+      "nome": "The Sydney Morning Herald (SMH)"
+    },
+    {
+      "slug": "f24",
+      "nome": "France 24"
+    },
+    {
+      "slug": "aj",
+      "nome": "Al Jazeera"
+    },
+    {
+      "slug": "hindu",
+      "nome": "The Hindu"
+    },
+    {
+      "slug": "afn",
+      "nome": "Africanews"
+    },
+    {
+      "slug": "infobae",
+      "nome": "Infobae (América Latina)"
+    },
+    {
+      "slug": "cgtn",
+      "nome": "CGTN (China)"
+    }
+  ],
+  "fontes_brasil": [
+    {
+      "slug": "brasil",
+      "nome": "Brasil"
+    }
+  ],
+  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 11 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
+  "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
+  "uso_tokens": {
+    "total": 18267,
+    "editor": 6471,
+    "por_fonte": {
+      "new_york_times": 1015,
+      "the_guardian": 904,
+      "rt": 885,
+      "st": 855,
+      "smh": 868,
+      "f24": 778,
+      "aj": 1100,
+      "hindu": 1005,
+      "afn": 1059,
+      "infobae": 1187,
+      "cgtn": 893,
+      "brasil": 1247
+    }
+  }
+}
