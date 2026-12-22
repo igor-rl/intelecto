@@ -1,0 +1,482 @@
+{
+  "nome": "Intelecto News",
+  "atualizado_em": "2026-12-22T06:01:00-03:00",
+  "edicao": "2026-12-22",
+  "itens_urgentes": {},
+  "capa": {
+    "categoria_nome": "Conflitos e crises globais",
+    "titulo": "Ataques ucranianos à ponte da Crimeia dominam a agenda internacional",
+    "subtitulo": "Enquanto Ocidente e Rússia analisam a escalada no Mar Negro, crises humanitárias na África e tensões de tecnologia permanecem à margem",
+    "resumo": "A notícia mais recorrente entre os veículos analisados foi a intensificação dos ataques ucranianos à ponte que liga a Crimeia ao continente, citada pelo The New York Times, The Moscow Times e The Sydney Morning Herald. Cada fonte traz um enfoque distinto: o NYT destaca a estratégia de Kiev de reduzir a capacidade logística russa; o MT enfatiza a paralisação do transporte e a reação de Moscou ao transportar passageiros por barco; o SMH adota um tom crítico, rotulando a Ucrânia como \"brincando com fogo\" ao apoiar rebeldes em outros conflitos. Em paralelo, a cobertura de tensões entre Irã e Israel aparece em diferentes blocos – o Al Jazeera relata a afirmação do IRGC sobre um ataque a uma base Patriot nos EUA, enquanto a CGTN apresenta a acusação do ministro de Defesa israelense contra Netanyahu por ordem militar ilegal, e o RT traz a perspectiva russa de que a Rússia está mais próxima da paz na Ucrânia que da guerra com a OTAN. A crise humanitária no Sudão e Sudão do Sul recebeu atenção limitada, presente apenas em reportagens da Deutsche Welle, Al Jazeera e Africanews, que apontam para fome iminente e esforços de paz da ONU, mas não aparece nos veículos ocidentais maiores. Por fim, a disputa tecnológica sobre exportação de chips de IA para a China foi abordada por The Guardian, The Hindu e France 24, que ressaltam a aprovação de leis de controle e suas implicações para empresas como Nvidia e Intel. O panorama revela como um mesmo evento – os ataques à ponte da Crimeia – pode ser enquadrado como ação militar estratégica, vulnerabilidade logística ou risco de escalada, enquanto outras crises permanecem sub-representadas nos grandes meios. O leitor é convidado a comparar esses diferentes olhares para entender a complexidade da cobertura global.",
+    "fonte": "Intelecto News · Redação",
+    "publicado_em": "2026-12-22T06:01:00-03:00",
+    "link": null,
+    "imagem": null
+  },
+  "temas_principais": [
+    {
+      "tema": "Ataques à ponte da Crimeia",
+      "descricao": "Ucrânia intensifica ataques contra a ponte que liga a Crimeia ao continente, afetando o transporte russo.",
+      "divergencia_de_enquadramento": "NYT apresenta os ataques como estratégia ucraniana para reduzir a capacidade logística russa; MT enfatiza a paralisação do transporte e a resposta russa de usar barcos; SMH usa linguagem crítica, descrevendo a Ucrânia como provocadora que apoia rebeldes em outros conflitos.",
+      "impacto": "Interrupção do transporte de mercadorias e militares na região, potencial aumento das tensões no Mar Negro.",
+      "n_veiculos": 3,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "mt",
+        "smh"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Ucrânia lança novos ataques na ponte de Crimeia",
+              "link": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+            }
+          ]
+        },
+        {
+          "slug": "mt",
+          "nome": "The Moscow Times",
+          "manchetes": [
+            {
+              "titulo": "Novas Ataques Ucranianos Paralisam Transporte na Ponte de Crimeia, Diz Kiev",
+              "link": "https://www.themoscowtimes.com/2026/12/20/new-ukrainian-strikes-halt-transport-across-crimean-bridge-kyiv-says-a812579"
+            }
+          ]
+        },
+        {
+          "slug": "smh",
+          "nome": "The Sydney Morning Herald (SMH)",
+          "manchetes": [
+            {
+              "titulo": "Ataques da Ucrânia interrompem todo transporte na ponte de Crimeia, diz Kiev",
+              "link": "https://www.smh.com.au/world/europe/ukraine-strikes-halt-all-transport-across-crimean-bridge-kyiv-says-20261221-p61nuw.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Ponte da Crimeia",
+          "artigo_original": "Crimean bridge",
+          "data": "2026-12-21",
+          "visualizacoes_dia": 18,
+          "media_dias_anteriores": 6,
+          "variacao_pct": 200,
+          "link": "https://pt.wikipedia.org/wiki/Ponte_da_Crimeia"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Guerra Russo-Ucraniana",
+          "artigo_original": "Russia-Ukraine war",
+          "data": "2026-12-21",
+          "visualizacoes_dia": 6,
+          "media_dias_anteriores": 3,
+          "variacao_pct": 100,
+          "link": "https://pt.wikipedia.org/wiki/Guerra_Russo-Ucraniana"
+        }
+      ]
+    },
+    {
+      "tema": "Tensões Irã‑Israel‑EUA",
+      "descricao": "Escalada de retóricas e alegações de ataques envolvendo Irã, Israel e os Estados Unidos.",
+      "divergencia_de_enquadramento": "Al Jazeera relata o IRGC alegando ataque a base Patriot nos EUA, destacando a capacidade de projeção iraniana; CGTN traz a acusação israelense contra Netanyahu, focando na suposta ilegalidade militar; RT apresenta a narrativa russa de que Moscou está mais próxima da paz na Ucrânia que da guerra com a OTAN, desviando o foco para a diplomacia russa.",
+      "impacto": "Risco de escalada militar no Oriente Médio e possíveis sanções internacionais.",
+      "n_veiculos": 3,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "aj",
+        "cgtn",
+        "rt"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "hindu",
+        "afn",
+        "infobae"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "IRGC iraniano afirma ter atingido base de mísseis Patriot nos EUA em Kuwait",
+              "link": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "slug": "cgtn",
+          "nome": "CGTN (China)",
+          "manchetes": [
+            {
+              "titulo": "Ministro de Defesa israelense acusa Netanyahu de ordem militar ilegal",
+              "link": "https://news.cgtn.com/news/2026-12-22/Israeli-defense-minister-accuses-Netanyahu-of-illegal-military-order-1T4z2ohueru/p.html"
+            }
+          ]
+        },
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Dmitry Trenin: Rússia se aproxima mais da paz na Ucrânia do que da guerra com a OTAN",
+              "link": "https://rt-english.com/russia/650424-trenin-russia-foreign-policy-2026/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Irã",
+          "artigo_original": "Iran",
+          "data": "2026-12-21",
+          "visualizacoes_dia": 6167,
+          "media_dias_anteriores": 5704,
+          "variacao_pct": 8,
+          "link": "https://pt.wikipedia.org/wiki/Ir%C3%A3"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Israel",
+          "artigo_original": "Israel",
+          "data": "2026-12-21",
+          "visualizacoes_dia": 8991,
+          "media_dias_anteriores": 11320,
+          "variacao_pct": -21,
+          "link": "https://pt.wikipedia.org/wiki/Israel"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Estados Unidos",
+          "artigo_original": "United States",
+          "data": "2026-12-21",
+          "visualizacoes_dia": 23971,
+          "media_dias_anteriores": 26525,
+          "variacao_pct": -10,
+          "link": "https://pt.wikipedia.org/wiki/Estados_Unidos"
+        }
+      ]
+    },
+    {
+      "tema": "Crise humanitária no Sudão e Sudão do Sul",
+      "descricao": "Fome e conflitos internos ameaçam a estabilidade da região.",
+      "divergencia_de_enquadramento": "DW destaca a ação da ONU para prevenir fome; Al Jazeera enfatiza a iminente fome nas áreas de Sudão do Sul; Africanews relata a preocupação do Conselho de Segurança da ONU e os esforços de paz da AU e IGAD, sublinhando a dimensão política da crise.",
+      "impacto": "Aumento da insegurança alimentar e risco de deslocamento massivo de populações.",
+      "n_veiculos": 3,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "dw",
+        "aj",
+        "afn"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "f24",
+        "hindu",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "Agência de alimentos da ONU intensifica esforços para prevenir fome no Sudão do Sul",
+              "link": "https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Fome iminente em áreas de Sudão do Sul, alerta especialistas",
+              "link": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "Conselho de Segurança da ONU preocupa-se com a propagação do conflito no Sudão",
+              "link": "http://www.africanews.com/2026/12/22/un-security-council-concerned-about-spreading-conflict-in-sudan/"
+            },
+            {
+              "titulo": "Cozinhas comunitárias no Sudão lutam para sobreviver enquanto a guerra e os preços de alimentos aumentam",
+              "link": "http://www.africanews.com/2026/12/21/sudans-community-kitchens-struggle-to-survive-as-war-and-soaring-food-prices-deepen-hunger/"
+            },
+            {
+              "titulo": "AU, IGAD e ONU intensificam esforços de paz no Sudão do Sul antes das eleições de 2027",
+              "link": "http://www.africanews.com/2026/12/21/au-igad-and-un-step-up-peace-efforts-in-south-sudan-ahead-of-2027-elections/"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Sudão",
+          "artigo_original": "Sudan",
+          "data": "2026-12-21",
+          "visualizacoes_dia": 2501,
+          "media_dias_anteriores": 2712,
+          "variacao_pct": -8,
+          "link": "https://pt.wikipedia.org/wiki/Sud%C3%A3o"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Sudão do Sul",
+          "artigo_original": "South Sudan",
+          "data": "2026-12-21",
+          "visualizacoes_dia": 2160,
+          "media_dias_anteriores": 2162,
+          "variacao_pct": 0,
+          "link": "https://pt.wikipedia.org/wiki/Sud%C3%A3o_do_Sul"
+        }
+      ]
+    },
+    {
+      "tema": "Exportação de chips de IA para a China",
+      "descricao": "Novas restrições dos EUA a exportações de tecnologia avançada para a China.",
+      "divergencia_de_enquadramento": "The Guardian alerta sobre o impacto nas empresas de semicondutores como Nvidia; The Hindu foca nas decisões legislativas americanas; France 24 relata a aprovação das leis de exportação, ressaltando a resposta do governo francês.",
+      "impacto": "Possível desaceleração da cadeia de suprimentos de IA e tensões comerciais entre EUA e China.",
+      "n_veiculos": 3,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "the_guardian",
+        "hindu",
+        "f24"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "aj",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "the_guardian",
+          "nome": "The Guardian",
+          "manchetes": [
+            {
+              "titulo": "Senado dos EUA aprova lei de controle de exportação, preocupando Nvidia",
+              "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+            }
+          ]
+        },
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "Legisladores dos EUA aprovam restrições de exportação de chips visando a China",
+              "link": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece"
+            }
+          ]
+        },
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Leis de exportação de chips de IA para China aprovadas nos EUA",
+              "link": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Semicondutor",
+          "artigo_original": "Semiconductor",
+          "data": "2026-12-21",
+          "visualizacoes_dia": 692,
+          "media_dias_anteriores": 699,
+          "variacao_pct": -1,
+          "link": "https://pt.wikipedia.org/wiki/Semicondutor"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Relações entre China e Estados Unidos",
+          "artigo_original": "China–United States relations",
+          "data": "2026-12-21",
+          "visualizacoes_dia": 239,
+          "media_dias_anteriores": 281,
+          "variacao_pct": -15,
+          "link": "https://pt.wikipedia.org/wiki/Rela%C3%A7%C3%B5es_entre_China_e_Estados_Unidos"
+        }
+      ]
+    }
+  ],
+  "temas_subcobertos": [
+    {
+      "tema": "Compra de chips de IA por gigantes chineses",
+      "por_que_importa": "Reflete a crescente demanda da China por tecnologia avançada e a competição global por suprimentos de IA, mas aparece apenas em um veículo.",
+      "n_veiculos": 1,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "scmp"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "scmp",
+          "nome": "South China Morning Post",
+          "manchetes": [
+            {
+              "titulo": "ByteDance, Alibaba e Tencent prometem comprar 2 milhões de chips de IA da Intel",
+              "link": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    }
+  ],
+  "fontes": [
+    {
+      "slug": "new_york_times",
+      "nome": "The New York Times"
+    },
+    {
+      "slug": "the_guardian",
+      "nome": "The Guardian"
+    },
+    {
+      "slug": "rt",
+      "nome": "Russia Today"
+    },
+    {
+      "slug": "scmp",
+      "nome": "South China Morning Post"
+    },
+    {
+      "slug": "st",
+      "nome": "The Straits Times"
+    },
+    {
+      "slug": "mt",
+      "nome": "The Moscow Times"
+    },
+    {
+      "slug": "smh",
+      "nome": "The Sydney Morning Herald (SMH)"
+    },
+    {
+      "slug": "dw",
+      "nome": "Deutsche Welle"
+    },
+    {
+      "slug": "f24",
+      "nome": "France 24"
+    },
+    {
+      "slug": "aj",
+      "nome": "Al Jazeera"
+    },
+    {
+      "slug": "hindu",
+      "nome": "The Hindu"
+    },
+    {
+      "slug": "afn",
+      "nome": "Africanews"
+    },
+    {
+      "slug": "infobae",
+      "nome": "Infobae (América Latina)"
+    },
+    {
+      "slug": "cgtn",
+      "nome": "CGTN (China)"
+    }
+  ],
+  "fontes_brasil": [
+    {
+      "slug": "brasil",
+      "nome": "Brasil"
+    }
+  ],
+  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 14 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
+  "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
+  "uso_tokens": {
+    "total": 21478,
+    "editor": 7075,
+    "por_fonte": {
+      "new_york_times": 987,
+      "the_guardian": 792,
+      "rt": 947,
+      "scmp": 943,
+      "st": 924,
+      "mt": 854,
+      "smh": 958,
+      "dw": 845,
+      "f24": 963,
+      "aj": 925,
+      "hindu": 896,
+      "afn": 949,
+      "infobae": 1060,
+      "cgtn": 1003,
+      "brasil": 1357
+    }
+  }
+}
