@@ -1,32 +1,48 @@
 {
   "slug": "scmp",
   "nome": "South China Morning Post",
-  "edicao": "2026-12-21",
-  "gerado_em": "2026-12-21T09:00:36.259Z",
+  "edicao": "2026-12-22",
+  "gerado_em": "2026-12-22T09:00:27.050Z",
   "artigos": [
     {
-      "id": "scmp-2026-12-21-06-01",
-      "titulo": "Resort de montanha chinês atrai cientistas com férias gratuitas",
-      "resumo": "Autoridades tentam atrair cientistas de ponta oferecendo férias gratuitas",
-      "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/f65bd166-734c-4573-be66-4d981414b99b_d71ef7da.jpg?itok=STmepdf0&v=1797840382",
-      "link": "https://www.scmp.com/news/china/science/article/3378841/chinese-mountain-resort-lures-worlds-top-scientists-free-holidays",
-      "publicado_em": "2026-12-21T09:00:11.000Z"
+      "id": "scmp-2026-12-22-06-01",
+      "titulo": "ByteDance, Alibaba e Tencent prometem comprar 2 milhões de chips de IA da Intel",
+      "resumo": "Intel garante grandes compromissos de compra, enquanto Nvidia enfrenta queda",
+      "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/23937c7c-67d0-46e6-a33e-d2fc3875d61a_040b5263.jpg?itok=sqWmfBNS&v=1797928910",
+      "link": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
+      "publicado_em": "2026-12-22T08:45:15.000Z"
     },
     {
-      "id": "scmp-2026-12-21-06-02",
-      "titulo": "Teste real para a Europa: gerenciar dependência da China, não eliminá-la",
-      "resumo": "Comitês parlamentares europeus apoiam propostas para reduzir dependência chinesa",
-      "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/c5ec3643-0708-4848-b98f-569c39418470_d7e0cde7.jpg?itok=VGs46PAD&v=1797599704",
-      "link": "https://www.scmp.com/opinion/world-opinion/article/3378658/real-test-europe-manage-its-china-dependency-not-eliminate-it",
-      "publicado_em": "2026-12-21T08:30:05.000Z"
-    },
-    {
-      "id": "scmp-2026-12-21-06-03",
-      "titulo": "Desenvolvedores chineses de IA adaptam modelos a chips domésticos com restrições dos EUA",
+      "id": "scmp-2026-12-22-06-02",
+      "titulo": "Japão planeja aumentar 18 vezes as exportações de armamentos, tensionando relações com China",
       "resumo": "",
-      "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/eaac7606-feba-4d00-932e-d53b92d1cf9e_5479fbfc.jpg?itok=GG9jK_ci&v=1797829261",
-      "link": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
-      "publicado_em": "2026-12-21T06:00:10.000Z"
+      "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/bb675de9-39fb-41f8-a957-ecd714470a75_41d64d55.jpg?itok=Z5SjfF7y&v=1797922892",
+      "link": "https://www.scmp.com/news/china/military/article/3378966/japan-eyes-18-fold-increase-arms-exports-further-straining-ties-china",
+      "publicado_em": "2026-12-22T08:00:12.000Z"
+    },
+    {
+      "id": "scmp-2026-12-22-06-03",
+      "titulo": "Ataque de drone mortal no Iraque desperta pedidos de vingança no Irã",
+      "resumo": "Drone atingiu alvo militar, provocando retaliação e tensão regional",
+      "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/e50970a8-66b2-4f4b-adfa-52eef0ac1436_f04ff845.jpg?itok=ghGXnDdx&v=1797925955",
+      "link": "https://www.scmp.com/news/world/middle-east/article/3378980/deadly-drone-strike-iraq-sparks-calls-revenge-iran",
+      "publicado_em": "2026-12-22T07:52:38.000Z"
+    },
+    {
+      "id": "scmp-2026-12-22-06-04",
+      "titulo": "China permite que empresas farmacêuticas definam preços de terapias inovadoras",
+      "resumo": "",
+      "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/28ce3d68-c19a-4804-95b9-afca63c4c6e5_864aa879.jpg?itok=aYDc75J9&v=1797918911",
+      "link": "https://www.scmp.com/business/china-business/article/3378955/china-allow-drug-companies-set-own-launch-prices-novel-therapies",
+      "publicado_em": "2026-12-22T08:00:09.000Z"
+    },
+    {
+      "id": "scmp-2026-12-22-06-05",
+      "titulo": "Morte de turista australiano em Bali destaca necessidade de revisão de leis de responsabilidade",
+      "resumo": "",
+      "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/ddab6c15-d245-4d45-8ee8-d8263ad352fd_1208dc32.jpg?itok=fNYeziTz&v=1797923534",
+      "link": "https://www.scmp.com/week-asia/health-environment/article/3378973/australians-bali-pool-death-puts-indonesian-bystander-law-focus",
+      "publicado_em": "2026-12-22T08:00:14.000Z"
     }
   ]
 }
