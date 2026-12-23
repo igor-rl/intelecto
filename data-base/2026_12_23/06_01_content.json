@@ -1,0 +1,390 @@
+{
+  "nome": "Intelecto News",
+  "atualizado_em": "2026-12-23T06:01:00-03:00",
+  "edicao": "2026-12-23",
+  "itens_urgentes": {},
+  "capa": {
+    "categoria_nome": "O que marcou o dia?",
+    "titulo": "Crise política em Israel se intensifica enquanto o mundo foca em conflitos e economias emergentes",
+    "subtitulo": "Enquanto a imprensa ocidental destaca a disputa de Netanyahu, veículos russos e asiáticos dão atenção a ataques na Ucrânia e a acordos econômicos na África",
+    "resumo": "O dia foi dominado por uma nova onda de tensão política em Israel, onde o ex‑primeiro‑ministro Netanyahu tenta derrubar o governo recém‑formado, mobilizando campanhas na mídia americana e enfrentando protestos massivos que aumentam a pressão sobre o primeiro‑ministro Gadi Eisenkot. O New York Times relata a estratégia de Netanyahu nos EUA, enquanto o Infobae destaca a escalada de protestos nas ruas de Tel Aviv. O The Straits Times, por sua vez, cobre a disposição de Eisenkot em abrir diálogo com a Síria, sinalizando uma tentativa de conter a crise interna por meio de diplomacia regional. Em paralelo, a guerra na Ucrânia continua a aparecer nas manchetes: a Deutsche Welle e a Hindu descrevem ataques russos que matam dezenas antes da trégua de Natal, e a RT informa sobre a renúncia surpresa do comandante Zaluzny, apontando para mudanças no alto comando militar ucraniano. A cobertura ocidental enfatiza o impacto humanitário e a ameaça à estabilidade europeia, enquanto a RT apresenta a notícia como surpresa interna da Ucrânia. Outro ponto de destaque foi a aprovação nos EUA de venda de equipamentos de alerta de mísseis à Arábia Saudita (RT) e a discussão de Trump com Eisenkot sobre a situação no Irã (AJ, SMH), refletindo a preocupação dos Estados‑Unidos com a segurança no Oriente Médio. Ao mesmo tempo, a imprensa africana trouxe à tona questões pouco abordadas pelos grandes veículos ocidentais: o The Straits Times anuncia o fim da epidemia de Ebola no Quênia, e a Africanews relata o pedido de empréstimo de US$ 2 bilhões do FMI pelo Senegal, indicando desafios econômicos na região. O resumo evidencia como diferentes blocos midiáticos priorizam narrativas distintas – política interna de Israel para o Ocidente, confrontos militares na Ucrânia para a Rússia, e questões de desenvolvimento para a África – oferecendo ao leitor um panorama plural de como os mesmos fatos são enquadrados ao redor do globo.",
+    "fonte": "Intelecto News · Redação",
+    "publicado_em": "2026-12-23T06:01:00-03:00",
+    "link": null,
+    "imagem": null
+  },
+  "temas_principais": [
+    {
+      "tema": "Crise política em Israel",
+      "descricao": "Netanyahu tenta derrubar o novo governo, gerando protestos e debates diplomáticos regionais.",
+      "divergencia_de_enquadramento": "NYT foca na campanha de Netanyahu nos EUA, Infobae enfatiza a mobilização nas ruas, enquanto o Straits Times destaca a disposição de Eisenkot em dialogar com a Síria como resposta à instabilidade.",
+      "impacto": "A crise pode afetar acordos de segurança regional e a relação Israel‑Estados‑Unidos.",
+      "n_veiculos": 3,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "infobae",
+        "st"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "the_guardian",
+        "rt",
+        "scmp",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Netanyahu tenta derrubar novo governo nas ruas de Israel e na mídia americana",
+              "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html"
+            }
+          ]
+        },
+        {
+          "slug": "infobae",
+          "nome": "Infobae (América Latina)",
+          "manchetes": [
+            {
+              "titulo": "Tensão aumenta em Israel devido a protestos contra o governo de Netanyahu",
+              "link": "https://www.infobae.com/america/mundo/2026/12/23/crece-la-tension-en-israel-por-las-protestas-contra-el-gobierno-de-eisenkot-hubo-disturbios-frente-a-viviendas-de-funcionarios/"
+            }
+          ]
+        },
+        {
+          "slug": "st",
+          "nome": "The Straits Times",
+          "manchetes": [
+            {
+              "titulo": "Israel concorda com diálogo com Síria, diz PM Gadi Eisenkot após reunião com Trump",
+              "link": "https://www.straitstimes.com/world/europe/moscows-eiffel-tower-faces-uncertain-future-as-restoration-plan-divides-experts"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Israel",
+          "artigo_original": "Israel",
+          "data": "2026-12-22",
+          "visualizacoes_dia": 9156,
+          "media_dias_anteriores": 10435,
+          "variacao_pct": -12,
+          "link": "https://pt.wikipedia.org/wiki/Israel"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Benjamin Netanyahu",
+          "artigo_original": "Benjamin Netanyahu",
+          "data": "2026-12-22",
+          "visualizacoes_dia": 20463,
+          "media_dias_anteriores": 21537,
+          "variacao_pct": -5,
+          "link": "https://pt.wikipedia.org/wiki/Benjamin_Netanyahu"
+        }
+      ]
+    },
+    {
+      "tema": "Conflito na Ucrânia",
+      "descricao": "Ataques russos antes da trégua de Natal e mudanças no comando militar ucraniano.",
+      "divergencia_de_enquadramento": "DW e Hindu relatam mortes civis e a ameaça à trégua, enquanto RT destaca a surpresa da renúncia de Zaluzny como um desenvolvimento interno da Ucrânia.",
+      "impacto": "Escalada de violência pode influenciar negociações de cessar‑fogo e apoio militar ocidental.",
+      "n_veiculos": 3,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "dw",
+        "hindu",
+        "rt"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "f24",
+        "aj",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "Ucrânia: Rússia ataca Kiev antes da trégua de Natal",
+              "link": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        },
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "Ataques russos matam 10 na Ucrânia antes da trégua de Natal",
+              "link": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce/article71847954.ece"
+            }
+          ]
+        },
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Zelensky admite surpresa com renúncia de Zaluzhny",
+              "link": "https://rt-english.com/russia/650491-zelensky-fumes-zaluzhny-resignation/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    },
+    {
+      "tema": "Tensões entre EUA e Irã",
+      "descricao": "Discussões sobre possíveis ações militares e venda de equipamentos de defesa.",
+      "divergencia_de_enquadramento": "SMH relata a ausência de plano imediato de Trump, AJ menciona a conversa entre Trump e Eisenkot, e RT destaca a aprovação americana de venda de sistemas de alerta de mísseis à Arábia Saudita como parte da estratégia de contenção.",
+      "impacto": "Possível aumento de corrida armamentista no Oriente Médio.",
+      "n_veiculos": 3,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "smh",
+        "aj",
+        "rt"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "scmp",
+        "st",
+        "mt",
+        "dw",
+        "f24",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "smh",
+          "nome": "The Sydney Morning Herald (SMH)",
+          "manchetes": [
+            {
+              "titulo": "Trump diz que não tem plano imediato para nova ação militar contra Irã",
+              "link": "https://www.smh.com.au/world/north-america/trump-accuses-netanyahu-of-sabotage-ahead-of-meeting-with-israel-s-new-leader-20261223-p61odx.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Trump e Eisenkot discutem guerra no Irã",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "EUA aprovam venda de equipamento de alerta de mísseis à Arábia Saudita",
+              "link": "https://rt-english.com/news/650475-us-sale-missile-stations-saudi/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Relações entre Estados Unidos e Irã",
+          "artigo_original": "Iran–United States relations",
+          "data": "2026-12-22",
+          "visualizacoes_dia": 215,
+          "media_dias_anteriores": 232,
+          "variacao_pct": -7,
+          "link": "https://pt.wikipedia.org/wiki/Rela%C3%A7%C3%B5es_entre_Estados_Unidos_e_Ir%C3%A3"
+        }
+      ]
+    }
+  ],
+  "temas_subcobertos": [
+    {
+      "tema": "Protestos do Hezbollah no Líbano",
+      "por_que_importa": "Reflete a tensão política interna libanesa e o risco de escalada regional, mas aparece apenas em uma fonte.",
+      "n_veiculos": 1,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "f24"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Suportantes do Hezbollah bloqueiam estradas em protestos anti-governo em Beirute",
+              "link": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    },
+    {
+      "tema": "Acordo comercial Japão‑EUA sobre chips de IA",
+      "por_que_importa": "Indicativo de competição tecnológica entre grandes potências, mencionado apenas por DW.",
+      "n_veiculos": 1,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "dw"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "UE rebate novos controles de exportação de chips de IA dos EUA",
+              "link": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    }
+  ],
+  "fontes": [
+    {
+      "slug": "new_york_times",
+      "nome": "The New York Times"
+    },
+    {
+      "slug": "the_guardian",
+      "nome": "The Guardian"
+    },
+    {
+      "slug": "rt",
+      "nome": "Russia Today"
+    },
+    {
+      "slug": "scmp",
+      "nome": "South China Morning Post"
+    },
+    {
+      "slug": "st",
+      "nome": "The Straits Times"
+    },
+    {
+      "slug": "mt",
+      "nome": "The Moscow Times"
+    },
+    {
+      "slug": "smh",
+      "nome": "The Sydney Morning Herald (SMH)"
+    },
+    {
+      "slug": "dw",
+      "nome": "Deutsche Welle"
+    },
+    {
+      "slug": "f24",
+      "nome": "France 24"
+    },
+    {
+      "slug": "aj",
+      "nome": "Al Jazeera"
+    },
+    {
+      "slug": "hindu",
+      "nome": "The Hindu"
+    },
+    {
+      "slug": "afn",
+      "nome": "Africanews"
+    },
+    {
+      "slug": "infobae",
+      "nome": "Infobae (América Latina)"
+    },
+    {
+      "slug": "cgtn",
+      "nome": "CGTN (China)"
+    }
+  ],
+  "fontes_brasil": [
+    {
+      "slug": "brasil",
+      "nome": "Brasil"
+    }
+  ],
+  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 14 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
+  "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
+  "uso_tokens": {
+    "total": 21505,
+    "editor": 6741,
+    "por_fonte": {
+      "new_york_times": 924,
+      "the_guardian": 939,
+      "rt": 921,
+      "scmp": 956,
+      "st": 861,
+      "mt": 1026,
+      "smh": 927,
+      "dw": 904,
+      "f24": 884,
+      "aj": 868,
+      "hindu": 1025,
+      "afn": 806,
+      "infobae": 1121,
+      "cgtn": 1053,
+      "brasil": 1549
+    }
+  }
+}
