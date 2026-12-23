@@ -1,6 +1,6 @@
 {
   "edicao": "2026-12-23",
-  "gerado_em": "2026-12-23T11:25:20.327Z",
+  "gerado_em": "2026-12-23T15:25:19.445Z",
   "grupos": {
     "entender": [
       {
@@ -136,22 +136,22 @@
         "posicao": 4
       },
       {
-        "titulo": "Petit Journal",
-        "link": "https://podcasts.apple.com/br/podcast/petit-journal/id1193387182?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "Petit Journal · Notícias",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/92/0a/bc/920abc52-a830-7d40-4c97-ca20496b13be/mza_15900765804048820826.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 5
-      },
-      {
         "titulo": "Café Com Deus Pai | Podcast oficial",
         "link": "https://podcasts.apple.com/br/podcast/caf%C3%A9-com-deus-pai-podcast-oficial/id1715521195?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
         "resumo": "Junior Rostirola · Religião e espiritualidade",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c8/6f/65/c86f6539-6362-4581-b44c-49afe8ed9263/mza_10814374570282812992.jpeg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 5
+      },
+      {
+        "titulo": "Petit Journal",
+        "link": "https://podcasts.apple.com/br/podcast/petit-journal/id1193387182?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "Petit Journal · Notícias",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/92/0a/bc/920abc52-a830-7d40-4c97-ca20496b13be/mza_15900765804048820826.jpg/300x300bb.png",
         "idioma": "pt",
         "posicao": 6
       },
@@ -166,22 +166,24 @@
         "posicao": 7
       },
       {
+        "titulo": "a notícia",
+        "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "tns · Notícias diárias",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 8,
+        "titulo_original": "the news",
+        "traduzido": true
+      },
+      {
         "titulo": "Modus Operandi",
         "link": "https://podcasts.apple.com/br/podcast/modus-operandi/id1492958937?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
         "resumo": "Modus Operandi · Crimes verídicos",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/d8/0c/06d80c01-9805-92be-3014-15110a5fa23f/mza_15419489522249389235.jpeg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 8
-      },
-      {
-        "titulo": "Foro de Teresina",
-        "link": "https://podcasts.apple.com/br/podcast/foro-de-teresina/id1384660882?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "piauí · Política",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/39/e5/bd/39e5bd2c-3c6f-452f-ff95-7f75abc2a804/mza_4513085051670041992.jpeg/300x300bb.png",
         "idioma": "pt",
         "posicao": 9
       },
@@ -198,120 +200,114 @@
     ],
     "tecnologia": [
       {
-        "titulo": "MiniMax faz parceria com 4 empresas chinesas de software de chips para impulsionar ferramentas EDA com IA",
-        "link": "https://www.scmp.com/tech/tech-trends/article/3379127/minimax-teams-four-chinese-chip-software-firms-boost-ai-powered-eda-tools",
-        "fonte": "South China Morning Post · Tech",
-        "publicado_em": "2026-12-23T09:31:02.000Z",
-        "resumo": "O desenvolvedor chinês de inteligência artificial (IA) MiniMax firmou parceria com quatro empresas líderes de software de design de chips domésticos para aplicar suas capacidades de modelo de IA na melhoria de design eletrônico especializado…",
-        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/aaa38f37-a1ea-4959-be5a-1b99e67cfc4c_1b29e083.jpg?itok=8yS1wbeF&v=1798018197",
-        "idioma": "pt",
-        "titulo_original": "MiniMax teams up with 4 Chinese chip software firms to boost AI-powered EDA tools",
-        "traduzido": true,
-        "resumo_original": "Chinese artificial intelligence (AI) developer MiniMax has partnered with four leading domestic chip design software companies to apply its AI model capabilities to improving specialised electronic design…"
-      },
-      {
-        "titulo": "Lua hoje: confira a fase da Lua desta quarta-feira 23/12/2026",
-        "link": "https://olhardigital.com.br/2026/12/23/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-desta-quarta-feira-23-12-2026/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-23T07:45:00.000Z",
-        "resumo": "Em qual fase a Lua está hoje, 23 de dezembro de 2026? Confira e veja o calendário completo do mês",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2022/07/fases-da-Lua-1024x186.png",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "O planeta em alerta: o que 2026 nos ensinou sobre as mudanças climáticas",
-        "link": "https://olhardigital.com.br/2026/12/23/ciencia-e-espaco/o-planeta-em-alerta-o-que-2026-nos-ensinou-sobre-as-mudancas-climaticas/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-23T07:05:00.000Z",
-        "resumo": "De oceanos superaquecidos a eventos extremos, 2026 deixou sinais preocupantes sobre o futuro do clima e a intensificação do El Niño",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/el-nino-1024x576.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Abertura tarifária: SUVs elétricos lideram a incursão da Geely no Canadá em meio ao impulso chinês de globalização",
-        "link": "https://www.scmp.com/business/china-business/article/3379086/tariff-thaw-electric-suvs-spearhead-geelys-foray-canada-amid-chinas-go-global-push",
-        "fonte": "South China Morning Post · Tech",
-        "publicado_em": "2026-12-23T07:00:07.000Z",
-        "resumo": "A Geely Auto, segunda maior montadora da China por volume de vendas, deu um passo significativo rumo ao mercado canadense com seu primeiro envio de 1.000 veículos elétricos inteligentes, acelerando…",
-        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/14f11f82-38f5-46e3-922f-a42bf324f88b_f0cdbe99.jpg?itok=Y56kDeG4&v=1798007269",
-        "idioma": "pt",
-        "titulo_original": "Tariff thaw: electric SUVs spearhead Geely’s foray into Canada amid China’s go-global push",
-        "traduzido": true,
-        "resumo_original": "Geely Auto, China’s second-largest carmaker by sales volume, has taken a significant step towards tapping into the Canadian market with its first shipment of 1,000 intelligent electric vehicles, accelerating…"
-      },
-      {
-        "titulo": "Agentes assumem o volante: salto de negociação de varejo da Robinhood com IA contrasta com a China",
-        "link": "https://www.scmp.com/business/china-business/article/3378990/agents-take-wheel-robinhoods-ai-retail-trading-leap-draws-contrast-china",
-        "fonte": "South China Morning Post · Tech",
-        "publicado_em": "2026-12-23T04:00:09.000Z",
-        "resumo": "A corretora de varejo dos EUA Robinhood abriu sua plataforma para agentes de IA que podem negociar ações e outros investimentos em nome dos clientes, marcando uma adoção mais profunda da tecnologia de ponta…",
-        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/96371888-5620-4282-ba30-d0f18559e5ce_0e876aaf.jpg?itok=mCeUwOvD&v=1797928605",
-        "idioma": "pt",
-        "titulo_original": "Agents take the wheel: Robinhood’s AI retail trading leap draws contrast with China",
-        "traduzido": true,
-        "resumo_original": "US retail brokerage Robinhood has opened its platform to artificial intelligence agents that can trade stocks and other investments on behalf of clients, marking a deeper adoption of the cutting-edge…"
-      },
-      {
-        "titulo": "Amazon, Meli, Shopee e mais lojas têm 48 horas para derrubar anúncios",
-        "link": "https://tecnoblog.net/noticias/amazon-meli-shopee-e-mais-lojas-tem-48-horas-para-derrubar-anuncios/",
+        "titulo": "Smart TV Samsung OLED 55” de 120 Hz registra 32% OFF no Magazine Luiza",
+        "link": "https://tecnoblog.net/achados/smart-tv-samsung-oled-55-de-120-hz-registra-32-off-no-magazine-luiza/",
         "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-23T03:32:19.000Z",
-        "resumo": "Marketplaces são notificados por ofertas que vão desde bacalhau de R$ 15 mil até azeites irregulares. Amazon, Meli, Shopee e mais lojas têm 48 horas para derrubar anúncios",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/05/capa-tbr-ecommerce-3-1060x596.png",
+        "publicado_em": "2026-12-23T15:08:16.000Z",
+        "resumo": "Vision AI OLED S85H de 55\" une experiência gamer 4K a recursos de IA e preto perfeito; smart TV da Samsung fica 32% abaixo do preço original em oferta no Pix Smart TV Samsung OLED 55” de 120 Hz registra 32%…",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/09/samsung-smart-tv-oled-s85h-achados-1060x596.jpg",
         "idioma": "pt"
       },
       {
-        "titulo": "Fala AI: como se proteger de ataques hackers feitos com inteligência artificial?",
-        "link": "https://olhardigital.com.br/2026/12/22/colunistas/fala-ai-como-se-proteger-de-ataques-hackers-feitos-com-inteligencia-artificial/",
+        "titulo": "Empresas europeias buscam espaço na disputa por robôs humanoides",
+        "link": "https://olhardigital.com.br/2026/12/23/robotica/empresas-europeias-buscam-espaco-na-disputa-por-robos-humanoides/",
         "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-23T02:43:50.000Z",
-        "resumo": "A escalada dos ataques cibernéticos a infraestruturas críticas acende um alerta para 2027. Confira a coluna Fala AI!",
+        "publicado_em": "2026-12-23T14:46:18.000Z",
+        "resumo": "A Europa usa a experiência de suas fábricas para disputar com EUA e China o mercado de robôs humanoides com inteligência artificial",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/09/Gemini_Generated_Image_mktztbmktztbmktz-1024x572.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Claude copia ChatGPT e agora salva senhas de sites",
+        "link": "https://tecnoblog.net/noticias/claude-copia-chatgpt-e-agora-salva-senhas-de-sites/",
+        "fonte": "Tecnoblog",
+        "publicado_em": "2026-12-23T14:28:06.000Z",
+        "resumo": "Usuários podem escolher em quais sites a IA terá permissão para fazer login automaticamente. Recurso estreia nos EUA. Claude copia ChatGPT e agora salva senhas de sites",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/07/capas_anthropic-claude-5-1060x596.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "ChatGPT prepara atalho para abrir os Dots com um só botão no Android",
+        "link": "https://canaltech.com.br/inteligencia-artificial/chatgpt-prepara-atalho-para-abrir-os-dots-com-um-so-botao-no-android/",
+        "fonte": "Canaltech",
+        "publicado_em": "2026-12-23T14:04:00.000Z",
+        "resumo": "ChatGPT prepara atalho para abrir os Dots com um só botão no Android A OpenAI prepara um novo atalho para abrir o assistente pessoal Dot ao manter pressionado o bot&atilde;o de energia do celular Android. A…",
+        "imagem": "https://tl.ctcdn.com.br/XUMW5uNFBVEqn5De2fWCoGxxmJg=/1200x675/smart/filters:format(webp):quality(85)/274c29e0-72e0-4720-ae93-e00069bfa94c.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Entenda por que o Canadá recomenda guardar dinheiro em espécie em casa",
+        "link": "https://olhardigital.com.br/2026/12/23/seguranca/entenda-por-que-o-canada-recomenda-guardar-dinheiro-em-especie-em-casa/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-23T14:02:28.000Z",
+        "resumo": "Diante do avanço de ciberataques com IA, o governo canadense divulgou medidas de segurança digital e preparo para falhas bancárias",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/seguranca_bancos-1024x576.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Justiça do Texas decide que TikTok violou lei de controle parental",
+        "link": "https://olhardigital.com.br/2026/12/23/internet-e-redes-sociais/justica-do-texas-decide-que-tiktok-violou-lei-de-controle-parental/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-23T13:33:04.000Z",
+        "resumo": "Decisão no Texas expõe limites no controle parental do TikTok e mantém aberta a análise sobre dados pessoais de menores",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/03/crianca_smartphone-1024x686.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Quer saber quem visitou seu perfil no Instagram? Não dá, mas você pode ver outros dados",
+        "link": "https://tecnoblog.net/responde/como-saber-quantas-pessoas-visitaram-meu-instagram/",
+        "fonte": "Tecnoblog",
+        "publicado_em": "2026-12-23T13:04:07.000Z",
+        "resumo": "Em vez de listar visitantes, o Instagram oferece dados como curtidas, comentários, compartilhamentos e volume de acessos em perfis professionais Quer saber quem visitou seu perfil no Instagram? Não dá, mas…",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2024/02/dados-do-instagram-1060x596.jpeg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "5 tendências que definem a indústria de IA da China em 2026, e o que esperar no próximo ano",
+        "link": "https://www.scmp.com/tech/tech-trends/article/3379119/5-trends-defining-chinas-ai-industry-2026-and-what-expect-next-year",
+        "fonte": "South China Morning Post · Tech",
+        "publicado_em": "2026-12-23T13:00:07.000Z",
+        "resumo": "Avanços rápidos em inteligência artificial intensificaram a corrida de IA entre EUA e China em 2026, com desenvolvedores chineses reduzindo a lacuna tecnológica e ganhando terreno globalmente. O surgimento de agentes de IA e a crescente demanda…",
+        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/09a50505-2dbb-446c-9c39-3b4335bc5fc7_7d42547f.jpg?itok=v-lJvPsb&v=1798017096",
+        "idioma": "pt",
+        "titulo_original": "5 trends defining China’s AI industry in 2026, and what to expect next year",
+        "traduzido": true,
+        "resumo_original": "Rapid advances in artificial intelligence intensified the US-China AI race in 2026, with Chinese developers narrowing the technological gap and gaining ground globally. The rise of AI agents and growing demand…"
+      },
+      {
+        "titulo": "O Brasil tem a energia que os data centers procuram: falta a regra",
+        "link": "https://canaltech.com.br/mercado/brasil-tem-energia-que-data-centers-procuram-falta-regra/",
+        "fonte": "Canaltech",
+        "publicado_em": "2026-12-23T12:48:57.000Z",
+        "resumo": "O Brasil tem a energia que os data centers procuram: falta a regra A Harvard publicou na Nature Sustainability um estudo sobre os 403 maiores data centers dos Estados Unidos. A conclus&atilde;o que virou…",
+        "imagem": "https://tl.ctcdn.com.br/0-99sW0twyP5n4_0jVAygs0ShWg=/1200x675/smart/filters:format(webp):quality(85)/a92b9d2a-21e2-418b-a2bb-f22d0155f62b.jpeg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Samsung Wallet vai informar nível de bateria e até quilometragem do carro",
+        "link": "https://canaltech.com.br/apps/samsung-wallet-vai-informar-nivel-de-bateria-e-ate-quilometragem-do-carro/",
+        "fonte": "Canaltech",
+        "publicado_em": "2026-12-23T12:39:11.000Z",
+        "resumo": "Samsung Wallet vai informar nível de bateria e até quilometragem do carro O Samsung Wallet pode ganhar uma fun&ccedil;&atilde;o para consultar informa&ccedil;&otilde;es do carro pelo celular . Segundo uma…",
+        "imagem": "https://tl.ctcdn.com.br/uWwbYgTbPHHLFrGh4a8u6u_0TzY=/1200x675/smart/filters:format(webp):quality(85)/b64063a8-0323-4374-ac88-dea3c9ed8269.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Como técnicas de remoção de carbono ajudaram a implodir a COP31",
+        "link": "https://revistapesquisa.fapesp.br/como-tecnicas-de-remocao-de-carbono-ajudaram-a-implodir-a-cop31/",
+        "fonte": "Pesquisa FAPESP",
+        "publicado_em": "2026-12-23T11:36:23.000Z",
+        "resumo": "Texto fraco, que não reafirmava nem o mais elementar do combate à crise climática, azedou os ânimos dos negociadores ao propor tecnologias controversas",
         "imagem": null,
         "idioma": "pt"
       },
       {
-        "titulo": "Google finalmente admite que seus resumos derrubam audiência de sites (e volta atrás)",
-        "link": "https://tecnoblog.net/noticias/google-finalmente-admite-que-seus-resumos-de-ia-derrubam-acessos-a-sites/",
-        "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-22T21:48:01.000Z",
-        "resumo": "Informações são levantadas pelo Gemini já no resultado de busca e, segundo a própria empresa, “muito menos pessoas” têm clicado nos links originais. Post já foi apagado. Google finalmente admite que seus…",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2024/08/google-ia-capa-1-edited-2.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Como clonar a voz com o Gemini?",
-        "link": "https://canaltech.com.br/inteligencia-artificial/como-clonar-a-voz-com-o-gemini/",
-        "fonte": "Canaltech",
-        "publicado_em": "2026-12-22T21:00:02.000Z",
-        "resumo": "Como clonar a voz com o Gemini? Agora &eacute; poss&iacute;vel clonar vozes usando intelig&ecirc;ncia artificial do Google por meio do Google AI Studio . A tecnologia reproduz a voz de uma pessoa a partir de…",
-        "imagem": "https://tl.ctcdn.com.br/0fqGhz-iV_SnIv-5H2DhHpNZdKg=/1200x675/smart/filters:format(webp):quality(85)/28865af5-183c-4792-88c9-9a57317f5712.png",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Astrônomos brasileiros alertam para riscos de megaconstelação de satélites da SpaceX",
-        "link": "https://super.abril.com.br/ciencia/astronomos-brasileiros-alertam-para-riscos-de-megaconstelacao-de-satelites-da-spacex/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-22T19:00:27.000Z",
-        "resumo": "Plano da SpaceX de pôr data centers de IA em até um milhão de satélites pode atrapalhar a astronomia, aumentar as colisões e trazer impactos ambientais.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/starmind-editada.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Google corrige 16 falhas de segurança no Chrome",
-        "link": "https://tecnoblog.net/noticias/google-corrige-16-falhas-de-seguranca-no-chrome/",
-        "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-22T18:40:16.000Z",
-        "resumo": "Atualização inclui correção para uma vulnerabilidade crítica e 13 graves. Nova versão também está sendo distribuída para Android. Google corrige 16 falhas de segurança no Chrome",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2023/11/google-chrome-capa-1-1060x596.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Proton lança tradutor com foco em privacidade",
-        "link": "https://canaltech.com.br/apps/proton-lanca-tradutor-com-foco-em-privacidade/",
-        "fonte": "Canaltech",
-        "publicado_em": "2026-12-22T18:38:10.000Z",
-        "resumo": "Proton lança tradutor com foco em privacidade A Proton lan&ccedil;ou oficialmente o Proton Translate, um servi&ccedil;o gratuito de tradu&ccedil;&atilde;o online que usa intelig&ecirc;ncia artificial para…",
-        "imagem": "https://tl.ctcdn.com.br/LVQLS-AvGMLnZYKTVgGAgQfJ1dg=/1200x675/smart/filters:format(webp):quality(85)/0fd484f8-a644-478e-8780-fc613a411de7.jpg",
+        "titulo": "Transição energética põe em xeque o futuro dos postos de gasolina",
+        "link": "https://mittechreview.com.br/transicao-energetica-fim-postos-de-gasolina/",
+        "fonte": "MIT Technology Review Brasil",
+        "publicado_em": "2026-12-23T10:00:04.000Z",
+        "resumo": "Popularização de veículos elétricos provoca desativação de rede de abastecimento",
+        "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
         "idioma": "pt"
       }
     ],
@@ -418,11 +414,11 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Cientistas de Stanford descobrem um surpreendente fruto do mar que pode reverter sinais de envelhecimento",
+        "titulo": "Cientistas da Stanford descobrem um surpreendente fruto do mar que pode reverter sinais de envelhecimento",
         "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-22T15:37:12.000Z",
-        "resumo": "Compostos naturalmente ocorrentes encontrados em tunas marinhas melhoraram a memória, reduziram a inflamação cerebral e estimularam o crescimento capilar juvenil em camundongos idosos. Os resultados sugerem que os plasmalogênios poderiam potencialmente ajudar…",
+        "resumo": "Compostos naturalmente encontrados em tunas marinhas melhoraram a memória, reduziram a inflamação cerebral e estimularam o crescimento capilar juvenil em camundongos idosos. As descobertas sugerem que os plasmalogênios poderiam potencialmente ajudar…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
@@ -491,7 +487,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-11-30T12:25:06.000Z",
-        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relacionamentos pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Seus resultados sugerem que…",
+        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relações pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Suas descobertas sugerem que…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "600 years of collective happiness research points to one surprisingly simple secret",
@@ -614,6 +610,15 @@
     ],
     "cultura": [
       {
+        "titulo": "Rabanada: tradição de fritar pão existe desde o Império Romano",
+        "link": "https://super.abril.com.br/historia/rabanada-tradicao-de-fritar-pao-existe-desde-o-imperio-romano/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-23T14:00:03.000Z",
+        "resumo": "Conheça a história do prato e suas variações locais.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2016/12/rabanada-wikicommons.jpg",
+        "idioma": "pt"
+      },
+      {
         "titulo": "O que é um tordo? Conheça o pássaro real – que não é o mesmo de ‘Jogos Vorazes’",
         "link": "https://super.abril.com.br/ciencia/o-que-e-um-tordo-conheca-o-passaro-real-que-nao-e-o-mesmo-de-jogos-vorazes/",
         "fonte": "Superinteressante",
@@ -659,15 +664,6 @@
         "idioma": "pt"
       },
       {
-        "titulo": "5 dicas da Super para você ler nesta virada de ano",
-        "link": "https://super.abril.com.br/cultura/5-dicas-da-super-para-voce-ler-nesta-virada-de-ano/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-21T17:00:49.000Z",
-        "resumo": "Entre obras consagradas nos últimos anos e lançamentos que estão prestes a chegar às bancas, veja o que indicamos para você.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Playlist_4.jpg",
-        "idioma": "pt"
-      },
-      {
         "titulo": "Exposição fotográfica em São Luís faz homenagem aos impérios africanos",
         "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-fotografica-em-sao-luis-faz-homenagem-aos-imperios-africanos",
         "fonte": "Agência Brasil",
@@ -708,7 +704,7 @@
   "fontes_ok": {
     "atualidades": 12,
     "podcasts": 12,
-    "super": 47,
+    "super": 48,
     "super_cultura": 6,
     "fapesp": 20,
     "usp": 6,
@@ -717,10 +713,10 @@
     "sciencedaily": 60,
     "mit": 10,
     "scmp_tech": 32,
-    "canaltech": 14,
-    "tecnoblog": 18,
-    "olhardigital": 8,
+    "canaltech": 13,
+    "tecnoblog": 21,
+    "olhardigital": 4,
     "agenciabrasil_cultura": 10,
-    "traducao": "14/14"
+    "traducao": "11/11"
   }
 }
