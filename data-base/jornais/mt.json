@@ -1,48 +1,80 @@
 {
   "slug": "mt",
   "nome": "The Moscow Times",
-  "edicao": "2026-12-22",
-  "gerado_em": "2026-12-22T09:00:22.519Z",
+  "edicao": "2026-12-23",
+  "gerado_em": "2026-12-23T09:00:22.252Z",
   "artigos": [
     {
-      "id": "mt-2026-12-22-06-01",
+      "id": "mt-2026-12-23-06-01",
+      "titulo": "Duma Russa Autoriza Empresas Usarem Armas de Fogo para Segurança",
+      "resumo": "Empresas de segurança privada podem usar armas de fogo para proteção, conforme lei aprovada em março.",
+      "imagem": "https://static.themoscowtimes.com/image/article_1360/7a/915146.jpg",
+      "link": "https://www.themoscowtimes.com/2026/12/22/state-duma-allows-companies-to-use-small-arms-for-security-a812599",
+      "publicado_em": "2026-12-22T16:03:32.000Z"
+    },
+    {
+      "id": "mt-2026-12-23-06-02",
+      "titulo": "Armenia Enfrenta 'Ponto de Não Retorno' Após Voto da UE em 2027, Diz Kremlin",
+      "resumo": "Kremlin alerta que Armenia pode perder influência da UE após votação de adesão em 2027.",
+      "imagem": "https://static.themoscowtimes.com/image/article_1360/1a/2026-12-22t124142z-1951515386-rc20dpavlks6-rtrmadp-3-russia.jpg",
+      "link": "https://www.themoscowtimes.com/2026/12/22/armenia-faces-point-of-no-return-after-2027-eu-vote-kremlin-says-a812598",
+      "publicado_em": "2026-12-22T15:52:42.000Z"
+    },
+    {
+      "id": "mt-2026-12-23-06-03",
+      "titulo": "Deputado do Banco Central Sairá Antes de Debate sobre Termo de Nabiullina",
+      "resumo": "Chistyukhin, sexto diretor a deixar o Banco, será substituído antes da discussão sobre a nova diretora.",
+      "imagem": "https://static.themoscowtimes.com/image/article_1360/19/835554.jpg",
+      "link": "https://www.themoscowtimes.com/2026/12/22/central-bank-deputy-to-exit-ahead-of-nabiullina-term-debate-a812597",
+      "publicado_em": "2026-12-22T14:51:18.000Z"
+    },
+    {
+      "id": "mt-2026-12-23-06-04",
+      "titulo": "Cidade no Ártico Declara Emergência por Calor e Falta de Água",
+      "resumo": "",
+      "imagem": "https://static.themoscowtimes.com/image/article_1360/72/c5yrjoccyxpxol2np1rkia.webp",
+      "link": "https://www.themoscowtimes.com/2026/12/22/arctic-town-in-krasnoyarsk-region-declares-emergency-over-heat-and-water-outage-a812594",
+      "publicado_em": "2026-12-22T11:15:43.000Z"
+    },
+    {
+      "id": "mt-2026-12-23-06-05",
+      "titulo": "Putin Aprova Campo de Gás Antigamente Destinado à China",
+      "resumo": "",
+      "imagem": "https://static.themoscowtimes.com/image/article_1360/e7/2026-12-21t154902z-1322216763-rc2fcpadllni-rtrmadp-3-russia.jpg",
+      "link": "https://www.themoscowtimes.com/2026/12/22/putin-approves-gasfield-once-slated-for-china-exports-a812592",
+      "publicado_em": "2026-12-22T09:58:49.000Z"
+    },
+    {
+      "id": "mt-2026-12-23-06-06",
+      "titulo": "FSB Afirma Ter Impedido Bombardeio de Ferrovia na Região de Moscou",
+      "resumo": "",
+      "imagem": "https://static.themoscowtimes.com/image/article_1360/6e/snimok-ekrana-2026-12-22-v-11-13-37-copy.jpg",
+      "link": "https://www.themoscowtimes.com/2026/12/22/fsb-claims-to-foil-moscow-region-railway-bombing-a812591",
+      "publicado_em": "2026-12-22T09:41:42.000Z"
+    },
+    {
+      "id": "mt-2026-12-23-06-07",
+      "titulo": "Ucrânia Ataca Ponte Entre Crimeia Anexada e Ucrânia Ocupada",
+      "resumo": "",
+      "imagem": "https://static.themoscowtimes.com/image/article_1360/8e/znimok-ekrana-2026-12-22-o-08-01-56.jpg",
+      "link": "https://www.themoscowtimes.com/2026/12/22/ukraine-hits-bridge-between-annexed-crimea-and-occupied-ukraine-official-says-a812590",
+      "publicado_em": "2026-12-22T09:22:52.000Z"
+    },
+    {
+      "id": "mt-2026-12-23-06-08",
       "titulo": "Agência Jovem Russa Lança 'Centros Móveis' Após Raids em Moscou",
-      "resumo": "A agência oferece centros móveis para jovens, mas nem todos desejam participar.",
+      "resumo": "",
       "imagem": "https://static.themoscowtimes.com/image/article_1360/e7/656x492-1-48c2b9cfa610f9b49d512cd7213901cb-720x540-0xz01y5ma.jpg",
       "link": "https://www.themoscowtimes.com/2026/12/21/russian-youth-agency-launches-mobile-centers-after-moscow-raids-a812589",
       "publicado_em": "2026-12-21T16:30:00.000Z"
     },
     {
-      "id": "mt-2026-12-22-06-02",
-      "titulo": "Rússia Exige Participação na Investigação do Incêndio na Fábrica na Sérvia",
-      "resumo": "Moscou espera investigação objetiva sobre explosão em fábrica sérvia.",
-      "imagem": "https://static.themoscowtimes.com/image/article_1360/0f/2026-12-01t101830z-292462535-rc2vyoaxtlhg-rtrmadp-3-russia-f.jpg",
-      "link": "https://www.themoscowtimes.com/2026/12/21/russia-demands-role-in-investigation-into-serbia-plant-blast-a812586",
-      "publicado_em": "2026-12-21T14:19:15.000Z"
-    },
-    {
-      "id": "mt-2026-12-22-06-03",
-      "titulo": "Drones Alvo em Stavropol e Ossétia do Norte enquanto Moscou Reconhece Ameaça de Mísseis Balísticos",
+      "id": "mt-2026-12-23-06-09",
+      "titulo": "Ações Russas Caem Após Banco Central Sinalizar Possível Aumento de Taxa",
       "resumo": "",
-      "imagem": "https://static.themoscowtimes.com/image/article_1360/06/kraz-trucks-with-s-200-missiles-independence-day-parade-in-k.jpg",
-      "link": "https://www.themoscowtimes.com/2026/12/21/drones-target-stavropol-and-north-ossetia-as-moscow-acknowledges-ballistic-a812580",
-      "publicado_em": "2026-12-21T09:16:42.000Z"
-    },
-    {
-      "id": "mt-2026-12-22-06-04",
-      "titulo": "Novas Ataques Ucranianos Paralisam Transporte na Ponte de Crimeia, Diz Kiev",
-      "resumo": "",
-      "imagem": "https://static.themoscowtimes.com/image/article_1360/b3/TASS_60509379.jpg",
-      "link": "https://www.themoscowtimes.com/2026/12/20/new-ukrainian-strikes-halt-transport-across-crimean-bridge-kyiv-says-a812579",
-      "publicado_em": "2026-12-20T14:51:04.000Z"
-    },
-    {
-      "id": "mt-2026-12-22-06-05",
-      "titulo": "Rússia Transporta Passageiros para Crimea de Barco Após Ataques Ucranianos",
-      "resumo": "",
-      "imagem": "https://static.themoscowtimes.com/image/article_1360/65/2026-12-21t082406z-1630205835-rc2jbpawdluf-rtrmadp-3-ukraine.jpg",
-      "link": "https://www.themoscowtimes.com/2026/12/21/russia-to-ferry-passengers-to-crimea-by-boat-after-ukrainian-strikes-a812584",
-      "publicado_em": "2026-12-21T11:29:27.000Z"
+      "imagem": "https://static.themoscowtimes.com/image/article_1360/e3/481370.jpg",
+      "link": "https://www.themoscowtimes.com/2026/12/21/russian-stocks-fall-after-central-bank-signals-possible-rate-hike-a812587",
+      "publicado_em": "2026-12-21T15:36:12.000Z"
     }
   ]
 }
