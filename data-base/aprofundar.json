@@ -1,6 +1,6 @@
 {
   "edicao": "2026-12-24",
-  "gerado_em": "2026-12-24T03:25:17.325Z",
+  "gerado_em": "2026-12-24T07:25:17.942Z",
   "grupos": {
     "entender": [
       {
@@ -116,22 +116,22 @@
         "posicao": 2
       },
       {
-        "titulo": "Inteligência Ltda.",
-        "link": "https://podcasts.apple.com/br/podcast/intelig%C3%AAncia-ltda/id1566207871?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "Rogério Vilela · Entrevistas cômicas",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/41/8e/e8/418ee807-c149-96f6-bf81-c379538c1571/mza_9306777545034514338.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 3
-      },
-      {
         "titulo": "NerdCast",
         "link": "https://podcasts.apple.com/br/podcast/nerdcast/id381816509?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
         "resumo": "Jovem Nerd · Comédia",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4c/7a/65/4c7a6515-85e9-cf2a-5342-5f11cfce9a0f/mza_17837230665868506995.jpg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 3
+      },
+      {
+        "titulo": "Inteligência Ltda.",
+        "link": "https://podcasts.apple.com/br/podcast/intelig%C3%AAncia-ltda/id1566207871?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "Rogério Vilela · Entrevistas cômicas",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/41/8e/e8/418ee807-c149-96f6-bf81-c379538c1571/mza_9306777545034514338.jpg/300x300bb.png",
         "idioma": "pt",
         "posicao": 4
       },
@@ -156,16 +156,14 @@
         "posicao": 6
       },
       {
-        "titulo": "a notícia",
-        "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
+        "titulo": "Modus Operandi",
+        "link": "https://podcasts.apple.com/br/podcast/modus-operandi/id1492958937?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
-        "resumo": "tns · Notícias diárias",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
+        "resumo": "Modus Operandi · Crimes verídicos",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/d8/0c/06d80c01-9805-92be-3014-15110a5fa23f/mza_15419489522249389235.jpeg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 7,
-        "titulo_original": "the news",
-        "traduzido": true
+        "posicao": 7
       },
       {
         "titulo": "Calma Urgente",
@@ -178,14 +176,16 @@
         "posicao": 8
       },
       {
-        "titulo": "Modus Operandi",
-        "link": "https://podcasts.apple.com/br/podcast/modus-operandi/id1492958937?uo=2",
+        "titulo": "a notícia",
+        "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
-        "resumo": "Modus Operandi · Crimes verídicos",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/d8/0c/06d80c01-9805-92be-3014-15110a5fa23f/mza_15419489522249389235.jpeg/300x300bb.png",
+        "resumo": "tns · Notícias diárias",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 9
+        "posicao": 9,
+        "titulo_original": "the news",
+        "traduzido": true
       },
       {
         "titulo": "TICARACATICAST",
@@ -200,11 +200,23 @@
     ],
     "tecnologia": [
       {
+        "titulo": "Plataforma chinesa de podcasts acusa Anthropic de coleta agressiva de dados",
+        "link": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
+        "fonte": "South China Morning Post · Tech",
+        "publicado_em": "2026-12-24T07:00:17.000Z",
+        "resumo": "Uma plataforma chinesa de áudio acusou a empresa americana de inteligência artificial Anthropic de coletar agressivamente seu conteúdo de podcasts e bloqueou seus rastreadores web, aumentando a reação contra o Claude…",
+        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/6c9d333b-597e-42eb-b091-c911bfbbc221_d9acc0f9.jpg?itok=9KhVSXF7&v=1798080194",
+        "idioma": "pt",
+        "titulo_original": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
+        "traduzido": true,
+        "resumo_original": "A Chinese audio platform has accused US artificial intelligence company Anthropic of aggressively scraping its podcast content and blocked its web crawlers, adding to a growing backlash against the Claude…"
+      },
+      {
         "titulo": "O setor de robótica da China busca dados de alta qualidade para impulsionar o crescimento da indústria emergente",
         "link": "https://www.scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-24T03:00:16.000Z",
-        "resumo": "A indústria de robótica da China corre para garantir dezenas de milhões de horas de dados de treinamento para alimentar uma atualização nos \"cérebros\" de seus robôs humanoides – mas o setor faminto por dados ainda luta para separar…",
+        "resumo": "A indústria de robótica da China corre para garantir dezenas de milhões de horas de dados de treinamento para aprimorar o \"cérebro\" de seus robôs humanoides – mas o setor faminto por dados ainda luta para separar…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/aaa5d53e-7107-4308-b9ab-d7289a6f5747_4ad7e75e.jpg?itok=amVInw8S&v=1798074728",
         "idioma": "pt",
         "titulo_original": "China’s robotics sector hunts for high-quality data to fuel emerging industry’s growth",
@@ -299,15 +311,6 @@
         "publicado_em": "2026-12-23T18:36:35.000Z",
         "resumo": "Ferramenta usa IA para cruzar o perfil acadêmico de pesquisadores com chamadas de financiamento. Governo lança plataforma gratuita para encontrar editais de pesquisa",
         "imagem": "https://files.tecnoblog.net/wp-content/uploads/2025/07/tbr-lgpd-02-1060x596.png",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Sony pode usar IA para antecipar comandos no PlayStation",
-        "link": "https://tecnoblog.net/noticias/sony-pode-usar-ia-para-antecipar-comandos-no-playstation/",
-        "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-23T17:56:29.000Z",
-        "resumo": "Pedido de patente descreve controle capaz de enviar comandos ao console antes de o jogador terminar de apertar um botão. Ideia seria reduzir o tempo de resposta. Sony pode usar IA para antecipar comandos no…",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2020/12/comprar-jogos-ps5-1060x596.jpg",
         "idioma": "pt"
       }
     ],
@@ -418,7 +421,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-22T15:37:12.000Z",
-        "resumo": "Compostos naturalmente encontrados em tunas marinhas melhoraram a memória, reduziram a inflamação cerebral e estimularam o crescimento capilar juvenil em camundongos idosos. Os resultados sugerem que os plasmalogênios poderiam potencialmente ajudar…",
+        "resumo": "Compostos naturalmente encontrados em tunas marinhas melhoraram a memória, reduziram a inflamação cerebral e estimularam o crescimento capilar juvenil em camundongos idosos. Os resultados sugerem que os plasmalogênicos poderiam potencialmente ajudar…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
@@ -487,7 +490,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-11-30T12:25:06.000Z",
-        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relacionamentos pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Seus achados sugerem que…",
+        "resumo": "Com base em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relacionamentos pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Seus achados sugerem que…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "600 years of collective happiness research points to one surprisingly simple secret",
@@ -715,11 +718,11 @@
     "drauzio": 30,
     "sciencedaily": 60,
     "mit": 10,
-    "scmp_tech": 33,
+    "scmp_tech": 34,
     "canaltech": 15,
     "tecnoblog": 20,
     "olhardigital": 5,
     "agenciabrasil_cultura": 10,
-    "traducao": "13/13"
+    "traducao": "15/15"
   }
 }
