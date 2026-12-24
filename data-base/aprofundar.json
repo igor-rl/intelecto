@@ -1,6 +1,6 @@
 {
-  "edicao": "2026-12-23",
-  "gerado_em": "2026-12-23T23:25:17.193Z",
+  "edicao": "2026-12-24",
+  "gerado_em": "2026-12-24T03:25:17.325Z",
   "grupos": {
     "entender": [
       {
@@ -146,18 +146,6 @@
         "posicao": 5
       },
       {
-        "titulo": "a notícia",
-        "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "tns · Notícias diárias",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 6,
-        "titulo_original": "the news",
-        "traduzido": true
-      },
-      {
         "titulo": "Petit Journal",
         "link": "https://podcasts.apple.com/br/podcast/petit-journal/id1193387182?uo=2",
         "fonte": "Apple Podcasts · Brasil",
@@ -165,7 +153,19 @@
         "resumo": "Petit Journal · Notícias",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/92/0a/bc/920abc52-a830-7d40-4c97-ca20496b13be/mza_15900765804048820826.jpg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 7
+        "posicao": 6
+      },
+      {
+        "titulo": "a notícia",
+        "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "tns · Notícias diárias",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 7,
+        "titulo_original": "the news",
+        "traduzido": true
       },
       {
         "titulo": "Calma Urgente",
@@ -199,6 +199,45 @@
       }
     ],
     "tecnologia": [
+      {
+        "titulo": "O setor de robótica da China busca dados de alta qualidade para impulsionar o crescimento da indústria emergente",
+        "link": "https://www.scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth",
+        "fonte": "South China Morning Post · Tech",
+        "publicado_em": "2026-12-24T03:00:16.000Z",
+        "resumo": "A indústria de robótica da China corre para garantir dezenas de milhões de horas de dados de treinamento para alimentar uma atualização nos \"cérebros\" de seus robôs humanoides – mas o setor faminto por dados ainda luta para separar…",
+        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/aaa5d53e-7107-4308-b9ab-d7289a6f5747_4ad7e75e.jpg?itok=amVInw8S&v=1798074728",
+        "idioma": "pt",
+        "titulo_original": "China’s robotics sector hunts for high-quality data to fuel emerging industry’s growth",
+        "traduzido": true,
+        "resumo_original": "China’s robotics industry is racing to secure tens of millions of hours of training data to power an upgrade in the “brains” of its humanoid robots – but the data-hungry sector is still struggling to separate…"
+      },
+      {
+        "titulo": "Rio atinge nível 5 de calor pela primeira vez na história",
+        "link": "https://olhardigital.com.br/2026/12/23/ciencia-e-espaco/rio-atinge-nivel-5-de-calor-pela-primeira-vez-na-historia/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-24T00:27:57.000Z",
+        "resumo": "Rio de Janeiro atinge nível 5 de calor pela primeira vez, com alerta severo e previsão de temperaturas acima de 40°C",
+        "imagem": null,
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Resultado da Lotofácil de hoje: veja números e ganhadores do concurso 3862 (quarta, 23/12)",
+        "link": "https://olhardigital.com.br/2026/12/23/internet-e-redes-sociais/resultado-da-lotofacil-de-hoje-veja-numeros-e-ganhadores-do-concurso-3862-quarta-23-12/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-23T23:40:00.000Z",
+        "resumo": "O sorteio do concurso 3862 da Lotofácil acontece na noite desta quarta-feira (23), às 21h. O prêmio está estimado em R$ 5 milhões",
+        "imagem": null,
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Resultado da Quina de hoje: veja números e ganhadores do concurso 7194 (quarta, 23/12)",
+        "link": "https://olhardigital.com.br/2026/12/23/internet-e-redes-sociais/resultado-da-quina-de-hoje-veja-numeros-e-ganhadores-do-concurso-7194-quarta-23-12/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-23T23:40:00.000Z",
+        "resumo": "O sorteio do concurso 7194 da Quina aconteceu na noite desta quarta-feira (22), às 21h. O prêmio está estimado em R$ 600 mil",
+        "imagem": null,
+        "idioma": "pt"
+      },
       {
         "titulo": "Da conectividade à inteligência: Wi-Fi abraça a IA",
         "link": "https://canaltech.com.br/inteligencia-artificial/da-conectividade-a-inteligencia-wi-fi-abraca-a-ia/",
@@ -254,24 +293,6 @@
         "idioma": "pt"
       },
       {
-        "titulo": "+segura: guia gratuito da Lótus HUB ajuda mulheres a denunciar violência digital",
-        "link": "https://olhardigital.com.br/2026/12/23/games-e-consoles/mais-segura-lotus-hub-violencia-digital-mulheres/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-23T19:00:00.000Z",
-        "resumo": "Anônima e sem cadastro, a ferramenta traduz o “juridiquês”, ensina a guardar provas e indica onde denunciar. Com apoio do Ministério do Esporte, o projeto quer chegar a todo o país.",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-18-150914-1024x497.png",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Restrições dos EUA a chips avançados da Nvidia enfrentam obstáculos",
-        "link": "https://olhardigital.com.br/2026/12/23/inteligencia-artificial/restricoes-dos-eua-a-chips-avancados-da-nvidia-enfrentam-obstaculos/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-23T18:56:42.000Z",
-        "resumo": "Restrições a chips de IA colocam Malásia e Singapura diante do desafio de fiscalizar o acesso da China à tecnologia",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/nvidia-6-1024x682.jpg",
-        "idioma": "pt"
-      },
-      {
         "titulo": "Governo lança plataforma gratuita para encontrar editais de pesquisa",
         "link": "https://tecnoblog.net/noticias/governo-lanca-plataforma-gratuita-para-encontrar-editais-de-pesquisa/",
         "fonte": "Tecnoblog",
@@ -288,27 +309,6 @@
         "resumo": "Pedido de patente descreve controle capaz de enviar comandos ao console antes de o jogador terminar de apertar um botão. Ideia seria reduzir o tempo de resposta. Sony pode usar IA para antecipar comandos no…",
         "imagem": "https://files.tecnoblog.net/wp-content/uploads/2020/12/comprar-jogos-ps5-1060x596.jpg",
         "idioma": "pt"
-      },
-      {
-        "titulo": "Por que os biólogos preveem um momento decisivo para a IA",
-        "link": "https://mittechreview.com.br/anthropic-ia-autonomia-pesquisa-cientifica/",
-        "fonte": "MIT Technology Review Brasil",
-        "publicado_em": "2026-12-23T15:30:46.000Z",
-        "resumo": "Por que os biólogos preveem um momento decisivo para a IA",
-        "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "5 tendências que definem a indústria de IA da China em 2026, e o que esperar no próximo ano",
-        "link": "https://www.scmp.com/tech/tech-trends/article/3379119/5-trends-defining-chinas-ai-industry-2026-and-what-expect-next-year",
-        "fonte": "South China Morning Post · Tech",
-        "publicado_em": "2026-12-23T13:00:07.000Z",
-        "resumo": "Avanços rápidos em inteligência artificial intensificaram a corrida de IA entre EUA e China em 2026, com desenvolvedores chineses reduzindo a lacuna tecnológica e ganhando terreno globalmente. O surgimento de agentes de IA e a crescente demanda…",
-        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/09a50505-2dbb-446c-9c39-3b4335bc5fc7_7d42547f.jpg?itok=v-lJvPsb&v=1798017096",
-        "idioma": "pt",
-        "titulo_original": "5 trends defining China’s AI industry in 2026, and what to expect next year",
-        "traduzido": true,
-        "resumo_original": "Rapid advances in artificial intelligence intensified the US-China AI race in 2026, with Chinese developers narrowing the technological gap and gaining ground globally. The rise of AI agents and growing demand…"
       }
     ],
     "ciencia": [
@@ -414,11 +414,11 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Cientistas da Stanford descobrem um surpreendente fruto do mar que pode reverter sinais de envelhecimento",
+        "titulo": "Cientistas de Stanford descobrem um surpreendente fruto do mar que pode reverter sinais de envelhecimento",
         "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-22T15:37:12.000Z",
-        "resumo": "Compostos naturalmente encontrados em tunas marinhas melhoraram a memória, reduziram a inflamação cerebral e estimularam o crescimento capilar juvenil em camundongos idosos. As descobertas sugerem que os plasmalogênios poderiam potencialmente ajudar…",
+        "resumo": "Compostos naturalmente encontrados em tunas marinhas melhoraram a memória, reduziram a inflamação cerebral e estimularam o crescimento capilar juvenil em camundongos idosos. Os resultados sugerem que os plasmalogênios poderiam potencialmente ajudar…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
@@ -487,7 +487,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-11-30T12:25:06.000Z",
-        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relacionamentos pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Suas descobertas sugerem que…",
+        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relacionamentos pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Seus achados sugerem que…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "600 years of collective happiness research points to one surprisingly simple secret",
@@ -528,7 +528,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/12/261218221256.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-22T18:58:35.000Z",
-        "resumo": "Um experimento histórico envolvendo racionamento de açúcar britânico sugere que limitar o açúcar durante a gravidez e a primeira infância pode oferecer proteção duradoura contra ansiedade e depressão. Pessoas expostas ao açúcar…",
+        "resumo": "Um experimento histórico envolvendo a racionamento de açúcar britânico sugere que limitar o açúcar durante a gravidez e a primeira infância pode oferecer proteção duradoura contra ansiedade e depressão. Pessoas expostas ao açúcar…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "Eating less sugar early in life may protect your mental health for decades",
@@ -715,10 +715,10 @@
     "drauzio": 30,
     "sciencedaily": 60,
     "mit": 10,
-    "scmp_tech": 32,
+    "scmp_tech": 33,
     "canaltech": 15,
     "tecnoblog": 20,
-    "olhardigital": 2,
+    "olhardigital": 5,
     "agenciabrasil_cultura": 10,
     "traducao": "13/13"
   }
