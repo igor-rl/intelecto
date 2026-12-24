@@ -1,0 +1,280 @@
+{
+  "nome": "Intelecto News",
+  "atualizado_em": "2026-12-24T06:01:00-03:00",
+  "edicao": "2026-12-24",
+  "itens_urgentes": {},
+  "capa": {
+    "categoria_nome": "O que marcou o dia?",
+    "titulo": "Trégua de Natal na Ucrânia domina o debate internacional",
+    "subtitulo": "Enquanto ocidentais celebram a pausa humanitária, veículos russos apontam violações e acusações mútuas",
+    "resumo": "A principal pauta do dia foi a implementação da trégua de Natal entre Rússia e Ucrânia, tema que apareceu em dezenas de manchetes de diferentes blocos midiáticos. A imprensa ocidental – representada por The New York Times, Deutsche Welle, France 24 e The Straits Times – destacou a fragilidade do cessar‑fogo, a esperança de redução da violência e a necessidade de extensão do acordo, citando relatos de diminuição de bombardeios e de esforços humanitários. Em contraste, veículos alinhados ao Kremlin, como RT e The Moscow Times, enfatizaram supostas quebras da trégua por parte da Ucrânia, como o uso de drones equipados com Starlink, e apresentaram a Rússia como vítima de agressões mesmo durante o período de pausa. Exemplos claros são a manchete da RT que acusa a Ucrânia de usar a tecnologia da SpaceX para ataques e a do Moscow Times que relata mortes de civis russos por drones ucranianos durante a trégua. \nAlém da disputa sobre quem respeita ou viola o cessar‑fogo, a cobertura revelou lacunas temáticas. Enquanto a maioria dos veículos ocidentais abordou a trégua, poucos noticiaram o aumento de tensões no Sahel, a compra de caças J‑10CE por Bangladesh ou a fraude de influenciadora tailandesa – assuntos que apareceram apenas em fontes específicas como SCMP, The Hindu e Africanews. Essa concentração de atenção evidencia como certos conflitos regionais permanecem à margem da grande imprensa global. \nO panorama do dia, portanto, mostra duas narrativas concorrentes sobre o mesmo evento: uma que enxerga a trégua como um passo humanitário e diplomático, outra que a enquadra como palco de acusações de violação e propaganda de guerra. O leitor é convidado a comparar as diferentes abordagens e a considerar os temas que ficaram fora do foco principal, como a situação no Sahel ou as movimentações de defesa na Ásia, para formar uma visão mais completa dos acontecimentos globais.",
+    "fonte": "Intelecto News · Redação",
+    "publicado_em": "2026-12-24T06:01:00-03:00",
+    "link": null,
+    "imagem": null
+  },
+  "temas_principais": [
+    {
+      "tema": "Trégua de Natal na Ucrânia",
+      "descricao": "Cessação temporária de hostilidades entre Rússia e Ucrânia durante o período natalino, com relatos de violações de ambos os lados.",
+      "divergencia_de_enquadramento": "A imprensa ocidental (NYT, DW, F24, ST) enfatiza a esperança de redução da violência e a necessidade de estender a pausa, usando termos como \"fragil\" e \"humanitária\". Veículos pró‑Rússia (RT, MT) focam nas supostas quebras por parte da Ucrânia, destacando ataques com drones e acusando Kiev de usar tecnologia americana, apresentando a Rússia como vítima mesmo durante a trégua.",
+      "impacto": "A trégua é citada como oportunidade para ajuda humanitária e como ponto de negociação que pode influenciar futuras sanções e apoio militar ocidental.",
+      "n_veiculos": 7,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "rt",
+        "dw",
+        "f24",
+        "st",
+        "mt",
+        "afn"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "the_guardian",
+        "scmp",
+        "smh",
+        "aj",
+        "hindu",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Tropa de Inteligência Russa Avança Próximo a Cidade Ucraniana",
+              "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html"
+            },
+            {
+              "titulo": "Rússia Ataca Ucrânia Antes da Trégua de Natal",
+              "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
+            }
+          ]
+        },
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Ucrânia usou Starlink para guerra de drones, acusa SpaceX",
+              "link": "https://rt-english.com/news/650522-spacex-ukraine-stralink-violations/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        },
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "Ceasefire de Natal entra em vigor na Ucrânia",
+              "link": "https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926?maca=en-rss-en-all-1573-xml-mrss"
+            },
+            {
+              "titulo": "Truque de Natal Rússia-Ucrânia pode levar a cessar-fogo mais longo",
+              "link": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        },
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Líderes europeus apoiam pedido de trégua contínua na Ucrânia até 8 de janeiro",
+              "link": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors"
+            },
+            {
+              "titulo": "Trégua de Natal frágil começa na Ucrânia após dia de ataques russos",
+              "link": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes"
+            }
+          ]
+        },
+        {
+          "slug": "st",
+          "nome": "The Straits Times",
+          "manchetes": [
+            {
+              "titulo": "Trégua de Natal entra em vigor na Ucrânia cansada de guerra",
+              "link": "https://www.straitstimes.com/world/europe/christmas-truce-takes-effect-in-war-weary-ukraine"
+            }
+          ]
+        },
+        {
+          "slug": "mt",
+          "nome": "The Moscow Times",
+          "manchetes": [
+            {
+              "titulo": "Dois mortos em ataques aéreos de drones ucranianos na Rússia durante a trégua de Natal",
+              "link": "https://www.themoscowtimes.com/2026/12/24/two-dead-in-ukrainian-drone-strikes-on-russia-as-christmas-truce-takes-effect-a812609"
+            },
+            {
+              "titulo": "Drones atingem a Rússia, mísseis bombardeiam a Ucrânia antes da trégua de feriados",
+              "link": "https://www.themoscowtimes.com/2026/12/23/drones-hit-russia-missiles-pummel-ukraine-ahead-of-holiday-truce-a812602"
+            }
+          ]
+        },
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "Ucrânia: Bombeiros enfrentam incêndio em escritórios do ICRC em Kiev após ataque russo",
+              "link": "http://www.africanews.com/2026/12/23/ukraine-firefighters-battle-blaze-at-icrc-offices-in-kyiv-after-russian-attack/"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Guerra Russo-Ucraniana",
+          "artigo_original": "Russia–Ukraine war",
+          "data": "2026-12-23",
+          "visualizacoes_dia": 3,
+          "media_dias_anteriores": 2,
+          "variacao_pct": 50,
+          "link": "https://pt.wikipedia.org/wiki/Guerra_Russo-Ucraniana"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Cessar-fogo",
+          "artigo_original": "Ceasefire",
+          "data": "2026-12-23",
+          "visualizacoes_dia": 289,
+          "media_dias_anteriores": 94,
+          "variacao_pct": 207,
+          "link": "https://pt.wikipedia.org/wiki/Cessar-fogo"
+        }
+      ]
+    }
+  ],
+  "temas_subcobertos": [
+    {
+      "tema": "Compra de caças J‑10CE por Bangladesh",
+      "por_que_importa": "Ilustra a expansão da influência militar chinesa na Ásia e o fortalecimento de laços de defesa entre Bangladesh e Pequim, tema pouco abordado pela imprensa ocidental.",
+      "n_veiculos": 1,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "scmp"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "scmp",
+          "nome": "South China Morning Post",
+          "manchetes": [
+            {
+              "titulo": "Bangladesh encomenda caças J-10CE para fortalecer exportações chinesas",
+              "link": "https://www.scmp.com/news/china/military/article/3379248/bangladesh-buy-j-10ce-fighters-boost-chinese-military-aircraft-exports"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    }
+  ],
+  "fontes": [
+    {
+      "slug": "new_york_times",
+      "nome": "The New York Times"
+    },
+    {
+      "slug": "the_guardian",
+      "nome": "The Guardian"
+    },
+    {
+      "slug": "rt",
+      "nome": "Russia Today"
+    },
+    {
+      "slug": "scmp",
+      "nome": "South China Morning Post"
+    },
+    {
+      "slug": "st",
+      "nome": "The Straits Times"
+    },
+    {
+      "slug": "mt",
+      "nome": "The Moscow Times"
+    },
+    {
+      "slug": "smh",
+      "nome": "The Sydney Morning Herald (SMH)"
+    },
+    {
+      "slug": "dw",
+      "nome": "Deutsche Welle"
+    },
+    {
+      "slug": "f24",
+      "nome": "France 24"
+    },
+    {
+      "slug": "aj",
+      "nome": "Al Jazeera"
+    },
+    {
+      "slug": "hindu",
+      "nome": "The Hindu"
+    },
+    {
+      "slug": "afn",
+      "nome": "Africanews"
+    },
+    {
+      "slug": "infobae",
+      "nome": "Infobae (América Latina)"
+    },
+    {
+      "slug": "cgtn",
+      "nome": "CGTN (China)"
+    }
+  ],
+  "fontes_brasil": [
+    {
+      "slug": "brasil",
+      "nome": "Brasil"
+    }
+  ],
+  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 14 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
+  "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
+  "uso_tokens": {
+    "total": 20623,
+    "editor": 6428,
+    "por_fonte": {
+      "new_york_times": 1015,
+      "the_guardian": 854,
+      "rt": 912,
+      "scmp": 1012,
+      "st": 890,
+      "mt": 1000,
+      "smh": 891,
+      "dw": 850,
+      "f24": 851,
+      "aj": 812,
+      "hindu": 1062,
+      "afn": 987,
+      "infobae": 987,
+      "cgtn": 866,
+      "brasil": 1206
+    }
+  }
+}
