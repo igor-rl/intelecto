@@ -1,6 +1,6 @@
 {
   "edicao": "2026-12-24",
-  "gerado_em": "2026-12-24T11:25:17.203Z",
+  "gerado_em": "2026-12-24T15:25:22.043Z",
   "grupos": {
     "entender": [
       {
@@ -166,6 +166,18 @@
         "posicao": 7
       },
       {
+        "titulo": "a notícia",
+        "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "tns · Notícias diárias",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 8,
+        "titulo_original": "the news",
+        "traduzido": true
+      },
+      {
         "titulo": "Calma Urgente",
         "link": "https://podcasts.apple.com/br/podcast/calma-urgente/id1740542729?uo=2",
         "fonte": "Apple Podcasts · Brasil",
@@ -173,7 +185,7 @@
         "resumo": "Calma Urgente · Política",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ba/55/dc/ba55dc03-02a9-3e09-2633-267932fa947d/mza_10010243290063963327.jpg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 8
+        "posicao": 9
       },
       {
         "titulo": "Café Com Crime",
@@ -183,81 +195,98 @@
         "resumo": "Café Com Crime · Crimes verídicos",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/65/0e/42/650e42b9-9f9e-e691-0662-81a972bbbaaf/mza_11232482204053097477.jpg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 9
-      },
-      {
-        "titulo": "TICARACATICAST",
-        "link": "https://podcasts.apple.com/br/podcast/ticaracaticast/id1578114483?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "TICARACATICAST - BOLA E CARIOCA · Entrevistas cômicas",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/b1/d8/d2/b1d8d2b8-4ac2-3f70-fa06-cc4936fe3a80/mza_692331806189956406.png/300x300bb.png",
-        "idioma": "pt",
         "posicao": 10
       }
     ],
     "tecnologia": [
       {
+        "titulo": "Posso dirigir com o porta-malas aberto? Veja o que diz a lei",
+        "link": "https://canaltech.com.br/carros/posso-dirigir-com-o-porta-malas-aberto-veja-o-que-diz-a-lei/",
+        "fonte": "Canaltech",
+        "publicado_em": "2026-12-24T15:04:00.000Z",
+        "resumo": "Posso dirigir com o porta-malas aberto? Veja o que diz a lei Quem j&aacute; precisou l evar um m&oacute;vel, uma escada ou outro objeto grande no carro provavelmente se perguntou se poderia fazer o trajeto com…",
+        "imagem": "https://tl.ctcdn.com.br/M6rvBhoD0DYKfpxDzifIDUp6bK0=/1200x675/smart/filters:format(webp):quality(85)/3bfd7d58-0799-40ae-bfad-5b51c6960958.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Ar-condicionado com IA já é mais buscado que modelo com Alexa",
+        "link": "https://tecnoblog.net/noticias/ar-condicionado-com-ia-ja-e-mais-buscado-que-modelo-com-alexa/",
+        "fonte": "Tecnoblog",
+        "publicado_em": "2026-12-24T14:50:31.000Z",
+        "resumo": "Midea e Samsung prometem até 30% de economia de energia com a tecnologia. Entenda o que ela faz e o que significam os botões do controle. Ar-condicionado com IA já é mais buscado que modelo com Alexa",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/capa-tbr-ar-condicionado-1060x596.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "WhatsApp começa a adotar criptografia pós-quântica",
+        "link": "https://tecnoblog.net/noticias/whatsapp-comeca-a-liberar-criptografia-pos-quantica-para-mensagens/",
+        "fonte": "Tecnoblog",
+        "publicado_em": "2026-12-24T14:25:54.000Z",
+        "resumo": "Recurso é ativado automaticamente e complementa a criptografia de ponta a ponta nas mensagens. Proteção chega ao Android e iPhone. WhatsApp começa a adotar criptografia pós-quântica",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2022/11/whatsapp-capa-4-nov-2022-1060x596.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Veja imagens da maior Superlua dos últimos 7 anos",
+        "link": "https://olhardigital.com.br/2026/12/24/ciencia-e-espaco/veja-imagens-da-maior-superlua-dos-ultimos-7-anos/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-24T13:43:41.000Z",
+        "resumo": "A última Superlua do ano foi também a maior desde 2019. Veja imagens do fenômeno que marcou a madrugada da véspera de Natal",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2023/04/superlua-perigeu.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Unitree implanta robôs humanoides em fábrica de peças automotivas amid pivot to industrial applications",
+        "link": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications",
+        "fonte": "South China Morning Post · Tech",
+        "publicado_em": "2026-12-24T13:00:08.000Z",
+        "resumo": "O líder chinês de robótica Unitree Robotics anunciou na quarta-feira que havia implantado robôs humanoides em uma fábrica de peças automotivas, no mais recente exemplo de aplicação da tecnologia na fabricação de carros.",
+        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/de676336-53cd-4b89-997c-4edb81c8bd30_0442e6bb.jpg?itok=tEJd-HHr&v=1798101528",
+        "idioma": "pt",
+        "titulo_original": "Unitree deploys humanoid robots in car parts factory amid pivot to industrial applications",
+        "traduzido": true,
+        "resumo_original": "Chinese robotics leader Unitree Robotics said on Wednesday it had deployed humanoid robots in an automotive parts factory, in the latest example of the technology being applied to car manufacturing. The…"
+      },
+      {
+        "titulo": "O que é plus addressing? Entenda como funcionam e aprenda a usar os apelidos do Gmail",
+        "link": "https://canaltech.com.br/internet-e-redes-sociais/gmail-o-que-e-plus-addressing-como-funciona/",
+        "fonte": "Canaltech",
+        "publicado_em": "2026-12-24T13:00:00.000Z",
+        "resumo": "O que é plus addressing? Entenda como funcionam e aprenda a usar os apelidos do Gmail O Gmail conta com um recurso nativo que permite criar diferentes varia&ccedil;&otilde;es de um mesmo endere&ccedil;o de…",
+        "imagem": "https://tl.ctcdn.com.br/4tWvLnE3uUpyLZi-v3V7lLISAp0=/1200x675/smart/filters:format(webp):quality(85)/89c58794-144e-453c-9724-1c560d6e3a8b.jpeg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Galaxy Watch 9 (44 mm) chega a 57% OFF e traz novo Snapdragon Wear Elite",
+        "link": "https://tecnoblog.net/achados/galaxy-watch-9-44-mm-chega-a-57-off-e-traz-novo-snapdragon-wear-elite/",
+        "fonte": "Tecnoblog",
+        "publicado_em": "2026-12-24T12:05:49.000Z",
+        "resumo": "Galaxy Watch 9 BT (44 mm) com treinos especializados e chip Snapdragon atinge o menor preço que já vimos, com desconto de 57% no Pix no Mercado Livre Galaxy Watch 9 (44 mm) chega a 57% OFF e traz novo…",
+        "imagem": "https://tecnoblog.net/wp-content/themes/tb/blocks/toc-oferta/img/ml.png",
+        "idioma": "pt"
+      },
+      {
         "titulo": "Component shortages stall China’s top DUV toolmaker as it lags far behind ASML: report",
         "link": "https://www.scmp.com/tech/tech-war/article/3379256/component-shortages-stall-chinas-top-duv-toolmaker-it-lags-far-behind-asml-report",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-24T09:00:31.000Z",
-        "resumo": "Os esforços domésticos da China para construir máquinas de litografia de ultravioleta profundo (DUV) – sistemas-chave usados para fabricar chips semicondutores – ainda enfrentam sérios desafios de produção, de acordo com a firma de pesquisa…",
+        "resumo": "Os esforços domésticos da China para construir máquinas de litografia de ultra-violeta profundo (DUV) – sistemas-chave usados na fabricação de chips semicondutores – ainda enfrentam sérios desafios de produção, de acordo com a firma de pesquisa.",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/0518974f-4377-4836-98ac-7b2d9853a78b_5d9e0516.jpg?itok=maEQhKQJ&v=1798102033",
         "idioma": "pt",
         "resumo_original": "China’s domestic efforts to build deep ultraviolet (DUV) lithography machines – key systems used to manufacture semiconductor chips – still face serious production challenges, according to research firm…",
         "traduzido": true
       },
       {
-        "titulo": "Feliz Natal: cartões e frases para enviar aos amigos e família no WhatsApp",
-        "link": "https://olhardigital.com.br/2026/12/24/internet-e-redes-sociais/feliz-natal-cartoes-e-frases-para-enviar-aos-amigos-e-familia-no-whatsapp-em-2026/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-24T09:00:00.000Z",
-        "resumo": "Cartões e frases oferecem mensagens carinhosas de \"Feliz Natal\" para amigos, colegas de trabalho, família e muito mais",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/Carto-de-Natal-Elegante-e-Aconchegante-1024x1024.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Estrela misteriosa pode guardar pistas sobre o início do Universo",
-        "link": "https://olhardigital.com.br/2026/12/24/ciencia-e-espaco/estrela-misteriosa-pode-guardar-pistas-sobre-o-inicio-do-universo/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-24T09:00:00.000Z",
-        "resumo": "Com menos de um milionésimo do ferro do Sol, a estrela DESI 1917 pode ter mais de 13 bilhões de anos e preservar pistas sobre os primeiros astros do Universo",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/eso2616a-1024x598.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Lua hoje: confira a fase da Lua desta quinta-feira 24/12/2026",
-        "link": "https://olhardigital.com.br/2026/12/24/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-desta-quinta-feira-24-12-2026/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-24T08:15:00.000Z",
-        "resumo": "Em qual fase a Lua está hoje, 24 de dezembro de 2026? Confira e veja o calendário completo do mês",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2022/07/fases-da-Lua-1024x186.png",
-        "idioma": "pt"
-      },
-      {
         "titulo": "Plataforma chinesa de podcasts acusa Anthropic de coleta agressiva de dados",
         "link": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-24T07:00:17.000Z",
-        "resumo": "Uma plataforma chinesa de áudio bloqueou os rastreadores da Anthropic após acusar a empresa de inteligência artificial dos EUA de coletar agressivamente seu conteúdo de podcasts, aumentando a reação contra o Claude…",
+        "resumo": "Uma plataforma chinesa de áudio bloqueou os rastreadores da Anthropic após acusar a empresa de IA dos EUA de coletar agressivamente seu conteúdo de podcasts, aumentando a reação contra o Claude.",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/6c9d333b-597e-42eb-b091-c911bfbbc221_d9acc0f9.jpg?itok=9KhVSXF7&v=1798080194",
         "idioma": "pt",
         "titulo_original": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
         "traduzido": true,
         "resumo_original": "A Chinese audio platform has blocked Anthropic’s web crawlers after accusing the US artificial intelligence company of aggressively scraping its podcast content, adding to a growing backlash against the Claude…"
-      },
-      {
-        "titulo": "O setor de robótica da China busca dados de alta qualidade para impulsionar o crescimento da indústria emergente",
-        "link": "https://www.scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth",
-        "fonte": "South China Morning Post · Tech",
-        "publicado_em": "2026-12-24T03:00:16.000Z",
-        "resumo": "A indústria de robótica da China corre para garantir dezenas de milhões de horas de dados de treinamento para aprimorar os “cérebros” de seus robôs humanoides – mas o setor faminto por dados ainda luta para separar…",
-        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/aaa5d53e-7107-4308-b9ab-d7289a6f5747_4ad7e75e.jpg?itok=amVInw8S&v=1798074728",
-        "idioma": "pt",
-        "titulo_original": "China’s robotics sector hunts for high-quality data to fuel emerging industry’s growth",
-        "traduzido": true,
-        "resumo_original": "China’s robotics industry is racing to secure tens of millions of hours of training data to power an upgrade in the “brains” of its humanoid robots – but the data-hungry sector is still struggling to separate…"
       },
       {
         "titulo": "Da conectividade à inteligência: Wi-Fi abraça a IA",
@@ -269,39 +298,12 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Microsoft quer que você compartilhe senhas e histórico do Edge com o Copilot",
-        "link": "https://canaltech.com.br/software/microsoft-quer-que-voce-compartilhe-senhas-e-historico-do-edge-com-o-copilot/",
-        "fonte": "Canaltech",
-        "publicado_em": "2026-12-23T21:30:00.000Z",
-        "resumo": "Microsoft quer que você compartilhe senhas e histórico do Edge com o Copilot A Microsoft prepara um novo recurso para sincronizar as senhas e o hist&oacute;rico de navega&ccedil;&atilde;o do Edge com o…",
-        "imagem": "https://tl.ctcdn.com.br/lzssnepynWDH-yDxXCqJ3g6CJCc=/1200x675/smart/filters:format(webp):quality(85)/39aeed82-7e0d-4ba3-be7e-1025aa057b37.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Claude vai lembrar informações de login; entenda possíveis riscos",
-        "link": "https://canaltech.com.br/inteligencia-artificial/claude-vai-lembrar-informacoes-de-login-entenda-possiveis-riscos/",
-        "fonte": "Canaltech",
-        "publicado_em": "2026-12-23T20:03:00.000Z",
-        "resumo": "Claude vai lembrar informações de login; entenda possíveis riscos A Anthropic come&ccedil;ou a distribuir um recurso que permite ao Claude salvar nomes de usu&aacute;rio e senhas para acessar sites durante…",
-        "imagem": "https://tl.ctcdn.com.br/mBkfYYuZbz4wwkwiBHxrlIl47rs=/1200x675/smart/filters:format(webp):quality(85)/29775db9-4492-4bdb-8689-9f442e3775af.jpg",
-        "idioma": "pt"
-      },
-      {
         "titulo": "As técnicas deste astrofísico podem revelar as primeiras estrelas do universo",
         "link": "https://mittechreview.com.br/seiji-fujimoto-primeiras-estrelas-universo/",
         "fonte": "MIT Technology Review Brasil",
         "publicado_em": "2026-12-23T19:23:47.000Z",
         "resumo": "O trabalho de Seiji Fujimoto sobre as primeiras galáxias está nos proporcionando uma perspectiva inteiramente nova sobre como o universo surgiu",
         "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Calor faz venda de ar-condicionado saltar 85% na web; buscas sobem 30%",
-        "link": "https://tecnoblog.net/noticias/calor-faz-venda-de-ar-condicionado-saltar-85-na-web-buscas-sobem-30/",
-        "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-23T19:16:22.000Z",
-        "resumo": "Dados exclusivos mostram aceleração nos últimos dois dias. No Google, as buscas pelo produto subiram 120% no Rio de Janeiro em 90 dias. Calor faz venda de ar-condicionado saltar 85% na web; buscas sobem 30%",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/midea-ecomaster-ai-1060x596.png",
         "idioma": "pt"
       },
       {
@@ -408,6 +410,15 @@
     ],
     "comportamento": [
       {
+        "titulo": "Ceia à brasileira: de onde surgiu o costume de comer peixe e farofa no fim de ano?",
+        "link": "https://super.abril.com.br/historia/ceia-a-brasileira-de-onde-surgiu-o-costume-de-comer-peixe-e-farofa-no-fim-de-ano/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-24T12:15:24.000Z",
+        "resumo": "Ambos os pratos são heranças de culturas que deixaram marcas profundas no Brasil. Misturá-los no Natal e Ano-Novo é inevitável.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Ceia_de_Natal_2.jpg",
+        "idioma": "pt"
+      },
+      {
         "titulo": "Como descobrir se a praia que você vai está própria para banho?",
         "link": "https://super.abril.com.br/sociedade/como-descobrir-se-a-praia-que-voce-vai-esta-propria-para-banho/",
         "fonte": "Superinteressante",
@@ -417,7 +428,7 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Cientistas da Stanford descobrem um surpreendente fruto do mar que pode reverter sinais de envelhecimento",
+        "titulo": "Cientistas de Stanford descobrem um surpreendente fruto do mar que pode reverter sinais de envelhecimento",
         "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-22T15:37:12.000Z",
@@ -435,15 +446,6 @@
         "publicado_em": "2026-12-22T14:00:57.000Z",
         "resumo": "Somos o único país que chama o presunto glaceado dessa forma.",
         "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Ceia_de_Natal_1.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "A diplomacia do cacique Raoni, do Xingu para o mundo",
-        "link": "https://super.abril.com.br/sociedade/a-diplomacia-do-cacique-raoni-do-xingu-para-o-mundo/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-22T10:00:23.000Z",
-        "resumo": "Conheça a trajetória do líder que levou a defesa da Amazônia aos chefes de Estado mundiais e garantiu conquistas históricas.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/07/SI_Cacique-Raoni_site.jpg",
         "idioma": "pt"
       },
       {
@@ -490,7 +492,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-11-30T12:25:06.000Z",
-        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relacionamentos pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Seus achados sugerem que…",
+        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relações pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Seus resultados sugerem que…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "600 years of collective happiness research points to one surprisingly simple secret",
@@ -536,7 +538,7 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Consumir menos açúcar cedo na vida pode proteger sua saúde mental por décadas",
+        "titulo": "Comer menos açúcar cedo na vida pode proteger sua saúde mental por décadas",
         "link": "https://www.sciencedaily.com/releases/2026/12/261218221256.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-22T18:58:35.000Z",
@@ -616,11 +618,29 @@
     ],
     "cultura": [
       {
-        "titulo": "Radialista Mara Régia entra para galeria do Museu da Imagem e do Som",
-        "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/radialista-mara-regia-entra-para-galeria-do-museu-da-imagem-e-do-som",
+        "titulo": "TV Brasil e Rádio Nacional exibem especial de Natal de Teresa Cristina",
+        "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-e-radio-nacional-exibem-especial-de-natal-de-teresa-cristina",
         "fonte": "Agência Brasil",
-        "publicado_em": "2026-12-23T19:33:00.000Z",
-        "resumo": "A jornalista e radialista da Empresa Brasil de Comunicação (EBC) Mara Régia vai integrar a galeria do tradicional projeto “Depoimentos para a Posteridade”, promovido pela Fundação Museu da Imagem e do Som do…",
+        "publicado_em": "2026-12-24T12:30:00.000Z",
+        "resumo": "Para celebrar a noite de Natal, a TV Brasil e a Rádio Nacional levam ao ar um programa especial com a sambista Teresa Cristina, em um tributo a Cartola, nesta quinta-feira (24), às 23h. O espetáculo foi…",
+        "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Natal: saiba como diferentes religiões celebram o nascimento de Cristo",
+        "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/natal-saiba-como-diferentes-religioes-celebram-o-nascimento-de-cristo",
+        "fonte": "Agência Brasil",
+        "publicado_em": "2026-12-24T12:15:00.000Z",
+        "resumo": "No dia 25 de dezembro, cristãos de todo o mundo celebram o Natal, data que marca o nascimento de Jesus Cristo. Aqui no Brasil e em muitos países, o dia é rodeada por simbolismos: árvore, presépio, presentes,…",
+        "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713254&o=rss",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Recordar TV especial de Natal celebra Clara Nunes na TV Brasil",
+        "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil",
+        "fonte": "Agência Brasil",
+        "publicado_em": "2026-12-24T11:40:00.000Z",
+        "resumo": "Na noite de Natal, o Recordar TV ganha a voz e a presença luminosa de Clara Nunes, em uma edição do clássico programa É preciso cantar, da extinta TVE do Rio de Janeiro . Gravado em 1979 e preservado no acervo…",
         "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
         "idioma": "pt"
       },
@@ -643,30 +663,12 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Mostra com 80 obras de Picasso circula pelo país e chega ao Rio",
-        "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio",
-        "fonte": "Agência Brasil",
-        "publicado_em": "2026-12-22T20:47:00.000Z",
-        "resumo": "Na manhã desta terça-feira (22), uma fila com dezenas de pessoas se formava do lado de fora da Galeria Vão, novo espaço cultural que fica no Centro de Ciências e Culturas do Sesc RJ, na região central do Rio…",
-        "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-        "idioma": "pt"
-      },
-      {
         "titulo": "Na fronteira do ‘necrocurrículo’: o impacto pedagógico do lobby do agronegócio nos livros didáticos",
         "link": "https://theconversation.com/na-fronteira-do-necrocurriculo-o-impacto-pedagogico-do-lobby-do-agronegocio-nos-livros-didaticos-298827",
         "fonte": "The Conversation Brasil",
         "publicado_em": "2026-12-22T18:45:27.000Z",
         "resumo": "Uma análise das raízes e do modus operandis do lobby do agronegócio que atua sobre a produção de materiais didáticos escolares e na formação de professores no Brasil",
         "imagem": "https://counter.theconversation.com/content/298827/count.gif",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Réveillon no Rio: passaporte do metrô é vendido exclusivamente online",
-        "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/reveillon-no-rio-passaporte-do-metro-e-vendido-exclusivamente-online",
-        "fonte": "Agência Brasil",
-        "publicado_em": "2026-12-22T00:26:00.000Z",
-        "resumo": "A partir desta segunda-feira (21), a venda do passaporte de embarque no MetrôRio para ida e volta do réveillon 2027, na praia de Copacabana, será exclusivamente pelo aplicativo ou site oficial da…",
-        "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
         "idioma": "pt"
       },
       {
@@ -710,7 +712,7 @@
   "fontes_ok": {
     "atualidades": 12,
     "podcasts": 12,
-    "super": 47,
+    "super": 46,
     "super_cultura": 4,
     "fapesp": 20,
     "usp": 6,
@@ -719,10 +721,10 @@
     "sciencedaily": 60,
     "mit": 10,
     "scmp_tech": 34,
-    "canaltech": 14,
-    "tecnoblog": 20,
-    "olhardigital": 8,
+    "canaltech": 15,
+    "tecnoblog": 22,
+    "olhardigital": 1,
     "agenciabrasil_cultura": 10,
-    "traducao": "15/15"
+    "traducao": "16/16"
   }
 }
