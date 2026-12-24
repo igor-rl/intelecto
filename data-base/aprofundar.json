@@ -1,6 +1,6 @@
 {
   "edicao": "2026-12-24",
-  "gerado_em": "2026-12-24T15:25:22.043Z",
+  "gerado_em": "2026-12-24T19:25:17.007Z",
   "grupos": {
     "entender": [
       {
@@ -156,16 +156,6 @@
         "posicao": 6
       },
       {
-        "titulo": "Petit Journal",
-        "link": "https://podcasts.apple.com/br/podcast/petit-journal/id1193387182?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "Petit Journal · Notícias",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/92/0a/bc/920abc52-a830-7d40-4c97-ca20496b13be/mza_15900765804048820826.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 7
-      },
-      {
         "titulo": "a notícia",
         "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
         "fonte": "Apple Podcasts · Brasil",
@@ -173,9 +163,29 @@
         "resumo": "tns · Notícias diárias",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 8,
+        "posicao": 7,
         "titulo_original": "the news",
         "traduzido": true
+      },
+      {
+        "titulo": "Petit Journal",
+        "link": "https://podcasts.apple.com/br/podcast/petit-journal/id1193387182?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "Petit Journal · Notícias",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/92/0a/bc/920abc52-a830-7d40-4c97-ca20496b13be/mza_15900765804048820826.jpg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 8
+      },
+      {
+        "titulo": "TICARACATICAST",
+        "link": "https://podcasts.apple.com/br/podcast/ticaracaticast/id1578114483?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "TICARACATICAST - BOLA E CARIOCA · Entrevistas cômicas",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/b1/d8/d2/b1d8d2b8-4ac2-3f70-fa06-cc4936fe3a80/mza_692331806189956406.png/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 9
       },
       {
         "titulo": "Calma Urgente",
@@ -185,20 +195,37 @@
         "resumo": "Calma Urgente · Política",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ba/55/dc/ba55dc03-02a9-3e09-2633-267932fa947d/mza_10010243290063963327.jpg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 9
-      },
-      {
-        "titulo": "Café Com Crime",
-        "link": "https://podcasts.apple.com/br/podcast/caf%C3%A9-com-crime/id1406037811?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "Café Com Crime · Crimes verídicos",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/65/0e/42/650e42b9-9f9e-e691-0662-81a972bbbaaf/mza_11232482204053097477.jpg/300x300bb.png",
-        "idioma": "pt",
         "posicao": 10
       }
     ],
     "tecnologia": [
+      {
+        "titulo": "Óculos da Meta são proibidos na Holanda por risco à privacidade",
+        "link": "https://olhardigital.com.br/2026/12/24/seguranca/oculos-da-meta-sao-proibidos-na-holanda-por-risco-a-privacidade/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-24T19:06:43.000Z",
+        "resumo": "Justiça da Holanda suspende a venda dos óculos inteligentes da Meta por riscos à privacidade e prevê multas de até 10 milhões de euros",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/09/mark-zuckerberg-ray-bans-1024x557.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Robô explorador da NASA bate recorde de permanência em Marte",
+        "link": "https://olhardigital.com.br/2026/12/24/ciencia-e-espaco/robo-explorador-da-nasa-bate-recorde-de-permanencia-em-marte/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-24T18:32:38.000Z",
+        "resumo": "O rover Curiosity bate recorde em Marte e segue investigando sinais de água e condições favoráveis à vida no planeta",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/curiosity-gale.webp",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "IA identifica teste nuclear da China em foto de 1968 da missão Apollo 8",
+        "link": "https://olhardigital.com.br/2026/12/24/ciencia-e-espaco/ia-identifica-teste-nuclear-da-china-em-foto-de-1968-da-missao-apollo-8/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-24T16:26:20.000Z",
+        "resumo": "Pesquisador usou o modelo de IA Opus 5.6, da Anthropic, para identificar um teste nuclear chinês em fotografias feitas pela missão Apollo 8 em 1968",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/nasa-apollo-8-terra-1024x640.jpg",
+        "idioma": "pt"
+      },
       {
         "titulo": "Posso dirigir com o porta-malas aberto? Veja o que diz a lei",
         "link": "https://canaltech.com.br/carros/posso-dirigir-com-o-porta-malas-aberto-veja-o-que-diz-a-lei/",
@@ -227,20 +254,11 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Veja imagens da maior Superlua dos últimos 7 anos",
-        "link": "https://olhardigital.com.br/2026/12/24/ciencia-e-espaco/veja-imagens-da-maior-superlua-dos-ultimos-7-anos/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-24T13:43:41.000Z",
-        "resumo": "A última Superlua do ano foi também a maior desde 2019. Veja imagens do fenômeno que marcou a madrugada da véspera de Natal",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2023/04/superlua-perigeu.png",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Unitree implanta robôs humanoides em fábrica de peças automotivas amid pivot to industrial applications",
+        "titulo": "Unitree implanta robôs humanoides em fábrica de peças automotivas em meio à mudança para aplicações industriais",
         "link": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-24T13:00:08.000Z",
-        "resumo": "O líder chinês de robótica Unitree Robotics anunciou na quarta-feira que havia implantado robôs humanoides em uma fábrica de peças automotivas, no mais recente exemplo de aplicação da tecnologia na fabricação de carros.",
+        "resumo": "O líder chinês em robótica, Unitree Robotics, disse na quarta-feira que havia implantado robôs humanoides em uma fábrica de peças automotivas, no mais recente exemplo de aplicação da tecnologia na fabricação de carros.",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/de676336-53cd-4b89-997c-4edb81c8bd30_0442e6bb.jpg?itok=tEJd-HHr&v=1798101528",
         "idioma": "pt",
         "titulo_original": "Unitree deploys humanoid robots in car parts factory amid pivot to industrial applications",
@@ -281,7 +299,7 @@
         "link": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-24T07:00:17.000Z",
-        "resumo": "Uma plataforma chinesa de áudio bloqueou os rastreadores da Anthropic após acusar a empresa de IA dos EUA de coletar agressivamente seu conteúdo de podcasts, aumentando a reação contra o Claude.",
+        "resumo": "Uma plataforma de áudio chinesa bloqueou os rastreadores da Anthropic depois de acusar a empresa de inteligência artificial dos EUA de coletar agressivamente seu conteúdo de podcasts, aumentando a reação contra o Claude.",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/6c9d333b-597e-42eb-b091-c911bfbbc221_d9acc0f9.jpg?itok=9KhVSXF7&v=1798080194",
         "idioma": "pt",
         "titulo_original": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
@@ -296,27 +314,18 @@
         "resumo": "Da conectividade à inteligência: Wi-Fi abraça a IA A base instalada de dispositivos Wi-Fi em todo o mundo &eacute; de quase 13 bilh&otilde;es de unidades, n&uacute;mero que deve chegar a 14,2 bilh&otilde;es em…",
         "imagem": "https://tl.ctcdn.com.br/DJQKRpvBQI7dZq3rEoU8jeVDxhA=/1200x675/smart/filters:format(webp):quality(85)/920fe773-7d42-475e-a3a8-bf52e71f69ca.png",
         "idioma": "pt"
-      },
-      {
-        "titulo": "As técnicas deste astrofísico podem revelar as primeiras estrelas do universo",
-        "link": "https://mittechreview.com.br/seiji-fujimoto-primeiras-estrelas-universo/",
-        "fonte": "MIT Technology Review Brasil",
-        "publicado_em": "2026-12-23T19:23:47.000Z",
-        "resumo": "O trabalho de Seiji Fujimoto sobre as primeiras galáxias está nos proporcionando uma perspectiva inteiramente nova sobre como o universo surgiu",
-        "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "As seis piores tecnologias de 2026",
-        "link": "https://mittechreview.com.br/as-seis-piores-tecnologias-de-2026/",
-        "fonte": "MIT Technology Review Brasil",
-        "publicado_em": "2026-12-23T19:00:38.000Z",
-        "resumo": "Da inteligência artificial extremamente perigosa aos barulhentos drones da Amazon, estas são as tecnologias de 2026 das quais poderíamos prescindir",
-        "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
-        "idioma": "pt"
       }
     ],
     "ciencia": [
+      {
+        "titulo": "660 milhões de presentes e 3,1 milhões de renas: calculamos o Papai Noel realista",
+        "link": "https://super.abril.com.br/mundo-estranho/660-milhoes-de-presentes-e-3-milhoes-de-renas-calculamos-o-papai-noel-realista/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-24T17:00:27.000Z",
+        "resumo": "Se ele conseguisse sobreviver a viagem sem matar ninguém já estaria bom o suficiente",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/ME_Papai-noel-realista_site.jpg",
+        "idioma": "pt"
+      },
       {
         "titulo": "Cientistas descobrem efeito das nuvens que está aquecendo ainda mais o planeta",
         "link": "https://super.abril.com.br/ciencia/cientistas-descobrem-efeito-das-nuvens-que-esta-aquecendo-ainda-mais-o-planeta/",
@@ -342,15 +351,6 @@
         "publicado_em": "2026-12-23T07:50:26.000Z",
         "resumo": "Estudo com sapos e pererecas de campos de altitude e da Mata Atlântica no Sudeste no Brasil mostrou que, nos cumes das montanhas tropicais, uma noite de geada seguida por um dia mais ameno pode gerar ciclos de…",
         "imagem": "https://counter.theconversation.com/content/298332/count.gif",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "É verdade que as cores do Papai Noel vêm da Coca-Cola?",
-        "link": "https://super.abril.com.br/mundo-estranho/e-verdade-que-as-cores-do-papai-noel-vem-da-coca-cola/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-22T09:00:59.000Z",
-        "resumo": "As cores não. Mas o resto… Veja como a história do bom velhinho se cruza com o marketing da empresa.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/ME_papai-noel-coca-cola_site.jpg",
         "idioma": "pt"
       },
       {
@@ -410,6 +410,15 @@
     ],
     "comportamento": [
       {
+        "titulo": "Como os primeiros cristãos celebravam o Natal?",
+        "link": "https://super.abril.com.br/historia/como-os-primeiros-cristaos-celebravam-o-natal/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-24T19:01:53.000Z",
+        "resumo": "O Natal só se popularizou alguns séculos depois do nascimento de Cristo (que, provavelmente, não aconteceu em 25 de dezembro).",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_primeiros-cristaos-natal_site.jpg",
+        "idioma": "pt"
+      },
+      {
         "titulo": "Ceia à brasileira: de onde surgiu o costume de comer peixe e farofa no fim de ano?",
         "link": "https://super.abril.com.br/historia/ceia-a-brasileira-de-onde-surgiu-o-costume-de-comer-peixe-e-farofa-no-fim-de-ano/",
         "fonte": "Superinteressante",
@@ -417,6 +426,18 @@
         "resumo": "Ambos os pratos são heranças de culturas que deixaram marcas profundas no Brasil. Misturá-los no Natal e Ano-Novo é inevitável.",
         "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Ceia_de_Natal_2.jpg",
         "idioma": "pt"
+      },
+      {
+        "titulo": "Cientistas de Stanford descobrem uma maneira surpreendente de reverter a perda de memória através do intestino",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+        "fonte": "ScienceDaily",
+        "publicado_em": "2026-12-24T05:33:48.000Z",
+        "resumo": "Pesquisadores descobriram que bactérias intestinais envelhecidas podem interromper uma via de comunicação crítica entre o intestino e o cérebro, provocando declínio da memória em camundongos. Restaurar essa conexão reverteu notavelmente a memória…",
+        "imagem": null,
+        "idioma": "pt",
+        "titulo_original": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+        "traduzido": true,
+        "resumo_original": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory…"
       },
       {
         "titulo": "Como descobrir se a praia que você vai está própria para banho?",
@@ -428,25 +449,16 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Cientistas de Stanford descobrem um surpreendente fruto do mar que pode reverter sinais de envelhecimento",
+        "titulo": "Cientistas de Stanford descobrem um fruto do mar surpreendente que pode reverter sinais de envelhecimento",
         "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-22T15:37:12.000Z",
-        "resumo": "Compostos naturalmente encontrados em tunas marinhas melhoraram a memória, reduziram a inflamação cerebral e estimularam o crescimento capilar juvenil em camundongos idosos. Os resultados sugerem que os plasmalogênios poderiam potencialmente ajudar…",
+        "resumo": "Compostos naturalmente encontrados em tunas melhoraram a memória, reduziram a inflamação cerebral e estimularam o crescimento capilar juvenil em camundongos idosos. Os resultados sugerem que os plasmalogênios poderiam potencialmente ajudar…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
         "traduzido": true,
         "resumo_original": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help…"
-      },
-      {
-        "titulo": "Dos EUA para Osasco: a saga do tender até a mesa de Natal brasileira",
-        "link": "https://super.abril.com.br/historia/dos-eua-para-osasco-a-saga-do-tender-ate-a-mesa-de-natal-brasileira/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-22T14:00:57.000Z",
-        "resumo": "Somos o único país que chama o presunto glaceado dessa forma.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Ceia_de_Natal_1.jpg",
-        "idioma": "pt"
       },
       {
         "titulo": "A luta contra a violência de gênero sob o governo de ultradireita de Milei na Argentina",
@@ -486,21 +498,18 @@
         "titulo_original": "Ancient skulls challenge decades of thinking about human evolution",
         "traduzido": true,
         "resumo_original": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological…"
-      },
-      {
-        "titulo": "600 anos de pesquisa coletiva sobre felicidade apontam para um segredo surpreendentemente simples",
-        "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
-        "fonte": "ScienceDaily",
-        "publicado_em": "2026-11-30T12:25:06.000Z",
-        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relações pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Seus resultados sugerem que…",
-        "imagem": null,
-        "idioma": "pt",
-        "titulo_original": "600 years of collective happiness research points to one surprisingly simple secret",
-        "traduzido": true,
-        "resumo_original": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that…"
       }
     ],
     "saude": [
+      {
+        "titulo": "Insolação pode ser grave. Veja como tratá-la e evitá-la",
+        "link": "https://drauziovarella.uol.com.br/clinica-geral/insolacao-pode-ser-grave-veja-como-trata-la-e-evita-la/",
+        "fonte": "Drauzio Varella",
+        "publicado_em": "2026-12-24T18:00:34.000Z",
+        "resumo": "A insolação pode levar a sintomas como dor de cabeça, tontura, desidratação e até morte. Saiba como evitá-la. The post Insolação pode ser grave. Veja como tratá-la e evitá-la first appeared on Portal Drauzio…",
+        "imagem": null,
+        "idioma": "pt"
+      },
       {
         "titulo": "Exercícios mentais contra o declínio cognitivo funcionam? O que diz a ciência.",
         "link": "https://super.abril.com.br/saude/exercicios-mentais-contra-o-declinio-cognitivo-funcionam-o-que-diz-a-ciencia/",
@@ -538,7 +547,7 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Comer menos açúcar cedo na vida pode proteger sua saúde mental por décadas",
+        "titulo": "Consumir menos açúcar cedo na vida pode proteger sua saúde mental por décadas",
         "link": "https://www.sciencedaily.com/releases/2026/12/261218221256.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-22T18:58:35.000Z",
@@ -577,15 +586,6 @@
         "idioma": "pt"
       },
       {
-        "titulo": "O futuro da oncologia passa pelo investimento em pesquisa – DrauzioCast #278",
-        "link": "https://drauziovarella.uol.com.br/podcasts/drauziocast/o-futuro-da-oncologia-passa-pelo-investimento-em-pesquisa/",
-        "fonte": "Drauzio Varella",
-        "publicado_em": "2026-12-21T21:31:00.000Z",
-        "resumo": "Melhorar tratamentos e torná-los mais confortáveis para o paciente exige pesquisa clínica, especialmente na oncologia. Saiba mais neste episódio do DrauzioCast. The post O futuro da oncologia passa pelo…",
-        "imagem": null,
-        "idioma": "pt"
-      },
-      {
         "titulo": "Síndrome de Li-Fraumeni: os mistérios de um câncer hereditário brasileiro",
         "link": "https://theconversation.com/sindrome-de-li-fraumeni-os-misterios-de-um-cancer-hereditario-brasileiro-298777",
         "fonte": "The Conversation Brasil",
@@ -599,7 +599,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-21T01:24:24.000Z",
-        "resumo": "Cientistas associaram três hábitos comuns de sono a danos cerebrais associados ao envelhecimento e a um risco aumentado de demência. Dormir muito pouco, cochilar frequentemente durante o dia e lutar para dormir…",
+        "resumo": "Cientistas ligaram três hábitos comuns de sono a danos cerebrais associados ao envelhecimento e a um risco aumentado de demência. Dormir muito pouco, cochilar frequentemente durante o dia e ter dificuldade em dormir…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "These 3 common sleep habits may be quietly aging your brain",
@@ -721,9 +721,9 @@
     "sciencedaily": 60,
     "mit": 10,
     "scmp_tech": 34,
-    "canaltech": 15,
-    "tecnoblog": 22,
-    "olhardigital": 1,
+    "canaltech": 14,
+    "tecnoblog": 21,
+    "olhardigital": 3,
     "agenciabrasil_cultura": 10,
     "traducao": "16/16"
   }
