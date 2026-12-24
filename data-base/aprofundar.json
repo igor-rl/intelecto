@@ -1,6 +1,6 @@
 {
   "edicao": "2026-12-24",
-  "gerado_em": "2026-12-24T07:25:17.942Z",
+  "gerado_em": "2026-12-24T11:25:17.203Z",
   "grupos": {
     "entender": [
       {
@@ -146,22 +146,22 @@
         "posicao": 5
       },
       {
-        "titulo": "Petit Journal",
-        "link": "https://podcasts.apple.com/br/podcast/petit-journal/id1193387182?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "Petit Journal · Notícias",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/92/0a/bc/920abc52-a830-7d40-4c97-ca20496b13be/mza_15900765804048820826.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 6
-      },
-      {
         "titulo": "Modus Operandi",
         "link": "https://podcasts.apple.com/br/podcast/modus-operandi/id1492958937?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
         "resumo": "Modus Operandi · Crimes verídicos",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/d8/0c/06d80c01-9805-92be-3014-15110a5fa23f/mza_15419489522249389235.jpeg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 6
+      },
+      {
+        "titulo": "Petit Journal",
+        "link": "https://podcasts.apple.com/br/podcast/petit-journal/id1193387182?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "Petit Journal · Notícias",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/92/0a/bc/920abc52-a830-7d40-4c97-ca20496b13be/mza_15900765804048820826.jpg/300x300bb.png",
         "idioma": "pt",
         "posicao": 7
       },
@@ -176,16 +176,14 @@
         "posicao": 8
       },
       {
-        "titulo": "a notícia",
-        "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
+        "titulo": "Café Com Crime",
+        "link": "https://podcasts.apple.com/br/podcast/caf%C3%A9-com-crime/id1406037811?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
-        "resumo": "tns · Notícias diárias",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
+        "resumo": "Café Com Crime · Crimes verídicos",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/65/0e/42/650e42b9-9f9e-e691-0662-81a972bbbaaf/mza_11232482204053097477.jpg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 9,
-        "titulo_original": "the news",
-        "traduzido": true
+        "posicao": 9
       },
       {
         "titulo": "TICARACATICAST",
@@ -200,55 +198,66 @@
     ],
     "tecnologia": [
       {
+        "titulo": "Component shortages stall China’s top DUV toolmaker as it lags far behind ASML: report",
+        "link": "https://www.scmp.com/tech/tech-war/article/3379256/component-shortages-stall-chinas-top-duv-toolmaker-it-lags-far-behind-asml-report",
+        "fonte": "South China Morning Post · Tech",
+        "publicado_em": "2026-12-24T09:00:31.000Z",
+        "resumo": "Os esforços domésticos da China para construir máquinas de litografia de ultravioleta profundo (DUV) – sistemas-chave usados para fabricar chips semicondutores – ainda enfrentam sérios desafios de produção, de acordo com a firma de pesquisa…",
+        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/0518974f-4377-4836-98ac-7b2d9853a78b_5d9e0516.jpg?itok=maEQhKQJ&v=1798102033",
+        "idioma": "pt",
+        "resumo_original": "China’s domestic efforts to build deep ultraviolet (DUV) lithography machines – key systems used to manufacture semiconductor chips – still face serious production challenges, according to research firm…",
+        "traduzido": true
+      },
+      {
+        "titulo": "Feliz Natal: cartões e frases para enviar aos amigos e família no WhatsApp",
+        "link": "https://olhardigital.com.br/2026/12/24/internet-e-redes-sociais/feliz-natal-cartoes-e-frases-para-enviar-aos-amigos-e-familia-no-whatsapp-em-2026/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-24T09:00:00.000Z",
+        "resumo": "Cartões e frases oferecem mensagens carinhosas de \"Feliz Natal\" para amigos, colegas de trabalho, família e muito mais",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/Carto-de-Natal-Elegante-e-Aconchegante-1024x1024.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Estrela misteriosa pode guardar pistas sobre o início do Universo",
+        "link": "https://olhardigital.com.br/2026/12/24/ciencia-e-espaco/estrela-misteriosa-pode-guardar-pistas-sobre-o-inicio-do-universo/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-24T09:00:00.000Z",
+        "resumo": "Com menos de um milionésimo do ferro do Sol, a estrela DESI 1917 pode ter mais de 13 bilhões de anos e preservar pistas sobre os primeiros astros do Universo",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/eso2616a-1024x598.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Lua hoje: confira a fase da Lua desta quinta-feira 24/12/2026",
+        "link": "https://olhardigital.com.br/2026/12/24/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-desta-quinta-feira-24-12-2026/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-24T08:15:00.000Z",
+        "resumo": "Em qual fase a Lua está hoje, 24 de dezembro de 2026? Confira e veja o calendário completo do mês",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2022/07/fases-da-Lua-1024x186.png",
+        "idioma": "pt"
+      },
+      {
         "titulo": "Plataforma chinesa de podcasts acusa Anthropic de coleta agressiva de dados",
         "link": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-24T07:00:17.000Z",
-        "resumo": "Uma plataforma chinesa de áudio acusou a empresa americana de inteligência artificial Anthropic de coletar agressivamente seu conteúdo de podcasts e bloqueou seus rastreadores web, aumentando a reação contra o Claude…",
+        "resumo": "Uma plataforma chinesa de áudio bloqueou os rastreadores da Anthropic após acusar a empresa de inteligência artificial dos EUA de coletar agressivamente seu conteúdo de podcasts, aumentando a reação contra o Claude…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/6c9d333b-597e-42eb-b091-c911bfbbc221_d9acc0f9.jpg?itok=9KhVSXF7&v=1798080194",
         "idioma": "pt",
         "titulo_original": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
         "traduzido": true,
-        "resumo_original": "A Chinese audio platform has accused US artificial intelligence company Anthropic of aggressively scraping its podcast content and blocked its web crawlers, adding to a growing backlash against the Claude…"
+        "resumo_original": "A Chinese audio platform has blocked Anthropic’s web crawlers after accusing the US artificial intelligence company of aggressively scraping its podcast content, adding to a growing backlash against the Claude…"
       },
       {
         "titulo": "O setor de robótica da China busca dados de alta qualidade para impulsionar o crescimento da indústria emergente",
         "link": "https://www.scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-24T03:00:16.000Z",
-        "resumo": "A indústria de robótica da China corre para garantir dezenas de milhões de horas de dados de treinamento para aprimorar o \"cérebro\" de seus robôs humanoides – mas o setor faminto por dados ainda luta para separar…",
+        "resumo": "A indústria de robótica da China corre para garantir dezenas de milhões de horas de dados de treinamento para aprimorar os “cérebros” de seus robôs humanoides – mas o setor faminto por dados ainda luta para separar…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/aaa5d53e-7107-4308-b9ab-d7289a6f5747_4ad7e75e.jpg?itok=amVInw8S&v=1798074728",
         "idioma": "pt",
         "titulo_original": "China’s robotics sector hunts for high-quality data to fuel emerging industry’s growth",
         "traduzido": true,
         "resumo_original": "China’s robotics industry is racing to secure tens of millions of hours of training data to power an upgrade in the “brains” of its humanoid robots – but the data-hungry sector is still struggling to separate…"
-      },
-      {
-        "titulo": "Rio atinge nível 5 de calor pela primeira vez na história",
-        "link": "https://olhardigital.com.br/2026/12/23/ciencia-e-espaco/rio-atinge-nivel-5-de-calor-pela-primeira-vez-na-historia/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-24T00:27:57.000Z",
-        "resumo": "Rio de Janeiro atinge nível 5 de calor pela primeira vez, com alerta severo e previsão de temperaturas acima de 40°C",
-        "imagem": null,
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Resultado da Lotofácil de hoje: veja números e ganhadores do concurso 3862 (quarta, 23/12)",
-        "link": "https://olhardigital.com.br/2026/12/23/internet-e-redes-sociais/resultado-da-lotofacil-de-hoje-veja-numeros-e-ganhadores-do-concurso-3862-quarta-23-12/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-23T23:40:00.000Z",
-        "resumo": "O sorteio do concurso 3862 da Lotofácil acontece na noite desta quarta-feira (23), às 21h. O prêmio está estimado em R$ 5 milhões",
-        "imagem": null,
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Resultado da Quina de hoje: veja números e ganhadores do concurso 7194 (quarta, 23/12)",
-        "link": "https://olhardigital.com.br/2026/12/23/internet-e-redes-sociais/resultado-da-quina-de-hoje-veja-numeros-e-ganhadores-do-concurso-7194-quarta-23-12/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-23T23:40:00.000Z",
-        "resumo": "O sorteio do concurso 7194 da Quina aconteceu na noite desta quarta-feira (22), às 21h. O prêmio está estimado em R$ 600 mil",
-        "imagem": null,
-        "idioma": "pt"
       },
       {
         "titulo": "Da conectividade à inteligência: Wi-Fi abraça a IA",
@@ -302,15 +311,6 @@
         "publicado_em": "2026-12-23T19:00:38.000Z",
         "resumo": "Da inteligência artificial extremamente perigosa aos barulhentos drones da Amazon, estas são as tecnologias de 2026 das quais poderíamos prescindir",
         "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Governo lança plataforma gratuita para encontrar editais de pesquisa",
-        "link": "https://tecnoblog.net/noticias/governo-lanca-plataforma-gratuita-para-encontrar-editais-de-pesquisa/",
-        "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-23T18:36:35.000Z",
-        "resumo": "Ferramenta usa IA para cruzar o perfil acadêmico de pesquisadores com chamadas de financiamento. Governo lança plataforma gratuita para encontrar editais de pesquisa",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2025/07/tbr-lgpd-02-1060x596.png",
         "idioma": "pt"
       }
     ],
@@ -417,11 +417,11 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Cientistas de Stanford descobrem um surpreendente fruto do mar que pode reverter sinais de envelhecimento",
+        "titulo": "Cientistas da Stanford descobrem um surpreendente fruto do mar que pode reverter sinais de envelhecimento",
         "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-22T15:37:12.000Z",
-        "resumo": "Compostos naturalmente encontrados em tunas marinhas melhoraram a memória, reduziram a inflamação cerebral e estimularam o crescimento capilar juvenil em camundongos idosos. Os resultados sugerem que os plasmalogênicos poderiam potencialmente ajudar…",
+        "resumo": "Compostos naturalmente encontrados em tunas marinhas melhoraram a memória, reduziram a inflamação cerebral e estimularam o crescimento capilar juvenil em camundongos idosos. Os resultados sugerem que os plasmalogênios poderiam potencialmente ajudar…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
@@ -490,7 +490,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-11-30T12:25:06.000Z",
-        "resumo": "Com base em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relacionamentos pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Seus achados sugerem que…",
+        "resumo": "Baseando-se em 600 anos de pesquisa coletiva, cientistas líderes em felicidade identificaram relacionamentos pessoais fortes como um dos ingredientes mais poderosos de uma vida feliz. Seus achados sugerem que…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "600 years of collective happiness research points to one surprisingly simple secret",
@@ -499,6 +499,15 @@
       }
     ],
     "saude": [
+      {
+        "titulo": "Exercícios mentais contra o declínio cognitivo funcionam? O que diz a ciência.",
+        "link": "https://super.abril.com.br/saude/exercicios-mentais-contra-o-declinio-cognitivo-funcionam-o-que-diz-a-ciencia/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-24T10:00:55.000Z",
+        "resumo": "Dicas como andar de costas ou escovar os dentes com a mão não dominante carecem de evidências. Mas há outros métodos eficazes.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/casal-idosos-quebra-cabeca-treino-cerebral.jpg",
+        "idioma": "pt"
+      },
       {
         "titulo": "Tudo que sabemos sobre o coronavírus MERS detectado na China",
         "link": "https://super.abril.com.br/saude/tudo-que-sabemos-sobre-o-coronavirus-mers-detectado-na-china/",
@@ -563,15 +572,6 @@
         "publicado_em": "2026-12-22T12:03:46.000Z",
         "resumo": "Estudos indicam que o beach tennis pode ajudar a controlar a pressão arterial e atrair quem foge de exercícios, mas a repetição sem pausa sobrecarrega ombros e cotovelos; no pickleball , as quedas preocupam",
         "imagem": "https://revistapesquisa.fapesp.br/wp-content/uploads/2026/12/RPF-beach-tennis-pickleball-2026-12-1140.webp",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Biossensor ultrassensível tem potencial para detectar vírus da Mpox",
-        "link": "https://super.abril.com.br/ciencia/biossensor-ultrassensivel-tem-potencial-para-detectar-virus-da-mpox/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-22T12:00:24.000Z",
-        "resumo": "Tecnologia reúne 45 sensores em um único chip e explora a capacitância quântica para detectar o vírus da Mpox de forma rápida e com baixa incidência de falsos positivos e negativos",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/IMG_8196-1030x687-1.webp",
         "idioma": "pt"
       },
       {
@@ -710,7 +710,7 @@
   "fontes_ok": {
     "atualidades": 12,
     "podcasts": 12,
-    "super": 48,
+    "super": 47,
     "super_cultura": 4,
     "fapesp": 20,
     "usp": 6,
@@ -719,9 +719,9 @@
     "sciencedaily": 60,
     "mit": 10,
     "scmp_tech": 34,
-    "canaltech": 15,
+    "canaltech": 14,
     "tecnoblog": 20,
-    "olhardigital": 5,
+    "olhardigital": 8,
     "agenciabrasil_cultura": 10,
     "traducao": "15/15"
   }
