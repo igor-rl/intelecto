@@ -1,48 +1,56 @@
 {
   "slug": "new_york_times",
   "nome": "The New York Times",
-  "edicao": "2026-12-23",
-  "gerado_em": "2026-12-23T09:00:01.590Z",
+  "edicao": "2026-12-24",
+  "gerado_em": "2026-12-24T09:00:01.576Z",
   "artigos": [
     {
-      "id": "new_york_times-2026-12-23-06-01",
-      "titulo": "Netanyahu tenta derrubar novo governo nas ruas de Israel e na mídia americana",
-      "resumo": "Ex-primeiro-ministro usa campanhas na TV americana para pressionar contra o novo governo",
-      "imagem": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-israel-netanyahu-01-ftqp/22int-israel-netanyahu-01-ftqp-mediumSquareAt3X.jpg",
-      "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
-      "publicado_em": "2026-12-22T23:21:32.000Z"
+      "id": "new_york_times-2026-12-24-06-01",
+      "titulo": "Tropa de Inteligência Russa Avança Próximo a Cidade Ucraniana",
+      "resumo": "Presença de membros da inteligência militar sinaliza possível ofensiva",
+      "imagem": "https://static01.nyt.com/images/2026/12/23/multimedia/23ukraine-zaporizhzhia-01-wvfh/23ukraine-zaporizhzhia-01-wvfh-mediumSquareAt3X.jpg",
+      "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+      "publicado_em": "2026-12-23T14:32:15.000Z"
     },
     {
-      "id": "new_york_times-2026-12-23-06-02",
-      "titulo": "Drones supostamente incendiando fábrica de armas sérvia sob ordens russas",
-      "resumo": "Explosões em Belgrado mataram 20 pessoas e feriram outros",
-      "imagem": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-nepal-orphan-01-btlj/22int-nepal-orphan-01-btlj-mediumSquareAt3X.jpg",
-      "link": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
-      "publicado_em": "2026-12-22T18:31:08.000Z"
+      "id": "new_york_times-2026-12-24-06-02",
+      "titulo": "Eisenkot Redefine Relação de Israel com os EUA",
+      "resumo": "Primeiros encontros presenciais entre o primeiro-ministro e o presidente dos EUA",
+      "imagem": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-eisenkot-us-trip-01-cqkt/23int-eisenkot-us-trip-01-cqkt-mediumSquareAt3X.jpg",
+      "link": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+      "publicado_em": "2026-12-24T02:24:32.000Z"
     },
     {
-      "id": "new_york_times-2026-12-23-06-03",
-      "titulo": "Polícia islandesa mata ursos polares que chegaram à costa",
-      "resumo": "",
-      "imagem": null,
-      "link": "https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html",
-      "publicado_em": "2026-12-22T16:46:23.000Z"
+      "id": "new_york_times-2026-12-24-06-03",
+      "titulo": "Protestos em Beirute Estacionam Governo",
+      "resumo": "Apoio do Hezbollah intensifica confronto com autoridades",
+      "imagem": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-lebanon-new1-mpkv/23int-lebanon-new1-mpkv-mediumSquareAt3X.jpg",
+      "link": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+      "publicado_em": "2026-12-23T20:25:24.000Z"
     },
     {
-      "id": "new_york_times-2026-12-23-06-04",
-      "titulo": "Indústria de aço na cidade ucraniana entra em modo de baixa produção pela primeira vez desde os anos 1940",
-      "resumo": "",
-      "imagem": "https://static01.nyt.com/images/2026/12/22/multimedia/22ukraine-steel-01-jczq/22ukraine-steel-01-jczq-mediumSquareAt3X.jpg",
-      "link": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
-      "publicado_em": "2026-12-22T13:04:17.000Z"
+      "id": "new_york_times-2026-12-24-06-04",
+      "titulo": "Rússia Ataca Ucrânia Antes da Trégua de Natal",
+      "resumo": "Ataques militares intensificados na fronteira",
+      "imagem": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-ukraine-strikes-01-cjzm/23int-ukraine-strikes-01-cjzm-mediumSquareAt3X.jpg",
+      "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+      "publicado_em": "2026-12-23T18:59:06.000Z"
     },
     {
-      "id": "new_york_times-2026-12-23-06-05",
-      "titulo": "Democracia mais antiga da América Latina enfrenta teste de estresse",
-      "resumo": "",
-      "imagem": "https://static01.nyt.com/images/2026/12/16/multimedia/00int-costa-rica-democracy-01-htpw/00int-costa-rica-democracy-01-htpw-mediumSquareAt3X-v3.jpg",
-      "link": "https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html",
-      "publicado_em": "2026-12-22T10:00:39.000Z"
+      "id": "new_york_times-2026-12-24-06-05",
+      "titulo": "Talibã Entrega DNA de Mahmood Habibi à EUA",
+      "resumo": "Coleta de evidências para investigação de desaparecimento",
+      "imagem": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-taliban-1-jvgb/23int-taliban-1-jvgb-mediumSquareAt3X.jpg",
+      "link": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html",
+      "publicado_em": "2026-12-23T16:35:57.000Z"
+    },
+    {
+      "id": "new_york_times-2026-12-24-06-06",
+      "titulo": "Drones Provocam Incêndio em Fábrica de Armas na Sérvia",
+      "resumo": "Incêndio causado por ordens russas",
+      "imagem": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-serbia-1-lwhj/21int-serbia-1-lwhj-mediumSquareAt3X.jpg",
+      "link": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+      "publicado_em": "2026-12-22T19:28:05.000Z"
     }
   ]
 }
