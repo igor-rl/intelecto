@@ -1,11 +1,101 @@
 {
   "slug": "brasil",
   "nome": "Brasil",
-  "edicao": "2026-12-24",
-  "gerado_em": "2026-12-24T09:00:56.954Z",
+  "edicao": "2026-12-25",
+  "gerado_em": "2026-12-25T09:00:58.576Z",
   "artigos": [
     {
-      "id": "brasil-2026-12-24-06-01",
+      "id": "brasil-2026-12-25-06-01",
+      "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
+      "resumo": "Em pronunciamento em rede nacional de rádio e televisão nesta noite de Natal (24), o presidente Luiz Inácio Lula da Silva fez um balanço do seu mandato e apresentou os desafios e as prioridades para o...",
+      "imagem": "https://imagens.ebc.com.br/SGIBVFRJu5d_P7GMGMn_Ygc7XPM=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/lulapronunciamento.jpg?itok=DzgRyj3P",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
+      "publicado_em": "2026-12-25T00:25:00.000Z",
+      "fonte": "Agência Brasil"
+    },
+    {
+      "id": "brasil-2026-12-25-06-02",
+      "titulo": "Arquiteto do ‘fura-fila’ do ICMS implica seis ex-chefes do setor antifraudes em esquema de corrupção",
+      "resumo": "A Diretoria da Secretaria da Fazenda e Planejamento do Estado de São Paulo dedicada à investigação e ao combate às fraudes fiscais estruturadas foi comandada por ao menos seis auditores fiscais acusad...",
+      "imagem": "https://www.estadao.com.br/resizer/v2/GFDSVE2RTJCNLGKLB52E7QUGLI.jpeg?auth=859e65b7305e86de4b35933c1b044095b716744bc0d7e2108542a37773f7f30f&smart=true&width=1000",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/arquiteto-do-fura-fila-do-icms-implica-seis-ex-chefes-do-setor-antifraudes-em-esquema-de-corrupcao/",
+      "publicado_em": "2026-12-25T08:30:00.000Z",
+      "fonte": "O Estado de S. Paulo"
+    },
+    {
+      "id": "brasil-2026-12-25-06-03",
+      "titulo": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
+      "resumo": "Em 2027, o governo vai precisar de menos dias para fazer os pagamentos a todos os beneficiários do programa Bolsa Família. Em 2026, os repasses foram feitos ao longo de dez dias úteis. No ano que vem,...",
+      "imagem": "https://imagens.ebc.com.br/jx_yn6wXZj5EepSuLPaBkcfrtHw=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/04/02/53627965394_380dd5f870_o.jpg?itok=LTywtBj6",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas",
+      "publicado_em": "2026-12-24T20:38:00.000Z",
+      "fonte": "Agência Brasil"
+    },
+    {
+      "id": "brasil-2026-12-25-06-04",
+      "titulo": "O que saber sobre a onda global de ataques cibernéticos impulsionados pela IA",
+      "resumo": "Uma recente onda de ataques cibernéticos contra órgãos governamentais, empresas e infraestruturas críticas tem sido impulsionada por ferramentas de IA ( inteligência artificial ) que permitem a hacker...",
+      "imagem": "https://f.i.uol.com.br/fotografia/2026/11/17/17949410826afca09ae1171_1794941082_3x2_rt.jpg",
+      "link": "https://c-level.folha.uol.com.br/ia/2026/12/o-que-saber-sobre-a-onda-global-de-ataques-ciberneticos-impulsionados-pela-ia.shtml",
+      "publicado_em": "2026-12-25T07:00:00.000Z",
+      "fonte": "Folha de S.Paulo"
+    },
+    {
+      "id": "brasil-2026-12-25-06-05",
+      "titulo": "Brasil recomenda que empresa francesa de eólicas repare danos ao meio ambiente",
+      "resumo": "O governo brasileiro recomendou que a Voltalia , empresa francesa de energia eólica , reforce medidas de reparação de danos ao meio ambiente e à saúde da população em Serra do Mel (RN), cidade de 14 m...",
+      "imagem": "https://www.estadao.com.br/resizer/v2/5O2PNPX53BF7VDZS5PGJ6HUWAQ.jpeg?auth=005495d0660e00620b4254cc5b735736f779c5d02fa3a8a42874813b9cccebb7&smart=true&width=1000",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/brasil-recomenda-que-empresa-francesa-de-eolicas-repare-danos-ao-meio-ambiente/",
+      "publicado_em": "2026-12-25T08:30:00.000Z",
+      "fonte": "O Estado de S. Paulo"
+    },
+    {
+      "id": "brasil-2026-12-25-06-06",
+      "titulo": "Careca do INSS e ex-chefe do órgão passam de 400 dias presos, e defesas alegam tratamento desigual",
+      "resumo": "Apesar de ter determinado a soltura de duas pessoas presas há mais de um ano no caso dos desvios em benefícios do INSS (Instituto Nacional do Seguro Social), o ministro André Mendonça , do STF (Suprem...",
+      "imagem": "https://f.i.uol.com.br/fotografia/2026/10/20/17925112186ad78cf224ae3_1792511218_3x2_rt.jpg",
+      "link": "https://www1.folha.uol.com.br/mercado/2026/12/careca-do-inss-e-ex-chefe-do-orgao-passam-de-400-dias-presos-e-defesas-alegam-tratamento-desigual.shtml",
+      "publicado_em": "2026-12-25T07:00:00.000Z",
+      "fonte": "Folha de S.Paulo"
+    },
+    {
+      "id": "brasil-2026-12-25-06-07",
+      "titulo": "Camilo quer mudar perfil da Casa Civil para turbinar comunicação do governo e evitar novas crises",
+      "resumo": "O novo titular da Casa Civil, Camilo Santana , já trabalha como uma espécie de “primeiro-ministro” do presidente Luiz Inácio Lula da Silva desde o mês passado. Embora só tenha sido anunciado por Lula ...",
+      "imagem": "https://www.estadao.com.br/resizer/v2/PGATELCADBGBNI7WA2ZVVTVVD4.jpg?auth=0d5614e18b6f81c17b7f5428981c2d047a856107cacc66a34f1d14032b373481&smart=true&width=1000",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/camilo-quer-mudar-perfil-da-casa-civil-para-turbinar-comunicacao-do-governo-e-evitar-novas-crises/",
+      "publicado_em": "2026-12-25T08:30:00.000Z",
+      "fonte": "O Estado de S. Paulo"
+    },
+    {
+      "id": "brasil-2026-12-25-06-08",
+      "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+      "resumo": "A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro. O documento foi publicado em edição extra do Diário Oficial da União nesta quarta-feira (...",
+      "imagem": "https://imagens.ebc.com.br/4P-VtXE2lw6Vg8Y9BMYQkhtspBM=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf1006_1.jpg?itok=32-EEN3-",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
+      "publicado_em": "2026-12-24T15:06:00.000Z",
+      "fonte": "Agência Brasil"
+    },
+    {
+      "id": "brasil-2026-12-25-06-09",
+      "titulo": "Entre a mina e o ímã: País cria política para o setor, mas decisões estratégicas já estão em curso",
+      "resumo": "Em 3 de setembro passado, a USA Rare Earth concluiu a combinação de negócios com o Grupo Serra Verde e passou a controlar a mina e a planta Pela Ema, em Goiás. Treze dias depois, o Brasil sancionou a ...",
+      "imagem": "https://www.estadao.com.br/resizer/v2/J3YYDN4KSVCZLBLRQSOTT2SXX4.jpg?auth=0bed730ac3441b4429b299b68735900bc3cd7b43a380d31c9bd6b93e1974df18&smart=true&width=1000",
+      "link": "https://www.estadao.com.br/economia/entre-a-mina-e-o-ima-pais-cria-politica-para-o-setor-mas-decisoes-estrategicas-ja-estao-em-curso/",
+      "publicado_em": "2026-12-25T01:00:00.000Z",
+      "fonte": "O Estado de S. Paulo"
+    },
+    {
+      "id": "brasil-2026-12-25-06-10",
+      "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
+      "resumo": "O mês de janeiro continuará sem cobrança de taxa extra nas contas de energia elétrica dos brasileiros. A Agência Nacional de Energia Elétrica (Aneel) manteve a bandeira tarifária verde pelo quarto mês...",
+      "imagem": "https://imagens.ebc.com.br/tSE3THQ0yc8FXox56SPI4xuJPUM=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/966340-03072015-dsc_9562.jpg?itok=N2AQeDSd",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
+      "publicado_em": "2026-12-24T00:56:00.000Z",
+      "fonte": "Agência Brasil"
+    },
+    {
+      "id": "brasil-2026-12-25-06-11",
       "titulo": "Congresso suspende resolução que orienta abortos a vítimas de estupro",
       "resumo": "O Congresso Nacional promulgou, nesta quarta-feira (23), Decreto Legislativo que suspende resolução do Conselho Nacional dos Direitos da Criança e do Adolescente (Conanda) sobre o atendimento de crian...",
       "imagem": "https://imagens.ebc.com.br/78g1_OKScHC8B-jaht3xh08tGZ8=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/palacio_do_congresso_nacional_250620213592.jpg?itok=UgHJQatO",
@@ -14,7 +104,34 @@
       "fonte": "Agência Brasil"
     },
     {
-      "id": "brasil-2026-12-24-06-02",
+      "id": "brasil-2026-12-25-06-12",
+      "titulo": "Tarcísio reserva R$ 1 bi a mais para PPPs do que a obras do governo em 2027",
+      "resumo": "Reeleito em outubro deste ano, Tarcísio de Freitas ( Republicanos ) propôs aos deputados estaduais um aumento de 20% em 2027 na verba para investimentos em obras públicas, priorizando as despesas feit...",
+      "imagem": "https://f.i.uol.com.br/fotografia/2025/04/07/174404502767f403e34c513_1744045027_3x2_xl.jpg",
+      "link": "https://www1.folha.uol.com.br/poder/2026/12/tarcisio-reserva-r-1-bi-a-mais-para-ppps-do-que-a-obras-do-governo-em-2027.shtml",
+      "publicado_em": "2026-12-25T02:00:00.000Z",
+      "fonte": "Folha de S.Paulo"
+    },
+    {
+      "id": "brasil-2026-12-25-06-13",
+      "titulo": "Captações externas devem somar até US$ 30 bi em 2027 e Panda Bond pode atrair empresas",
+      "resumo": "As captações externas devem começar 2027 de forma mais lenta, e a tradicional janela de janeiro, que costuma ser uma das mais fortes, pode ter poucos nomes brasileiros. Com os juros em alta nos Estado...",
+      "imagem": "https://www.estadao.com.br/resizer/v2/3ECJQQCC7FNCXAYGZWTKGW6S44.jpg?auth=7ff0330e3bc2be4d34c6028d35f8c7211c297758d1b37d02efd758684f2b1fdc&smart=true&width=1000",
+      "link": "https://www.estadao.com.br/economia/coluna-da-broad/captacoes-externas-devem-somar-ate-us-30-bi-em-2027-e-panda-bond-pode-atrair-empresas/",
+      "publicado_em": "2026-12-25T00:50:00.000Z",
+      "fonte": "O Estado de S. Paulo"
+    },
+    {
+      "id": "brasil-2026-12-25-06-14",
+      "titulo": "Câmara do DF aprova em 1º turno estatal para socorrer BRB",
+      "resumo": "Por 17 votos a 7, a Câmara Legislativa do Distrito Federal (CLDF) aprovou, nesta quarta-feira (23), em primeiro turno, o projeto de lei que autoriza a criação de uma empresa pública para viabilizar a ...",
+      "imagem": "https://imagens.ebc.com.br/ZZFDm7Ubn9nOWveqTfQwOF3N3Fs=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/11/bdf-20250617-174010-a9abf5.jpg?itok=QKaKLZzb",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-do-df-aprova-em-1o-turno-estatal-para-socorrer-brb",
+      "publicado_em": "2026-12-24T00:09:00.000Z",
+      "fonte": "Agência Brasil"
+    },
+    {
+      "id": "brasil-2026-12-25-06-15",
       "titulo": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
       "resumo": "O dólar fechou em leve baixa frente ao real nesta quarta-feira (23), e a bolsa encerrou o último pregão antes do Natal em alta. A confirmação dos nomes que integrarão a equipe econômica do futuro mini...",
       "imagem": "https://imagens.ebc.com.br/6cBKvd2Gn_bpUzjMP8ZFsNjqBWI=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/dolar_moeda_0803221211.jpg?itok=39fSIBWo",
@@ -23,52 +140,16 @@
       "fonte": "Agência Brasil"
     },
     {
-      "id": "brasil-2026-12-24-06-03",
-      "titulo": "Indultos mudaram de perfil ao longo dos anos e beneficiaram policiais e ex-senador sob Bolsonaro",
-      "resumo": "O perfil dos decretos de indulto presidencial mudou ao longo das décadas. Com Jair Bolsonaro ( PL ), houve alteração nos padrões, quando foram concedidos benefícios a policiais e militares.",
-      "imagem": "https://f.i.uol.com.br/fotografia/2022/10/01/1664623580633823dc3e1f8_1664623580_3x2_rt.jpg",
-      "link": "https://www1.folha.uol.com.br/poder/2026/12/indultos-mudaram-de-perfil-ao-longo-dos-anos-e-beneficiaram-policiais-e-ex-senador-sob-bolsonaro.shtml",
-      "publicado_em": "2026-12-24T02:00:00.000Z",
-      "fonte": "Folha de S.Paulo"
-    },
-    {
-      "id": "brasil-2026-12-24-06-04",
-      "titulo": "Conflitos geopolíticos elevam custos e pressionam ganhos do agro brasileiro em 2027",
-      "resumo": "Os conflitos geopolíticos devem manter o agro brasileiro em alerta nos próximos meses. Na atual safra 2026/27, que começou no País em julho e segue até junho de 2027, eles têm pressionado os custos de...",
-      "imagem": "https://www.estadao.com.br/resizer/v2/JU75TGV7PVH4XF6IUURSXL6RN4.jpg?auth=81b40b2864d0bf52f9d3eab5c58d6e6245481bfd2565399e36dfd63dad86f3ec&smart=true&width=1000",
-      "link": "https://www.estadao.com.br/economia/agronegocios/conflitos-geopoliticos-elevam-custos-pressionam-ganhos-agro-2027/",
-      "publicado_em": "2026-12-24T08:30:00.000Z",
-      "fonte": "O Estado de S. Paulo"
-    },
-    {
-      "id": "brasil-2026-12-24-06-05",
-      "titulo": "CSN vende siderúrgica na Alemanha para grupo espanhol por cerca de R$ 3,3 bilhões",
-      "resumo": "A Companhia Siderúrgica Nacional (CSN) informou nesta quarta-feira, 23, que assinou um contrato para a venda da totalidade das ações da siderúrgica alemã Stahlwerk Thüringen GmbH (SWT). O acordo foi f...",
-      "imagem": "https://www.estadao.com.br/resizer/v2/TJRUF2LVDVGJPKECKEKDUS3O5I.jpg?auth=1e8d71d182163f00bd7209aa1dcbfb54dcfcbead074ddb3a4e10b2e7102605b8&smart=true&width=1000",
-      "link": "https://www.estadao.com.br/economia/negocios/csn-vende-siderurgica-alemanha-grupo-espanhol/",
-      "publicado_em": "2026-12-24T01:00:08.000Z",
-      "fonte": "O Estado de S. Paulo"
-    },
-    {
-      "id": "brasil-2026-12-24-06-06",
-      "titulo": "Lula assina indulto de Natal que exclui crimes contra a democracia",
-      "resumo": "O presidente Luiz Inácio Lula da Silva assinou o decreto de indulto natalino de 2026. O ato, publicado no Diário Oficial da União (DOU) desta quarta-feira (23), concede perdão ou redução de pena para ...",
-      "imagem": "https://imagens.ebc.com.br/MHjR6dP3gjkeR8NFpMOOGsLCjR8=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pzzb0281.jpg?itok=LCcxWfn_",
-      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-assina-indulto-de-natal-que-exclui-crimes-contra-a-democracia",
-      "publicado_em": "2026-12-23T20:39:00.000Z",
+      "id": "brasil-2026-12-25-06-16",
+      "titulo": "Wellington Dias deixará ministério para ser líder do governo no Senado",
+      "resumo": "O senador Wellington Dias (PT-PI) deixará o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS) para assumir a liderança do governo no Senado. Dias ocupou a pasta ao lon...",
+      "imagem": "https://imagens.ebc.com.br/jO_geZpLv_lzCeTDbfpQIN9dt9A=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/wellington-dias-bdm-mc_abr_10122026-4.jpg?itok=8x-iTdN7",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado",
+      "publicado_em": "2026-12-23T22:44:00.000Z",
       "fonte": "Agência Brasil"
     },
     {
-      "id": "brasil-2026-12-24-06-07",
-      "titulo": "O risco que justificou adiar a reforma tributária",
-      "resumo": "A poucos dias da virada do ano, ainda havia dúvidas operacionais sobre a emissão de notas fiscais e sobre o cálculo dos débitos e créditos da CBS , a contribuição que substituirá o PIS e a Cofins. As ...",
-      "imagem": "https://www.estadao.com.br/resizer/v2/TPHZOWT6GVFRDMBVG2LAMVE3MU.jpeg?auth=c4625142b461fcc036358bee6ef03d2dc6943f12e6a40c6ee8763ce80be3141e&smart=true&width=1000",
-      "link": "https://www.estadao.com.br/economia/o-risco-que-justificou-adiar-a-reforma-tributaria/",
-      "publicado_em": "2026-12-24T01:00:00.000Z",
-      "fonte": "O Estado de S. Paulo"
-    },
-    {
-      "id": "brasil-2026-12-24-06-08",
+      "id": "brasil-2026-12-25-06-17",
       "titulo": "Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros",
       "resumo": "O Palácio do Planalto anunciou nesta quarta-feira (23) novos nomes de ministros que farão parte do próximo governo do presidente Luiz Inácio Lula da Silva, a partir de janeiro de 2027. A lista inclui ...",
       "imagem": "https://imagens.ebc.com.br/TSzCOJO7-aFBb7HaCEzLkXuKPZA=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/12/19/_mg_5140.jpg?itok=A4oTlKlI",
@@ -77,94 +158,13 @@
       "fonte": "Agência Brasil"
     },
     {
-      "id": "brasil-2026-12-24-06-09",
-      "titulo": "MST se reúne com Lula e pede saída de ministra do Desenvolvimento Agrário",
-      "resumo": "Em reunião com Lula na terça-feira (22), a cúpula do MST (Movimento dos Trabalhadores Rurais Sem Terra) deixou claro que não gostaria de ver a manutenção da atual ministra do Desenvolvimento Agrário, ...",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/12/23/17980679286b2c56d8530ce_1798067928_3x2_rt.jpg",
-      "link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/mst-se-reune-com-lula-e-pede-saida-de-ministra-do-desenvolvimento-agrario.shtml",
-      "publicado_em": "2026-12-24T02:00:00.000Z",
-      "fonte": "Folha de S.Paulo"
-    },
-    {
-      "id": "brasil-2026-12-24-06-10",
+      "id": "brasil-2026-12-25-06-18",
       "titulo": "Lula anuncia Rui Costa no Ministério de Minas e Energia",
       "resumo": "O senador eleito Rui Costa será o próximo ministro de Minas e Energia (MME) do governo federal, a partir de janeiro de 2027. O anúncio foi oficializado nesta quarta-feira (23), após reunião do preside...",
       "imagem": "https://imagens.ebc.com.br/XJ-_EMkgKw-hYYiLeoVo2Xlpiio=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/23/ec964c4c-aa31-4476-b8ae-bbb7c059dfbd.jpeg?itok=IWOOompc",
       "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia",
       "publicado_em": "2026-12-23T18:36:00.000Z",
       "fonte": "Agência Brasil"
-    },
-    {
-      "id": "brasil-2026-12-24-06-11",
-      "titulo": "Incerteza econômica volta ao topo das preocupações de executivos no Brasil",
-      "resumo": "Perto do quarto mandato de Luiz Inácio Lula da Silva, a incerteza econômica voltou ao topo das preocupações dos executivos brasileiros, mostra pesquisa da consultoria Russell Reynolds Associates. O le...",
-      "imagem": "https://www.estadao.com.br/resizer/v2/DZHE7K5MJJAIBMXKBX73ZPZBOU.jpeg?auth=eb74416b734e18b87fe7bc938ca9cb14641c9d2342b9c3e7cf6b624e9ddd742b&smart=true&width=1000",
-      "link": "https://www.estadao.com.br/economia/coluna-da-broad/incerteza-economica-volta-ao-topo-das-preocupacoes-de-executivos-no-brasil/",
-      "publicado_em": "2026-12-24T00:38:00.000Z",
-      "fonte": "O Estado de S. Paulo"
-    },
-    {
-      "id": "brasil-2026-12-24-06-12",
-      "titulo": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
-      "resumo": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou nesta quarta-feira (23) os nomes que vão integrar a equipe econômica do quarto mandato do presidente Luiz Inácio Lula da Silva. A composição...",
-      "imagem": "https://imagens.ebc.com.br/kYEDeQTsKiXWzt7Cp77Xtia4J6I=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/26/55658423199-64cb95626f-k.jpg?itok=dru95R4x",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda",
-      "publicado_em": "2026-12-23T18:22:00.000Z",
-      "fonte": "Agência Brasil"
-    },
-    {
-      "id": "brasil-2026-12-24-06-13",
-      "titulo": "PEC do ajuste fiscal uniformiza regras para reduzir judicialização indevida do BPC",
-      "resumo": "A PEC (proposta de emenda à Constituição ) de ajuste das contas públicas do governo de Luiz Inácio Lula da Silva ( PT ) uniformiza procedimentos para a concessão do BPC (Benefício de Prestação Continu...",
-      "imagem": "https://f.i.uol.com.br/fotografia/2025/07/18/1752854171687a6e9b8e527_1752854171_3x2_rt.jpg",
-      "link": "https://www1.folha.uol.com.br/mercado/2026/12/pec-do-ajuste-fiscal-uniformiza-regras-para-reduzir-judicializacao-indevida-do-bpc.shtml",
-      "publicado_em": "2026-12-24T02:00:00.000Z",
-      "fonte": "Folha de S.Paulo"
-    },
-    {
-      "id": "brasil-2026-12-24-06-14",
-      "titulo": "Câmara do DF aprova projeto que cria empresa para socorrer BRB",
-      "resumo": "BRASÍLIA - A Câmara Legislativa do Distrito Federal (CLDF) aprovou nesta quarta-feira, 23, em dois turnos, o projeto de lei enviado pelo governo de Celina Leão (PP) que autoriza a criação de uma empre...",
-      "imagem": "https://www.estadao.com.br/resizer/v2/ASXCCI7R7RCMPKV22UG3I7HWFU.jpg?auth=97795d803b70a6686474f1d73984903c0a67296812ada2488a0437282bc2f21d&smart=true&width=1000",
-      "link": "https://www.estadao.com.br/economia/camara-df-aprova-projeto-empresa-socorrer-brb/",
-      "publicado_em": "2026-12-24T00:10:04.000Z",
-      "fonte": "O Estado de S. Paulo"
-    },
-    {
-      "id": "brasil-2026-12-24-06-15",
-      "titulo": "Planalto afirma que segurança para a posse de Lula está garantida",
-      "resumo": "O Palácio do Planalto afirmou que as forças de segurança estão preparadas para assegurar a proteção da população, das autoridades e das delegações nacionais e internacionais que estarão em Brasília no...",
-      "imagem": "https://imagens.ebc.com.br/vr9Vx9uI_mStn-QANoOFXqvMXEM=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/fachada_do_palacio_do_planalto_antcrz_abr_2709221136.jpg?itok=ukts5KYr",
-      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida",
-      "publicado_em": "2026-12-23T15:56:00.000Z",
-      "fonte": "Agência Brasil"
-    },
-    {
-      "id": "brasil-2026-12-24-06-16",
-      "titulo": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
-      "resumo": "A prévia da inflação oficial em dezembro ficou em 0,67%, o que representa aceleração em relação ao mês anterior, quando marcou 0,22%. O resultado levou o Índice Nacional de Preços ao Consumidor Amplo ...",
-      "imagem": "https://imagens.ebc.com.br/U9A_6nIS1D8sK4nm89cEHRVVlbY=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/banco_de_imagens_vac_abr_2907221184.jpg?itok=Z9VyMad3",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
-      "publicado_em": "2026-12-23T13:36:00.000Z",
-      "fonte": "Agência Brasil"
-    },
-    {
-      "id": "brasil-2026-12-24-06-17",
-      "titulo": "Governo do DF vê incoerência do PT ao votar contra acordo do BRB na Câmara Distrital",
-      "resumo": "Aliados da governadora do Distrito Federal , Celina Leão (PP), apontaram incoerência do PT local, que se opôs à solução costurada pelo governo Lula para resolver a crise no BRB , o banco estatal.",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/05/04/177793498669f9228a6f01c_1777934986_3x2_rt.jpg",
-      "link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/governo-do-df-ve-incoerencia-do-pt-ao-votar-contra-acordo-do-brb-na-camara-distrital.shtml",
-      "publicado_em": "2026-12-24T00:03:00.000Z",
-      "fonte": "Folha de S.Paulo"
-    },
-    {
-      "id": "brasil-2026-12-24-06-18",
-      "titulo": "Trabuco montou equipe sólida e diversa, mas grau de autonomia que receberá de Lula é dúvida",
-      "resumo": "O futuro ministro da Fazenda, Luiz Carlos Trabuco , montou uma equipe sólida, diversa e totalmente apta a enfrentar os desafios econômicos do País. A dúvida que permanece é o grau de autonomia que ele...",
-      "imagem": "https://www.estadao.com.br/resizer/v2/4VG5MH62SVFTXNJIKC466XXY6I.jpg?auth=224885e771dfb18d0f35fe7575dffa8b6ac29832c727c87964dcdbe46e1d09d9&smart=true&width=1000",
-      "link": "https://www.estadao.com.br/economia/alvaro-gribel/trabuco-seguir-trinca-pessoa-salto-borges-sucesso-questao-fiscal/",
-      "publicado_em": "2026-12-23T23:00:00.000Z",
-      "fonte": "O Estado de S. Paulo"
     }
   ]
 }
