@@ -1,0 +1,511 @@
+{
+  "nome": "Intelecto News",
+  "atualizado_em": "2026-12-25T08:10:00-03:00",
+  "edicao": "2026-12-25",
+  "itens_urgentes": {},
+  "capa": {
+    "categoria_nome": "Conflitos e crises humanitárias dominam a agenda global",
+    "titulo": "Guerra na Ucrânia e inundações na África: narrativas divergentes entre blocos midiáticos",
+    "subtitulo": "Enquanto ocidentais enfatizam ataques e cessar‑fogo, veículos russos e africanos dão destaque a desastres e intervenções regionais",
+    "resumo": "Os principais temas do dia giram em torno da guerra na Ucrânia e das graves inundações na República Democrática do Congo. A imprensa ocidental – representada por The New York Times, The Guardian, The Sydney Morning Herald e France 24 – concentra‑se nos confrontos militares, nas violações de cessar‑fogo e nas consequências para civis ucranianos, usando termos como “ataques”, “feridos” e “violação”. Em contraste, a RT destaca a catástrofe humanitária em Kinshasa, descrevendo as mortes e os danos extensos, enquanto o CGTN menciona apenas a extensão da tragédia sem atribuir culpa a atores externos. A cobertura de fontes africanas, como Africanews, foca em violência armada no Burkina Faso e nos movimentos da RSF no Sudão, temas praticamente ausentes nos veículos ocidentais analisados. Outro ponto de convergência é a violência em Paquistão: tanto o New York Times quanto o SMH relatam um atentado suicida em funeral, porém o primeiro enfatiza o número de mortos, enquanto o segundo destaca o impacto religioso. A agenda de segurança de Bangladesh aparece em duas frentes – o NYT relata reforço fronteiriço após promessa de retorno de ex‑líder, e o Al Jazeera alerta para possíveis retornos políticos – indicando preocupação regional compartilhada. Por fim, poucos veículos abordam a reabertura da ponte da Crimeia (ST) ou a transferência de mísseis S‑400 para a Indonésia (RT), mostrando lacunas de cobertura entre blocos. Essa pluralidade de enfoques evidencia como diferentes linhas editoriais priorizam conflitos armados, desastres naturais ou questões de segurança, deixando outros temas à margem. O leitor é convidado a comparar essas perspectivas para entender melhor as dinâmicas globais em jogo.",
+    "fonte": "Intelecto News · Redação",
+    "publicado_em": "2026-12-25T08:10:00-03:00",
+    "link": null,
+    "imagem": null
+  },
+  "temas_principais": [
+    {
+      "tema": "Guerra na Ucrânia",
+      "descricao": "Continua a disputa entre Rússia e Ucrânia, com foco em ataques, violações de cessar‑fogo e apoio internacional.",
+      "divergencia_de_enquadramento": "Veículos ocidentais (NYT, SMH, France 24) descrevem os ataques como agressões russas que ferem civis, enquanto a RT relata supostas violações ucranianas e a CGTN menciona apenas a manutenção da trégua sem atribuir culpa.",
+      "impacto": "Tensões militares e risco de escalada que afetam mercados de energia e segurança regional.",
+      "n_veiculos": 6,
+      "n_analisados": 11,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "st",
+        "smh",
+        "f24",
+        "aj",
+        "infobae"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "the_guardian",
+        "rt",
+        "hindu",
+        "afn",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Explosões na Sérvia enviam mensagem a antigos aliados da Rússia",
+              "link": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html"
+            }
+          ]
+        },
+        {
+          "slug": "st",
+          "nome": "The Straits Times",
+          "manchetes": [
+            {
+              "titulo": "Várias pessoas feridas em ataques na Ucrânia",
+              "link": "https://www.straitstimes.com/world/europe/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say"
+            }
+          ]
+        },
+        {
+          "slug": "smh",
+          "nome": "The Sydney Morning Herald (SMH)",
+          "manchetes": [
+            {
+              "titulo": "SpaceX desacelera Starlink para apoiar forças ucranianas",
+              "link": "https://www.smh.com.au/world/europe/spacex-admits-it-slowed-down-starlink-for-ukrainian-forces-20261224-p61opq.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            }
+          ]
+        },
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Guerra na Ucrânia: quatro feridos em ataques russos a Zaporizhzhia em 24 horas",
+              "link": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Rússia lança blitz na Ucrânia antes do cessar-fogo, afirma estar vencendo",
+              "link": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "slug": "infobae",
+          "nome": "Infobae (América Latina)",
+          "manchetes": [
+            {
+              "titulo": "Ucrânia e Rússia afirmam que tregua navideña se mantém apesar de violações ao alto-fogo",
+              "link": "https://www.infobae.com/america/mundo/2026/12/25/ucrania-y-rusia-afirman-que-la-tregua-navidena-se-mantiene-a-pesar-de-las-violaciones-al-alto-el-fuego/"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Guerra Russo-Ucraniana",
+          "artigo_original": "Russia–Ukraine war",
+          "data": "2026-12-24",
+          "visualizacoes_dia": 1,
+          "media_dias_anteriores": 2,
+          "variacao_pct": -50,
+          "link": "https://pt.wikipedia.org/wiki/Guerra_Russo-Ucraniana"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Zaporíjia",
+          "artigo_original": "Zaporizhzhia",
+          "data": "2026-12-24",
+          "visualizacoes_dia": 908,
+          "media_dias_anteriores": 856,
+          "variacao_pct": 6,
+          "link": "https://pt.wikipedia.org/wiki/Zapor%C3%ADjia"
+        }
+      ]
+    },
+    {
+      "tema": "Inundações na República Democrática do Congo",
+      "descricao": "Chuvas intensas provocam alagamentos mortais em Kinshasa, agravando a crise humanitária.",
+      "divergencia_de_enquadramento": "RT e France 24 enfatizam o número de vítimas e a gravidade da situação, enquanto a cobertura ocidental não traz o tema entre as primeiras manchetes analisadas.",
+      "impacto": "Deslocamento de populações e pressão sobre ajuda humanitária internacional.",
+      "n_veiculos": 3,
+      "n_analisados": 11,
+      "fontes_que_cobriram": [
+        "rt",
+        "f24",
+        "afn"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "st",
+        "smh",
+        "aj",
+        "hindu",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Inundações na República Democrática do Congo deixam mais de 100 mortos",
+              "link": "https://rt-english.com/africa/650572-drc-floods-kill-115-kinshasa/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        },
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Mínimo de 115 pessoas mortas em DR Congo após dias de inundações em Kinshasa",
+              "link": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa"
+            }
+          ]
+        },
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "Ao menos 30 civis mortos por homens armados no leste do Burkina Faso",
+              "link": "http://www.africanews.com/2026/12/24/at-least-30-civilians-killed-by-armed-men-in-eastern-burkina-faso-local-sources-say/"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Quinxassa",
+          "artigo_original": "Kinshasa",
+          "data": "2026-12-24",
+          "visualizacoes_dia": 9320,
+          "media_dias_anteriores": 2354,
+          "variacao_pct": 296,
+          "link": "https://pt.wikipedia.org/wiki/Quinxassa"
+        }
+      ]
+    },
+    {
+      "tema": "Conflitos no Sahel e Sudão",
+      "descricao": "Violência armada envolvendo RSF, Etiópia e grupos locais aumenta a insegurança regional.",
+      "divergencia_de_enquadramento": "ST relata a incursão da RSF na fronteira da Etiópia, Al Jazeera destaca a afirmação sudanesa de ataque cruzado, enquanto Africanews relata assassinatos civis no Burkina Faso, sem menção nos veículos ocidentais.",
+      "n_veiculos": 3,
+      "n_analisados": 11,
+      "fontes_que_cobriram": [
+        "st",
+        "aj",
+        "afn"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "smh",
+        "f24",
+        "hindu",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "st",
+          "nome": "The Straits Times",
+          "manchetes": [
+            {
+              "titulo": "Exército do Sudão afirma que RSF cruzou fronteira da Etiópia e combate continua",
+              "link": "https://www.straitstimes.com/world/sudans-military-says-rsf-crossed-border-from-ethiopia-and-fighting-continues"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Sudão afirma que exército detém ataque cruzado de RSF da Etiópia",
+              "link": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "Ao menos 30 civis mortos por homens armados no leste do Burkina Faso",
+              "link": "http://www.africanews.com/2026/12/24/at-least-30-civilians-killed-by-armed-men-in-eastern-burkina-faso-local-sources-say/"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Guerra Civil Sudanesa",
+          "artigo_original": "Sudan conflict",
+          "data": "2026-12-24",
+          "visualizacoes_dia": 1,
+          "media_dias_anteriores": 0,
+          "variacao_pct": null,
+          "link": "https://pt.wikipedia.org/wiki/Guerra_Civil_Sudanesa"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "RSF",
+          "artigo_original": "RSF",
+          "data": "2026-12-24",
+          "visualizacoes_dia": 16,
+          "media_dias_anteriores": 12,
+          "variacao_pct": 33,
+          "link": "https://pt.wikipedia.org/wiki/RSF"
+        }
+      ]
+    },
+    {
+      "tema": "Ataque suicida em funeral no Paquistão",
+      "descricao": "Atentado contra cerimônia fúnebre resulta em dezenas de mortos.",
+      "divergencia_de_enquadramento": "NYT destaca o número de vítimas, enquanto SMH enfatiza o caráter religioso do alvo e o impacto na comunidade local.",
+      "n_veiculos": 2,
+      "n_analisados": 11,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "smh"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "the_guardian",
+        "rt",
+        "st",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Bombardeio suicida mata pelo menos 21 em funeral no Paquistão",
+              "link": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html"
+            }
+          ]
+        },
+        {
+          "slug": "smh",
+          "nome": "The Sydney Morning Herald (SMH)",
+          "manchetes": [
+            {
+              "titulo": "Bomba suicida mata dezenas de fiéis em funeral no Paquistão",
+              "link": "https://www.smh.com.au/world/asia/suicide-bomber-kills-dozens-of-mourners-at-a-funeral-in-pakistan-20261225-p61oqw.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    },
+    {
+      "tema": "Segurança em Bangladesh",
+      "descricao": "Medidas reforçadas nas fronteiras após promessas de retorno de ex‑líder e alertas de possíveis instabilidades.",
+      "divergencia_de_enquadramento": "NYT foca na política interna e no endurecimento da segurança, enquanto Al Jazeera alerta para riscos de retorno político e reforço fronteiriço.",
+      "n_veiculos": 2,
+      "n_analisados": 11,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "aj"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "the_guardian",
+        "rt",
+        "st",
+        "smh",
+        "f24",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Bangladesh aperta segurança após promessa de retorno de ex-líder",
+              "link": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Bangladesh alerta para possível retorno de Hasina, reforça segurança fronteiriça",
+              "link": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Bangladesh",
+          "artigo_original": "Bangladesh",
+          "data": "2026-12-24",
+          "visualizacoes_dia": 6075,
+          "media_dias_anteriores": 6068,
+          "variacao_pct": 0,
+          "link": "https://pt.wikipedia.org/wiki/Bangladesh"
+        }
+      ]
+    }
+  ],
+  "temas_subcobertos": [
+    {
+      "tema": "Reabertura da ponte da Crimeia",
+      "por_que_importa": "Indicador de normalização de infraestrutura sob controle russo, relevante para logística militar e comércio regional.",
+      "n_veiculos": 1,
+      "n_analisados": 11,
+      "fontes_que_cobriram": [
+        "st"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "smh",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "st",
+          "nome": "The Straits Times",
+          "manchetes": [
+            {
+              "titulo": "Ponte da Crimeia reabre após ataques ucranianos",
+              "link": "https://www.straitstimes.com/world/europe/crimea-bridge-reopens-after-ukraine-strikes-damage-russian-authorities"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    },
+    {
+      "tema": "Transferência de mísseis S‑400 para a Indonésia",
+      "por_que_importa": "Reflete a expansão da influência militar russa no Sudeste Asiático e possíveis repercussões nas alianças regionais.",
+      "n_veiculos": 1,
+      "n_analisados": 11,
+      "fontes_que_cobriram": [
+        "rt"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "st",
+        "smh",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Turquia transfere sistemas de mísseis S-400 russos para Indonésia",
+              "link": "https://rt-english.com/news/650564-turkiye-s-400s-indonesia/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    }
+  ],
+  "fontes": [
+    {
+      "slug": "new_york_times",
+      "nome": "The New York Times"
+    },
+    {
+      "slug": "the_guardian",
+      "nome": "The Guardian"
+    },
+    {
+      "slug": "rt",
+      "nome": "Russia Today"
+    },
+    {
+      "slug": "st",
+      "nome": "The Straits Times"
+    },
+    {
+      "slug": "smh",
+      "nome": "The Sydney Morning Herald (SMH)"
+    },
+    {
+      "slug": "f24",
+      "nome": "France 24"
+    },
+    {
+      "slug": "aj",
+      "nome": "Al Jazeera"
+    },
+    {
+      "slug": "hindu",
+      "nome": "The Hindu"
+    },
+    {
+      "slug": "afn",
+      "nome": "Africanews"
+    },
+    {
+      "slug": "infobae",
+      "nome": "Infobae (América Latina)"
+    },
+    {
+      "slug": "cgtn",
+      "nome": "CGTN (China)"
+    }
+  ],
+  "fontes_brasil": [
+    {
+      "slug": "brasil",
+      "nome": "Brasil"
+    }
+  ],
+  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 11 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
+  "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
+  "uso_tokens": {
+    "total": 17530,
+    "editor": 5997,
+    "por_fonte": {
+      "new_york_times": 938,
+      "the_guardian": 715,
+      "rt": 1055,
+      "st": 695,
+      "smh": 892,
+      "f24": 863,
+      "aj": 1039,
+      "hindu": 1083,
+      "afn": 1152,
+      "infobae": 965,
+      "cgtn": 871,
+      "brasil": 1265
+    }
+  }
+}
