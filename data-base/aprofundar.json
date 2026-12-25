@@ -1,6 +1,6 @@
 {
   "edicao": "2026-12-25",
-  "gerado_em": "2026-12-25T19:25:17.947Z",
+  "gerado_em": "2026-12-25T23:25:24.419Z",
   "grupos": {
     "entender": [
       {
@@ -106,22 +106,22 @@
         "posicao": 1
       },
       {
-        "titulo": "NerdCast",
-        "link": "https://podcasts.apple.com/br/podcast/nerdcast/id381816509?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "Jovem Nerd · Comédia",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4c/7a/65/4c7a6515-85e9-cf2a-5342-5f11cfce9a0f/mza_17837230665868506995.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 2
-      },
-      {
         "titulo": "Foro de Teresina",
         "link": "https://podcasts.apple.com/br/podcast/foro-de-teresina/id1384660882?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
         "resumo": "piauí · Política",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/39/e5/bd/39e5bd2c-3c6f-452f-ff95-7f75abc2a804/mza_4513085051670041992.jpeg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 2
+      },
+      {
+        "titulo": "NerdCast",
+        "link": "https://podcasts.apple.com/br/podcast/nerdcast/id381816509?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "Jovem Nerd · Comédia",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4c/7a/65/4c7a6515-85e9-cf2a-5342-5f11cfce9a0f/mza_17837230665868506995.jpg/300x300bb.png",
         "idioma": "pt",
         "posicao": 3
       },
@@ -200,12 +200,30 @@
     ],
     "tecnologia": [
       {
-        "titulo": "Como a tecnologia ajuda a identificar sinais de surtos de doenças no Brasil",
-        "link": "https://olhardigital.com.br/2026/12/25/medicina-e-saude/como-a-tecnologia-ajuda-a-identificar-sinais-de-surtos-de-doencas-no-brasil/",
+        "titulo": "Nova variante da Covid-19 já se espalhou por todas as regiões do Brasil",
+        "link": "https://olhardigital.com.br/2026/12/25/medicina-e-saude/nova-variante-da-covid-19-ja-se-espalhou-por-todas-as-regioes-do-brasil/",
         "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-25T18:39:10.000Z",
-        "resumo": "A inteligência epidemiológica cruza dados de atendimentos, exames e atenção primária. Ampliar seu uso exige estrutura, equipes e formação",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/08/doenca-x-1024x540.jpg",
+        "publicado_em": "2026-12-25T22:11:05.000Z",
+        "resumo": "Linhagem PJ.2.1 foi identificada em 16 estados e no Distrito Federal e já representa 66% das amostras do coronavírus analisadas recentemente no país.",
+        "imagem": null,
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Oracle depende da OpenAI para recuperar bilhões investidos em IA",
+        "link": "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/oracle-depende-da-openai-para-recuperar-bilhoes-investidos-em-ia/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-25T21:41:50.000Z",
+        "resumo": "OpenAI planeja gastar US$ 750 bilhões até 2030, mas enfrenta receita abaixo da meta e dificuldades para captar novos recursos, e isso pode impactar diretamente a Oracle",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2025/12/Destaque-Oracle-no-vermelho-1024x576.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Robôs de IA sobrecarregam sites e dificultam acesso a acervos",
+        "link": "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/robos-de-ia-sobrecarregam-sites-e-dificultam-acesso-a-acervos/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-25T21:07:26.000Z",
+        "resumo": "Coletas automatizadas pressionam servidores e podem tirar acervos do ar, dificultando o trabalho de pesquisadores e o acesso do público",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/arquivo-nacional-1024x683.jpg",
         "idioma": "pt"
       },
       {
@@ -218,30 +236,12 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Ataque cibernético expõe dados de 860 mil viajantes na Coreia do Sul",
-        "link": "https://olhardigital.com.br/2026/12/25/seguranca/ataque-cibernetico-expoe-dados-de-860-mil-viajantes-na-coreia-do-sul/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-25T17:04:09.000Z",
-        "resumo": "Invasão atingiu plataforma de declaração alfandegária e pode ter comprometido informações pessoais e documentos de passageiros. Autoridades investigam o caso.",
-        "imagem": null,
-        "idioma": "pt"
-      },
-      {
         "titulo": "O que acontece com sua conta do Google quando você morre?",
         "link": "https://canaltech.com.br/internet-e-redes-sociais/o-que-acontece-com-sua-conta-do-google-quando-voce-morre/",
         "fonte": "Canaltech",
         "publicado_em": "2026-12-25T17:00:00.000Z",
         "resumo": "O que acontece com sua conta do Google quando você morre? Voc&ecirc; j&aacute; pensou no que vai acontecer com suas fotos, e-mails e arquivos do Google quando n&atilde;o estiver mais aqui? A empresa oferece…",
         "imagem": "https://tl.ctcdn.com.br/fqdgoX92VK51SjzZ3O7nP4v93g4=/1200x675/smart/filters:format(webp):quality(85)/efa8bc89-927e-4bef-854a-b8e7003eec98.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Óculos inteligentes da Meta entram na mira de governos por privacidade",
-        "link": "https://olhardigital.com.br/2026/12/25/reviews/oculos-inteligentes-da-meta-entram-na-mira-de-governos-por-privacidade/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-25T15:59:35.000Z",
-        "resumo": "Países discutem limites para gravações sem consentimento e alertas mais visíveis após reação aos óculos inteligentes da Meta",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2024/11/ray-ban-meta-1024x640.jpg",
         "idioma": "pt"
       },
       {
@@ -285,7 +285,7 @@
         "link": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-25T12:30:08.000Z",
-        "resumo": "Um número crescente de fornecedores americanos de dados de IA está se retirando da China sob pressão política crescente, enquanto a rivalidade tecnológica entre Washington e Pequim se expande além de chips avançados para o humano…",
+        "resumo": "Um número crescente de fornecedores americanos de dados de IA está se retirando da China sob pressão política crescente, enquanto a rivalidade tecnológica entre Washington e Pequim se expande além de chips avançados para a esfera humana…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/fe667b63-26ab-4d88-81dc-38649e1b4a09_ac8ebb04.jpg?itok=19YSbBh3&v=1798180023",
         "idioma": "pt",
         "titulo_original": "US-China AI rivalry spreads to training data as American suppliers exit market",
@@ -316,6 +316,15 @@
     ],
     "ciencia": [
       {
+        "titulo": "O que são as gárgulas? Conheça a história e a função dessas esculturas",
+        "link": "https://super.abril.com.br/mundo-estranho/o-que-sao-as-gargulas-conheca-a-historia-e-a-funcao-dessas-esculturas/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-25T21:00:01.000Z",
+        "resumo": "Descubra a utilidade prática e o simbolismo místico das estátuas que decoram catedrais medievais.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2018/07/5715462c0e21631615014854171.jpeg",
+        "idioma": "pt"
+      },
+      {
         "titulo": "Cocô no presépio: conheça o caganer, personagem catalão que fica agachado defecando",
         "link": "https://super.abril.com.br/historia/coco-no-presepio-conheca-o-caganer-personagem-catalao-que-fica-agachado-defecando/",
         "fonte": "Superinteressante",
@@ -331,15 +340,6 @@
         "publicado_em": "2026-12-25T14:00:40.000Z",
         "resumo": "Os gatos passam 24% do tempo acordados se lambendo.",
         "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Oraculo_Lingua_dos_gatos-1.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Por que o Natal é comemorado no dia 25 de dezembro?",
-        "link": "https://super.abril.com.br/historia/por-que-o-natal-e-comemorado-no-dia-25-de-dezembro/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-25T10:01:25.000Z",
-        "resumo": "A Bíblia não informa quando Jesus nasceu. A data se firmou em Roma no século 4, e historiadores ainda discutem o motivo.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_pisca-pisca-natal_site.jpg",
         "idioma": "pt"
       },
       {
@@ -439,7 +439,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-24T05:33:48.000Z",
-        "resumo": "Pesquisadores descobriram que bactérias intestinais envelhecidas podem perturbar uma via de comunicação crítica entre o intestino e o cérebro, impulsionando a queda da memória em camundongos. Restaurar essa conexão reverteu notavelmente a memória…",
+        "resumo": "Pesquisadores descobriram que bactérias intestinais envelhecidas podem perturbar uma via de comunicação crítica entre o intestino e o cérebro, impulsionando a queda da memória em camundongos. Restaurar essa conexão reverteu notavelmente a perda de memória…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
@@ -616,6 +616,15 @@
     ],
     "cultura": [
       {
+        "titulo": "Exposição no Rio traz a história de quilombos do Pará e do Maranhão",
+        "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-no-rio-traz-historia-de-quilombos-do-para-e-do-maranhao",
+        "fonte": "Agência Brasil",
+        "publicado_em": "2026-12-25T20:24:00.000Z",
+        "resumo": "A exposição Entre Mares, Rios e Florestas: Ofícios Quilombolas no Pará e no Maranhão , dá ao visitante a oportunidade de conhecer e observar uma história cultural ancestral, que pela resiliência de seus…",
+        "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+        "idioma": "pt"
+      },
+      {
         "titulo": "TV Brasil e Rádio Nacional exibem especial de Natal de Teresa Cristina",
         "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-e-radio-nacional-exibem-especial-de-natal-de-teresa-cristina",
         "fonte": "Agência Brasil",
@@ -631,15 +640,6 @@
         "publicado_em": "2026-12-24T12:15:00.000Z",
         "resumo": "No dia 25 de dezembro, cristãos de todo o mundo celebram o Natal, data que marca o nascimento de Jesus Cristo. Aqui no Brasil e em muitos países, o dia é rodeada por simbolismos: árvore, presépio, presentes,…",
         "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713254&o=rss",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Recordar TV especial de Natal celebra Clara Nunes na TV Brasil",
-        "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil",
-        "fonte": "Agência Brasil",
-        "publicado_em": "2026-12-24T11:40:00.000Z",
-        "resumo": "Na noite de Natal, o Recordar TV ganha a voz e a presença luminosa de Clara Nunes, em uma edição do clássico programa É preciso cantar, da extinta TVE do Rio de Janeiro . Gravado em 1979 e preservado no acervo…",
-        "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
         "idioma": "pt"
       },
       {
@@ -710,7 +710,7 @@
   "fontes_ok": {
     "atualidades": 12,
     "podcasts": 12,
-    "super": 46,
+    "super": 45,
     "super_cultura": 4,
     "fapesp": 20,
     "usp": 6,
@@ -719,9 +719,9 @@
     "sciencedaily": 60,
     "mit": 10,
     "scmp_tech": 32,
-    "canaltech": 13,
+    "canaltech": 12,
     "tecnoblog": 23,
-    "olhardigital": 5,
+    "olhardigital": 8,
     "agenciabrasil_cultura": 10,
     "traducao": "15/15"
   }
