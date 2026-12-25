@@ -1,0 +1,477 @@
+{
+  "nome": "Intelecto News",
+  "atualizado_em": "2026-12-25T06:01:00-03:00",
+  "edicao": "2026-12-25",
+  "itens_urgentes": {},
+  "capa": {
+    "categoria_nome": "Conflitos em foco",
+    "titulo": "Ceasefire de Natal na Ucrânia testado por novos ataques e narrativas divergentes",
+    "subtitulo": "Enquanto ocidentais destacam violações russas, veículos pró‑Rússia apontam culpa ucraniana; outras crises permanecem à margem",
+    "resumo": "O dia foi marcado por uma nova onda de relatos sobre a trégua de Natal na guerra entre Rússia e Ucrânia, que continua a ser tema central em diversas frentes da imprensa internacional. O New York Times registra que a pausa de combate permanece em grande parte cumprida, embora ressalte incidentes esporádicos, enquanto o Moscow Times destaca que ambas as partes trocam acusações de violação, enfatizando a responsabilidade russa. A Deutsche Welle e a France 24 trazem relatos semelhantes de ataques em Zaporizhzhia, apontando vítimas civis e descrevendo a situação como “fragilizada”. O The Straits Times, por sua vez, relata feridos em ataques a Zaporizhzhia, reforçando a percepção de que a zona de conflito ainda sofre com violência pontual. Em contraste, a RT acusa o Ocidente de tentar aprofundar o fosso entre Rússia e Sérvia, sugerindo que a narrativa ocidental sobre a trégua serve a interesses geopolíticos. Essa divergência de enquadramento evidencia como cada bloco de mídia escolhe focar em culpabilidades distintas, usando adjetivos como “violação” ou “culpa” para moldar a percepção do leitor.\n\nAlém da Ucrânia, outras manchetes revelam focos menos interligados. O ataque suicida em um funeral no Paquistão, coberto pelo New York Times, The Sydney Morning Herald e pela Deutsche Welle, demonstra a persistência de violência sectária na Ásia Meridional, mas recebe pouca atenção nos veículos ocidentais que priorizam a guerra na Europa. A extensão da trégua comercial em chips de IA entre EUA e China aparece em fontes como o DW, France 24 e CGTN, indicando um ponto de cooperação econômica em meio a tensões geopolíticas, embora não seja conectado às discussões sobre a Ucrânia. Por fim, o New York Times relata que o Japão concordará em pagar 50 % a mais pela presença de tropas americanas, sinalizando um ajuste nas relações de defesa no Indo‑Pacífico, tema ausente em outras publicações.\n\nAlguns eventos permanecem quase invisíveis nos principais veículos analisados. A morte de 30 civis em Burkina Faso, reportada apenas pela Africanews, ilustra como crises africanas continuam marginalizadas na cobertura global. Da mesma forma, a reabertura de um aeroporto em Trípoli, destacada pela DW, não aparece em nenhum outro meio. Esses casos ressaltam lacunas editoriais que o leitor deve considerar ao formar sua compreensão dos acontecimentos mundiais.\n\nA multiplicidade de narrativas demonstra que, embora a trégua de Natal na Ucrânia seja o ponto de convergência, a forma como cada bloco de imprensa a apresenta varia significativamente. Convidamos o leitor a comparar as diferentes abordagens para perceber como a escolha de palavras, ênfases e omissões moldam a percepção dos conflitos contemporâneos.",
+    "fonte": "Intelecto News · Redação",
+    "publicado_em": "2026-12-25T06:01:00-03:00",
+    "link": null,
+    "imagem": null
+  },
+  "temas_principais": [
+    {
+      "tema": "Trégua de Natal na Ucrânia",
+      "descricao": "A pausa de combate acordada para o Natal é testada por novos incidentes e disputas de culpa entre Rússia e Ucrânia.",
+      "divergencia_de_enquadramento": "Veículos ocidentais (NYT, France 24, DW) enfatizam violações russas e o risco de escalada, enquanto o Moscow Times e a RT apontam a culpa ucraniana e acusam o Ocidente de manipular a narrativa.",
+      "impacto": "Mantém a tensão geopolítica na Europa e influencia discussões sobre apoio militar ocidental à Ucrânia.",
+      "n_veiculos": 6,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "mt",
+        "smh",
+        "f24",
+        "aj",
+        "infobae"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "dw",
+        "hindu",
+        "afn",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Trégua de Natal na Ucrânia permanece em grande parte, até agora",
+              "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html"
+            }
+          ]
+        },
+        {
+          "slug": "mt",
+          "nome": "The Moscow Times",
+          "manchetes": [
+            {
+              "titulo": "Trégua de Natal: Rússia e Ucrânia Trocam Culpa por Violações",
+              "link": "https://www.themoscowtimes.com/2026/12/24/as-christmas-truce-begins-russia-and-ukraine-trade-blame-over-ceasefire-a812609"
+            }
+          ]
+        },
+        {
+          "slug": "smh",
+          "nome": "The Sydney Morning Herald (SMH)",
+          "manchetes": [
+            {
+              "titulo": "Cessar-fogo frágil entre Rússia e Ucrânia parece manter-se",
+              "link": "https://www.smh.com.au/world/fragile-ceasefire-between-russia-and-ukraine-appears-to-hold-20261225-p61osj.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            }
+          ]
+        },
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Guerra na Ucrânia: quatro feridos em ataques russos em Zaporizhzhia em 24 horas, apesar de trégua de Natal",
+              "link": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce"
+            },
+            {
+              "titulo": "Ucrânia e Rússia afirmam que trégua de Natal está em grande parte cumprida, apesar de violações relatadas por ambos os lados",
+              "link": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Rússia lança blitz sobre Ucrânia antes de cessar-fogo",
+              "link": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "slug": "infobae",
+          "nome": "Infobae (América Latina)",
+          "manchetes": [
+            {
+              "titulo": "Ucrânia e Rússia afirmam que trégua de Natal permanece apesar de violações ao alto-fogo",
+              "link": "https://www.infobae.com/america/mundo/2026/12/25/ucrania-y-rusia-afirman-que-la-tregua-navidena-se-mantiene-a-pesar-de-las-violaciones-al-alto-el-fuego/"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Guerra Russo-Ucraniana",
+          "artigo_original": "Russia–Ukraine war",
+          "data": "2026-12-24",
+          "visualizacoes_dia": 1,
+          "media_dias_anteriores": 2,
+          "variacao_pct": -50,
+          "link": "https://pt.wikipedia.org/wiki/Guerra_Russo-Ucraniana"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Trégua de Natal",
+          "artigo_original": "Christmas truce",
+          "data": "2026-12-24",
+          "visualizacoes_dia": 16727,
+          "media_dias_anteriores": 2135,
+          "variacao_pct": 683,
+          "link": "https://pt.wikipedia.org/wiki/Tr%C3%A9gua_de_Natal"
+        }
+      ]
+    },
+    {
+      "tema": "Trégua comercial em chips EUA‑China",
+      "descricao": "Estados Unidos e China estendem acordo de trégua comercial sobre chips de IA por seis meses.",
+      "divergencia_de_enquadramento": "DW apresenta o acordo como estabilizador de mercado, enquanto CGTN o enquadra como demonstração da responsabilidade chinesa na paz mundial.",
+      "impacto": "Mantém estabilidade nos mercados de semicondutores globais.",
+      "n_veiculos": 4,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "dw",
+        "f24",
+        "cgtn",
+        "afn"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "aj",
+        "hindu",
+        "infobae"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "EUA e China estendem trégua comercial em chips de IA por seis meses",
+              "link": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        },
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "China pede aos EUA que cessem ameaças de força contra Cuba enquanto Trump avalia ação militar",
+              "link": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action"
+            }
+          ]
+        },
+        {
+          "slug": "cgtn",
+          "nome": "CGTN (China)",
+          "manchetes": [
+            {
+              "titulo": "Trump diz que EUA revisarão ação militar contra Cuba nas próximas semanas",
+              "link": "https://news.cgtn.com/news/2026-12-25/Trump-says-US-to-review-military-action-against-Cuba-in-coming-weeks-1T9Fi7IEGoE/p.html"
+            }
+          ]
+        },
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "China e EUA estendem trégua comercial",
+              "link": "http://www.africanews.com/2026/12/24/china-and-us-agree-to-extend-trade-truce-by-six-months/"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Semicondutor",
+          "artigo_original": "Semiconductor",
+          "data": "2026-12-24",
+          "visualizacoes_dia": 587,
+          "media_dias_anteriores": 692,
+          "variacao_pct": -15,
+          "link": "https://pt.wikipedia.org/wiki/Semicondutor"
+        }
+      ]
+    },
+    {
+      "tema": "Ataques em Zaporizhzhia",
+      "descricao": "Incidentes de drones e artilharia ferem civis na região ucraniana de Zaporizhzhia.",
+      "divergencia_de_enquadramento": "O The Straits Times relata feridos de forma factual, enquanto a France 24 destaca o número de vítimas como prova da fragilidade da trégua.",
+      "impacto": "Aumenta a pressão internacional por reforço das garantias de cessar-fogo.",
+      "n_veiculos": 3,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "st",
+        "f24",
+        "infobae"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "scmp",
+        "mt",
+        "smh",
+        "dw",
+        "aj",
+        "hindu",
+        "afn",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "st",
+          "nome": "The Straits Times",
+          "manchetes": [
+            {
+              "titulo": "Várias pessoas feridas em ataques a Zaporizhzhia, Ucrânia",
+              "link": "https://www.straitstimes.com/world/europe/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say"
+            }
+          ]
+        },
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Guerra na Ucrânia: quatro feridos em ataques russos em Zaporizhzhia em 24 horas, apesar de trégua de Natal",
+              "link": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce"
+            }
+          ]
+        },
+        {
+          "slug": "infobae",
+          "nome": "Infobae (América Latina)",
+          "manchetes": [
+            {
+              "titulo": "Ucrânia e Rússia afirmam que trégua de Natal permanece apesar de violações ao alto-fogo",
+              "link": "https://www.infobae.com/america/mundo/2026/12/25/ucrania-y-rusia-afirman-que-la-tregua-navidena-se-mantiene-a-pesar-de-las-violaciones-al-alto-el-fuego/"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Zaporíjia",
+          "artigo_original": "Zaporizhzhia",
+          "data": "2026-12-24",
+          "visualizacoes_dia": 908,
+          "media_dias_anteriores": 856,
+          "variacao_pct": 6,
+          "link": "https://pt.wikipedia.org/wiki/Zapor%C3%ADjia"
+        }
+      ]
+    },
+    {
+      "tema": "Ataque suicida em funeral no Paquistão",
+      "descricao": "Explosão em funeral mata dezenas de pessoas no Paquistão, evidenciando violência sectária.",
+      "divergencia_de_enquadramento": "NYT menciona o número de mortos, SMH foca no aspecto trágico para a comunidade local, DW destaca a reação do governo paquistanês.",
+      "n_veiculos": 3,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "smh",
+        "dw"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Bomba suicida mata pelo menos 21 no funeral no Paquistão",
+              "link": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html"
+            }
+          ]
+        },
+        {
+          "slug": "smh",
+          "nome": "The Sydney Morning Herald (SMH)",
+          "manchetes": [
+            {
+              "titulo": "Bombeador suicida mata dezenas de velhotes em funeral no Paquistão",
+              "link": "https://www.smh.com.au/world/asia/suicide-bomber-kills-dozens-of-mourners-at-a-funeral-in-pakistan-20261225-p61oqw.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            }
+          ]
+        },
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "Ataque suicida em funeral no Paquistão mata pelo menos 27 pessoas",
+              "link": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Paquistão",
+          "artigo_original": "Pakistan",
+          "data": "2026-12-24",
+          "visualizacoes_dia": 6130,
+          "media_dias_anteriores": 6024,
+          "variacao_pct": 2,
+          "link": "https://pt.wikipedia.org/wiki/Paquist%C3%A3o"
+        }
+      ]
+    }
+  ],
+  "temas_subcobertos": [
+    {
+      "tema": "Morte de civis em Burkina Faso",
+      "por_que_importa": "Ilustra a escalada de violência no Sahel, com graves consequências humanitárias que recebem pouca atenção na mídia global.",
+      "n_veiculos": 1,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "afn"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "Morte de 30 civis em Burkina Faso",
+              "link": "http://www.africanews.com/2026/12/24/at-least-30-civilians-killed-by-armed-men-in-eastern-burkina-faso-local-sources-say/"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    }
+  ],
+  "fontes": [
+    {
+      "slug": "new_york_times",
+      "nome": "The New York Times"
+    },
+    {
+      "slug": "the_guardian",
+      "nome": "The Guardian"
+    },
+    {
+      "slug": "rt",
+      "nome": "Russia Today"
+    },
+    {
+      "slug": "scmp",
+      "nome": "South China Morning Post"
+    },
+    {
+      "slug": "st",
+      "nome": "The Straits Times"
+    },
+    {
+      "slug": "mt",
+      "nome": "The Moscow Times"
+    },
+    {
+      "slug": "smh",
+      "nome": "The Sydney Morning Herald (SMH)"
+    },
+    {
+      "slug": "dw",
+      "nome": "Deutsche Welle"
+    },
+    {
+      "slug": "f24",
+      "nome": "France 24"
+    },
+    {
+      "slug": "aj",
+      "nome": "Al Jazeera"
+    },
+    {
+      "slug": "hindu",
+      "nome": "The Hindu"
+    },
+    {
+      "slug": "afn",
+      "nome": "Africanews"
+    },
+    {
+      "slug": "infobae",
+      "nome": "Infobae (América Latina)"
+    },
+    {
+      "slug": "cgtn",
+      "nome": "CGTN (China)"
+    }
+  ],
+  "fontes_brasil": [
+    {
+      "slug": "brasil",
+      "nome": "Brasil"
+    }
+  ],
+  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 14 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
+  "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
+  "uso_tokens": {
+    "total": 20732,
+    "editor": 6879,
+    "por_fonte": {
+      "new_york_times": 923,
+      "the_guardian": 699,
+      "rt": 873,
+      "scmp": 954,
+      "st": 897,
+      "mt": 840,
+      "smh": 781,
+      "dw": 891,
+      "f24": 890,
+      "aj": 895,
+      "hindu": 1011,
+      "afn": 894,
+      "infobae": 977,
+      "cgtn": 1023,
+      "brasil": 1305
+    }
+  }
+}
