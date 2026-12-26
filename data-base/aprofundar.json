@@ -1,6 +1,6 @@
 {
   "edicao": "2026-12-26",
-  "gerado_em": "2026-12-26T03:25:17.908Z",
+  "gerado_em": "2026-12-26T07:25:18.414Z",
   "grupos": {
     "entender": [
       {
@@ -126,22 +126,22 @@
         "posicao": 3
       },
       {
-        "titulo": "Inteligência Ltda.",
-        "link": "https://podcasts.apple.com/br/podcast/intelig%C3%AAncia-ltda/id1566207871?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "Rogério Vilela · Entrevistas cômicas",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/41/8e/e8/418ee807-c149-96f6-bf81-c379538c1571/mza_9306777545034514338.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 4
-      },
-      {
         "titulo": "Modus Operandi",
         "link": "https://podcasts.apple.com/br/podcast/modus-operandi/id1492958937?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
         "resumo": "Modus Operandi · Crimes verídicos",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/d8/0c/06d80c01-9805-92be-3014-15110a5fa23f/mza_15419489522249389235.jpeg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 4
+      },
+      {
+        "titulo": "Inteligência Ltda.",
+        "link": "https://podcasts.apple.com/br/podcast/intelig%C3%AAncia-ltda/id1566207871?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "Rogério Vilela · Entrevistas cômicas",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/41/8e/e8/418ee807-c149-96f6-bf81-c379538c1571/mza_9306777545034514338.jpg/300x300bb.png",
         "idioma": "pt",
         "posicao": 5
       },
@@ -166,6 +166,16 @@
         "posicao": 7
       },
       {
+        "titulo": "A Hora",
+        "link": "https://podcasts.apple.com/br/podcast/a-hora/id1753993865?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "UOL · Política",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e4/12/ad/e412ad66-2bae-7ea8-92f5-61394ee5362f/mza_3556236056870701979.jpg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 8
+      },
+      {
         "titulo": "TICARACATICAST",
         "link": "https://podcasts.apple.com/br/podcast/ticaracaticast/id1578114483?uo=2",
         "fonte": "Apple Podcasts · Brasil",
@@ -173,27 +183,15 @@
         "resumo": "TICARACATICAST - BOLA E CARIOCA · Entrevistas cômicas",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/b1/d8/d2/b1d8d2b8-4ac2-3f70-fa06-cc4936fe3a80/mza_692331806189956406.png/300x300bb.png",
         "idioma": "pt",
-        "posicao": 8
+        "posicao": 9
       },
       {
-        "titulo": "a notícia",
-        "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
+        "titulo": "Comentaristas",
+        "link": "https://podcasts.apple.com/br/podcast/comentaristas/id203963835?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
-        "resumo": "tns · Notícias diárias",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 9,
-        "titulo_original": "the news",
-        "traduzido": true
-      },
-      {
-        "titulo": "A Hora",
-        "link": "https://podcasts.apple.com/br/podcast/a-hora/id1753993865?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "UOL · Política",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e4/12/ad/e412ad66-2bae-7ea8-92f5-61394ee5362f/mza_3556236056870701979.jpg/300x300bb.png",
+        "resumo": "CBN · Notícias",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fd/f7/e3/fdf7e310-14cd-de69-f182-51f07910cf6e/mza_6316854988791599215.jpg/300x300bb.png",
         "idioma": "pt",
         "posicao": 10
       }
@@ -281,11 +279,11 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Rivalidade de IA entre EUA e China se espalha para dados de treinamento à medida que fornecedores americanos saem do mercado",
+        "titulo": "A rivalidade de IA entre EUA e China se espalha para dados de treinamento à medida que fornecedores americanos saem do mercado",
         "link": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-25T12:30:08.000Z",
-        "resumo": "Um número crescente de fornecedores americanos de dados de IA está se retirando da China sob pressão política crescente, enquanto a rivalidade tecnológica entre Washington e Pequim se expande além de chips avançados para a humana…",
+        "resumo": "Um número crescente de fornecedores americanos de dados de IA está se retirando da China sob pressão política crescente, enquanto a rivalidade tecnológica entre Washington e Pequim se expande além de chips avançados para o humano…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/fe667b63-26ab-4d88-81dc-38649e1b4a09_ac8ebb04.jpg?itok=19YSbBh3&v=1798180023",
         "idioma": "pt",
         "titulo_original": "US-China AI rivalry spreads to training data as American suppliers exit market",
@@ -597,7 +595,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-21T01:24:24.000Z",
-        "resumo": "Cientistas associaram três hábitos comuns de sono a danos cerebrais associados ao envelhecimento e a um risco aumentado de demência. Dormir muito pouco, cochilar frequentemente durante o dia e lutar para dormir…",
+        "resumo": "Cientistas associaram três hábitos comuns de sono a danos cerebrais associados ao envelhecimento e a um risco aumentado de demência. Dormir muito pouco, cochilar frequentemente durante o dia e ter dificuldade em dormir…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "These 3 common sleep habits may be quietly aging your brain",
@@ -718,11 +716,11 @@
     "drauzio": 30,
     "sciencedaily": 60,
     "mit": 10,
-    "scmp_tech": 31,
+    "scmp_tech": 30,
     "canaltech": 12,
     "tecnoblog": 23,
     "olhardigital": 8,
     "agenciabrasil_cultura": 10,
-    "traducao": "15/15"
+    "traducao": "14/14"
   }
 }
