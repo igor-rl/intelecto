@@ -1,32 +1,56 @@
 {
   "slug": "f24",
   "nome": "France 24",
-  "edicao": "2026-12-25",
-  "gerado_em": "2026-12-25T11:10:05.154Z",
+  "edicao": "2026-12-26",
+  "gerado_em": "2026-12-26T09:00:12.471Z",
   "artigos": [
     {
-      "id": "f24-2026-12-25-08-01",
-      "titulo": "Mínimo de 115 pessoas mortas em DR Congo após dias de inundações em Kinshasa",
-      "resumo": "Inundações em Kinshasa causaram mais de 115 mortes, agravando crise humanitária.",
+      "id": "f24-2026-12-26-06-01",
+      "titulo": "Deslizamentos de terra ligados ao El Niño matam pelo menos 17 no Equador",
+      "resumo": "Deslizamentos e inundações causaram 17 mortes no norte do Equador.",
+      "imagem": "https://s.france24.com/media/display/ac69f38a-0103-11f2-a0df-b345180e84f4/w:1024/p:16x9/AP26353014975031.jpg",
+      "link": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
+      "publicado_em": "2026-12-26T08:25:23.000Z"
+    },
+    {
+      "id": "f24-2026-12-26-06-02",
+      "titulo": "Ataque do Boko Haram mata mais de 50 soldados chadianos",
+      "resumo": "Boko Haram atacou patrulha militar no Lago Chade, resultando em mais de 50 mortes.",
+      "imagem": "https://s.france24.com/media/display/fdc85f1c-00fb-11f2-b51c-b345180e84f4/w:1024/p:16x9/AFP-20260507-B23Q2JB-v1-HighRes-ChadArmedForces.jpg",
+      "link": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
+      "publicado_em": "2026-12-26T07:15:13.000Z"
+    },
+    {
+      "id": "f24-2026-12-26-06-03",
+      "titulo": "Guerra na Ucrânia: pelo menos um morto em ataques de mísseis russos em Kiev",
+      "resumo": "Mísseis russos atingiram Kiev após a trégua de 48 horas, causando ao menos uma morte.",
+      "imagem": "https://s.france24.com/media/display/96e0357c-010a-11f2-a27d-93f4f5b28d02/w:1024/p:16x9/Kyiv-BoxingDay.jpg",
+      "link": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+      "publicado_em": "2026-12-26T06:05:34.000Z"
+    },
+    {
+      "id": "f24-2026-12-26-06-04",
+      "titulo": "Deslizamento de terra no Peru aumenta número de mortos para mais de 70",
+      "resumo": "",
+      "imagem": "https://s.france24.com/media/display/60435426-0093-11f2-bb16-c96e65c7c051/w:1024/p:16x9/08b64fcb6d2ec2f7abfcb46217fcd6eaf04d2745.jpg",
+      "link": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
+      "publicado_em": "2026-12-25T18:45:39.000Z"
+    },
+    {
+      "id": "f24-2026-12-26-06-05",
+      "titulo": "Kiev e Moscou culpam-se mutuamente por violações de cessar-fogo",
+      "resumo": "",
+      "imagem": "https://s.france24.com/media/display/019b45ec-0056-11f2-ba7c-216aed18483f/w:1024/p:16x9/EN-20261225-120148-120328-CS.jpg",
+      "link": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+      "publicado_em": "2026-12-25T11:33:43.000Z"
+    },
+    {
+      "id": "f24-2026-12-26-06-06",
+      "titulo": "Mais de 115 mortos em DR Congo após dias de inundações em Kinshasa",
+      "resumo": "",
       "imagem": "https://s.france24.com/media/display/404370cc-0046-11f2-b1fc-c96e65c7c051/w:1024/p:16x9/2026-12-24T231836Z-909499058-RC2LEPARKXQX-RTRMADP-3-CONGO-FLOODS.jpg",
       "link": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
       "publicado_em": "2026-12-25T10:38:01.000Z"
-    },
-    {
-      "id": "f24-2026-12-25-08-02",
-      "titulo": "Guerra na Ucrânia: quatro feridos em ataques russos a Zaporizhzhia em 24 horas",
-      "resumo": "Ataques russos em Zaporizhzhia resultaram em quatro feridos, apesar de trégua de Natal.",
-      "imagem": "https://s.france24.com/media/display/f651d376-0029-11f2-a151-93f4f5b28d02/w:1024/p:16x9/2026-12-25T000018Z-2109916966-RC2GEPAMHZD0-RTRMADP-3-UKRAINE-CRISIS-CEASEFIRE.jpg",
-      "link": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
-      "publicado_em": "2026-12-25T06:18:22.000Z"
-    },
-    {
-      "id": "f24-2026-12-25-08-03",
-      "titulo": "Trégua de Natal na Ucrânia: Ucrânia e Rússia relatam violações, mas maioria mantém cessar-fogo",
-      "resumo": "",
-      "imagem": "https://s.france24.com/media/display/52bbf2a4-ffd0-11f1-8bc8-93f4f5b28d02/w:1024/p:16x9/2026-12-24T170945Z-1143411688-RC2HEPAZ8EU2-RTRMADP-3-CHRISTMAS-SEASON-UKRAINE.jpg",
-      "link": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
-      "publicado_em": "2026-12-24T19:54:09.000Z"
     }
   ]
 }
