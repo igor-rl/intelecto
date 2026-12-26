@@ -1,48 +1,56 @@
 {
   "slug": "new_york_times",
   "nome": "The New York Times",
-  "edicao": "2026-12-25",
-  "gerado_em": "2026-12-25T11:09:59.746Z",
+  "edicao": "2026-12-26",
+  "gerado_em": "2026-12-26T09:00:02.279Z",
   "artigos": [
     {
-      "id": "new_york_times-2026-12-25-08-01",
-      "titulo": "Explosões na Sérvia enviam mensagem a antigos aliados da Rússia",
-      "resumo": "Explosões na Sérvia sinalizam que nenhum país está seguro, destacando tensões com a Rússia.",
+      "id": "new_york_times-2026-12-26-06-01",
+      "titulo": "Rússia bate em Kyiv minutos após fim do cessar-fogo",
+      "resumo": "O cessar-fogo negociado pela administração Trump terminou, e a Rússia atacou Kyiv logo depois.",
+      "imagem": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-ukraine-strike-hmlg/25int-ukraine-strike-hmlg-mediumSquareAt3X.jpg",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+      "publicado_em": "2026-12-26T02:52:16.000Z"
+    },
+    {
+      "id": "new_york_times-2026-12-26-06-02",
+      "titulo": "Finlândia afirma que objeto derrubado foi provável míssil de cruzeiro russo",
+      "resumo": "O presidente Alexander Stubb disse que o objeto não pareceu ser um ataque deliberado.",
+      "imagem": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-finland-missile-01-fbhc/25int-finland-missile-01-fbhc-mediumSquareAt3X-v2.jpg",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+      "publicado_em": "2026-12-25T17:47:16.000Z"
+    },
+    {
+      "id": "new_york_times-2026-12-26-06-03",
+      "titulo": "Japão pagará 50% a mais pela presença de tropas dos EUA",
+      "resumo": "O Japão aumentará o pagamento para manter tropas americanas no país.",
+      "imagem": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-japan-us-troops-bmlz/25int-japan-us-troops-bmlz-mediumSquareAt3X.jpg",
+      "link": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
+      "publicado_em": "2026-12-25T06:48:42.000Z"
+    },
+    {
+      "id": "new_york_times-2026-12-26-06-04",
+      "titulo": "Explosões na Sérvia enviam mensagem a antigos aliados da Rússia: ninguém está seguro",
+      "resumo": "Bombas na Sérvia mostram que a Rússia não pode garantir segurança a seus aliados.",
       "imagem": "https://static01.nyt.com/images/2026/12/25/multimedia/25in-russia-new-cpzh/25in-russia-new-cpzh-mediumSquareAt3X.jpg",
       "link": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
       "publicado_em": "2026-12-25T05:01:28.000Z"
     },
     {
-      "id": "new_york_times-2026-12-25-08-02",
-      "titulo": "Bombardeio suicida mata pelo menos 21 em funeral no Paquistão",
-      "resumo": "Ataque suicida em funeral no Paquistão resultou em 21 mortes, intensificando a insegurança regional.",
-      "imagem": "https://static01.nyt.com/images/2026/12/24/multimedia/24int-pakistan-bombing-new1-wcvg/24int-pakistan-bombing-new1-wcvg-mediumSquareAt3X.jpg",
-      "link": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
-      "publicado_em": "2026-12-24T17:44:40.000Z"
-    },
-    {
-      "id": "new_york_times-2026-12-25-08-03",
-      "titulo": "Bangladesh aperta segurança após promessa de retorno de ex-líder",
-      "resumo": "Bangladesh reforça segurança após Sheikh Hasina prometer retorno, sinalizando tensão política.",
-      "imagem": "https://static01.nyt.com/images/2026/12/24/multimedia/24int-bangladesh-hasina-vpcf/24int-bangladesh-hasina-vpcf-mediumSquareAt3X.jpg",
-      "link": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
-      "publicado_em": "2026-12-24T13:11:49.000Z"
-    },
-    {
-      "id": "new_york_times-2026-12-25-08-04",
-      "titulo": "Reclamações de desastres: vítimas de inundações no Nepal tentam reconstruir",
-      "resumo": "",
-      "imagem": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-nepal-recovery-01-hkmw/23int-nepal-recovery-01-hkmw-mediumSquareAt3X.jpg",
-      "link": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html",
-      "publicado_em": "2026-12-25T05:01:18.000Z"
-    },
-    {
-      "id": "new_york_times-2026-12-25-08-05",
+      "id": "new_york_times-2026-12-26-06-05",
       "titulo": "China usa espiões, empresas fictícias e contrabandistas na busca por chips de Taiwan",
-      "resumo": "",
+      "resumo": "A China emprega táticas de espionagem e contrabando para obter chips de Taiwan.",
       "imagem": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-china-taiwan-chips-01-kczm/25int-china-taiwan-chips-01-kczm-mediumSquareAt3X-v2.jpg",
       "link": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
       "publicado_em": "2026-12-25T05:01:20.000Z"
+    },
+    {
+      "id": "new_york_times-2026-12-26-06-06",
+      "titulo": "Conflito e fortuna: herdeira de frango francês leva empresa familiar ao tribunal",
+      "resumo": "",
+      "imagem": "https://static01.nyt.com/images/2026/12/25/world/25int-canada-mccain/25int-canada-mccain-mediumSquareAt3X.jpg",
+      "link": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
+      "publicado_em": "2026-12-25T10:01:22.000Z"
     }
   ]
 }
