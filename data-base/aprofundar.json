@@ -1,6 +1,6 @@
 {
   "edicao": "2026-12-26",
-  "gerado_em": "2026-12-26T15:25:17.313Z",
+  "gerado_em": "2026-12-26T19:25:21.564Z",
   "grupos": {
     "entender": [
       {
@@ -136,22 +136,22 @@
         "posicao": 4
       },
       {
-        "titulo": "Inteligência Ltda.",
-        "link": "https://podcasts.apple.com/br/podcast/intelig%C3%AAncia-ltda/id1566207871?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "Rogério Vilela · Entrevistas cômicas",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/41/8e/e8/418ee807-c149-96f6-bf81-c379538c1571/mza_9306777545034514338.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 5
-      },
-      {
         "titulo": "Café Com Deus Pai | Podcast oficial",
         "link": "https://podcasts.apple.com/br/podcast/caf%C3%A9-com-deus-pai-podcast-oficial/id1715521195?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
         "resumo": "Junior Rostirola · Religião e espiritualidade",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c8/6f/65/c86f6539-6362-4581-b44c-49afe8ed9263/mza_10814374570282812992.jpeg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 5
+      },
+      {
+        "titulo": "Inteligência Ltda.",
+        "link": "https://podcasts.apple.com/br/podcast/intelig%C3%AAncia-ltda/id1566207871?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "Rogério Vilela · Entrevistas cômicas",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/41/8e/e8/418ee807-c149-96f6-bf81-c379538c1571/mza_9306777545034514338.jpg/300x300bb.png",
         "idioma": "pt",
         "posicao": 6
       },
@@ -176,14 +176,16 @@
         "posicao": 8
       },
       {
-        "titulo": "TICARACATICAST",
-        "link": "https://podcasts.apple.com/br/podcast/ticaracaticast/id1578114483?uo=2",
+        "titulo": "a notícia",
+        "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
-        "resumo": "TICARACATICAST - BOLA E CARIOCA · Entrevistas cômicas",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/b1/d8/d2/b1d8d2b8-4ac2-3f70-fa06-cc4936fe3a80/mza_692331806189956406.png/300x300bb.png",
+        "resumo": "tns · Notícias diárias",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 9
+        "posicao": 9,
+        "titulo_original": "the news",
+        "traduzido": true
       },
       {
         "titulo": "Flow Podcast",
@@ -198,21 +200,39 @@
     ],
     "tecnologia": [
       {
-        "titulo": "Fones Bluetooth com longa duração de bateria que valem cada centavo",
-        "link": "https://olhardigital.com.br/2026/12/26/reviews/fones-bluetooth-com-longa-duracao-de-bateria-que-valem-cada-centavo/",
+        "titulo": "Casos de Síndrome Respiratória Aguda Grave aumentam em seis estados e oito capitais",
+        "link": "https://olhardigital.com.br/2026/12/26/medicina-e-saude/casos-de-sindrome-respiratoria-aguda-grave-aumentam-em-seis-estados-e-oito-capitais/",
         "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-26T14:00:00.000Z",
-        "resumo": "Se você está em busca de um bom fone Bluetooth, seja para treinar, trabalhar ou simplesmente curtir música sem fio, reunimos três opções interessantes disponíveis agora na Amazon. A seleção contempla modelos…",
-        "imagem": "https://m.media-amazon.com/images/I/31OZmIoY7dL._SL500_.jpg",
+        "publicado_em": "2026-12-26T18:07:09.000Z",
+        "resumo": "Seis estados apresentam tendência de alta no longo prazo; covid-19 é um dos principais fatores associados ao avanço dos registros.",
+        "imagem": null,
         "idioma": "pt"
       },
       {
-        "titulo": "Calor extremo bate recordes em 291 cidades brasileiras durante o Natal",
-        "link": "https://olhardigital.com.br/2026/12/26/ciencia-e-espaco/calor-extremo-bate-recordes-em-291-cidades-brasileiras-durante-o-natal/",
+        "titulo": "13 lançamentos mais marcantes de IA em 2026",
+        "link": "https://canaltech.com.br/inteligencia-artificial/lancamentos-mais-marcantes-ia-em-2026/",
+        "fonte": "Canaltech",
+        "publicado_em": "2026-12-26T17:00:05.000Z",
+        "resumo": "13 lançamentos mais marcantes de IA em 2026 Se 2025 foi marcado pela populariza&ccedil;&atilde;o da intelig&ecirc;ncia artificial, 2026 ficou conhecido pelo avan&ccedil;o dos agentes de IA . Em vez de apenas…",
+        "imagem": "https://tl.ctcdn.com.br/TwP1X3OrrO-MJsmeSjBqDhfixZo=/1200x675/smart/filters:format(webp):quality(85)/4756f8ae-246a-4398-8335-c0fdf6aa45c3.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "BYD inaugura 3.000ª estação de recarga ultrarrápida na China",
+        "link": "https://olhardigital.com.br/2026/12/26/carros-e-tecnologia/byd-inaugura-3-000a-estacao-de-recarga-ultrarrapida-na-china/",
         "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-26T13:49:41.000Z",
-        "resumo": "Recordes de calor atingiram 291 cidades brasileiras no Natal de 2026. O Inmet colocou mais de 2,2 mil municípios sob alerta vermelho",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/Recordes-de-calor-no-Brasil-mapa-1024x576.jpg",
+        "publicado_em": "2026-12-26T16:48:59.000Z",
+        "resumo": "Testes realizados em temperaturas de até -30 °C mostraram que veículos podem atingir 97% de bateria em cerca de 12 minutos.",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/Ilustracao-estacao-de-carregamento-BYD-1024x576.avif",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Estrela faminta é flagrada pelo Hubble devorando a atmosfera de planeta",
+        "link": "https://olhardigital.com.br/2026/12/26/ciencia-e-espaco/estrela-faminta-e-flagrada-pelo-hubble-devorando-a-atmosfera-de-planeta/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-26T16:48:41.000Z",
+        "resumo": "Cientistas identificaram um processo inédito em imagens do Hubble: uma estrela capturando gases liberados pela atmosfera de um planeta próximo",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/DS_Tuc_A.jpg",
         "idioma": "pt"
       },
       {
@@ -231,15 +251,6 @@
         "publicado_em": "2026-12-25T18:00:07.000Z",
         "resumo": "Celular gamer aguenta quantas horas de jogatina? Testamos a bateria Celulares gamer t&ecirc;m o dever de equilibrar desempenho e autonomia, pois de pouco adianta ter pot&ecirc;ncia para rodar t&iacute;tulos…",
         "imagem": "https://tl.ctcdn.com.br/OTthbe0UCyd1tLVjlcV39PPe_z8=/1200x675/smart/filters:format(webp):quality(85)/dfa59938-6cdb-4be1-926e-ce5fe4bf86df.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "O que acontece com sua conta do Google quando você morre?",
-        "link": "https://canaltech.com.br/internet-e-redes-sociais/o-que-acontece-com-sua-conta-do-google-quando-voce-morre/",
-        "fonte": "Canaltech",
-        "publicado_em": "2026-12-25T17:00:00.000Z",
-        "resumo": "O que acontece com sua conta do Google quando você morre? Voc&ecirc; j&aacute; pensou no que vai acontecer com suas fotos, e-mails e arquivos do Google quando n&atilde;o estiver mais aqui? A empresa oferece…",
-        "imagem": "https://tl.ctcdn.com.br/fqdgoX92VK51SjzZ3O7nP4v93g4=/1200x675/smart/filters:format(webp):quality(85)/efa8bc89-927e-4bef-854a-b8e7003eec98.jpg",
         "idioma": "pt"
       },
       {
@@ -270,11 +281,11 @@
         "idioma": "pt"
       },
       {
-        "titulo": "A rivalidade de IA entre EUA e China se espalha para dados de treinamento à medida que fornecedores americanos saem do mercado",
+        "titulo": "Rivalidade de IA entre EUA e China se espalha para dados de treinamento à medida que fornecedores americanos saem do mercado",
         "link": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-25T12:30:08.000Z",
-        "resumo": "Um número crescente de fornecedores americanos de dados de IA está se retirando da China sob pressão política crescente, enquanto a rivalidade tecnológica entre Washington e Pequim se expande além de chips avançados para o humano…",
+        "resumo": "Um número crescente de fornecedores americanos de dados de IA está se retirando da China sob pressão política crescente, enquanto a rivalidade tecnológica entre Washington e Pequim se expande além de chips avançados para a humanidade…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/fe667b63-26ab-4d88-81dc-38649e1b4a09_ac8ebb04.jpg?itok=19YSbBh3&v=1798180023",
         "idioma": "pt",
         "titulo_original": "US-China AI rivalry spreads to training data as American suppliers exit market",
@@ -301,18 +312,6 @@
         "titulo_original": "China’s quest to close AI and tech gaps with US – and how far it has come in 2026",
         "traduzido": true,
         "resumo_original": "Catch up on some of SCMP’s biggest stories about AI and tech developments in China this year. If you would like to see more of our reporting, please consider subscribing. 1. The AI industrial revolution: why…"
-      },
-      {
-        "titulo": "Unitree implanta robôs humanoides em fábrica de peças automotivas em meio à mudança para aplicações industriais",
-        "link": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications",
-        "fonte": "South China Morning Post · Tech",
-        "publicado_em": "2026-12-24T13:00:08.000Z",
-        "resumo": "A líder chinesa em robótica, Unitree Robotics, disse na quarta-feira que havia implantado robôs humanoides em uma fábrica de peças automotivas, no mais recente exemplo de aplicação da tecnologia na fabricação de carros. A…",
-        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/de676336-53cd-4b89-997c-4edb81c8bd30_0442e6bb.jpg?itok=tEJd-HHr&v=1798101528",
-        "idioma": "pt",
-        "titulo_original": "Unitree deploys humanoid robots in car parts factory amid pivot to industrial applications",
-        "traduzido": true,
-        "resumo_original": "Chinese robotics leader Unitree Robotics said on Wednesday it had deployed humanoid robots in an automotive parts factory, in the latest example of the technology being applied to car manufacturing. The…"
       }
     ],
     "ciencia": [
@@ -440,7 +439,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-24T05:33:48.000Z",
-        "resumo": "Pesquisadores descobriram que bactérias intestinais envelhecidas podem perturbar uma via de comunicação crítica entre intestino e cérebro, impulsionando a queda da memória em camundongos. Restaurar essa conexão reverteu notavelmente a perda de memória…",
+        "resumo": "Pesquisadores descobriram que bactérias intestinais envelhecidas podem perturbar uma via de comunicação crítica entre intestino e cérebro, impulsionando a queda da memória em camundongos. Restaurar essa conexão reverteu notavelmente a memória…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
@@ -501,6 +500,24 @@
     ],
     "saude": [
       {
+        "titulo": "Neurotensina: a molécula que ajuda o cérebro a separar lembranças boas e ruins",
+        "link": "https://super.abril.com.br/ciencia/neurotensina-a-molecula-que-ajuda-o-cerebro-a-separar-lembrancas-boas-e-ruins/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-26T19:00:14.000Z",
+        "resumo": "Em experimentos com ratos, cientistas identificaram uma molécula que define a valência emocional das memórias.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_cerebro-separa-lembrancas_site.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Síndrome de Li‑Fraumeni: os mistérios de um câncer hereditário brasileiro",
+        "link": "https://super.abril.com.br/saude/sindrome-de-li-fraumeni-os-misterios-de-um-cancer-hereditario-brasileiro/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-26T17:00:58.000Z",
+        "resumo": "O Brasil lidera o ranking mundial da síndrome de Li-Fraumeni, uma mutação hereditária que provoca vários tipos de câncer ao longo de gerações.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_Sindrome-de-Li-Fraumeni_site.jpg",
+        "idioma": "pt"
+      },
+      {
         "titulo": "10 passos a seguir antes de se consultar com um médico",
         "link": "https://super.abril.com.br/saude/10-passos-a-seguir-antes-de-se-consultar-com-um-medico/",
         "fonte": "Superinteressante",
@@ -516,24 +533,6 @@
         "publicado_em": "2026-12-24T18:00:34.000Z",
         "resumo": "A insolação pode levar a sintomas como dor de cabeça, tontura, desidratação e até morte. Saiba como evitá-la. The post Insolação pode ser grave. Veja como tratá-la e evitá-la first appeared on Portal Drauzio…",
         "imagem": null,
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Exercícios mentais contra o declínio cognitivo funcionam? O que diz a ciência.",
-        "link": "https://super.abril.com.br/saude/exercicios-mentais-contra-o-declinio-cognitivo-funcionam-o-que-diz-a-ciencia/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-24T10:00:55.000Z",
-        "resumo": "Dicas como andar de costas ou escovar os dentes com a mão não dominante carecem de evidências. Mas há outros métodos eficazes.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/casal-idosos-quebra-cabeca-treino-cerebral.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Tudo que sabemos sobre o coronavírus MERS detectado na China",
-        "link": "https://super.abril.com.br/saude/tudo-que-sabemos-sobre-o-coronavirus-mers-detectado-na-china/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-23T21:00:41.000Z",
-        "resumo": "Em Urumqi, capital da região de Xinjiang, foram registrados os três primeiros casos no país desde 2015.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_coronavirus-MERS_site.jpg",
         "idioma": "pt"
       },
       {
@@ -598,7 +597,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-21T01:24:24.000Z",
-        "resumo": "Cientistas associaram três hábitos comuns de sono a danos cerebrais associados ao envelhecimento e a um risco aumentado de demência. Dormir muito pouco, cochilar frequentemente durante o dia e ter dificuldade em dormir…",
+        "resumo": "Cientistas associaram três hábitos comuns de sono a danos cerebrais associados ao envelhecimento e a um risco aumentado de demência. Dormir muito pouco, cochilar frequentemente durante o dia e lutar para dormir…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "These 3 common sleep habits may be quietly aging your brain",
@@ -711,8 +710,8 @@
   "fontes_ok": {
     "atualidades": 12,
     "podcasts": 12,
-    "super": 44,
-    "super_cultura": 4,
+    "super": 43,
+    "super_cultura": 3,
     "fapesp": 20,
     "usp": 6,
     "conversation": 20,
@@ -722,8 +721,8 @@
     "scmp_tech": 30,
     "canaltech": 10,
     "tecnoblog": 23,
-    "olhardigital": 2,
-    "agenciabrasil_cultura": 10,
-    "traducao": "16/16"
+    "olhardigital": 4,
+    "agenciabrasil_cultura": 9,
+    "traducao": "15/15"
   }
 }
