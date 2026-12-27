@@ -1,40 +1,140 @@
 {
   "nome": "Intelecto News",
-  "atualizado_em": "2026-12-26T06:01:00-03:00",
-  "edicao": "2026-12-26",
+  "atualizado_em": "2026-12-27T06:00:00-03:00",
+  "edicao": "2026-12-27",
   "itens_urgentes": {},
   "capa": {
     "categoria_nome": "Conflitos em foco",
-    "titulo": "Rússia retoma ataques a Kiev após cessar‑fogo de Natal",
-    "subtitulo": "Enquanto ocidentais denunciam violação russa, veículos asiáticos e russos destacam a continuidade da tensão, e outras crises permanecem à margem",
-    "resumo": "A madrugada de hoje marcou a retomada de bombardeios russos sobre Kiev, poucos dias após o fim do cessar‑fogo de Natal. A imprensa ocidental – New York Times, Deutsche Welle, France 24 e The Hindu – descrevem o incidente como uma violação clara do acordo, apontando mísseis de cruzeiro e ressaltando o risco de escalada. Em contraste, a RT enfatiza a “necessidade de proteger a população russa” e a CGTN lança alerta sobre sanções americanas que, segundo ela, poderiam gerar caos global, sem mencionar diretamente o ataque a Kiev. A cobertura russa (RT) e chinesa (CGTN) tende a enquadrar o episódio dentro de narrativas de resistência a pressões ocidentais, enquanto a mídia ocidental foca na agressão e nas consequências humanitárias. \nAlém desse ponto central, outras pautas receberam atenção limitada. O ataque do Boko Haram que matou 56 soldados chadianos aparece em The Guardian, The Straits Times e France 24, mas não é citado pelos veículos asiáticos ou russos, revelando um foco geográfico restrito. Deslizamentos de terra no Equador e no Peru, ligados ao El Niño, são reportados por The Guardian, SCMP, Deutsche Welle, France 24 e Al Jazeera, mas ausentes nos jornais ocidentais de maior circulação como NYT ou The Guardian, indicando um viés de cobertura ambiental regional. A presença de um navio de guerra dos EUA próximo a Cuba é mencionada por The Straits Times, The Sydney Morning Herald, The Hindu e Al Jazeera, mas não aparece nos veículos europeus, sugerindo divergência na ênfase sobre tensões militares no Caribe. \nPor fim, a ausência de manchetes sobre a cooperação militar entre Mali e Marrocos (Africanews) ou o suposto hack de IA na Coreia do Sul (CGTN) demonstra que temas de segurança africana e cibernética permanecem à margem da agenda dos grandes veículos analisados. \nO panorama de hoje evidencia como o mesmo fato – a retomada dos ataques a Kiev – pode ser narrado como violação de um acordo humanitário ou como resposta a pressões externas, enquanto outras crises, embora graves, recebem cobertura esparsa ou regionalizada. O leitor é convidado a comparar esses olhares para entender as múltiplas camadas da agenda global.",
+    "titulo": "Ataques russos em Kiev após o fim da trégua de Natal dominam a agenda internacional",
+    "subtitulo": "Enquanto Ocidente relata mortes e violações, a imprensa russa enfatiza a legitimidade das operações e outros veículos destacam a escalada em Sérvia e nas tensões Cuba‑EUA",
+    "resumo": "O fim da trégua de Natal na Ucrânia voltou a aparecer nas manchetes de diversos veículos, com relatos de ataques de mísseis que deixaram mortos e feridos em Kiev. A imprensa ocidental – New York Times, The Sydney Morning Herald e France 24 – descreve os bombardeios como violações de um cessar‑fogo acordado, destacando o número de vítimas e a ameaça de uma nova escalada militar. Em contraste, a cobertura russa (RT) não traz detalhes sobre vítimas e foca na necessidade de defender interesses estratégicos, enquanto o Moscow Times relata o incidente como um “único morto” e menciona críticas internas ao governo russo por questões de abastecimento. \nAlém da Ucrânia, o mesmo dia trouxe atenção para a eleição presidencial na Sérvia, onde a explosão em uma fábrica de munições marcou a votação. Fontes como RT, The Straits Times, The Hindu e France 24 apontam para a sombra da violência e a influência russa, enquanto o New York Times questiona a capacidade do novo governo de lidar com a Rússia. \nOutro ponto de convergência foi a tensão entre Israel e o Hezbollah, com relatos de ataques que mataram comandantes sêniores do grupo. O DW, France 24 e Al Jazeera descrevem o ataque como parte de uma escalada regional, enquanto o Infobae enfatiza a resposta israelense e a repercussão política. \nTemas menos presentes nas manchetes analisadas incluem a disputa sobre impostos de propriedade no Reino Unido que afetam investidores de Hong Kong, abordada apenas pelo South China Morning Post, e a crise humanitária em Gallabat, Sudão, que aparece somente em Al Jazeera e Africanews. \nA variedade de enquadramentos demonstra como diferentes blocos midiáticos priorizam narrativas distintas – segurança nacional, agressão externa ou impactos econômicos – e convida o leitor a comparar as fontes para formar sua própria compreensão dos eventos globais.",
     "fonte": "Intelecto News · Redação",
-    "publicado_em": "2026-12-26T06:01:00-03:00",
+    "publicado_em": "2026-12-27T06:00:00-03:00",
     "link": null,
     "imagem": null
   },
   "temas_principais": [
     {
-      "tema": "Ataques a Kiev pós‑cessar‑fogo",
-      "descricao": "Mísseis russos atingem a capital ucraniana logo após o fim da trégua de Natal, reavivando tensões no conflito.",
-      "divergencia_de_enquadramento": "Veículos ocidentais (NYT, DW, France 24, The Hindu) denunciam violação do cessar‑fogo e enfatizam vítimas civis; RT e CGTN evitam culpar a Rússia, focando em sanções ocidentais ou em necessidade de defesa.",
-      "impacto": "Risco de escalada militar e aumento de sanções econômicas contra a Rússia.",
+      "tema": "Eleição na Sérvia",
+      "descricao": "Votação presidencial ocorre sob a sombra de uma explosão em fábrica de munições.",
+      "divergencia_de_enquadramento": "RT e ST ressaltam a continuidade da influência russa; The Hindu e France 24 focam na violência da explosão e nas implicações para a estabilidade política.",
+      "impacto": "Incerteza sobre a política externa sérvia em relação à Rússia e à UE.",
       "n_veiculos": 5,
       "n_analisados": 14,
       "fontes_que_cobriram": [
-        "new_york_times",
-        "dw",
-        "f24",
+        "rt",
+        "st",
         "hindu",
-        "st"
+        "f24",
+        "infobae"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "scmp",
+        "mt",
+        "smh",
+        "dw",
+        "aj",
+        "afn",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Serbia vota por sucessor de Vucic",
+              "link": "https://rt-english.com/news/650613-serbia-votes-president-vucic-successor/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        },
+        {
+          "slug": "st",
+          "nome": "The Straits Times",
+          "manchetes": [
+            {
+              "titulo": "Sérvia escolhe presidente em votação marcada por explosão em fábrica de munições",
+              "link": "https://www.straitstimes.com/world/europe/serbia-to-choose-a-president-in-vote-overshadowed-by-deadly-munitions-plant-explosion"
+            }
+          ]
+        },
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "Sérvia realiza votação presidencial após explosões em fábrica",
+              "link": "https://www.thehindu.com/news/international/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/article71861466.ece"
+            }
+          ]
+        },
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Pesquisas abertas na eleição presidencial sérvia após explosão em fábrica",
+              "link": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
+            }
+          ]
+        },
+        {
+          "slug": "infobae",
+          "nome": "Infobae (América Latina)",
+          "manchetes": [
+            {
+              "titulo": "Sérvia vota presidente sob sombra de explosão em fábrica",
+              "link": "https://www.infobae.com/america/mundo/2026/12/27/los-serbios-votan-por-su-futuro-presidente-a-la-sombra-de-la-mortal-explosion-en-una-fabrica-y-el-fin-de-la-era-vucic/"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Sérvia",
+          "artigo_original": "Serbia",
+          "data": "2026-12-26",
+          "visualizacoes_dia": 4760,
+          "media_dias_anteriores": 5535,
+          "variacao_pct": -14,
+          "link": "https://pt.wikipedia.org/wiki/S%C3%A9rvia"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Eleições presidenciais",
+          "artigo_original": "Presidential election",
+          "data": "2026-12-26",
+          "visualizacoes_dia": 8,
+          "media_dias_anteriores": 11,
+          "variacao_pct": -27,
+          "link": "https://pt.wikipedia.org/wiki/Elei%C3%A7%C3%B5es_presidenciais"
+        }
+      ]
+    },
+    {
+      "tema": "Ataques em Kiev pós‑trégua",
+      "descricao": "Mísseis russos atingem Kiev logo após o cessar‑fogo de Natal, provocando mortes e temendo nova escalada.",
+      "divergencia_de_enquadramento": "NYT e SMH descrevem os ataques como violações do cessar‑fogo com foco nas vítimas civis; RT omite números e enfatiza a legitimidade militar russa; Moscow Times menciona apenas um morto e critica autoridades regionais russas.",
+      "impacto": "Risco de intensificação do conflito e possíveis sanções adicionais contra a Rússia.",
+      "n_veiculos": 4,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "mt",
+        "smh",
+        "f24"
       ],
       "sem_manchete_sobre_o_tema": [
         "the_guardian",
         "rt",
         "scmp",
-        "mt",
-        "smh",
+        "st",
+        "dw",
         "aj",
+        "hindu",
         "afn",
         "infobae",
         "cgtn"
@@ -45,18 +145,32 @@
           "nome": "The New York Times",
           "manchetes": [
             {
-              "titulo": "Rússia bate em Kyiv minutos após fim do cessar-fogo",
+              "titulo": "Rússia intensifica ataques em Kiev após fim do cessar-fogo de Natal",
               "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
             }
           ]
         },
         {
-          "slug": "dw",
-          "nome": "Deutsche Welle",
+          "slug": "mt",
+          "nome": "The Moscow Times",
           "manchetes": [
             {
-              "titulo": "Missil russo atinge Kiev após fim da trégua de Natal",
-              "link": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-xml-mrss"
+              "titulo": "Um morto após ataque de mísseis em Kiev após cessar-fogo de Natal",
+              "link": "https://www.themoscowtimes.com/2026/12/26/one-killed-as-kyiv-hit-by-missiles-after-christmas-ceasefire-a812620"
+            }
+          ]
+        },
+        {
+          "slug": "smh",
+          "nome": "The Sydney Morning Herald (SMH)",
+          "manchetes": [
+            {
+              "titulo": "Ucrânia teme que Rússia planeje ataque em grande escala entre cessar-fogo",
+              "link": "https://www.smh.com.au/world/ukraine-fears-russia-planning-large-scale-attack-between-ceasefires-20261227-p61oxk.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            },
+            {
+              "titulo": "Consequências do ataque russo na Ucrânia após o fim da trégua de Natal",
+              "link": "https://www.smh.com.au/world/aftermath-of-russian-attack-on-ukraine-after-christmas-truce-ends-20261227-p61ovx.html?ref=rss&utm_medium=rss&utm_source=rss_world"
             }
           ]
         },
@@ -65,28 +179,8 @@
           "nome": "France 24",
           "manchetes": [
             {
-              "titulo": "Guerra na Ucrânia: pelo menos um morto em ataques de mísseis russos em Kiev",
-              "link": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"
-            }
-          ]
-        },
-        {
-          "slug": "hindu",
-          "nome": "The Hindu",
-          "manchetes": [
-            {
-              "titulo": "Mísseis russos atacam Kiev após fim da trégua de Natal",
-              "link": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece"
-            }
-          ]
-        },
-        {
-          "slug": "st",
-          "nome": "The Straits Times",
-          "manchetes": [
-            {
-              "titulo": "Kyiv atingida por mísseis após cessar-fogo de Natal",
-              "link": "https://www.straitstimes.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire"
+              "titulo": "Ataques russos em Kiev matam 1 e ferem 13 após fim do cessar-fogo de Natal",
+              "link": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends"
             }
           ]
         }
@@ -96,77 +190,57 @@
           "fonte": "Wikipédia",
           "artigo": "Guerra Russo-Ucraniana",
           "artigo_original": "Russia–Ukraine war",
-          "data": "2026-12-25",
-          "visualizacoes_dia": 0,
+          "data": "2026-12-26",
+          "visualizacoes_dia": 4,
           "media_dias_anteriores": 2,
-          "variacao_pct": -100,
+          "variacao_pct": 100,
           "link": "https://pt.wikipedia.org/wiki/Guerra_Russo-Ucraniana"
         },
         {
           "fonte": "Wikipédia",
           "artigo": "Cessar-fogo",
           "artigo_original": "Ceasefire",
-          "data": "2026-12-25",
-          "visualizacoes_dia": 174,
-          "media_dias_anteriores": 170,
-          "variacao_pct": 2,
+          "data": "2026-12-26",
+          "visualizacoes_dia": 149,
+          "media_dias_anteriores": 179,
+          "variacao_pct": -17,
           "link": "https://pt.wikipedia.org/wiki/Cessar-fogo"
         }
       ]
     },
     {
-      "tema": "Deslizamentos na América do Sul",
-      "descricao": "Chuvas intensas provocam deslizamentos e mortes no Equador e no Peru, ligados ao fenômeno El Niño.",
-      "divergencia_de_enquadramento": "The Guardian e France 24 focam nas vítimas e na ligação ao El Niño; SCMP destaca a gravidade local; DW e Al Jazeera relatam números de mortos, enquanto veículos ocidentais de maior circulação não mencionam o evento.",
-      "impacto": null,
-      "n_veiculos": 5,
+      "tema": "Conflito Israel‑Hezbollah",
+      "descricao": "Ataques israelenses matam comandantes do Hezbollah, elevando tensões regionais.",
+      "divergencia_de_enquadramento": "DW e France 24 apresentam o ataque como parte de uma escalada militar; Al Jazeera destaca a ameaça de expansão do conflito; Infobae foca na resposta política israelense.",
+      "impacto": "Aumento da instabilidade no Líbano e risco de retaliações.",
+      "n_veiculos": 4,
       "n_analisados": 14,
       "fontes_que_cobriram": [
-        "the_guardian",
-        "scmp",
         "dw",
         "f24",
-        "aj"
+        "aj",
+        "infobae"
       ],
       "sem_manchete_sobre_o_tema": [
         "new_york_times",
+        "the_guardian",
         "rt",
+        "scmp",
         "st",
         "mt",
         "smh",
         "hindu",
         "afn",
-        "infobae",
         "cgtn"
       ],
       "manchetes_por_veiculo": [
-        {
-          "slug": "the_guardian",
-          "nome": "The Guardian",
-          "manchetes": [
-            {
-              "titulo": "Deslizamentos de terra no Equador e no Peru aumentam mortes",
-              "link": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
-            }
-          ]
-        },
-        {
-          "slug": "scmp",
-          "nome": "South China Morning Post",
-          "manchetes": [
-            {
-              "titulo": "Pelo menos 17 mortos em deslizamentos de terra no Equador causados por chuvas intensas",
-              "link": "https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains"
-            }
-          ]
-        },
         {
           "slug": "dw",
           "nome": "Deutsche Welle",
           "manchetes": [
             {
-              "titulo": "Inundações e deslizamentos no Equador matam pelo menos 17 pessoas",
-              "link": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-xml-mrss"
+              "titulo": "Israel mata chefe de Estado-Maior do Hezbollah em ataque ao sul de Beirute",
+              "link": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-xml-mrss"
             }
           ]
         },
@@ -175,8 +249,8 @@
           "nome": "France 24",
           "manchetes": [
             {
-              "titulo": "Deslizamentos de terra ligados ao El Niño matam pelo menos 17 no Equador",
-              "link": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador"
+              "titulo": "Hezbollah confirma morte de comandante em ataque israelense perto de Beirute",
+              "link": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut"
             }
           ]
         },
@@ -185,8 +259,18 @@
           "nome": "Al Jazeera",
           "manchetes": [
             {
-              "titulo": "17 mortos em deslizamentos e inundações no Equador",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss"
+              "titulo": "Ataque israelense a comandante do Hezbollah ameaça \"tensão\" na região",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "slug": "infobae",
+          "nome": "Infobae (América Latina)",
+          "manchetes": [
+            {
+              "titulo": "Israel nomeia Eisenkot para liderar Conselho de Segurança após protestos em Tel Aviv",
+              "link": "https://www.infobae.com/america/mundo/2026/12/27/eisenkot-liderara-una-junta-del-consejo-de-seguridad-israeli-tras-las-protestas-en-tel-aviv-que-dejaron-100-detenidos/"
             }
           ]
         }
@@ -194,149 +278,59 @@
       "atencao": [
         {
           "fonte": "Wikipédia",
-          "artigo": "Deslizamento de terra",
-          "artigo_original": "Landslide",
-          "data": "2026-12-25",
-          "visualizacoes_dia": 130,
-          "media_dias_anteriores": 139,
-          "variacao_pct": -6,
-          "link": "https://pt.wikipedia.org/wiki/Deslizamento_de_terra"
+          "artigo": "Hezbollah",
+          "artigo_original": "Hezbollah",
+          "data": "2026-12-26",
+          "visualizacoes_dia": 3162,
+          "media_dias_anteriores": 2293,
+          "variacao_pct": 38,
+          "link": "https://pt.wikipedia.org/wiki/Hezbollah"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Conflito israelo-libanês",
+          "artigo_original": "Israel–Lebanon conflict",
+          "data": "2026-12-26",
+          "visualizacoes_dia": 1,
+          "media_dias_anteriores": 1,
+          "variacao_pct": 0,
+          "link": "https://pt.wikipedia.org/wiki/Conflito_israelo-liban%C3%AAs"
         }
       ]
     },
     {
-      "tema": "Ataque do Boko Haram",
-      "descricao": "Grupo insurgente mata dezenas de soldados chadianos em fronteira com Nigéria.",
-      "divergencia_de_enquadramento": "The Guardian e France 24 descrevem o ataque como parte de um aumento da violência jihadista; The Straits Times repete o número de mortos sem contextualizar; Al Jazeera destaca a brutalidade, enquanto veículos asiáticos não cobrem o fato.",
-      "impacto": null,
-      "n_veiculos": 4,
+      "tema": "Tensões Cuba‑EUA",
+      "descricao": "Movimentação de aviões americanos perto de Cuba e declarações cubanas de resistência.",
+      "divergencia_de_enquadramento": "RT e CGTN descrevem a presença militar dos EUA como provocação; The Straits Times relata a postura firme de Cuba contra a agressão americana.",
+      "impacto": "Possível aumento de presença militar dos EUA no Caribe.",
+      "n_veiculos": 3,
       "n_analisados": 14,
       "fontes_que_cobriram": [
-        "the_guardian",
-        "st",
-        "f24",
-        "aj"
-      ],
-      "sem_manchete_sobre_o_tema": [
-        "new_york_times",
         "rt",
-        "scmp",
-        "mt",
-        "smh",
-        "dw",
-        "hindu",
-        "afn",
-        "infobae",
+        "st",
         "cgtn"
       ],
-      "manchetes_por_veiculo": [
-        {
-          "slug": "the_guardian",
-          "nome": "The Guardian",
-          "manchetes": [
-            {
-              "titulo": "Boko Haram mata 56 soldados chadianos em aumento de violência jihadista",
-              "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
-            }
-          ]
-        },
-        {
-          "slug": "st",
-          "nome": "The Straits Times",
-          "manchetes": [
-            {
-              "titulo": "Ataque do Boko Haram mata 56 soldados chadianos",
-              "link": "https://www.straitstimes.com/world/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says"
-            }
-          ]
-        },
-        {
-          "slug": "f24",
-          "nome": "France 24",
-          "manchetes": [
-            {
-              "titulo": "Ataque do Boko Haram mata mais de 50 soldados chadianos",
-              "link": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
-            }
-          ]
-        },
-        {
-          "slug": "aj",
-          "nome": "Al Jazeera",
-          "manchetes": [
-            {
-              "titulo": "Navio de guerra dos EUA visto perto de Cuba, tensões militares aumentam",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss"
-            }
-          ]
-        }
-      ],
-      "atencao": [
-        {
-          "fonte": "Wikipédia",
-          "artigo": "Boko Haram",
-          "artigo_original": "Boko Haram",
-          "data": "2026-12-25",
-          "visualizacoes_dia": 955,
-          "media_dias_anteriores": 872,
-          "variacao_pct": 10,
-          "link": "https://pt.wikipedia.org/wiki/Boko_Haram"
-        }
-      ]
-    },
-    {
-      "tema": "Incidente de míssil finlandês",
-      "descricao": "Finlândia afirma ter abatido ou derrubado um míssil de cruzeiro russo suspeito.",
-      "divergencia_de_enquadramento": "NYT e DW relatam o fato como evidência de risco contínuo; The Moscow Times apresenta a declaração finlandesa como resposta defensiva; The Straits Times menciona o incidente de forma factual, sem atribuir culpa.",
-      "impacto": "Tensão nas relações nórdicas e possíveis repercussões nas políticas de defesa da OTAN.",
-      "n_veiculos": 4,
-      "n_analisados": 14,
-      "fontes_que_cobriram": [
-        "new_york_times",
-        "mt",
-        "dw",
-        "st"
-      ],
       "sem_manchete_sobre_o_tema": [
+        "new_york_times",
         "the_guardian",
-        "rt",
         "scmp",
+        "mt",
         "smh",
+        "dw",
         "f24",
         "aj",
         "hindu",
         "afn",
-        "infobae",
-        "cgtn"
+        "infobae"
       ],
       "manchetes_por_veiculo": [
         {
-          "slug": "new_york_times",
-          "nome": "The New York Times",
+          "slug": "rt",
+          "nome": "Russia Today",
           "manchetes": [
             {
-              "titulo": "Finlândia afirma que objeto derrubado foi provável míssil de cruzeiro russo",
-              "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
-            }
-          ]
-        },
-        {
-          "slug": "mt",
-          "nome": "The Moscow Times",
-          "manchetes": [
-            {
-              "titulo": "Presidente da Finlândia afirma que objeto derrubado foi míssil de cruzeiro russo",
-              "link": "https://www.themoscowtimes.com/2026/12/25/finlands-president-says-object-shot-down-in-finland-was-russian-cruise-missile-a812617"
-            }
-          ]
-        },
-        {
-          "slug": "dw",
-          "nome": "Deutsche Welle",
-          "manchetes": [
-            {
-              "titulo": "Finlândia derruba míssil de cruzeiro russo suspeito",
-              "link": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-xml-mrss"
+              "titulo": "Legisladores dos EUA alertam Trump contra ataques a Cuba",
+              "link": "https://rt-english.com/news/650612-us-lawmakers-warn-trump-against/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
             }
           ]
         },
@@ -345,98 +339,22 @@
           "nome": "The Straits Times",
           "manchetes": [
             {
-              "titulo": "Ataque do Boko Haram mata 56 soldados chadianos",
-              "link": "https://www.straitstimes.com/world/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says"
-            }
-          ]
-        }
-      ],
-      "atencao": [
-        {
-          "fonte": "Wikipédia",
-          "artigo": "Finlândia",
-          "artigo_original": "Finland",
-          "data": "2026-12-25",
-          "visualizacoes_dia": 6757,
-          "media_dias_anteriores": 4493,
-          "variacao_pct": 50,
-          "link": "https://pt.wikipedia.org/wiki/Finl%C3%A2ndia"
-        },
-        {
-          "fonte": "Wikipédia",
-          "artigo": "Míssil de cruzeiro",
-          "artigo_original": "Cruise missile",
-          "data": "2026-12-25",
-          "visualizacoes_dia": 1969,
-          "media_dias_anteriores": 439,
-          "variacao_pct": 349,
-          "link": "https://pt.wikipedia.org/wiki/M%C3%ADssil_de_cruzeiro"
-        }
-      ]
-    },
-    {
-      "tema": "Navio de guerra dos EUA perto de Cuba",
-      "descricao": "Observação de um porta‑aviões americano nas proximidades de Cuba aumenta temores de confronto militar.",
-      "divergencia_de_enquadramento": "The Straits Times e The Sydney Morning Herald tratam o avistamento como aumento de tensões regionais; The Hindu e Al Jazeera ressaltam o risco de escalada, enquanto veículos ocidentais maiores não cobrem o episódio.",
-      "impacto": "Possível intensificação de sanções e retórica militar entre EUA e Cuba.",
-      "n_veiculos": 4,
-      "n_analisados": 14,
-      "fontes_que_cobriram": [
-        "st",
-        "smh",
-        "hindu",
-        "aj"
-      ],
-      "sem_manchete_sobre_o_tema": [
-        "new_york_times",
-        "the_guardian",
-        "rt",
-        "scmp",
-        "mt",
-        "dw",
-        "f24",
-        "afn",
-        "infobae",
-        "cgtn"
-      ],
-      "manchetes_por_veiculo": [
-        {
-          "slug": "st",
-          "nome": "The Straits Times",
-          "manchetes": [
-            {
-              "titulo": "Navio de guerra dos EUA visto perto de Cuba",
-              "link": "https://www.straitstimes.com/world/united-states/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount"
+              "titulo": "Presidente cubano declara que país não se renderá diante de agressão dos EUA",
+              "link": "https://www.straitstimes.com/world/cuban-president-says-country-will-not-surrender-in-face-of-us-aggression"
             }
           ]
         },
         {
-          "slug": "smh",
-          "nome": "The Sydney Morning Herald (SMH)",
+          "slug": "cgtn",
+          "nome": "CGTN (China)",
           "manchetes": [
             {
-              "titulo": "Como Trump pode derrubar o regime cubano",
-              "link": "https://www.smh.com.au/world/north-america/how-trump-could-topple-the-cuban-regime-20261226-p61ot2.html?ref=rss&utm_medium=rss&utm_source=rss_world"
-            }
-          ]
-        },
-        {
-          "slug": "hindu",
-          "nome": "The Hindu",
-          "manchetes": [
+              "titulo": "Mínimo de 22 aviões militares dos EUA perto de Cuba",
+              "link": "https://news.cgtn.com/news/2026-12-27/-At-least-22-Analysis-tracks-wave-of-US-military-aircraft-near-Cuba-1Td1MlcmeR2/p.html"
+            },
             {
-              "titulo": "Navio de guerra dos EUA avistado ao largo de Cuba, aumentando temores de ataque militar",
-              "link": "https://www.thehindu.com/news/international/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/article71858402.ece"
-            }
-          ]
-        },
-        {
-          "slug": "aj",
-          "nome": "Al Jazeera",
-          "manchetes": [
-            {
-              "titulo": "Navio de guerra dos EUA visto perto de Cuba, tensões militares aumentam",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss"
+              "titulo": "Navio de guerra dos EUA visto perto de Cuba, aumentando temores de ação militar",
+              "link": "https://news.cgtn.com/news/2026-12-26/US-warship-spotted-off-Cuba-amid-growing-fears-of-military-action-1Tc4EYdveuI/p.html"
             }
           ]
         }
@@ -446,22 +364,70 @@
           "fonte": "Wikipédia",
           "artigo": "Relações entre Cuba e Estados Unidos",
           "artigo_original": "Cuba–United States relations",
-          "data": "2026-12-25",
-          "visualizacoes_dia": 758,
-          "media_dias_anteriores": 777,
-          "variacao_pct": -2,
+          "data": "2026-12-26",
+          "visualizacoes_dia": 3473,
+          "media_dias_anteriores": 802,
+          "variacao_pct": 333,
           "link": "https://pt.wikipedia.org/wiki/Rela%C3%A7%C3%B5es_entre_Cuba_e_Estados_Unidos"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Crise dos mísseis de Cuba",
+          "artigo_original": "Cuban Missile Crisis",
+          "data": "2026-12-26",
+          "visualizacoes_dia": 4161,
+          "media_dias_anteriores": 1822,
+          "variacao_pct": 128,
+          "link": "https://pt.wikipedia.org/wiki/Crise_dos_m%C3%ADsseis_de_Cuba"
         }
       ]
     }
   ],
   "temas_subcobertos": [
     {
-      "tema": "Cooperação militar Mali‑Marrocos",
-      "por_que_importa": "Reflete a crescente militarização no Sahel e a influência de potências externas na segurança africana.",
+      "tema": "Impostos de propriedade no Reino Unido para investidores de Hong Kong",
+      "por_que_importa": "A medida pode reduzir fluxos de capital de Hong Kong para o mercado imobiliário britânico, afetando investidores e a arrecadação fiscal.",
       "n_veiculos": 1,
       "n_analisados": 14,
       "fontes_que_cobriram": [
+        "scmp"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "scmp",
+          "nome": "South China Morning Post",
+          "manchetes": [
+            {
+              "titulo": "Impostos sobre propriedade no Reino Unido aumentam riscos para investidores de Hong Kong",
+              "link": "https://www.scmp.com/business/article/3379314/new-property-taxes-roll-out-uk-hong-kong-mainland-investors-face-returns-risks"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    },
+    {
+      "tema": "Crise humanitária em Gallabat, Sudão",
+      "por_que_importa": "Deslocamento massivo de civis e risco de expansão do conflito envolvendo Etiópia, com graves consequências humanitárias.",
+      "n_veiculos": 2,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "aj",
         "afn"
       ],
       "sem_manchete_sobre_o_tema": [
@@ -474,93 +440,28 @@
         "smh",
         "dw",
         "f24",
-        "aj",
         "hindu",
         "infobae",
         "cgtn"
       ],
       "manchetes_por_veiculo": [
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Milhares fogem de Gallabat, Sudão, enquanto exército e RSF lutam perto da fronteira com Etiópia",
+              "link": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss"
+            }
+          ]
+        },
         {
           "slug": "afn",
           "nome": "Africanews",
           "manchetes": [
             {
-              "titulo": "Mali e Marrocos buscam aprofundar cooperação militar",
-              "link": "http://www.africanews.com/2026/12/26/mali-morocco-look-to-deepen-cooperation-on-military-infrastructure/"
-            }
-          ]
-        }
-      ],
-      "atencao": []
-    },
-    {
-      "tema": "Hack de IA na Coreia do Sul",
-      "por_que_importa": "Ilustra vulnerabilidades cibernéticas globais e o papel da IA em ataques de grande escala.",
-      "n_veiculos": 1,
-      "n_analisados": 14,
-      "fontes_que_cobriram": [
-        "cgtn"
-      ],
-      "sem_manchete_sobre_o_tema": [
-        "new_york_times",
-        "the_guardian",
-        "rt",
-        "scmp",
-        "st",
-        "mt",
-        "smh",
-        "dw",
-        "f24",
-        "aj",
-        "hindu",
-        "afn",
-        "infobae"
-      ],
-      "manchetes_por_veiculo": [
-        {
-          "slug": "cgtn",
-          "nome": "CGTN (China)",
-          "manchetes": [
-            {
-              "titulo": "Hack suspeito de IA compromete dados de 860.000 viajantes na Coreia do Sul",
-              "link": "https://news.cgtn.com/news/2026-12-26/Suspected-AI-hack-compromises-data-of-860-000-travelers-to-South-Korea-1Tbj0N6w68U/p.html"
-            }
-          ]
-        }
-      ],
-      "atencao": []
-    },
-    {
-      "tema": "Acordo comercial Índia‑Reino Unido",
-      "por_que_importa": "Marca um novo marco nas relações pós‑Brexit e pode influenciar cadeias de suprimentos globais.",
-      "n_veiculos": 1,
-      "n_analisados": 14,
-      "fontes_que_cobriram": [
-        "hindu"
-      ],
-      "sem_manchete_sobre_o_tema": [
-        "new_york_times",
-        "the_guardian",
-        "rt",
-        "scmp",
-        "st",
-        "mt",
-        "smh",
-        "dw",
-        "f24",
-        "aj",
-        "afn",
-        "infobae",
-        "cgtn"
-      ],
-      "manchetes_por_veiculo": [
-        {
-          "slug": "hindu",
-          "nome": "The Hindu",
-          "manchetes": [
-            {
-              "titulo": "Acordo de livre comércio Índia‑Reino Unido entra em vigor, ampliando acesso e cooperação",
-              "link": "https://www.thehindubusinessline.com/economy/india-uk-free-trade-deal-implementation-propels-ties-in-2026/article71858570.ece"
+              "titulo": "Três mortos enquanto exército do Sudão afirma que RSF atacou da Etiópia",
+              "link": "http://www.africanews.com/2026/12/25/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia/"
             }
           ]
         }
@@ -635,24 +536,24 @@
   "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 14 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
   "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
   "uso_tokens": {
-    "total": 21998,
-    "editor": 7291,
+    "total": 20958,
+    "editor": 6903,
     "por_fonte": {
-      "new_york_times": 1117,
-      "the_guardian": 817,
-      "rt": 952,
-      "scmp": 911,
-      "st": 1096,
-      "mt": 739,
-      "smh": 810,
-      "dw": 928,
-      "f24": 1005,
-      "aj": 865,
-      "hindu": 996,
-      "afn": 926,
-      "infobae": 967,
-      "cgtn": 1353,
-      "brasil": 1225
+      "new_york_times": 892,
+      "the_guardian": 730,
+      "rt": 930,
+      "scmp": 1009,
+      "st": 815,
+      "mt": 833,
+      "smh": 885,
+      "dw": 865,
+      "f24": 996,
+      "aj": 965,
+      "hindu": 904,
+      "afn": 929,
+      "infobae": 1162,
+      "cgtn": 810,
+      "brasil": 1330
     }
   }
 }
