@@ -1,0 +1,576 @@
+{
+  "nome": "Intelecto News",
+  "atualizado_em": "2026-12-28T11:17:00-03:00",
+  "edicao": "2026-12-28",
+  "itens_urgentes": {},
+  "capa": {
+    "categoria_nome": "O que marcou o dia?",
+    "titulo": "EUA lançam ataques preventivos contra instalações cubanas, gerando tensão internacional",
+    "subtitulo": "Enquanto o Ocidente condena a ação como violação do direito internacional, aliados de Washington defendem a medida; ao mesmo tempo, conflitos na África e disputas tecnológicas permanecem à margem das manchetes principais",
+    "resumo": "O dia foi dominado pela cobertura dos recentes ataques dos Estados Unidos a alvos militares em Cuba, tema que apareceu em quase todas as fontes analisadas. O New York Times descreve a operação como focada em drones e mísseis, citando declarações do presidente Trump sobre ameaças cubanas. O Guardian e o The Straits Times enfatizam a condenação internacional, destacando críticas de legisladores e do Reino Unido ao que consideram uma ação preventiva sem base legal. Por outro lado, a RT apresenta a reação cubana como uma resposta legítima, enquanto a China Daily (CGTN) não aborda o episódio, concentrando‑se em questões comerciais. A Al Jazeera e a Infobae dão destaque à retórica cubana de prontidão militar e à possibilidade de retaliação, reforçando a narrativa de um confronto crescente na região do Caribe. \n\nAlém da crise cubana, outras pautas ganharam espaço, embora com menor repercussão. O conflito entre Sudão e Etiópia foi tratado pela RT e pela Africanews, que relataram a declaração sudanesa de agressor e o apelo da União Africana por cessar‑fogo. A guerra na Ucrânia continuou presente nos títulos do New York Times, que analisou a luta global contra a Rússia, mas recebeu pouca atenção de veículos fora da esfera ocidental. A disputa tecnológica entre EUA e China sobre restrições a chips de IA foi mencionada pela Al Jazeera e pela CGTN, que focaram nas possíveis retaliações chinesas e nas investigações comerciais. \n\nAlguns temas ficaram praticamente ausentes nos conjuntos de manchetes analisados. A re‑emergência do Ebola na ilha do Congo, relatada apenas pela Africanews, não recebeu cobertura de nenhum dos grandes veículos ocidentais, indicando um ponto cego na agenda internacional. Da mesma forma, a eleição presidencial na Sérvia foi citada brevemente por France 24 e Al Jazeera, mas não gerou debate nos demais meios. \n\nEm síntese, a cobertura do dia revela como diferentes blocos midiáticos enquadram o mesmo fato – a ação militar dos EUA em Cuba – variando entre condenação legal, justificativa de segurança e neutralidade estratégica. Ao mesmo tempo, conflitos regionais e disputas tecnológicas permanecem marginalizados ou fragmentados, reforçando a importância de comparar múltiplas fontes para obter uma visão mais completa dos acontecimentos globais.",
+    "fonte": "Intelecto News · Redação",
+    "publicado_em": "2026-12-28T11:17:00-03:00",
+    "link": null,
+    "imagem": null
+  },
+  "temas_principais": [
+    {
+      "tema": "Ataques dos EUA em Cuba",
+      "descricao": "Operação militar americana contra instalações cubanas, alegando ameaça de drones e mísseis.",
+      "divergencia_de_enquadramento": "Veículos ocidentais como o Guardian e o Straits Times condenam a ação como violação do direito internacional, enquanto a RT destaca a reação cubana como legítima e a CGTN omite o tema, focando em questões comerciais. A Al Jazeera enfatiza a disposição cubana de responder com força, já o New York Times apresenta a operação como medida preventiva contra drones.",
+      "impacto": "Tensão diplomática entre EUA e Cuba, risco de escalada militar no Caribe.",
+      "n_veiculos": 9,
+      "n_analisados": 11,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "st",
+        "smh",
+        "f24",
+        "aj",
+        "hindu",
+        "infobae"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "afn",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Ataque dos EUA em Cuba visa drones e mísseis",
+              "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
+            }
+          ]
+        },
+        {
+          "slug": "the_guardian",
+          "nome": "The Guardian",
+          "manchetes": [
+            {
+              "titulo": "Legisladores condenam ataques aéreos não provocados dos EUA em Cuba",
+              "link": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction"
+            },
+            {
+              "titulo": "Presidente cubano acusa EUA de ataque injustificado e condena líderes mundiais",
+              "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+            }
+          ]
+        },
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Cuba reage a ataque dos EUA",
+              "link": "https://rt-english.com/news/650666-cuba-response-us-attack/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        },
+        {
+          "slug": "st",
+          "nome": "The Straits Times",
+          "manchetes": [
+            {
+              "titulo": "Ataques dos EUA em Cuba sinalizam nova doutrina militar preventiva contra drones",
+              "link": "https://www.straitstimes.com/world/us-strikes-on-cuba-signal-a-new-pre-emptive-military-doctrine-against-drones"
+            },
+            {
+              "titulo": "Reino Unido expressa preocupação com ataques dos EUA em Cuba, pede respeito à lei internacional",
+              "link": "https://www.straitstimes.com/world/europe/britain-voices-concern-over-us-strikes-on-cuba-urges-respect-for-international-law"
+            },
+            {
+              "titulo": "Presidente cubano Diaz-Canel rejeita justificativa dos EUA para ataque, afirma prontidão militar",
+              "link": "https://www.straitstimes.com/world/cubas-diaz-canel-rejects-us-justification-for-strike-says-military-ready-to-respond"
+            },
+            {
+              "titulo": "Como Trump aumentou a pressão sobre Cuba desde a destituição de Maduro na Venezuela",
+              "link": "https://www.straitstimes.com/world/how-trump-has-increased-pressure-on-cuba-since-ousting-maduro-in-venezuela"
+            },
+            {
+              "titulo": "Céus sobre Cuba vazios após ataques dos EUA, proibição de espaço aéreo",
+              "link": "https://www.straitstimes.com/world/skies-over-cuba-empty-after-us-strikes-airspace-bans"
+            }
+          ]
+        },
+        {
+          "slug": "smh",
+          "nome": "The Sydney Morning Herald (SMH)",
+          "manchetes": [
+            {
+              "titulo": "Trump não pode bombardear Cuba para torná-la democracia",
+              "link": "https://www.smh.com.au/world/north-america/trump-can-t-bomb-cuba-into-becoming-a-democracy-20261228-p61p3l.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            }
+          ]
+        },
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Ataques militares dos EUA em Cuba",
+              "link": "https://www.france24.com/en/video/20261228-here-s-what-to-know-about-the-us-military-strikes-on-cuba"
+            },
+            {
+              "titulo": "Reação de Havana aos ataques dos EUA",
+              "link": "https://www.france24.com/en/americas/20261228-seen-and-heard-in-havana-after-us-strikes-on-cuba"
+            },
+            {
+              "titulo": "Alerta de retaliação dos EUA contra Cuba",
+              "link": "https://www.france24.com/en/video/20261228-us-strikes-cuba-warns-against-retaliation"
+            },
+            {
+              "titulo": "Cuba evita escalada militar",
+              "link": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Cuba alerta que responderá com força a futuros ataques dos EUA",
+              "link": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks?traffic_source=rss"
+            },
+            {
+              "titulo": "Mundo reage ao ataque militar dos EUA em Cuba",
+              "link": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "Presidente cubano rejeita justificativa dos EUA para ataque, declara prontidão militar",
+              "link": "https://www.thehindu.com/news/international/cuban-president-rejects-us-justification-for-strike-says-military-ready-to-respond/article71865035.ece"
+            },
+            {
+              "titulo": "EUA respondem a agressões com força, declara presidente cubano",
+              "link": "https://www.thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece"
+            }
+          ]
+        },
+        {
+          "slug": "infobae",
+          "nome": "Infobae (América Latina)",
+          "manchetes": [
+            {
+              "titulo": "Existe outra opção para democratizar Cuba?",
+              "link": "https://www.infobae.com/america/opinion/2026/12/28/hay-otra-opcion-que-no-sea-esta-para-democratizar-cuba/"
+            },
+            {
+              "titulo": "68 anos de ditadura e missão decisiva em Havana: o que há por trás da operação dos EUA em Cuba",
+              "link": "https://www.infobae.com/cuba/2026/12/28/68-anos-de-dictadura-y-una-mision-decisiva-en-la-habana-que-hay-detras-del-operativo-de-estados-unidos-en-cuba/"
+            },
+            {
+              "titulo": "Little Havana celebra madrugada da operação dos EUA contra objetivos militares do regime",
+              "link": "https://www.infobae.com/estados-unidos/2026/12/28/little-havana-el-barrio-cubano-de-miami-festejo-a-la-madrugada-los-bombardeos-de-trump-sobre-la-habana/"
+            },
+            {
+              "titulo": "Yoani Sánchez relata como foi a ofensiva dos EUA em Havana",
+              "link": "https://www.infobae.com/cuba/2026/12/28/la-periodista-cubana-yoani-sanchez-describe-los-primeros-minutos-del-ataque-a-la-habana-madrugada-intensa-estoy-recabando-informacion-para-poder-dar-detalles/"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Cuba",
+          "artigo_original": "Cuba",
+          "data": "2026-12-27",
+          "visualizacoes_dia": 44259,
+          "media_dias_anteriores": 10935,
+          "variacao_pct": 305,
+          "link": "https://pt.wikipedia.org/wiki/Cuba"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Estados Unidos",
+          "artigo_original": "United States",
+          "data": "2026-12-27",
+          "visualizacoes_dia": 22169,
+          "media_dias_anteriores": 22020,
+          "variacao_pct": 1,
+          "link": "https://pt.wikipedia.org/wiki/Estados_Unidos"
+        }
+      ]
+    },
+    {
+      "tema": "Conflito Sudão‑Etiópia",
+      "descricao": "Disputa fronteiriça intensificada, com Sudão acusando Etiópia de agressão.",
+      "divergencia_de_enquadramento": "A RT relata a declaração sudanesa de agressor, enquanto a Africanews traz tanto a acusação quanto o apelo da União Africana por cessar‑fogo, mostrando uma perspectiva regional mais equilibrada.",
+      "impacto": "Preocupação de instabilidade na região do Chifre da África.",
+      "n_veiculos": 2,
+      "n_analisados": 11,
+      "fontes_que_cobriram": [
+        "rt",
+        "afn"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "st",
+        "smh",
+        "f24",
+        "aj",
+        "hindu",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Sudão declara Etiópia estado agressor",
+              "link": "https://rt-english.com/africa/650673-sudan-declares-ethiopia-aggressor-state/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        },
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "União Africana pede fim das hostilidades entre Sudão e Etiópia",
+              "link": "http://www.africanews.com/2026/12/28/african-union-calls-for-end-to-hostilities-between-sudan-and-ethiopia/"
+            },
+            {
+              "titulo": "Sudão declara Etiópia estado agressor enquanto milhares fogem das lutas fronteiriças",
+              "link": "http://www.africanews.com/2026/12/28/sudan-declares-ethiopia-an-aggressor-state-as-thousands-flee-border-clashes/"
+            },
+            {
+              "titulo": "Irã suspende inspeções nucleares, exige garantias de segurança",
+              "link": "http://www.africanews.com/2026/12/28/iran-suspends-nuclear-inspections-demands-security-guarantees/"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Sudão",
+          "artigo_original": "Sudan",
+          "data": "2026-12-27",
+          "visualizacoes_dia": 2764,
+          "media_dias_anteriores": 2499,
+          "variacao_pct": 11,
+          "link": "https://pt.wikipedia.org/wiki/Sud%C3%A3o"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Etiópia",
+          "artigo_original": "Ethiopia",
+          "data": "2026-12-27",
+          "visualizacoes_dia": 4106,
+          "media_dias_anteriores": 3779,
+          "variacao_pct": 9,
+          "link": "https://pt.wikipedia.org/wiki/Eti%C3%B3pia"
+        }
+      ]
+    },
+    {
+      "tema": "Guerra na Ucrânia",
+      "descricao": "Conflito contínuo entre Ucrânia e Rússia, com foco em apoio internacional.",
+      "divergencia_de_enquadramento": "O New York Times destaca a luta global contra a Rússia, enquanto o Hindu relata ataques russos em Kiev, enfatizando o impacto humanitário.",
+      "impacto": "Continuação das sanções ocidentais contra a Rússia.",
+      "n_veiculos": 2,
+      "n_analisados": 11,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "hindu"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "the_guardian",
+        "rt",
+        "st",
+        "smh",
+        "f24",
+        "aj",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Como a Ucrânia está lutando contra a Rússia ao redor do mundo",
+              "link": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html"
+            },
+            {
+              "titulo": "Ucrânia chama lançamento de mísseis balísticos de origem própria de marco",
+              "link": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html"
+            }
+          ]
+        },
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "Ataques russos na Ucrânia causam 4 mortes e novas quedas de energia em Kiev",
+              "link": "https://www.thehindu.com/news/international/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-kyiv/article71864909.ece"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Rússia",
+          "artigo_original": "Russia",
+          "data": "2026-12-27",
+          "visualizacoes_dia": 9036,
+          "media_dias_anteriores": 8679,
+          "variacao_pct": 4,
+          "link": "https://pt.wikipedia.org/wiki/R%C3%BAssia"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Ucrânia",
+          "artigo_original": "Ukraine",
+          "data": "2026-12-27",
+          "visualizacoes_dia": 5729,
+          "media_dias_anteriores": 5220,
+          "variacao_pct": 10,
+          "link": "https://pt.wikipedia.org/wiki/Ucr%C3%A2nia"
+        }
+      ]
+    },
+    {
+      "tema": "Disputa de chips IA EUA‑China",
+      "descricao": "Estados Unidos consideram restrições a semicondutores chineses, China responde com investigação comercial.",
+      "divergencia_de_enquadramento": "Al Jazeera alerta para possíveis retaliações chinesas, enquanto a CGTN relata a conclusão de investigações sobre barreiras comerciais dos EUA, apresentando a China como vítima de políticas americanas.",
+      "impacto": "Risco de escalada nas tensões comerciais de alta tecnologia.",
+      "n_veiculos": 2,
+      "n_analisados": 11,
+      "fontes_que_cobriram": [
+        "aj",
+        "cgtn"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "st",
+        "smh",
+        "f24",
+        "hindu",
+        "afn",
+        "infobae"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "China alerta para contramedidas sobre restrições de chips de IA dos EUA",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "slug": "cgtn",
+          "nome": "CGTN (China)",
+          "manchetes": [
+            {
+              "titulo": "China conclui investigação sobre práticas de barreira comercial dos EUA",
+              "link": "https://news.cgtn.com/news/2026-12-28/Robots-building-robots-China-s-making-it-happen-1Tf89aE6FJC/p.html"
+            },
+            {
+              "titulo": "China conclui investigação sobre práticas de barreira comercial dos EUA",
+              "link": "https://news.cgtn.com/news/2026-12-27/China-s-government-departments-outline-economic-priorities-for-2027-1TdtGJNWFgs/p.html"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "China",
+          "artigo_original": "China",
+          "data": "2026-12-27",
+          "visualizacoes_dia": 13308,
+          "media_dias_anteriores": 10377,
+          "variacao_pct": 28,
+          "link": "https://pt.wikipedia.org/wiki/China"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Estados Unidos",
+          "artigo_original": "United States",
+          "data": "2026-12-27",
+          "visualizacoes_dia": 22169,
+          "media_dias_anteriores": 22020,
+          "variacao_pct": 1,
+          "link": "https://pt.wikipedia.org/wiki/Estados_Unidos"
+        }
+      ]
+    }
+  ],
+  "temas_subcobertos": [
+    {
+      "tema": "Ebola no Congo",
+      "por_que_importa": "Reemergência de um surto mortal que exige resposta internacional, mas recebeu cobertura limitada.",
+      "n_veiculos": 1,
+      "n_analisados": 11,
+      "fontes_que_cobriram": [
+        "afn"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "st",
+        "smh",
+        "f24",
+        "aj",
+        "hindu",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "Ebola ressurgiu na ilha do Congo, 30 mortes em um mês",
+              "link": "http://www.africanews.com/2026/12/28/ebola-resurfaces-on-dr-congo-island-as-30-deaths-reported-in-a-month/"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    },
+    {
+      "tema": "Eleição presidencial na Sérvia",
+      "por_que_importa": "Mudança política em um país balcânico que pode influenciar alianças regionais, mas ficou restrita a poucos veículos.",
+      "n_veiculos": 2,
+      "n_analisados": 11,
+      "fontes_que_cobriram": [
+        "f24",
+        "aj"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "st",
+        "smh",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Presidente da Sérvia vence eleição com apoio estudantil",
+              "link": "https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Quem é Radomir Saicic, o novo presidente da Sérvia?",
+              "link": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    }
+  ],
+  "fontes": [
+    {
+      "slug": "new_york_times",
+      "nome": "The New York Times"
+    },
+    {
+      "slug": "the_guardian",
+      "nome": "The Guardian"
+    },
+    {
+      "slug": "rt",
+      "nome": "Russia Today"
+    },
+    {
+      "slug": "st",
+      "nome": "The Straits Times"
+    },
+    {
+      "slug": "smh",
+      "nome": "The Sydney Morning Herald (SMH)"
+    },
+    {
+      "slug": "f24",
+      "nome": "France 24"
+    },
+    {
+      "slug": "aj",
+      "nome": "Al Jazeera"
+    },
+    {
+      "slug": "hindu",
+      "nome": "The Hindu"
+    },
+    {
+      "slug": "afn",
+      "nome": "Africanews"
+    },
+    {
+      "slug": "infobae",
+      "nome": "Infobae (América Latina)"
+    },
+    {
+      "slug": "cgtn",
+      "nome": "CGTN (China)"
+    }
+  ],
+  "fontes_brasil": [
+    {
+      "slug": "brasil",
+      "nome": "Brasil"
+    }
+  ],
+  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 11 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
+  "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
+  "uso_tokens": {
+    "total": 18251,
+    "editor": 6434,
+    "por_fonte": {
+      "new_york_times": 1021,
+      "the_guardian": 773,
+      "rt": 965,
+      "st": 1227,
+      "smh": 916,
+      "f24": 898,
+      "aj": 972,
+      "hindu": 960,
+      "afn": 903,
+      "infobae": 1112,
+      "cgtn": 783,
+      "brasil": 1287
+    }
+  }
+}
