@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="index.css?v=20261209x">
+<link rel="stylesheet" href="index.css?v=20261228a">
 
 </head>
 <body>
@@ -42,6 +42,10 @@
 </nav>
 
 <main class="wrap">
+  <section class="agora" id="agora" hidden>
+    <div id="agora-root"></div>
+  </section>
+
   <section class="capa" id="capa">
     <div id="capa-content" class="state-msg">Carregando edição…</div>
   </section>
@@ -70,7 +74,7 @@
   Intelecto · Edição automatizada · Cada jornal tem a sua seção; os links apontam para a matéria original · O botão Entenda abre o Modo IA do Google (Gemini) com a pergunta pronta
 </footer>
 
-<script src="site.js?v=20261209x"></script>   <!-- ao mudar site.js ou index.css, troque o v=: o GitHub Pages guarda cada arquivo em cache por 10 min e o navegador pode misturar versões -->
+<script src="site.js?v=20261228a"></script>   <!-- ao mudar site.js ou index.css, troque o v=: o GitHub Pages guarda cada arquivo em cache por 10 min e o navegador pode misturar versões -->
 <script>
 (function(){
   const I = window.Intelecto;
@@ -414,12 +418,39 @@
     return true;
   }
 
+  // ── Aconteceu agora: alertas urgentes das últimas 48 h, gravados pelo workflow em agora.json ──
+  function renderAgora(dados){
+    const lista = ((dados && dados.itens) || []).filter(x => x && x.titulo && I.url(x.link) && Date.now() - Date.parse(x.registrado_em) < 48 * 3600e3).slice(0, 6);
+    el('agora').hidden = !lista.length;
+    if(!lista.length){ el('agora-root').innerHTML = ''; return false; }
+    const quando = iso => { const d = new Date(iso); return iso && !isNaN(d) ? d.toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }).replace(',', ' ·') : ''; };
+    el('agora-root').innerHTML = `
+      <div class="agora-head"><h3>Aconteceu agora</h3><span>Alertas das últimas 48 h · fonte única, em atualização</span></div>
+      <ol class="agora-lista">${lista.map(x => {
+        const fonte = (x.fontes || []).join(', ');
+        return `<li>
+          <span class="agora-hora">${I.esc(quando(x.publicado_em || x.registrado_em))}</span>
+          <div class="agora-texto">
+            <h4><a href="${I.esc(I.url(x.link))}" target="_blank" rel="noopener">${I.esc(x.titulo)}</a></h4>
+            ${x.fato ? `<p>${I.esc(x.fato)}</p>` : ''}
+            ${x.impacto ? `<p class="agora-impacto">${I.esc(x.impacto)}</p>` : ''}
+            <div class="card-meta"><span>${I.esc(fonte)}</span>${I.entendaBtn(x, fonte, 'entenda-sm')}</div>
+          </div>
+        </li>`;
+      }).join('')}</ol>`;
+    return true;
+  }
+  const lerAgora = () => I.json('agora.json').catch(err => { console.warn('sem agora.json', err.message); return null; });
+  // quem volta para a aba vê o que chegou nesse meio tempo, sem recarregar a página
+  document.addEventListener('visibilitychange', () => { if(document.visibilityState === 'visible') lerAgora().then(d => { if(d) renderAgora(d); }); });
+
   // ── Barra de navegação ──────────────────────────────────────────────────────────
   // Capa · Temas · Internet · Brasil · Mundo ▾ (uma só aba; os jornais ficam num menu recolhível).
   // O item da seção que está na tela fica marcado; dentro do Mundo a aba mostra "Mundo › jornal".
   let navMundo = null, navSub = null;
-  function renderNav(jornais, temBrasil, temInternet, temAprofundar, temTemas){
+  function renderNav(jornais, temBrasil, temInternet, temAprofundar, temTemas, temAgora){
     const nav = el('nav-scroll');
+    if(temAgora) nav.insertAdjacentHTML('afterbegin', '<a href="#agora">Agora</a>');
     nav.insertAdjacentHTML('beforeend',
       (temBrasil ? '<a href="#brasil">Brasil</a>' : '') +
       (jornais.length ? `<button type="button" class="nav-mundo" id="nav-mundo" aria-haspopup="true" aria-expanded="false" aria-controls="mundo-menu"><span>Mundo</span><span class="nav-sub" id="nav-sub"></span><span class="nav-seta" aria-hidden="true">▾</span></button>` : '') +
@@ -455,7 +486,7 @@
   document.addEventListener('keydown', e => { if(e.key === 'Escape' && !el('mundo-menu').hidden){ fechaMenu(); if(navMundo) navMundo.focus(); } });
 
   // qual seção está na tela: a última cujo topo já passou da barra
-  const ORDEM = ['capa', 'brasil', 'mundo', 'temas', 'aprofundar', 'internet'];
+  const ORDEM = ['agora', 'capa', 'brasil', 'mundo', 'temas', 'aprofundar', 'internet'];
   function espiar(){
     const nav = document.querySelector('.navbar');
     const limite = (nav ? nav.offsetHeight : 44) + Math.round(window.innerHeight * 0.3);   // a seção "atual" é a que ocupa o alto da tela
@@ -549,11 +580,13 @@
 
     // o Brasil é um arquivo fixo (jornais/brasil.json): aparece assim que o workflow o grava,
     // sem depender de o editor-chefe já ter listado a fonte no content.json
-    const [mundo, brasil, net, aprof] = await Promise.all([lerJornais(data.fontes), lerJornais([{ slug: 'brasil', nome: 'Brasil' }]),
+    const [mundo, brasil, net, aprof, agora] = await Promise.all([lerJornais(data.fontes), lerJornais([{ slug: 'brasil', nome: 'Brasil' }]),
       I.json('internet.json').catch(err => { console.warn('sem internet.json', err.message); return null; }),
-      I.json('aprofundar.json').catch(err => { console.warn('sem aprofundar.json', err.message); return null; })]);
+      I.json('aprofundar.json').catch(err => { console.warn('sem aprofundar.json', err.message); return null; }),
+      lerAgora()]);
     const nomes = Object.fromEntries((data.fontes || []).map(f => [f.slug, f.nome]));
 
+    const temAgora = renderAgora(agora);
     renderTicker(mundo);
     renderCapa(data.capa, [...mundo, ...brasil]);
     renderTemas(data);
@@ -565,7 +598,7 @@
     }
     if(net) renderInternet(net);
     const temAprofundar = aprof ? renderAprofundar(aprof) : false;
-    renderNav(mundo, lista.length > 0, !!net && !el('internet').hidden, temAprofundar, !!el('temas-root').innerHTML.trim());
+    renderNav(mundo, lista.length > 0, !!net && !el('internet').hidden, temAprofundar, !!el('temas-root').innerHTML.trim(), temAgora);
   }
 
   carregar().catch(err => {

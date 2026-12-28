@@ -607,3 +607,18 @@ a.mini-sub:hover{color:var(--brick);}
 @media (max-width: 860px){
 .net-cols.c1,.net-cols.c2,.net-cols.c3{grid-template-columns:1fr;}
 }
+
+/* Aconteceu agora: alertas urgentes no alto da página */
+.agora{padding:22px 0 6px;border-bottom:1px solid var(--ink);scroll-margin-top:60px;}
+.agora[hidden]{display:none;}
+.agora-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;border-bottom:2px solid var(--ink);padding-bottom:8px;}
+.agora-head h3{font-family:'Fraunces',serif;font-size:24px;color:var(--brick);margin:0;}
+.agora-head span{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft);}
+.agora-lista{list-style:none;margin:0;padding:0;}
+.agora-lista li{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:14px 0;border-top:1px solid var(--paper-dim);}
+.agora-lista li:first-child{border-top:0;}
+.agora-hora{font-family:'Space Mono',monospace;font-size:12px;color:var(--brick);padding-top:3px;}
+.agora-texto h4{font-family:'Fraunces',serif;font-size:19px;line-height:1.25;margin:0 0 4px;}
+.agora-texto p{margin:0 0 6px;line-height:1.45;}
+.agora-texto .agora-impacto{color:var(--ink-soft);font-style:italic;}
+@media (max-width:640px){.agora-lista li{grid-template-columns:1fr;gap:4px;}}
