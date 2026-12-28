@@ -1,72 +1,92 @@
 {
   "nome": "Intelecto News",
-  "atualizado_em": "2026-12-27T06:00:00-03:00",
-  "edicao": "2026-12-27",
+  "atualizado_em": "2026-12-28T06:01:00-03:00",
+  "edicao": "2026-12-28",
   "itens_urgentes": {},
   "capa": {
-    "categoria_nome": "Conflitos em foco",
-    "titulo": "Ataques russos em Kiev após o fim da trégua de Natal dominam a agenda internacional",
-    "subtitulo": "Enquanto Ocidente relata mortes e violações, a imprensa russa enfatiza a legitimidade das operações e outros veículos destacam a escalada em Sérvia e nas tensões Cuba‑EUA",
-    "resumo": "O fim da trégua de Natal na Ucrânia voltou a aparecer nas manchetes de diversos veículos, com relatos de ataques de mísseis que deixaram mortos e feridos em Kiev. A imprensa ocidental – New York Times, The Sydney Morning Herald e France 24 – descreve os bombardeios como violações de um cessar‑fogo acordado, destacando o número de vítimas e a ameaça de uma nova escalada militar. Em contraste, a cobertura russa (RT) não traz detalhes sobre vítimas e foca na necessidade de defender interesses estratégicos, enquanto o Moscow Times relata o incidente como um “único morto” e menciona críticas internas ao governo russo por questões de abastecimento. \nAlém da Ucrânia, o mesmo dia trouxe atenção para a eleição presidencial na Sérvia, onde a explosão em uma fábrica de munições marcou a votação. Fontes como RT, The Straits Times, The Hindu e France 24 apontam para a sombra da violência e a influência russa, enquanto o New York Times questiona a capacidade do novo governo de lidar com a Rússia. \nOutro ponto de convergência foi a tensão entre Israel e o Hezbollah, com relatos de ataques que mataram comandantes sêniores do grupo. O DW, France 24 e Al Jazeera descrevem o ataque como parte de uma escalada regional, enquanto o Infobae enfatiza a resposta israelense e a repercussão política. \nTemas menos presentes nas manchetes analisadas incluem a disputa sobre impostos de propriedade no Reino Unido que afetam investidores de Hong Kong, abordada apenas pelo South China Morning Post, e a crise humanitária em Gallabat, Sudão, que aparece somente em Al Jazeera e Africanews. \nA variedade de enquadramentos demonstra como diferentes blocos midiáticos priorizam narrativas distintas – segurança nacional, agressão externa ou impactos econômicos – e convida o leitor a comparar as fontes para formar sua própria compreensão dos eventos globais.",
+    "categoria_nome": "Conflitos globais",
+    "titulo": "EUA intensificam ofensiva contra Cuba enquanto o mundo observa outras crises",
+    "subtitulo": "A cobertura ocidental destaca o ataque cubano, enquanto a imprensa russa e africana dão atenção a tensões regionais distintas",
+    "resumo": "O dia foi marcado por uma série de manchetes que colocam os recentes ataques dos Estados Unidos a instalações cubanas no centro da atenção internacional. Veículos ocidentais como The New York Times e The Guardian relataram declarações do presidente americano sobre um ataque de precisão contra o programa de drones e mísseis de Cuba, enfatizando a suposta ameaça militar cubana. Outras fontes, como France 24, Al Jazeera e The Hindu, repetiram a narrativa de que o presidente Trump anunciou a operação e alertou sobre possíveis retaliações, usando termos como \"ataque militar\" e \"retaliação severa\". A imprensa russa (RT) abordou o episódio de forma diferente, destacando a condenação do Irã à agressão americana e pedindo ação conjunta na ONU, enquanto o South China Morning Post tratou o incidente como parte de uma série de ações americanas no Caribe, sem atribuir juízo de valor. A cobertura de veículos asiáticos, como o Straits Times, focou em declarações de Trump sobre Taiwan, mas também mencionou o ataque cubano como um exemplo da postura agressiva dos EUA.\n\nEm paralelo, outras regiões receberam atenção limitada nos mesmos conjuntos de manchetes. A crise fronteiriça entre Sudão e Etiópia foi destacada apenas por Africanews, que relatou a acusação sudanesa de agressão etíope e o deslocamento de milhares de civis. A mesma fonte trouxe ainda notícias sobre a suspensão de inspeções nucleares pelo Irã, tema que não apareceu nas publicações ocidentais analisadas. Na Europa, Deutsche Welle e The Straits Times relataram incidentes de colapso de edifícios, mas sem conexão direta ao conflito cubano.\n\nA cobertura de Ucrânia mostrou divergências de foco: enquanto o New York Times e Deutsche Welle noticiaram o uso de mísseis balísticos domésticos pela Ucrânia contra a Rússia, a RT destacou um suposto acordo de paz fatal para Zelensky e um ataque de drone ucraniano na região russa. Essas variações revelam como cada bloco midiático escolhe enfatizar aspectos que reforçam suas narrativas geopolíticas.\n\nAo final, o leitor encontra um panorama onde o ataque dos EUA a Cuba domina a agenda dos meios ocidentais, enquanto questões como a crise sudanesa‑etíope ou as tensões nucleares iranianas permanecem confinadas a veículos regionais. Essa disparidade evidencia a importância de consultar múltiplas fontes para compreender a complexidade dos eventos globais.",
     "fonte": "Intelecto News · Redação",
-    "publicado_em": "2026-12-27T06:00:00-03:00",
+    "publicado_em": "2026-12-28T06:01:00-03:00",
     "link": null,
     "imagem": null
   },
   "temas_principais": [
     {
-      "tema": "Eleição na Sérvia",
-      "descricao": "Votação presidencial ocorre sob a sombra de uma explosão em fábrica de munições.",
-      "divergencia_de_enquadramento": "RT e ST ressaltam a continuidade da influência russa; The Hindu e France 24 focam na violência da explosão e nas implicações para a estabilidade política.",
-      "impacto": "Incerteza sobre a política externa sérvia em relação à Rússia e à UE.",
-      "n_veiculos": 5,
+      "tema": "Ataques dos EUA a Cuba",
+      "descricao": "Operação militar americana contra instalações de drones e mísseis em Cuba, anunciada pelo presidente Trump.",
+      "divergencia_de_enquadramento": "Veículos ocidentais apresentam o ataque como resposta a supostas ameaças cubanas, usando termos como \"ataque de precisão\" e \"retaliação\"; RT enfatiza a condenação iraniana e apela à ONU, enquanto SCMP relata o fato como mais um exemplo da postura agressiva dos EUA sem juízo de valor.",
+      "impacto": "Aumento das tensões entre EUA e Cuba, risco de escalada militar no Caribe.",
+      "n_veiculos": 9,
       "n_analisados": 14,
       "fontes_que_cobriram": [
+        "new_york_times",
+        "the_guardian",
         "rt",
-        "st",
-        "hindu",
+        "scmp",
+        "smh",
         "f24",
+        "aj",
+        "hindu",
         "infobae"
       ],
       "sem_manchete_sobre_o_tema": [
-        "new_york_times",
-        "the_guardian",
-        "scmp",
+        "st",
         "mt",
-        "smh",
         "dw",
-        "aj",
         "afn",
         "cgtn"
       ],
       "manchetes_por_veiculo": [
         {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Trump afirma que EUA lançaram ataque militar em Cuba",
+              "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
+            }
+          ]
+        },
+        {
+          "slug": "the_guardian",
+          "nome": "The Guardian",
+          "manchetes": [
+            {
+              "titulo": "Trump afirma que pode libertar Cuba, apesar de alertas dos legisladores dos EUA",
+              "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
+            }
+          ]
+        },
+        {
           "slug": "rt",
           "nome": "Russia Today",
           "manchetes": [
             {
-              "titulo": "Serbia vota por sucessor de Vucic",
-              "link": "https://rt-english.com/news/650613-serbia-votes-president-vucic-successor/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+              "titulo": "Irã condena agressão dos EUA contra Cuba",
+              "link": "https://rt-english.com/news/650648-iran-condemns-us-attack-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
             }
           ]
         },
         {
-          "slug": "st",
-          "nome": "The Straits Times",
+          "slug": "scmp",
+          "nome": "South China Morning Post",
           "manchetes": [
             {
-              "titulo": "Sérvia escolhe presidente em votação marcada por explosão em fábrica de munições",
-              "link": "https://www.straitstimes.com/world/europe/serbia-to-choose-a-president-in-vote-overshadowed-by-deadly-munitions-plant-explosion"
+              "titulo": "EUA realizam ataque contra Cuba visando programa de drones e mísseis",
+              "link": "https://www.scmp.com/news/china/diplomacy/article/3379531/us-carries-out-precision-strike-against-cuba-targeting-drone-missile-programme-trump"
             }
           ]
         },
         {
-          "slug": "hindu",
-          "nome": "The Hindu",
+          "slug": "smh",
+          "nome": "The Sydney Morning Herald (SMH)",
           "manchetes": [
             {
-              "titulo": "Sérvia realiza votação presidencial após explosões em fábrica",
-              "link": "https://www.thehindu.com/news/international/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/article71861466.ece"
+              "titulo": "Ataques dos EUA em Cuba confirmados",
+              "link": "https://www.smh.com.au/world/north-america/us-action-in-cuba-live-updates-trump-says-military-launches-precision-strike-in-havana-20261228-p61p21.html?ref=rss&utm_medium=rss&utm_source=rss_world"
             }
           ]
         },
@@ -75,8 +95,36 @@
           "nome": "France 24",
           "manchetes": [
             {
-              "titulo": "Pesquisas abertas na eleição presidencial sérvia após explosão em fábrica",
-              "link": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
+              "titulo": "Trump anuncia ataque militar de precisão contra Cuba",
+              "link": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Explosões e fumaça sobre Cuba após ataques dos EUA",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss"
+            },
+            {
+              "titulo": "Ataques dos EUA em Cuba: Trump anuncia ataques ao porto de Havana",
+              "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "Ataques dos EUA em Cuba: Trump alerta sobre retaliação severa",
+              "link": "https://www.thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece"
+            },
+            {
+              "titulo": "EUA atingem alvos militares em Cuba, afirma Trump",
+              "link": "https://www.thehindu.com/news/international/usa-military-strikes-on-cuba-donald-trump-december-28-2026/article71864336.ece"
             }
           ]
         },
@@ -85,8 +133,8 @@
           "nome": "Infobae (América Latina)",
           "manchetes": [
             {
-              "titulo": "Sérvia vota presidente sob sombra de explosão em fábrica",
-              "link": "https://www.infobae.com/america/mundo/2026/12/27/los-serbios-votan-por-su-futuro-presidente-a-la-sombra-de-la-mortal-explosion-en-una-fabrica-y-el-fin-de-la-era-vucic/"
+              "titulo": "Ataque dos EUA em Havana relatado por jornalista cubana",
+              "link": "https://www.infobae.com/cuba/2026/12/28/la-periodista-cubana-yoani-sanchez-describe-los-primeros-minutos-del-ataque-a-la-habana-madrugada-intensa-estoy-recabando-informacion-para-poder-dar-detalles/"
             }
           ]
         }
@@ -94,45 +142,45 @@
       "atencao": [
         {
           "fonte": "Wikipédia",
-          "artigo": "Sérvia",
-          "artigo_original": "Serbia",
-          "data": "2026-12-26",
-          "visualizacoes_dia": 4760,
-          "media_dias_anteriores": 5535,
-          "variacao_pct": -14,
-          "link": "https://pt.wikipedia.org/wiki/S%C3%A9rvia"
+          "artigo": "Relações entre Cuba e Estados Unidos",
+          "artigo_original": "Cuba–United States relations",
+          "data": "2026-12-27",
+          "visualizacoes_dia": 5870,
+          "media_dias_anteriores": 1125,
+          "variacao_pct": 422,
+          "link": "https://pt.wikipedia.org/wiki/Rela%C3%A7%C3%B5es_entre_Cuba_e_Estados_Unidos"
         },
         {
           "fonte": "Wikipédia",
-          "artigo": "Eleições presidenciais",
-          "artigo_original": "Presidential election",
-          "data": "2026-12-26",
-          "visualizacoes_dia": 8,
-          "media_dias_anteriores": 11,
-          "variacao_pct": -27,
-          "link": "https://pt.wikipedia.org/wiki/Elei%C3%A7%C3%B5es_presidenciais"
+          "artigo": "Forças Armadas dos Estados Unidos",
+          "artigo_original": "United States military",
+          "data": "2026-12-27",
+          "visualizacoes_dia": 24,
+          "media_dias_anteriores": 27,
+          "variacao_pct": -11,
+          "link": "https://pt.wikipedia.org/wiki/For%C3%A7as_Armadas_dos_Estados_Unidos"
         }
       ]
     },
     {
-      "tema": "Ataques em Kiev pós‑trégua",
-      "descricao": "Mísseis russos atingem Kiev logo após o cessar‑fogo de Natal, provocando mortes e temendo nova escalada.",
-      "divergencia_de_enquadramento": "NYT e SMH descrevem os ataques como violações do cessar‑fogo com foco nas vítimas civis; RT omite números e enfatiza a legitimidade militar russa; Moscow Times menciona apenas um morto e critica autoridades regionais russas.",
-      "impacto": "Risco de intensificação do conflito e possíveis sanções adicionais contra a Rússia.",
-      "n_veiculos": 4,
+      "tema": "Uso de mísseis balísticos domésticos na guerra Ucrânia‑Rússia",
+      "descricao": "Ucrânia lança mísseis balísticos de fabricação própria contra alvos russos.",
+      "divergencia_de_enquadramento": "NYT e DW descrevem o evento como uma nova fase da guerra, destacando a capacidade ucraniana; RT o enquadra como parte de um suposto acordo de paz que seria prejudicial a Zelensky.",
+      "impacto": "Possível mudança no equilíbrio militar e nas negociações de cessar-fogo.",
+      "n_veiculos": 3,
       "n_analisados": 14,
       "fontes_que_cobriram": [
         "new_york_times",
-        "mt",
-        "smh",
-        "f24"
+        "dw",
+        "rt"
       ],
       "sem_manchete_sobre_o_tema": [
         "the_guardian",
-        "rt",
         "scmp",
         "st",
-        "dw",
+        "mt",
+        "smh",
+        "f24",
         "aj",
         "hindu",
         "afn",
@@ -145,216 +193,28 @@
           "nome": "The New York Times",
           "manchetes": [
             {
-              "titulo": "Rússia intensifica ataques em Kiev após fim do cessar-fogo de Natal",
-              "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
+              "titulo": "Ucrânia chama lançamento de mísseis balísticos domésticos de marco",
+              "link": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html"
             }
           ]
         },
-        {
-          "slug": "mt",
-          "nome": "The Moscow Times",
-          "manchetes": [
-            {
-              "titulo": "Um morto após ataque de mísseis em Kiev após cessar-fogo de Natal",
-              "link": "https://www.themoscowtimes.com/2026/12/26/one-killed-as-kyiv-hit-by-missiles-after-christmas-ceasefire-a812620"
-            }
-          ]
-        },
-        {
-          "slug": "smh",
-          "nome": "The Sydney Morning Herald (SMH)",
-          "manchetes": [
-            {
-              "titulo": "Ucrânia teme que Rússia planeje ataque em grande escala entre cessar-fogo",
-              "link": "https://www.smh.com.au/world/ukraine-fears-russia-planning-large-scale-attack-between-ceasefires-20261227-p61oxk.html?ref=rss&utm_medium=rss&utm_source=rss_world"
-            },
-            {
-              "titulo": "Consequências do ataque russo na Ucrânia após o fim da trégua de Natal",
-              "link": "https://www.smh.com.au/world/aftermath-of-russian-attack-on-ukraine-after-christmas-truce-ends-20261227-p61ovx.html?ref=rss&utm_medium=rss&utm_source=rss_world"
-            }
-          ]
-        },
-        {
-          "slug": "f24",
-          "nome": "France 24",
-          "manchetes": [
-            {
-              "titulo": "Ataques russos em Kiev matam 1 e ferem 13 após fim do cessar-fogo de Natal",
-              "link": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends"
-            }
-          ]
-        }
-      ],
-      "atencao": [
-        {
-          "fonte": "Wikipédia",
-          "artigo": "Guerra Russo-Ucraniana",
-          "artigo_original": "Russia–Ukraine war",
-          "data": "2026-12-26",
-          "visualizacoes_dia": 4,
-          "media_dias_anteriores": 2,
-          "variacao_pct": 100,
-          "link": "https://pt.wikipedia.org/wiki/Guerra_Russo-Ucraniana"
-        },
-        {
-          "fonte": "Wikipédia",
-          "artigo": "Cessar-fogo",
-          "artigo_original": "Ceasefire",
-          "data": "2026-12-26",
-          "visualizacoes_dia": 149,
-          "media_dias_anteriores": 179,
-          "variacao_pct": -17,
-          "link": "https://pt.wikipedia.org/wiki/Cessar-fogo"
-        }
-      ]
-    },
-    {
-      "tema": "Conflito Israel‑Hezbollah",
-      "descricao": "Ataques israelenses matam comandantes do Hezbollah, elevando tensões regionais.",
-      "divergencia_de_enquadramento": "DW e France 24 apresentam o ataque como parte de uma escalada militar; Al Jazeera destaca a ameaça de expansão do conflito; Infobae foca na resposta política israelense.",
-      "impacto": "Aumento da instabilidade no Líbano e risco de retaliações.",
-      "n_veiculos": 4,
-      "n_analisados": 14,
-      "fontes_que_cobriram": [
-        "dw",
-        "f24",
-        "aj",
-        "infobae"
-      ],
-      "sem_manchete_sobre_o_tema": [
-        "new_york_times",
-        "the_guardian",
-        "rt",
-        "scmp",
-        "st",
-        "mt",
-        "smh",
-        "hindu",
-        "afn",
-        "cgtn"
-      ],
-      "manchetes_por_veiculo": [
         {
           "slug": "dw",
           "nome": "Deutsche Welle",
           "manchetes": [
             {
-              "titulo": "Israel mata chefe de Estado-Maior do Hezbollah em ataque ao sul de Beirute",
-              "link": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-xml-mrss"
+              "titulo": "Ucrânia ataca Rússia com mísseis balísticos domésticos pela primeira vez",
+              "link": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-xml-mrss"
             }
           ]
         },
-        {
-          "slug": "f24",
-          "nome": "France 24",
-          "manchetes": [
-            {
-              "titulo": "Hezbollah confirma morte de comandante em ataque israelense perto de Beirute",
-              "link": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut"
-            }
-          ]
-        },
-        {
-          "slug": "aj",
-          "nome": "Al Jazeera",
-          "manchetes": [
-            {
-              "titulo": "Ataque israelense a comandante do Hezbollah ameaça \"tensão\" na região",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "slug": "infobae",
-          "nome": "Infobae (América Latina)",
-          "manchetes": [
-            {
-              "titulo": "Israel nomeia Eisenkot para liderar Conselho de Segurança após protestos em Tel Aviv",
-              "link": "https://www.infobae.com/america/mundo/2026/12/27/eisenkot-liderara-una-junta-del-consejo-de-seguridad-israeli-tras-las-protestas-en-tel-aviv-que-dejaron-100-detenidos/"
-            }
-          ]
-        }
-      ],
-      "atencao": [
-        {
-          "fonte": "Wikipédia",
-          "artigo": "Hezbollah",
-          "artigo_original": "Hezbollah",
-          "data": "2026-12-26",
-          "visualizacoes_dia": 3162,
-          "media_dias_anteriores": 2293,
-          "variacao_pct": 38,
-          "link": "https://pt.wikipedia.org/wiki/Hezbollah"
-        },
-        {
-          "fonte": "Wikipédia",
-          "artigo": "Conflito israelo-libanês",
-          "artigo_original": "Israel–Lebanon conflict",
-          "data": "2026-12-26",
-          "visualizacoes_dia": 1,
-          "media_dias_anteriores": 1,
-          "variacao_pct": 0,
-          "link": "https://pt.wikipedia.org/wiki/Conflito_israelo-liban%C3%AAs"
-        }
-      ]
-    },
-    {
-      "tema": "Tensões Cuba‑EUA",
-      "descricao": "Movimentação de aviões americanos perto de Cuba e declarações cubanas de resistência.",
-      "divergencia_de_enquadramento": "RT e CGTN descrevem a presença militar dos EUA como provocação; The Straits Times relata a postura firme de Cuba contra a agressão americana.",
-      "impacto": "Possível aumento de presença militar dos EUA no Caribe.",
-      "n_veiculos": 3,
-      "n_analisados": 14,
-      "fontes_que_cobriram": [
-        "rt",
-        "st",
-        "cgtn"
-      ],
-      "sem_manchete_sobre_o_tema": [
-        "new_york_times",
-        "the_guardian",
-        "scmp",
-        "mt",
-        "smh",
-        "dw",
-        "f24",
-        "aj",
-        "hindu",
-        "afn",
-        "infobae"
-      ],
-      "manchetes_por_veiculo": [
         {
           "slug": "rt",
           "nome": "Russia Today",
           "manchetes": [
             {
-              "titulo": "Legisladores dos EUA alertam Trump contra ataques a Cuba",
-              "link": "https://rt-english.com/news/650612-us-lawmakers-warn-trump-against/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
-            }
-          ]
-        },
-        {
-          "slug": "st",
-          "nome": "The Straits Times",
-          "manchetes": [
-            {
-              "titulo": "Presidente cubano declara que país não se renderá diante de agressão dos EUA",
-              "link": "https://www.straitstimes.com/world/cuban-president-says-country-will-not-surrender-in-face-of-us-aggression"
-            }
-          ]
-        },
-        {
-          "slug": "cgtn",
-          "nome": "CGTN (China)",
-          "manchetes": [
-            {
-              "titulo": "Mínimo de 22 aviões militares dos EUA perto de Cuba",
-              "link": "https://news.cgtn.com/news/2026-12-27/-At-least-22-Analysis-tracks-wave-of-US-military-aircraft-near-Cuba-1Td1MlcmeR2/p.html"
-            },
-            {
-              "titulo": "Navio de guerra dos EUA visto perto de Cuba, aumentando temores de ação militar",
-              "link": "https://news.cgtn.com/news/2026-12-26/US-warship-spotted-off-Cuba-amid-growing-fears-of-military-action-1Tc4EYdveuI/p.html"
+              "titulo": "Acordo de paz na Ucrânia seria fatal para Zelensky",
+              "link": "https://rt-english.com/russia/650628-lavrov-ukraine-peace-zelensky-end/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
             }
           ]
         }
@@ -362,72 +222,34 @@
       "atencao": [
         {
           "fonte": "Wikipédia",
-          "artigo": "Relações entre Cuba e Estados Unidos",
-          "artigo_original": "Cuba–United States relations",
-          "data": "2026-12-26",
-          "visualizacoes_dia": 3473,
-          "media_dias_anteriores": 802,
-          "variacao_pct": 333,
-          "link": "https://pt.wikipedia.org/wiki/Rela%C3%A7%C3%B5es_entre_Cuba_e_Estados_Unidos"
+          "artigo": "2022 Russian invasion of Ukraine",
+          "artigo_original": "2022 Russian invasion of Ukraine",
+          "data": "2026-12-27",
+          "visualizacoes_dia": 1819,
+          "media_dias_anteriores": 1832,
+          "variacao_pct": -1,
+          "link": "https://en.wikipedia.org/wiki/2022_Russian_invasion_of_Ukraine"
         },
         {
           "fonte": "Wikipédia",
-          "artigo": "Crise dos mísseis de Cuba",
-          "artigo_original": "Cuban Missile Crisis",
-          "data": "2026-12-26",
-          "visualizacoes_dia": 4161,
-          "media_dias_anteriores": 1822,
-          "variacao_pct": 128,
-          "link": "https://pt.wikipedia.org/wiki/Crise_dos_m%C3%ADsseis_de_Cuba"
+          "artigo": "Míssil",
+          "artigo_original": "Missile",
+          "data": "2026-12-27",
+          "visualizacoes_dia": 214,
+          "media_dias_anteriores": 256,
+          "variacao_pct": -16,
+          "link": "https://pt.wikipedia.org/wiki/M%C3%ADssil"
         }
       ]
     }
   ],
   "temas_subcobertos": [
     {
-      "tema": "Impostos de propriedade no Reino Unido para investidores de Hong Kong",
-      "por_que_importa": "A medida pode reduzir fluxos de capital de Hong Kong para o mercado imobiliário britânico, afetando investidores e a arrecadação fiscal.",
+      "tema": "Inspeções nucleares iranianas",
+      "por_que_importa": "A suspensão das inspeções nucleares pelo Irã tem implicações para a segurança regional e o acordo nuclear, mas aparece apenas em Africanews.",
       "n_veiculos": 1,
       "n_analisados": 14,
       "fontes_que_cobriram": [
-        "scmp"
-      ],
-      "sem_manchete_sobre_o_tema": [
-        "new_york_times",
-        "the_guardian",
-        "rt",
-        "st",
-        "mt",
-        "smh",
-        "dw",
-        "f24",
-        "aj",
-        "hindu",
-        "afn",
-        "infobae",
-        "cgtn"
-      ],
-      "manchetes_por_veiculo": [
-        {
-          "slug": "scmp",
-          "nome": "South China Morning Post",
-          "manchetes": [
-            {
-              "titulo": "Impostos sobre propriedade no Reino Unido aumentam riscos para investidores de Hong Kong",
-              "link": "https://www.scmp.com/business/article/3379314/new-property-taxes-roll-out-uk-hong-kong-mainland-investors-face-returns-risks"
-            }
-          ]
-        }
-      ],
-      "atencao": []
-    },
-    {
-      "tema": "Crise humanitária em Gallabat, Sudão",
-      "por_que_importa": "Deslocamento massivo de civis e risco de expansão do conflito envolvendo Etiópia, com graves consequências humanitárias.",
-      "n_veiculos": 2,
-      "n_analisados": 14,
-      "fontes_que_cobriram": [
-        "aj",
         "afn"
       ],
       "sem_manchete_sobre_o_tema": [
@@ -440,28 +262,56 @@
         "smh",
         "dw",
         "f24",
+        "aj",
         "hindu",
         "infobae",
         "cgtn"
       ],
       "manchetes_por_veiculo": [
         {
-          "slug": "aj",
-          "nome": "Al Jazeera",
-          "manchetes": [
-            {
-              "titulo": "Milhares fogem de Gallabat, Sudão, enquanto exército e RSF lutam perto da fronteira com Etiópia",
-              "link": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss"
-            }
-          ]
-        },
-        {
           "slug": "afn",
           "nome": "Africanews",
           "manchetes": [
             {
-              "titulo": "Três mortos enquanto exército do Sudão afirma que RSF atacou da Etiópia",
-              "link": "http://www.africanews.com/2026/12/25/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia/"
+              "titulo": "Irã suspende inspeções nucleares exigindo garantias de segurança",
+              "link": "http://www.africanews.com/2026/12/28/iran-suspends-nuclear-inspections-demands-security-guarantees/"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    },
+    {
+      "tema": "Incêndios em usina saudita por Houthi",
+      "por_que_importa": "O ataque dos rebeldes Houthi a infraestrutura energética da Arábia Saudita afeta o mercado de energia, mas foi citado apenas pela RT.",
+      "n_veiculos": 1,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "rt"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Ataque dos Houthi provoca incêndio em usina de energia na Arábia Saudita",
+              "link": "https://rt-english.com/news/650633-houthis-saudi-power-plant/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
             }
           ]
         }
@@ -536,24 +386,24 @@
   "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 14 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
   "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
   "uso_tokens": {
-    "total": 20958,
-    "editor": 6903,
+    "total": 20871,
+    "editor": 6536,
     "por_fonte": {
-      "new_york_times": 892,
-      "the_guardian": 730,
-      "rt": 930,
-      "scmp": 1009,
-      "st": 815,
-      "mt": 833,
-      "smh": 885,
-      "dw": 865,
-      "f24": 996,
-      "aj": 965,
-      "hindu": 904,
-      "afn": 929,
-      "infobae": 1162,
-      "cgtn": 810,
-      "brasil": 1330
+      "new_york_times": 1032,
+      "the_guardian": 797,
+      "rt": 1091,
+      "scmp": 961,
+      "st": 825,
+      "mt": 1041,
+      "smh": 882,
+      "dw": 748,
+      "f24": 905,
+      "aj": 882,
+      "hindu": 821,
+      "afn": 815,
+      "infobae": 1106,
+      "cgtn": 1000,
+      "brasil": 1429
     }
   }
 }
