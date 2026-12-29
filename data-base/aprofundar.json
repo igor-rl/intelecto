@@ -1,6 +1,6 @@
 {
   "edicao": "2026-12-29",
-  "gerado_em": "2026-12-29T13:25:16.338Z",
+  "gerado_em": "2026-12-29T17:25:19.372Z",
   "grupos": {
     "entender": [
       {
@@ -106,16 +106,6 @@
         "posicao": 1
       },
       {
-        "titulo": "NerdCast",
-        "link": "https://podcasts.apple.com/br/podcast/nerdcast/id381816509?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "Jovem Nerd · Comédia",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4c/7a/65/4c7a6515-85e9-cf2a-5342-5f11cfce9a0f/mza_17837230665868506995.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 2
-      },
-      {
         "titulo": "O Assunto",
         "link": "https://podcasts.apple.com/br/podcast/o-assunto/id1477406521?uo=2",
         "fonte": "Apple Podcasts · Brasil",
@@ -123,17 +113,17 @@
         "resumo": "G1 · Notícias",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/1a/07/7b/1a077b7a-9897-08fd-0b34-ca126757736b/mza_659742744913709222.jpg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 3
+        "posicao": 2
       },
       {
-        "titulo": "Inteligência Ltda.",
-        "link": "https://podcasts.apple.com/br/podcast/intelig%C3%AAncia-ltda/id1566207871?uo=2",
+        "titulo": "NerdCast",
+        "link": "https://podcasts.apple.com/br/podcast/nerdcast/id381816509?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
-        "resumo": "Rogério Vilela · Entrevistas cômicas",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/41/8e/e8/418ee807-c149-96f6-bf81-c379538c1571/mza_9306777545034514338.jpg/300x300bb.png",
+        "resumo": "Jovem Nerd · Comédia",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4c/7a/65/4c7a6515-85e9-cf2a-5342-5f11cfce9a0f/mza_17837230665868506995.jpg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 4
+        "posicao": 3
       },
       {
         "titulo": "Café Com Deus Pai | Podcast oficial",
@@ -143,7 +133,7 @@
         "resumo": "Junior Rostirola · Religião e espiritualidade",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c8/6f/65/c86f6539-6362-4581-b44c-49afe8ed9263/mza_10814374570282812992.jpeg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 5
+        "posicao": 4
       },
       {
         "titulo": "Petit Journal",
@@ -152,6 +142,16 @@
         "publicado_em": null,
         "resumo": "Petit Journal · Notícias",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/92/0a/bc/920abc52-a830-7d40-4c97-ca20496b13be/mza_15900765804048820826.jpg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 5
+      },
+      {
+        "titulo": "Inteligência Ltda.",
+        "link": "https://podcasts.apple.com/br/podcast/intelig%C3%AAncia-ltda/id1566207871?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "Rogério Vilela · Entrevistas cômicas",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/41/8e/e8/418ee807-c149-96f6-bf81-c379538c1571/mza_9306777545034514338.jpg/300x300bb.png",
         "idioma": "pt",
         "posicao": 6
       },
@@ -166,16 +166,6 @@
         "posicao": 7
       },
       {
-        "titulo": "Modus Operandi",
-        "link": "https://podcasts.apple.com/br/podcast/modus-operandi/id1492958937?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "Modus Operandi · Crimes verídicos",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/d8/0c/06d80c01-9805-92be-3014-15110a5fa23f/mza_15419489522249389235.jpeg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 8
-      },
-      {
         "titulo": "a notícia",
         "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
         "fonte": "Apple Podcasts · Brasil",
@@ -183,9 +173,19 @@
         "resumo": "tns · Notícias diárias",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 9,
+        "posicao": 8,
         "titulo_original": "the news",
         "traduzido": true
+      },
+      {
+        "titulo": "Modus Operandi",
+        "link": "https://podcasts.apple.com/br/podcast/modus-operandi/id1492958937?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "Modus Operandi · Crimes verídicos",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/d8/0c/06d80c01-9805-92be-3014-15110a5fa23f/mza_15419489522249389235.jpeg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 9
       },
       {
         "titulo": "Quinta Misteriosa",
@@ -200,12 +200,84 @@
     ],
     "tecnologia": [
       {
-        "titulo": "App do Claude tinha ferramenta oculta que coletava dados do PC dos usuários",
-        "link": "https://canaltech.com.br/inteligencia-artificial/app-do-claude-tinha-ferramenta-oculta-que-coletava-dados-do-pc-dos-usuarios/",
+        "titulo": "Musk, Altman e Zuckerberg vão depor no Congresso dos EUA sobre segurança da IA",
+        "link": "https://olhardigital.com.br/2026/12/29/pro/musk-altman-e-zuckerberg-vao-depor-no-congresso-dos-eua-sobre-seguranca-da-ia/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-29T17:14:28.000Z",
+        "resumo": "Os cinco participarão de uma sessão do Comitê de Energia e Comércio, uma das primeiras grandes audiências sobre o tema sob a nova maioria democrata na Câmara",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/11/sam_altman-1024x681.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "TCC de milhões: Estudantes hackeiam antena da Starlink e ganham recompensa",
+        "link": "https://canaltech.com.br/seguranca/tcc-de-milhoes-estudantes-hackeiam-antena-da-starlink-e-ganham-recompensa/",
         "fonte": "Canaltech",
-        "publicado_em": "2026-12-29T12:34:00.000Z",
-        "resumo": "App do Claude tinha ferramenta oculta que coletava dados do PC dos usuários A Anthropic confirmou que o aplicativo do Claude para computadores contava com uma ferramenta oculta que coletava…",
-        "imagem": "https://tl.ctcdn.com.br/_zOi8a2s7zslwgRLBz6pgWdAMGE=/1200x675/smart/filters:format(webp):quality(85)/631ba3dc-0bf7-4a0b-84f6-a4508917b45e.png",
+        "publicado_em": "2026-12-29T17:01:00.000Z",
+        "resumo": "TCC de milhões: Estudantes hackeiam antena da Starlink e ganham recompensa Dois estudantes da Universidade T&eacute;cnica de Viena (TU Wien), na &Aacute;ustria, conseguiram hackear uma antena da Starlink em…",
+        "imagem": "https://tl.ctcdn.com.br/Cb7JcEbo0FAM97CKtTOc6QM-LFE=/1200x675/smart/filters:format(webp):quality(85)/0a0375a2-f995-4fa3-a37a-90bc98b8f9b6.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Hackers roubam código de dois modelos de IA do Google durante o Natal",
+        "link": "https://olhardigital.com.br/2026/12/29/seguranca/hackers-roubam-codigo-de-dois-modelos-de-ia-do-google-durante-o-natal/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-29T16:48:22.000Z",
+        "resumo": "Invasão atingiu um ambiente de testes da empresa e explorou uma vulnerabilidade relacionada às credenciais de um funcionário",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/gemini-1024x575.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Samsung entrega sem querer dois recursos inéditos da One UI 9.5",
+        "link": "https://canaltech.com.br/software/samsung-entrega-sem-querer-dois-recursos-ineditos-da-one-ui-95/",
+        "fonte": "Canaltech",
+        "publicado_em": "2026-12-29T15:25:00.000Z",
+        "resumo": "Samsung entrega sem querer dois recursos inéditos da One UI 9.5 A Samsung revelou dois recursos em desenvolvimento para a One UI 9.5 que permitir&atilde;o aos usu&aacute;rios de celulares Galaxy ajustar…",
+        "imagem": "https://tl.ctcdn.com.br/-rdKlIOWmI0ZOz87TfZmzq-tT_M=/1200x675/smart/filters:format(webp):quality(85)/e3c0636c-7ae5-48e9-9679-bb8edcbc3a83.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "ChatGPT permite testar apps para iPhone sem precisar de um Mac",
+        "link": "https://tecnoblog.net/noticias/chatgpt-permite-testar-apps-para-iphone-sem-precisar-de-um-mac/",
+        "fonte": "Tecnoblog",
+        "publicado_em": "2026-12-29T15:19:32.000Z",
+        "resumo": "Codex Cloud passa a oferecer prévias interativas de aplicativos para iPhone e iPad. ChatGPT permite testar apps para iPhone sem precisar de um Mac",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2023/06/chatgpt-3_capa-1060x596.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Motorola provoca Apple em teaser de novo celular dobrável",
+        "link": "https://tecnoblog.net/noticias/motorola-provoca-apple-em-teaser-de-novo-celular-dobravel/",
+        "fonte": "Tecnoblog",
+        "publicado_em": "2026-12-29T14:53:44.000Z",
+        "resumo": "Moto Razr Flex 27 é quase 8 mm mais estreito que iPhone Duo. Já homologado pela Anatel, aparelho será lançado em janeiro. Motorola provoca Apple em teaser de novo celular dobrável",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/moto-razr-flex-apple-1060x596.webp",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Como a IA virou caçadora de mundos escondidos no Sistema Solar",
+        "link": "https://olhardigital.com.br/2026/12/29/ciencia-e-espaco/como-a-ia-virou-cacadora-de-mundos-escondidos-no-sistema-solar/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-29T14:27:41.000Z",
+        "resumo": "Três possíveis planetas anões passaram anos despercebidos em arquivos públicos – até a IA procurar; entenda como a tecnologia os encontrou",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/Planetas-Claude-1024x576.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Fone que grava e transcreve conversas com IA é homologado no Brasil",
+        "link": "https://tecnoblog.net/noticias/fone-que-grava-e-transcreve-conversas-com-ia-e-homologado-no-brasil/",
+        "fonte": "Tecnoblog",
+        "publicado_em": "2026-12-29T14:10:24.000Z",
+        "resumo": "Nothing Ear (Note) consegue gravar reuniões mesmo sem o celular por perto. Fone que grava e transcreve conversas com IA é homologado no Brasil",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/377-introducing-ear-note-1-edited-1060x596.jpeg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Celulares Galaxy podem ganhar recurso para provar se foto ou áudio é real",
+        "link": "https://canaltech.com.br/software/celulares-galaxy-podem-ganhar-recurso-para-provar-se-foto-ou-audio-e-real/",
+        "fonte": "Canaltech",
+        "publicado_em": "2026-12-29T13:57:00.000Z",
+        "resumo": "Celulares Galaxy podem ganhar recurso para provar se foto ou áudio é real A Samsung testa um recurso que poder&aacute; ajudar os usu&aacute;rios de celulares Galaxy a verificar a autenticidade de fotos e…",
+        "imagem": "https://tl.ctcdn.com.br/kWXt3dVrWu6_7oRQfpjBpiJQkxw=/1200x675/smart/filters:format(webp):quality(85)/0720da37-6551-4be9-b630-7cb86bb45ed0.png",
         "idioma": "pt"
       },
       {
@@ -221,29 +293,11 @@
         "resumo_original": "A sweeping US chip bill set to become law this week takes direct aim at China’s surging open-weight AI models, threatening to widen the technological gap with the US by up to nine months, even though analysts…"
       },
       {
-        "titulo": "Fungo faz formiga virar ‘zumbi’, morder planta e ficar presa ali por mais de um ano",
-        "link": "https://olhardigital.com.br/2026/12/29/ciencia-e-espaco/fungo-faz-formiga-virar-zumbi-morder-planta-e-ficar-presa-ali-por-mais-de-um-ano/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-29T12:29:23.000Z",
-        "resumo": "Estudo acompanhou insetos e aranhas mortos por fungos na ilha de Bornéu; cadáveres de formigas foram os que duraram mais",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/Pesquisa-sobre-formigas-zumbi-1024x576.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "A realidade virtual morreu? Só 1,75% dos usuários da Steam têm um headset",
-        "link": "https://olhardigital.com.br/2026/12/29/games-e-consoles/realidade-virtual-morreu-steam-headsets-vr-mercado/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-29T12:00:00.000Z",
-        "resumo": "Baixa adesão entre jogadores de PC, queda nas vendas do Meta Quest e preços elevados de novos dispositivos colocam em xeque a popularização da realidade virtual nos games",
-        "imagem": "https://img.odcdn.com.br/wp-content/uploads/2026/12/Meta-VR-Glasses-Meta.jpg",
-        "idioma": "pt"
-      },
-      {
         "titulo": "Moore Threads foca na lacuna de computação EUA-China com novo sistema de IA de 256 chips",
         "link": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-29T11:30:25.000Z",
-        "resumo": "A fabricante chinesa de unidades de processamento gráfico (GPU) Moore Threads Technology revelou um chip de IA de próxima geração e um sistema “supernode” projetado para treinar modelos massivos de 10 trilhões de parâmetros, em uma ação que…",
+        "resumo": "O fabricante chinês de unidades de processamento gráfico (GPU) Moore Threads Technology revelou um chip de IA de próxima geração e um sistema “supernode” projetado para treinar modelos massivos de 10 trilhões de parâmetros, em uma ação que…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/7594b3f5-237b-491c-a939-6d54568bc2f5_2b6409a9.jpg?itok=DlvIrN4-&v=1798543819",
         "idioma": "pt",
         "titulo_original": "Moore Threads targets US-China computing gap with new 256-chip AI system",
@@ -251,73 +305,28 @@
         "resumo_original": "Chinese graphics processing unit (GPU) maker Moore Threads Technology has unveiled a next-generation AI chip and a “supernode” system designed to train massive 10-trillion-parameter models, in a move that…"
       },
       {
-        "titulo": "Galaxy A18 pode ganhar conexão via satélite e bateria mais duradoura",
-        "link": "https://canaltech.com.br/smartphone/galaxy-a18-pode-ganhar-conexao-via-satelite-e-bateria-mais-duradoura/",
-        "fonte": "Canaltech",
-        "publicado_em": "2026-12-29T11:21:09.000Z",
-        "resumo": "Galaxy A18 pode ganhar conexão via satélite e bateria mais duradoura O Samsung Galaxy A18 5G deve trazer conex&atilde;o via sat&eacute;lite para mais mercados e uma autonomia de bateria at&eacute; 17% maior…",
-        "imagem": "https://tl.ctcdn.com.br/dkM1MIBCBNWGdbxB7uhGZWo7O-A=/1200x675/smart/filters:format(webp):quality(85)/59cc875e-c5bb-45a9-bcc8-4fbcbe2aef55.jpeg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "A IA já prevê o clima extremo?",
-        "link": "https://canaltech.com.br/inteligencia-artificial/a-ia-ja-preve-o-clima-extremo/",
-        "fonte": "Canaltech",
-        "publicado_em": "2026-12-29T11:00:03.000Z",
-        "resumo": "A IA já prevê o clima extremo? A intelig&ecirc;ncia artificial j&aacute; faz parte do nosso cotidiano. Ela ajuda a redigir textos, organiza rotinas, acelera descobertas na medicina e redefine decis&otilde;es…",
-        "imagem": "https://tl.ctcdn.com.br/Wg8gRa1fCtDF2mJkIir_DBmivio=/1200x675/smart/filters:format(webp):quality(85)/346aaf96-a2db-4402-88c2-5989a7cc8e09.png",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Oito dos 10 maiores bilionários da China continental perderam patrimônio este ano. Quem contrariou a tendência?",
+        "titulo": "8 dos 10 bilionários mais ricos da China continental perderam patrimônio este ano. Quem contrariou a tendência?",
         "link": "https://www.scmp.com/business/money/article/3379500/8-chinas-top-10-billionaires-lost-wealth-year-who-defied-trend",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-29T10:00:17.000Z",
-        "resumo": "Oito dos 10 mais ricos da China continental viram suas fortunas diminuírem este ano em meio à volatilidade das ações de inteligência artificial global e tensões geopolíticas, enquanto dois contrariaram a tendência. Preocupações…",
+        "resumo": "Oito dos 10 indivíduos mais ricos da China continental viram suas fortunas diminuírem este ano em meio à volatilidade das ações de inteligência artificial global e tensões geopolíticas, enquanto dois contrariaram a tendência. Preocupações…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/28/cc3ff062-22c9-49f7-a565-8849ef10f1e8_8307cf50.jpg?itok=sKPN-Bsb&v=1798430333",
         "idioma": "pt",
         "titulo_original": "8 of mainland China’s top 10 billionaires lost wealth this year. Who defied the trend?",
         "traduzido": true,
         "resumo_original": "Eight of mainland China’s 10 richest people have seen their fortunes shrink this year amid global artificial intelligence stock volatility and geopolitical tensions, while two have bucked the trend. Worries…"
-      },
-      {
-        "titulo": "Código-fonte do Windows 3.1 vaza na web com piadas sobre Trump e Bill Gates",
-        "link": "https://tecnoblog.net/noticias/codigo-fonte-do-windows-3-1-vaza-na-web-com-piadas-sobre-trump-e-bill-gates/",
-        "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-29T09:48:27.000Z",
-        "resumo": "Versão do sistema operacional de 1992 é publicada no Internet Archive dentro de um CD de instalação da IBM. Código-fonte do Windows 3.1 vaza na web com piadas sobre Trump e Bill Gates",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/microsoft-windows-3-1-1060x596.png",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Por que a Stripe pagou US$ 7 bilhões por um roteador de IA",
-        "link": "https://mittechreview.com.br/por-que-stripe-pagou-7-bilhoes-por-roteador-de-ia/",
-        "fonte": "MIT Technology Review Brasil",
-        "publicado_em": "2026-12-29T09:00:07.000Z",
-        "resumo": "A compra da OpenRouter mostra que decidir qual modelo de inteligência artificial executa cada tarefa deixou de ser assunto de engenharia e virou estratégia de CFO",
-        "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "IA propõe 270 descobertas em biologia ainda por comprovar",
-        "link": "https://revistapesquisa.fapesp.br/ia-propoe-270-descobertas-em-biologia-ainda-por-comprovar/",
-        "fonte": "Pesquisa FAPESP",
-        "publicado_em": "2026-12-28T20:31:04.000Z",
-        "resumo": "Catálogo da Anthropic reúne ideias promissoras, mas ineditismo e relevância são incertos, avaliam pesquisadores brasileiros",
-        "imagem": null,
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Novo fone de ouvido over-ear da Samsung já pode vir ao Brasil",
-        "link": "https://tecnoblog.net/noticias/galaxy-studio-fone-de-ouvido-over-ear-da-samsung-ja-pode-vir-ao-brasil/",
-        "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-28T19:20:26.000Z",
-        "resumo": "Galaxy Studio passa pela homologação da Anatel. Empresa deve retornar ao formato após 12 anos. Novo fone de ouvido over-ear da Samsung já pode vir ao Brasil",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/image-31-1060x596.png",
-        "idioma": "pt"
       }
     ],
     "ciencia": [
+      {
+        "titulo": "O que é fusão a frio?",
+        "link": "https://super.abril.com.br/coluna/oraculo/o-que-e-fusao-a-frio/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-29T17:00:50.000Z",
+        "resumo": "Entenda o que é esse processo físico hipotético",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Oraculo_Fusao_a_frio.jpg",
+        "idioma": "pt"
+      },
       {
         "titulo": "De lagartixa a óleo de cozinha: o cardápio urbano da formiga dourada",
         "link": "https://super.abril.com.br/ciencia/de-lagartixa-a-oleo-de-cozinha-o-cardapio-urbano-da-formiga-dourada/",
@@ -343,15 +352,6 @@
         "publicado_em": "2026-12-29T10:00:42.000Z",
         "resumo": "Descobertas da cosmologia moderna contestam a ideia de Einstein e apontam que o tempo não é apenas uma ilusão.",
         "imagem": "https://super.abril.com.br/wp-content/uploads/2022/11/SI_einstein.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "O que alimentou as tempestades e o calor extraordinários de 2026? O El Niño é apenas parte da resposta",
-        "link": "https://super.abril.com.br/ciencia/o-que-alimentou-as-tempestades-e-o-calor-extraordinarios-de-2026-o-el-nino-e-apenas-parte-da-resposta/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-28T12:00:41.000Z",
-        "resumo": "As emissões de CO2 também foram determinantes. Entenda porque este ano pode ser um vislumbre do nosso futuro climático.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_o-que-esperar-el-nino_site.jpg",
         "idioma": "pt"
       },
       {
@@ -411,6 +411,15 @@
     ],
     "comportamento": [
       {
+        "titulo": "Por que as casas dos EUA têm porão, mas isso não é comum no Brasil?",
+        "link": "https://super.abril.com.br/coluna/oraculo/por-que-as-casas-dos-eua-tem-porao-mas-isso-nao-e-comum-no-brasil/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-29T14:00:38.000Z",
+        "resumo": "A resposta está no clima de cada país",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Oraculo_Casas_com_porao.jpg",
+        "idioma": "pt"
+      },
+      {
         "titulo": "Como funciona o embargo dos EUA a Cuba, em vigor há 68 anos",
         "link": "https://super.abril.com.br/historia/como-funciona-o-embargo-dos-eua-a-cuba-em-vigor-ha-68-anos/",
         "fonte": "Superinteressante",
@@ -424,7 +433,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-28T17:07:57.000Z",
-        "resumo": "Apenas 20 minutos de meditação podem fortalecer a atividade cerebral associada ao reconhecimento de erros. A descoberta sugere que a prática regular de atenção plena pode potencialmente melhorar a atenção e reduzir…",
+        "resumo": "Apenas 20 minutos de meditação podem fortalecer a atividade cerebral associada ao reconhecimento de erros. A descoberta sugere que a prática regular de atenção plena poderia potencialmente melhorar a atenção e reduzir…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "How just 20 minutes of meditation could help you make fewer mistakes",
@@ -441,20 +450,11 @@
         "idioma": "pt"
       },
       {
-        "titulo": "67% dos plásticos que chegam às cooperativas de reciclagem vão para aterros ou lixões, aponta estudo",
-        "link": "https://super.abril.com.br/sociedade/67-dos-plasticos-que-chegam-as-cooperativas-de-reciclagem-vao-para-aterros-ou-lixoes-aponta-estudo/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-27T13:00:37.000Z",
-        "resumo": "Falta de compradores, baixo valor de venda e embalagens de difícil reciclagem comprometem a renda dos catadores e geram custos para as cooperativas; levantamento analisou 50 organizações nas cinco regiões do…",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_plastico-aterro_site.jpg",
-        "idioma": "pt"
-      },
-      {
         "titulo": "Cientistas da Stanford descobrem uma maneira surpreendente de reverter perda de memória através do intestino",
         "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-24T05:33:48.000Z",
-        "resumo": "Pesquisadores descobriram que bactérias intestinais envelhecidas podem interromper uma via de comunicação crítica entre intestino e cérebro, impulsionando a queda da memória em camundongos. Restaurar essa conexão reverteu notavelmente a perda de memória…",
+        "resumo": "Pesquisadores descobriram que bactérias intestinais envelhecidas podem perturbar uma via de comunicação crítica entre o intestino e o cérebro, impulsionando a queda da memória em camundongos. Restaurar essa conexão reverteu notavelmente a memória…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
@@ -462,11 +462,11 @@
         "resumo_original": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory…"
       },
       {
-        "titulo": "Cientistas da Stanford descobrem um fruto do mar surpreendente que pode reverter sinais de envelhecimento",
+        "titulo": "Cientistas da Stanford descobrem um surpreendente alimento marinho que pode reverter sinais de envelhecimento",
         "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-22T15:37:12.000Z",
-        "resumo": "Compostos naturalmente encontrados em tunas melhoraram a memória, reduziram inflamação cerebral e estimularam crescimento capilar juvenil em camundongos idosos. Os resultados sugerem que plasmalogênios poderiam potencialmente ajudar…",
+        "resumo": "Compostos naturalmente encontrados em tunas melhoraram a memória, reduziram a inflamação cerebral e estimularam o crescimento capilar juvenil em camundongos idosos. As descobertas sugerem que plasmalogênios poderiam potencialmente ajudar…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
@@ -686,7 +686,7 @@
   "fontes_ok": {
     "atualidades": 12,
     "podcasts": 12,
-    "super": 39,
+    "super": 40,
     "super_cultura": 0,
     "fapesp": 22,
     "usp": 6,
@@ -695,9 +695,9 @@
     "sciencedaily": 60,
     "mit": 10,
     "scmp_tech": 31,
-    "canaltech": 15,
-    "tecnoblog": 21,
-    "olhardigital": 2,
+    "canaltech": 17,
+    "tecnoblog": 19,
+    "olhardigital": 4,
     "agenciabrasil_cultura": 9,
     "traducao": "17/17"
   }
