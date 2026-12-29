@@ -1,32 +1,48 @@
 {
   "slug": "dw",
   "nome": "Deutsche Welle",
-  "edicao": "2026-12-28",
-  "gerado_em": "2026-12-28T09:00:07.559Z",
+  "edicao": "2026-12-29",
+  "gerado_em": "2026-12-29T11:00:08.247Z",
   "artigos": [
     {
-      "id": "dw-2026-12-28-06-01",
-      "titulo": "Alemanha: 11 desaparecidos após colapso de prédio de apartamentos",
-      "resumo": "Vizinhos foram acordados por um estrondo antes do amanhecer, resultando em 11 desaparecidos.",
+      "id": "dw-2026-12-29-08-01",
+      "titulo": "Polícia alemã localiza armazém ilegal de fogos de artifício em Berlim",
+      "resumo": "Mais de 130 kg de explosivos encontrados em apartamento",
+      "imagem": "https://static.dw.com/image/80236286_6.jpg",
+      "link": "https://www.dw.com/en/berlin-police-locate-illegal-pyrotechnics-warehouse/a-80311876?maca=en-rss-en-all-1573-xml-mrss",
+      "publicado_em": "2026-12-29T09:30:00.000Z"
+    },
+    {
+      "id": "dw-2026-12-29-08-02",
+      "titulo": "Putin pede desculpas à Finlândia por incursão de míssil russo",
+      "resumo": "Míssil entrou no espaço aéreo finlandês, provocando tensão",
+      "imagem": "https://static.dw.com/image/80309834_6.jpg",
+      "link": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-xml-mrss",
+      "publicado_em": "2026-12-28T19:26:00.000Z"
+    },
+    {
+      "id": "dw-2026-12-29-08-03",
+      "titulo": "Gains curdos se desfazem no Oriente Médio",
+      "resumo": "Avanços curdos ameaçados por conflitos regionais",
+      "imagem": "https://static.dw.com/image/76665723_6.jpg",
+      "link": "https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867?maca=en-rss-en-all-1573-xml-mrss",
+      "publicado_em": "2026-12-28T10:14:00.000Z"
+    },
+    {
+      "id": "dw-2026-12-29-08-04",
+      "titulo": "Sete homens Naga mortos em Manipur, Índia",
+      "resumo": "",
+      "imagem": "https://static.dw.com/image/79291086_6.jpg",
+      "link": "https://www.dw.com/en/india-news-seven-naga-men-shot-dead-in-manipur/live-80311455?maca=en-rss-en-all-1573-xml-mrss",
+      "publicado_em": "2026-12-29T06:44:00.000Z"
+    },
+    {
+      "id": "dw-2026-12-29-08-05",
+      "titulo": "Dois mortos e vários desaparecidos após colapso de prédio em Alemanha",
+      "resumo": "",
       "imagem": "https://static.dw.com/image/80303546_6.jpg",
-      "link": "https://www.dw.com/en/germany-11-missing-after-apartment-building-collapse/a-80303577?maca=en-rss-en-all-1573-xml-mrss",
+      "link": "https://www.dw.com/en/germany-2-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-all-1573-xml-mrss",
       "publicado_em": "2026-12-28T08:53:00.000Z"
-    },
-    {
-      "id": "dw-2026-12-28-06-02",
-      "titulo": "Ucrânia ataca Rússia com mísseis balísticos domésticos pela primeira vez",
-      "resumo": "",
-      "imagem": "https://static.dw.com/image/80279921_6.jpg",
-      "link": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-xml-mrss",
-      "publicado_em": "2026-12-27T17:38:00.000Z"
-    },
-    {
-      "id": "dw-2026-12-28-06-03",
-      "titulo": "Israel atinge leste do Líbano após ataque que matou líder do Hezbollah",
-      "resumo": "",
-      "imagem": "https://static.dw.com/image/77072079_6.jpg",
-      "link": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-xml-mrss",
-      "publicado_em": "2026-12-27T10:53:00.000Z"
     }
   ]
 }
