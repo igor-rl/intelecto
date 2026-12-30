@@ -1,126 +1,40 @@
 {
   "nome": "Intelecto News",
-  "atualizado_em": "2026-12-30T08:00:00-03:00",
+  "atualizado_em": "2026-12-30T18:38:00-03:00",
   "edicao": "2026-12-30",
   "itens_urgentes": {},
   "capa": {
-    "categoria_nome": "O que marcou o dia?",
-    "titulo": "Ataques dos EUA a Cuba desencadeiam respostas divergentes nas principais mídias globais",
-    "subtitulo": "Enquanto a imprensa ocidental destaca a escalada de tensões, veículos russos e chineses denunciam violação do direito internacional",
-    "resumo": "O dia foi dominado pela cobertura de uma série de ataques norte‑americanos a alvos cubanos, tema que apareceu em veículos de diferentes blocos geopolíticos. O New York Times relata a escassez de combustível e equipamentos militares em Cuba, apontando para a vulnerabilidade da ilha após o ataque dos EUA, enquanto o The Guardian traz declarações do ex‑presidente Trump sobre conversas com Cuba e alerta para uma possível ofensiva. A RT, por sua vez, menciona que Israel teria fornecido inteligência não verificada aos EUA sobre drones cubanos, sugerindo um envolvimento regional mais amplo. A CGTN condena o ataque, qualificando‑o de violação ao direito internacional e convocando uma reunião de emergência no Conselho de Segurança da ONU. Essa pluralidade de enquadramentos evidencia como cada bloco atribui responsabilidades distintas: o Ocidente foca na segurança cubana, a Rússia insinua motivações ocultas e a China enfatiza a ilegalidade do ato.\n\nOutro ponto de convergência foi a retirada dos sistemas de defesa aérea S‑400 pela Turquia, citada pelo SCMP, The Straits Times, Deutsche Welle e Al Jazeera, que ressaltam o impacto estratégico ao abrir caminho para a aquisição de caças F‑35 pelos EUA. Cada fonte destaca aspectos diferentes – o SCMP enfatiza a mudança de equilíbrio no Indo‑Pacífico, o Straits Times relata a decisão como parte de uma política mais ampla de alinhamento ocidental, a DW aponta para as repercussões na indústria de defesa e a Al Jazeera menciona a declaração turca como um “afastamento” dos equipamentos russos.\n\nTemas menos recorrentes entre as manchetes analisadas incluem a construção de uma pista militar chinesa no Mar do Sul da China, abordada apenas pelo The Guardian, e o investimento indiano em reciclagem de minerais críticos, presente só no The Hindu. A ausência desses assuntos nos demais veículos revela lacunas de atenção que podem influenciar a percepção pública sobre questões estratégicas regionais.\n\nEm síntese, a cobertura do dia demonstra como um mesmo evento – os ataques a Cuba – pode ser interpretado como um ato de agressão, um movimento de segurança regional ou uma violação de normas internacionais, dependendo da lente editorial. O leitor é convidado a comparar essas narrativas para formar uma visão mais completa dos desdobramentos geopolíticos.",
+    "categoria_nome": "Geopolítica",
+    "titulo": "Escalada de tensões entre EUA e Cuba domina a agenda internacional",
+    "subtitulo": "Enquanto ocidente e Rússia analisam a guerra na Ucrânia, a resposta cubana ao ataque americano ganha destaque divergente nos meios",
+    "resumo": "A principal pauta do dia foi o ataque militar dos Estados Unidos a Cuba, que gerou reações em diferentes blocos de imprensa. A cobertura ocidental – representada por The New York Times, The Guardian e The Sydney Morning Herald – enfatiza a condenação cubana, descrevendo o governo como vítima de agressão e apontando para possíveis repercussões regionais. O New York Times relata que o ataque provocou críticas de um ministro cubano ao encontro de Trump, enquanto o Guardian destaca a acusação de “complicidade de compra” contra os EUA. Já o SMH traz análises que sugerem que o ataque reforça a postura americana na região, citando especialistas que descrevem os objetivos de Washington. Por outro lado, a imprensa russa (RT) e a chinesa (CGTN) enquadram o episódio como violação do direito internacional, usando termos como “mentira” e “agressão”, e denunciam a tentativa dos EUA de justificar intervenções militares. A RT ainda relaciona o ataque a uma suposta campanha de desinformação sobre Cuba. A CGTN, em duas manchetes, condena o ato no Conselho de Segurança da ONU e destaca a oposição da opinião pública americana. \n\nEm paralelo, a guerra na Ucrânia continuou presente, mas com foco diferente: o New York Times noticiou mísseis russos sobre Kiev antes de uma trégua, enquanto a RT anunciou a entrada em vigor de uma trégua de 48 horas e a troca de prisioneiros. A France 24 e o F24 relataram a fase final da troca de prisioneiros, sem mencionar a trégua. Essa divergência mostra como cada bloco prioriza aspectos distintos – segurança imediata versus diplomacia de longo prazo. \n\nAlguns temas receberam pouca atenção nos veículos analisados. O Straits Times destacou um aumento de mortes em travessias marítimas perigosas, e a mesma fonte apontou um crescimento de ciberataques na Itália, mas essas questões não apareceram em nenhum outro jornal da amostra, indicando um foco restrito da grande imprensa ocidental. \n\nO panorama evidencia como o mesmo fato – o ataque dos EUA a Cuba – pode ser apresentado como agressão injustificada, como um ato de política externa coerente ou como violação de normas internacionais, dependendo da linha editorial. O leitor é convidado a comparar essas narrativas e perceber quais aspectos são enfatizados ou silenciados em cada bloco de mídia.",
     "fonte": "Intelecto News · Redação",
-    "publicado_em": "2026-12-30T08:00:00-03:00",
+    "publicado_em": "2026-12-30T18:38:00-03:00",
     "link": null,
     "imagem": null
   },
   "temas_principais": [
     {
-      "tema": "Conflito Rússia‑Ucrânia antes da trégua",
-      "descricao": "Ataques russos a Kiev e outras regiões ucranianas intensificam o conflito pouco antes da trégua de Ano Novo.",
-      "divergencia_de_enquadramento": "Mídias ocidentais (DW, Infobae) descrevem os ataques como violação da trégua, enquanto o Moscow Times relata negociações de troca de prisioneiros patrocinadas pelos EUA, sugerindo um esforço diplomático paralelo.",
-      "impacto": "Risco de escalada militar; pressões sobre acordos de cessar‑fogo.",
-      "n_veiculos": 5,
-      "n_analisados": 14,
-      "fontes_que_cobriram": [
-        "dw",
-        "f24",
-        "infobae",
-        "mt",
-        "smh"
-      ],
-      "sem_manchete_sobre_o_tema": [
-        "new_york_times",
-        "the_guardian",
-        "rt",
-        "scmp",
-        "st",
-        "aj",
-        "hindu",
-        "afn",
-        "cgtn"
-      ],
-      "manchetes_por_veiculo": [
-        {
-          "slug": "dw",
-          "nome": "Deutsche Welle",
-          "manchetes": [
-            {
-              "titulo": "Rússia ataca Kiev antes de cessar-fogo de Ano Novo",
-              "link": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-xml-mrss"
-            }
-          ]
-        },
-        {
-          "slug": "f24",
-          "nome": "France 24",
-          "manchetes": [
-            {
-              "titulo": "Ataque de míssil russo atinge Ucrânia antes da trégua de Ano Novo",
-              "link": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire"
-            }
-          ]
-        },
-        {
-          "slug": "infobae",
-          "nome": "Infobae (América Latina)",
-          "manchetes": [
-            {
-              "titulo": "Rússia lança novos ataques com mísseis contra Kiev horas antes da trégua de Ano Novo",
-              "link": "https://www.infobae.com/america/mundo/2026/12/30/rusia-lanzo-nuevos-ataques-con-misiles-contra-kiev-horas-antes-de-tregua-de-ano-nuevo/"
-            }
-          ]
-        },
-        {
-          "slug": "mt",
-          "nome": "The Moscow Times",
-          "manchetes": [
-            {
-              "titulo": "Mínimo de 10 mortos em ataque ucraniano na região de Kursk",
-              "link": "https://www.themoscowtimes.com/2026/12/30/at-least-10-killed-in-ukrainian-strike-on-kursk-region-a812641"
-            }
-          ]
-        },
-        {
-          "slug": "smh",
-          "nome": "The Sydney Morning Herald (SMH)",
-          "manchetes": [
-            {
-              "titulo": "Ucrânia teme que Rússia planeje ataque em grande escala entre cessar-fogo",
-              "link": "https://www.smh.com.au/world/ukraine-fears-russia-planning-large-scale-attack-between-ceasefires-20261227-p61oxk.html?ref=rss&utm_medium=rss&utm_source=rss_world"
-            },
-            {
-              "titulo": "Putim admite que míssil russo cruzou fronteira de país da OTAN",
-              "link": "https://www.smh.com.au/world/putin-admits-russian-missile-crossed-into-nato-country-20261229-p61p9b.html?ref=rss&utm_medium=rss&utm_source=rss_world"
-            }
-          ]
-        }
-      ],
-      "atencao": []
-    },
-    {
       "tema": "Ataques dos EUA a Cuba",
-      "descricao": "Sequência de ataques norte‑americanos a instalações cubanas gera tensão diplomática e debate sobre soberania.",
-      "divergencia_de_enquadramento": "A imprensa ocidental (NYT, Guardian) foca na vulnerabilidade cubana e nas declarações de Trump; a RT insinua envolvimento de Israel e sugere motivações ocultas; a CGTN condena o ataque como violação do direito internacional e destaca a reação no Conselho de Segurança da ONU.",
-      "impacto": "Tensão diplomática entre EUA, Cuba, Rússia e China; risco de escalada militar no Caribe.",
-      "n_veiculos": 4,
-      "n_analisados": 14,
+      "descricao": "Os Estados Unidos realizaram um ataque aéreo contra alvos cubanos, gerando condenações e debates sobre soberania e direito internacional.",
+      "divergencia_de_enquadramento": "A imprensa ocidental (NYT, Guardian, SMH) apresenta Cuba como vítima e critica a ação americana; RT e CGTN denunciam a violação do direito internacional e acusam os EUA de desinformação; a cobertura russa enfatiza a trégua na Ucrânia ao mesmo tempo, desviando o foco.",
+      "impacto": "Tensões diplomáticas entre EUA e Cuba; possíveis sanções e repercussões no comércio regional.",
+      "n_veiculos": 8,
+      "n_analisados": 11,
       "fontes_que_cobriram": [
         "new_york_times",
         "the_guardian",
-        "rt",
-        "cgtn"
-      ],
-      "sem_manchete_sobre_o_tema": [
-        "scmp",
-        "st",
-        "mt",
         "smh",
-        "dw",
-        "f24",
-        "aj",
         "hindu",
+        "rt",
+        "cgtn",
         "afn",
         "infobae"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "st",
+        "f24",
+        "aj"
       ],
       "manchetes_por_veiculo": [
         {
@@ -128,11 +42,7 @@
           "nome": "The New York Times",
           "manchetes": [
             {
-              "titulo": "Cuba enfrenta escassez de combustível e equipamentos antigos",
-              "link": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html"
-            },
-            {
-              "titulo": "Ataque dos EUA em Cuba faz Kim prometer mais mísseis",
+              "titulo": "Após ataque dos EUA em Cuba, Kim Jong-un promete mais mísseis de longo alcance",
               "link": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html"
             }
           ]
@@ -142,12 +52,36 @@
           "nome": "The Guardian",
           "manchetes": [
             {
-              "titulo": "Presidente Trump afirma ter conversado com Cuba, enquanto o mundo alerta contra novas ofensivas",
+              "titulo": "Ministro cubano critica reunião 'Escudo das Américas' de Trump como 'complicidade de compra'",
               "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
+            }
+          ]
+        },
+        {
+          "slug": "smh",
+          "nome": "The Sydney Morning Herald (SMH)",
+          "manchetes": [
+            {
+              "titulo": "Especialista revela objetivos dos EUA após ataques a Cuba",
+              "link": "https://www.smh.com.au/world/expert-shares-what-the-us-really-wants-after-strikes-on-cuba-20261231-p61pg6.html?ref=rss&utm_medium=rss&utm_source=rss_world"
             },
             {
-              "titulo": "Especialistas dizem que a visão de Trump de transformar Cuba em segunda Venezuela falhará",
-              "link": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert"
+              "titulo": "Cuba não tem boas opções",
+              "link": "https://www.smh.com.au/world/north-america/cuba-has-no-good-choices-20261229-p61p6t.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            }
+          ]
+        },
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "Governo cubano intimida opositores após ataque dos EUA",
+              "link": "https://www.thehindu.com/news/international/cuban-government-seeks-to-intimidate-opposition-figures-in-wake-of-us-strike/article71874140.ece"
+            },
+            {
+              "titulo": "Cuba promete não se curvar diante dos EUA após ataque aéreo",
+              "link": "https://www.thehindu.com/news/international/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike/article71874007.ece"
             }
           ]
         },
@@ -156,8 +90,8 @@
           "nome": "Russia Today",
           "manchetes": [
             {
-              "titulo": "Israel fornece aos EUA inteligência não verificada sobre ameaça de drones na Cuba",
-              "link": "https://rt-english.com/news/650819-israel-intel-cuba-iran/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+              "titulo": "EUA mentindo sobre Cuba para justificar agressão",
+              "link": "https://rt-english.com/news/650847-us-lie-cuba-justify-aggression/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
             }
           ]
         },
@@ -176,6 +110,26 @@
             {
               "titulo": "China: ataques dos EUA a Cuba violam direito internacional",
               "link": "https://newsus.cgtn.com/news/2026-12-30/China-US-strikes-on-Cuba-violate-international-law-1ThDu8JY4WQ/p.html"
+            }
+          ]
+        },
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "Sudaneses se unem em solidariedade a Cuba, condenam ataques dos EUA e exigem responsabilização",
+              "link": "http://www.africanews.com/2026/12/30/south-africans-rally-in-solidarity-with-cuba-condemn-us-strikes-and-demand-accountability/"
+            }
+          ]
+        },
+        {
+          "slug": "infobae",
+          "nome": "Infobae (América Latina)",
+          "manchetes": [
+            {
+              "titulo": "Costa Rica critica Donald Trump e apoia liberdade dos cubanos",
+              "link": "https://www.infobae.com/costa-rica/2026/12/30/costa-rica-ante-donald-trump-el-pueblo-cubano-merece-vivir-en-libertad-y-elegir-su-propio-futuro/"
             }
           ]
         }
@@ -204,25 +158,22 @@
       ]
     },
     {
-      "tema": "Retirada dos S‑400 pela Turquia",
-      "descricao": "A Turquia decide remover os sistemas de defesa aérea russos, facilitando a compra de caças F‑35 pelos EUA.",
-      "divergencia_de_enquadramento": "O SCMP destaca o impacto estratégico no Indo‑Pacífico, o Straits Times enfatiza o alinhamento ocidental da Turquia, a DW aponta para as repercussões na indústria de defesa e a Al Jazeera relata a decisão como um afastamento dos equipamentos russos.",
-      "impacto": "Reconfiguração de alianças militares e mercado de defesa; abertura para aquisição de F‑35.",
-      "n_veiculos": 4,
-      "n_analisados": 14,
+      "tema": "Conflito Rússia-Ucrânia",
+      "descricao": "Continua a guerra, com recentes trocas de prisioneiros e uma trégua de Ano Novo anunciada.",
+      "divergencia_de_enquadramento": "NYT destaca os mísseis russos e cortes de energia; RT foca na trégua e nas negociações nucleares; France 24 relata a fase final da troca de prisioneiros, sem mencionar a trégua.",
+      "impacto": "Possível redução de hostilidades temporária; discussões sobre sanções e apoio militar.",
+      "n_veiculos": 3,
+      "n_analisados": 11,
       "fontes_que_cobriram": [
-        "scmp",
-        "st",
-        "dw",
-        "aj"
+        "new_york_times",
+        "rt",
+        "f24"
       ],
       "sem_manchete_sobre_o_tema": [
-        "new_york_times",
         "the_guardian",
-        "rt",
-        "mt",
+        "st",
         "smh",
-        "f24",
+        "aj",
         "hindu",
         "afn",
         "infobae",
@@ -230,42 +181,44 @@
       ],
       "manchetes_por_veiculo": [
         {
-          "slug": "scmp",
-          "nome": "South China Morning Post",
+          "slug": "new_york_times",
+          "nome": "The New York Times",
           "manchetes": [
             {
-              "titulo": "Turquia retira sistemas de defesa S-400 da Rússia, facilitando aquisição de F-35s",
-              "link": "https://www.scmp.com/news/world/europe/article/3379831/turkeys-russian-s-400-defence-systems-have-left-country-removing-hurdle-f-35s"
+              "titulo": "Mísseis russos atingem Kiev e cidades ucranianas antes de trégua",
+              "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html"
             }
           ]
         },
         {
-          "slug": "st",
-          "nome": "The Straits Times",
+          "slug": "rt",
+          "nome": "Russia Today",
           "manchetes": [
             {
-              "titulo": "Turquia retira sistemas de defesa aérea S-400 da Rússia",
-              "link": "https://www.straitstimes.com/world/europe/turkey-removes-russian-s-400-air-defence-systems-from-country"
+              "titulo": "Trégua de Ano Novo entre Rússia e Ucrânia entra em vigor",
+              "link": "https://rt-english.com/russia/650853-russia-ukraine-new-year-truce/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            },
+            {
+              "titulo": "Rússia e Ucrânia realizam nova troca de prisioneiros",
+              "link": "https://rt-english.com/russia/650827-russia-ukraine-prisoner-swap/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            },
+            {
+              "titulo": "Rússia define condições para novas negociações nucleares com EUA",
+              "link": "https://rt-english.com/russia/650852-russia-conditions-new-nuclear-talks-us/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
             }
           ]
         },
         {
-          "slug": "dw",
-          "nome": "Deutsche Welle",
+          "slug": "f24",
+          "nome": "France 24",
           "manchetes": [
             {
-              "titulo": "Turquia retira sistemas S-400 russos, abre caminho para F-35 dos EUA",
-              "link": "https://www.dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841?maca=en-rss-en-all-1573-xml-mrss"
-            }
-          ]
-        },
-        {
-          "slug": "aj",
-          "nome": "Al Jazeera",
-          "manchetes": [
+              "titulo": "Maior troca de prisioneiros Rússia-Ucrânia entra fase final",
+              "link": "https://www.france24.com/en/video/20261230-largest-russia-ukraine-pow-swap-since-start-of-war-enters-final-stage"
+            },
             {
-              "titulo": "Turquia afirma que sistemas de mísseis S-400 russos deixaram o país",
-              "link": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss"
+              "titulo": "Troca de 350 prisioneiros entre Rússia e Ucrânia antes de cessar-fogo de Ano Novo",
+              "link": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire"
             }
           ]
         }
@@ -273,47 +226,33 @@
       "atencao": [
         {
           "fonte": "Wikipédia",
-          "artigo": "S-400",
-          "artigo_original": "S-400 Triumf",
+          "artigo": "Guerra Russo-Ucraniana",
+          "artigo_original": "Russia–Ukraine war",
           "data": "2026-12-29",
-          "visualizacoes_dia": 5,
-          "media_dias_anteriores": 10,
+          "visualizacoes_dia": 1,
+          "media_dias_anteriores": 2,
           "variacao_pct": -50,
-          "link": "https://pt.wikipedia.org/wiki/S-400"
-        },
-        {
-          "fonte": "Wikipédia",
-          "artigo": "Turquia",
-          "artigo_original": "Turkey",
-          "data": "2026-12-29",
-          "visualizacoes_dia": 6535,
-          "media_dias_anteriores": 6797,
-          "variacao_pct": -4,
-          "link": "https://pt.wikipedia.org/wiki/Turquia"
+          "link": "https://pt.wikipedia.org/wiki/Guerra_Russo-Ucraniana"
         }
       ]
-    }
-  ],
-  "temas_subcobertos": [
+    },
     {
-      "tema": "Pista militar chinesa no Mar do Sul da China",
-      "por_que_importa": "Reflete a expansão militar da China em uma região disputada, com implicações para a segurança marítima regional.",
-      "n_veiculos": 1,
-      "n_analisados": 14,
+      "tema": "Tensão China no Sudeste Asiático",
+      "descricao": "A China avança em infraestrutura militar no Mar do Sul da China, enquanto os EUA reforçam presença em Taiwan.",
+      "divergencia_de_enquadramento": "The Guardian relata a construção de pista militar como expansão agressiva; The Hindu alerta para os avanços chineses como ameaça a Taiwan.",
+      "n_veiculos": 2,
+      "n_analisados": 11,
       "fontes_que_cobriram": [
-        "the_guardian"
+        "the_guardian",
+        "hindu"
       ],
       "sem_manchete_sobre_o_tema": [
         "new_york_times",
         "rt",
-        "scmp",
         "st",
-        "mt",
         "smh",
-        "dw",
         "f24",
         "aj",
-        "hindu",
         "afn",
         "infobae",
         "cgtn"
@@ -324,8 +263,65 @@
           "nome": "The Guardian",
           "manchetes": [
             {
-              "titulo": "China quase conclui nova pista militar no Mar do Sul da China, em área disputada",
+              "titulo": "China quase conclui pista militar no Mar do Sul da China",
               "link": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea"
+            }
+          ]
+        },
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "Pentagon alerta sobre avanços militares da China em relação a Taiwan",
+              "link": "https://www.thehindu.com/news/international/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan/article71873582.ece"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Mar da China Meridional",
+          "artigo_original": "South China Sea",
+          "data": "2026-12-29",
+          "visualizacoes_dia": 307,
+          "media_dias_anteriores": 294,
+          "variacao_pct": 4,
+          "link": "https://pt.wikipedia.org/wiki/Mar_da_China_Meridional"
+        }
+      ]
+    }
+  ],
+  "temas_subcobertos": [
+    {
+      "tema": "Mortes em travessias marítimas perigosas",
+      "por_que_importa": "O alto número de mortes evidencia crises migratórias e falhas de segurança marítima que recebem pouca atenção global.",
+      "n_veiculos": 1,
+      "n_analisados": 11,
+      "fontes_que_cobriram": [
+        "st"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "smh",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "st",
+          "nome": "The Straits Times",
+          "manchetes": [
+            {
+              "titulo": "Quase 90 pessoas morrem ou desaparecem semanalmente em travessias marítimas perigosas em 2026",
+              "link": "https://www.straitstimes.com/world/europe/nearly-90-people-a-week-died-or-went-missing-from-dangerous-sea-crossings-in-2026-un-refugee-agency"
             }
           ]
         }
@@ -333,36 +329,33 @@
       "atencao": []
     },
     {
-      "tema": "Investimento indiano em reciclagem de minerais críticos",
-      "por_que_importa": "Indica a estratégia da Índia para reduzir dependência de importações e apoiar a transição energética.",
+      "tema": "Ciberataques a bancos e energia na Itália",
+      "por_que_importa": "Aumento de ataques cibernéticos a infraestruturas críticas pode impactar a estabilidade econômica europeia.",
       "n_veiculos": 1,
-      "n_analisados": 14,
+      "n_analisados": 11,
       "fontes_que_cobriram": [
-        "hindu"
+        "st"
       ],
       "sem_manchete_sobre_o_tema": [
         "new_york_times",
         "the_guardian",
         "rt",
-        "scmp",
-        "st",
-        "mt",
         "smh",
-        "dw",
         "f24",
         "aj",
+        "hindu",
         "afn",
         "infobae",
         "cgtn"
       ],
       "manchetes_por_veiculo": [
         {
-          "slug": "hindu",
-          "nome": "The Hindu",
+          "slug": "st",
+          "nome": "The Straits Times",
           "manchetes": [
             {
-              "titulo": "Índia planeja investimento de ₹2.814 bilhões para impulsionar processamento e reciclagem de minerais críticos",
-              "link": "https://www.thehindubusinessline.com/economy/policy/india-plans-2814-crore-push-to-boost-critical-mineral-processing-and-recycling/article71871783.ece"
+              "titulo": "Itália registra aumento de ciberataques a bancos, energia e empresas de TI",
+              "link": "https://www.straitstimes.com/world/europe/italy-reports-surge-in-cyberattacks-on-banks-energy-and-it-firms"
             }
           ]
         }
@@ -384,24 +377,12 @@
       "nome": "Russia Today"
     },
     {
-      "slug": "scmp",
-      "nome": "South China Morning Post"
-    },
-    {
       "slug": "st",
       "nome": "The Straits Times"
     },
     {
-      "slug": "mt",
-      "nome": "The Moscow Times"
-    },
-    {
       "slug": "smh",
       "nome": "The Sydney Morning Herald (SMH)"
-    },
-    {
-      "slug": "dw",
-      "nome": "Deutsche Welle"
     },
     {
       "slug": "f24",
@@ -434,27 +415,24 @@
       "nome": "Brasil"
     }
   ],
-  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 14 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
+  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 11 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
   "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
   "uso_tokens": {
-    "total": 20998,
-    "editor": 6943,
+    "total": 17563,
+    "editor": 6130,
     "por_fonte": {
-      "new_york_times": 981,
-      "the_guardian": 800,
-      "rt": 892,
-      "scmp": 852,
-      "st": 797,
-      "mt": 823,
-      "smh": 917,
-      "dw": 869,
-      "f24": 825,
-      "aj": 1210,
-      "hindu": 1084,
-      "afn": 916,
-      "infobae": 985,
-      "cgtn": 868,
-      "brasil": 1236
+      "new_york_times": 855,
+      "the_guardian": 687,
+      "rt": 977,
+      "st": 920,
+      "smh": 958,
+      "f24": 870,
+      "aj": 920,
+      "hindu": 1009,
+      "afn": 1023,
+      "infobae": 967,
+      "cgtn": 857,
+      "brasil": 1390
     }
   }
 }
