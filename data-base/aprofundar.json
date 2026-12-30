@@ -1,6 +1,6 @@
 {
   "edicao": "2026-12-30",
-  "gerado_em": "2026-12-30T17:25:19.212Z",
+  "gerado_em": "2026-12-30T21:25:17.488Z",
   "grupos": {
     "entender": [
       {
@@ -146,18 +146,6 @@
         "posicao": 5
       },
       {
-        "titulo": "a notícia",
-        "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "tns · Notícias diárias",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 6,
-        "titulo_original": "the news",
-        "traduzido": true
-      },
-      {
         "titulo": "Modus Operandi",
         "link": "https://podcasts.apple.com/br/podcast/modus-operandi/id1492958937?uo=2",
         "fonte": "Apple Podcasts · Brasil",
@@ -165,7 +153,7 @@
         "resumo": "Modus Operandi · Crimes verídicos",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/d8/0c/06d80c01-9805-92be-3014-15110a5fa23f/mza_15419489522249389235.jpeg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 7
+        "posicao": 6
       },
       {
         "titulo": "Petit Journal",
@@ -175,7 +163,19 @@
         "resumo": "Petit Journal · Notícias",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/92/0a/bc/920abc52-a830-7d40-4c97-ca20496b13be/mza_15900765804048820826.jpg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 8
+        "posicao": 7
+      },
+      {
+        "titulo": "a notícia",
+        "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "tns · Notícias diárias",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 8,
+        "titulo_original": "the news",
+        "traduzido": true
       },
       {
         "titulo": "Foro de Teresina",
@@ -200,21 +200,84 @@
     ],
     "tecnologia": [
       {
+        "titulo": "Surto de cólera mata nove e infecta 766 pessoas em Moçambique",
+        "link": "https://olhardigital.com.br/2026/12/30/medicina-e-saude/surto-de-colera-mata-nove-e-infecta-766-pessoas-em-mocambique/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-30T20:20:32.000Z",
+        "resumo": "Doença avança em meio à temporada de chuvas no país",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/mocambique-1024x643.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Itália registra aumento de dez vezes em incidentes cibernéticos contra empresas",
+        "link": "https://olhardigital.com.br/2026/12/30/seguranca/italia-registra-aumento-de-dez-vezes-em-incidentes-ciberneticos-contra-empresas/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-30T19:18:35.000Z",
+        "resumo": "Entre 1º de outubro e 28 de dezembro, foram identificados 1.422 episódios com impacto confirmado, contra 137 no mesmo período do ano anterior",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/seguranca_bancos-1024x576.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Introdução",
+        "link": "https://mittechreview.com.br/introducao-what-why-next-2027/",
+        "fonte": "MIT Technology Review Brasil",
+        "publicado_em": "2026-12-30T19:05:55.000Z",
+        "resumo": "Download E-mail Enviar O que acontece depois da resposta Uma pessoa confere na tela uma compra feita pelo seu agente de IA. Um paciente consulta seu gêmeo digital para saber os próximos passos de um…",
+        "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "A economia da autonomia",
+        "link": "https://mittechreview.com.br/a-economia-da-autonomia/",
+        "fonte": "MIT Technology Review Brasil",
+        "publicado_em": "2026-12-30T19:05:44.000Z",
+        "resumo": "Download E-mail Enviar WHAT No serviço de pagamentos agênticos da Iniciador, um assistente prepara um Pix. O usuário vê o valor e o nome de quem vai receber, confirma por biometria e o banco processa a…",
+        "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "A empresa reinventada pela IA",
+        "link": "https://mittechreview.com.br/a-empresa-reinventada-pela-ia/",
+        "fonte": "MIT Technology Review Brasil",
+        "publicado_em": "2026-12-30T19:05:32.000Z",
+        "resumo": "Download E-mail Enviar WHAT Em um atendimento, redigir uma resposta costuma ser mais fácil do que descobrir qual resposta a empresa tem condições de cumprir. Um assistente que consulta contratos, identifica…",
+        "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "7 incidentes cibernéticos que marcaram 2026",
+        "link": "https://canaltech.com.br/seguranca/incidentes-ciberneticos-marcantes-2026/",
+        "fonte": "Canaltech",
+        "publicado_em": "2026-12-30T18:30:04.000Z",
+        "resumo": "7 incidentes cibernéticos que marcaram 2026 Hackers conseguiram roubar US$ 6,3 bilh&otilde;es em criptomoedas, invadir sistemas do governo dos Estados Unidos e at&eacute; descongelar alimentos em supermercados…",
+        "imagem": "https://tl.ctcdn.com.br/gGPilgPlb-Wfx7RYF04HKSVnvgc=/1200x675/smart/filters:format(webp):quality(85)/53dee3d4-b2d5-4dfe-bfa7-5f05e7056eab.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "TIM consegue reduzir, mas ainda tem que pagar multa de R$ 1,33 milhão",
+        "link": "https://tecnoblog.net/noticias/tim-consegue-reduzir-mas-ainda-tem-que-pagar-multa-de-r-133-milhao/",
+        "fonte": "Tecnoblog",
+        "publicado_em": "2026-12-30T18:05:22.000Z",
+        "resumo": "Senacon mantém condenação por campanhas publicitárias que induziam consumidores a erro sobre a tecnologia 5G DSS. TIM consegue reduzir, mas ainda tem que pagar multa de R$ 1,33 milhão",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/aplique_uma_vinheta_7a08616d-1060x596.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "FBI investiga roubo de código de dois modelos de IA do Google, diz site",
+        "link": "https://olhardigital.com.br/2026/12/30/seguranca/fbi-investiga-roubo-de-codigo-de-dois-modelos-de-ia-do-google-diz-site/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-30T17:06:45.000Z",
+        "resumo": "O órgão estadunidense, por sua vez, não confirmou nem negou a existência de uma investigação",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/gemini-1-1024x575.jpg",
+        "idioma": "pt"
+      },
+      {
         "titulo": "Estudantes hackeiam antena da Starlink e ganham R$ 568 mil",
         "link": "https://tecnoblog.net/noticias/estudantes-hackeiam-antena-da-starlink-e-ganham-r-568-mil/",
         "fonte": "Tecnoblog",
         "publicado_em": "2026-12-30T17:02:19.000Z",
         "resumo": "Dupla austríaca explorou falhas de software. Vulnerabilidade já foi corrigida pela empresa de Elon Musk. Estudantes hackeiam antena da Starlink e ganham R$ 568 mil",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2024/09/capa-musk-x-starlink-3-1060x596.png",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Marco legal da IA: um cheque em branco em nome da soberania",
-        "link": "https://mittechreview.com.br/marco-legal-da-ia-cheque-em-branco-soberania/",
-        "fonte": "MIT Technology Review Brasil",
-        "publicado_em": "2026-12-30T16:30:26.000Z",
-        "resumo": "Apresentado depois de aprovada a urgência, o novo texto do PL 2.338/2023 deixa para o Executivo definições centrais e não enfrenta os riscos mais atuais da tecnologia.",
-        "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2025/04/Capa-Starlink-Mini-1060x596.png",
         "idioma": "pt"
       },
       {
@@ -227,48 +290,12 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Pelo Retrovisor 2026: os fatos que marcaram o ano das big techs",
-        "link": "https://olhardigital.com.br/2026/12/30/pro/retrospectiva-2026-big-techs/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-30T16:07:18.000Z",
-        "resumo": "Especial do Olhar Digital relembra, mês a mês, o que aconteceu com Meta, Amazon, Apple, Microsoft e Google",
-        "imagem": null,
-        "idioma": "pt"
-      },
-      {
         "titulo": "Farol amarelado no carro pode dar multa? Veja o que diz a lei",
         "link": "https://canaltech.com.br/carros/farol-amarelado-no-carro-da-multa-veja-o-que-diz-a-lei/",
         "fonte": "Canaltech",
         "publicado_em": "2026-12-30T16:00:00.000Z",
         "resumo": "Farol amarelado no carro pode dar multa? Veja o que diz a lei Se voc&ecirc; est&aacute; se planejando para pegar a estrada nas f&eacute;rias, vale conferir como est&atilde;o os far&oacute;is do carro. Caso…",
         "imagem": "https://tl.ctcdn.com.br/HCMdHlJUhLk4d5jsrcnrsLMtQ0I=/1200x675/smart/filters:format(webp):quality(85)/dc7f75e2-eaaa-4c0e-9722-4c40d7d0945e.png",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Pelo Retrovisor 2026: Google amplia o Gemini, evita venda de negócio de anúncios e muda comando da DeepMind",
-        "link": "https://olhardigital.com.br/2026/12/30/pro/retrospectiva-google-2026/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-30T15:57:54.000Z",
-        "resumo": "Empresa fechou parceria com a Apple e concluiu compra de US$ 32 bilhões; Waymo enfrentou recall e restrições na Califórnia",
-        "imagem": null,
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Pelo Retrovisor 2026: Microsoft refaz acordo com OpenAI e reestrutura o Xbox",
-        "link": "https://olhardigital.com.br/2026/12/30/pro/retrospectiva-microsoft-2026/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-30T15:53:54.000Z",
-        "resumo": "Empresa perdeu a exclusividade sobre os modelos da parceira, lançou IAs próprias e cortou 4,8 mil vagas; receita do Azure superou US$ 100 bilhões",
-        "imagem": null,
-        "idioma": "pt"
-      },
-      {
-        "titulo": "IA em 2026: modelos poderosos, agentes autônomos e muita polêmica",
-        "link": "https://tecnoblog.net/noticias/ia-em-2026-modelos-poderosos-agentes-autonomos-e-muita-polemica/",
-        "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-30T15:09:22.000Z",
-        "resumo": "Claude Mythos, casamento entre agentes e crise na Nvidia marcaram um ano de avanços e controvérsias no setor. IA em 2026: modelos poderosos, agentes autônomos e muita polêmica",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp",
         "idioma": "pt"
       },
       {
@@ -279,39 +306,18 @@
         "resumo": "Moore Threads lança MTAGR, rival chinês do DLSS com upscaling por IA e geração de quadros O cen&aacute;rio de games depende muito da gera&ccedil;&atilde;o de quadros e do upscaling para rodar os jogos mais…",
         "imagem": "https://tl.ctcdn.com.br/GlYFNyWv_ZeymIVaSxaJhIKg2BM=/1200x675/smart/filters:format(webp):quality(85)/3a91bb3d-d9af-49bf-be58-316259eb57b5.jpg",
         "idioma": "pt"
-      },
-      {
-        "titulo": "Hackers invadem Google no Natal e roubam código de modelos do Gemini",
-        "link": "https://canaltech.com.br/inteligencia-artificial/hackers-invadem-google-no-natal-e-roubam-codigo-de-modelos-do-gemini/",
-        "fonte": "Canaltech",
-        "publicado_em": "2026-12-30T12:26:00.000Z",
-        "resumo": "Hackers invadem Google no Natal e roubam código de modelos do Gemini O Google confirmou nesta ter&ccedil;a-feira (29) que sofreu um ataque hacker durante o Natal que resultou no roubo de c&oacute;digos de dois…",
-        "imagem": "https://tl.ctcdn.com.br/DZHsZtYhJh25bI6TF3kHHFGYZwE=/1200x675/smart/filters:format(webp):quality(85)/7959b5fa-bef0-473c-a9b3-6662703746f4.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "O mercado de smartphones da China deve \"continuar a declinar\" após corte de subsídio de US$75",
-        "link": "https://www.scmp.com/tech/big-tech/article/3379825/chinas-smartphone-market-set-continue-declining-us75-subsidy-cut",
-        "fonte": "South China Morning Post · Tech",
-        "publicado_em": "2026-12-30T11:30:08.000Z",
-        "resumo": "O já problemático mercado de smartphones da China está se preparando para nova pressão, enquanto Pequim anuncia planos de excluir telefones e outros dispositivos de consumo de seu programa nacional de troca a partir de 1º de janeiro…",
-        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/3e29822e-6275-4165-8664-a7298d6e157d_0f044bef.jpg?itok=lblw8gdo&v=1798623438",
-        "idioma": "pt",
-        "titulo_original": "China’s smartphone market set to ‘continue declining’ as US$75 subsidy cut",
-        "traduzido": true,
-        "resumo_original": "China’s already struggling smartphone market is bracing for fresh pressure, as Beijing announces plans to drop handsets and other consumer gadgets from its national trade-in programme starting from January 1.…"
-      },
-      {
-        "titulo": "Estratégia nacional orienta a implantação da criptografia pós-quântica",
-        "link": "https://mittechreview.com.br/estrategia-nacional-criptografia-pos-quantica/",
-        "fonte": "MIT Technology Review Brasil",
-        "publicado_em": "2026-12-30T10:00:55.000Z",
-        "resumo": "Tecnologia é voltada à proteção de sistemas e informações diante dos avanços da computação",
-        "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
-        "idioma": "pt"
       }
     ],
     "ciencia": [
+      {
+        "titulo": "Os dois maiores planos da NASA para 2027",
+        "link": "https://super.abril.com.br/ciencia/os-dois-maiores-planos-da-nasa-para-2027/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-30T19:00:01.000Z",
+        "resumo": "A agência pretende reviver a cápsula que deixou astronautas presos na Estação Espacial Internacional e fazer um voo preparatório para o retorno do humano à Lua",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_missoes-nasa-2027_site.jpg",
+        "idioma": "pt"
+      },
       {
         "titulo": "Como as estações de metrô não alagam quando chove forte?",
         "link": "https://super.abril.com.br/coluna/oraculo/como-as-estacoes-de-metro-nao-alagam-quando-chove-forte/",
@@ -337,15 +343,6 @@
         "publicado_em": "2026-12-30T14:00:28.000Z",
         "resumo": "Na China não há abecedário, então eles tinham que organizar as palavras de alguma outra forma.",
         "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Oraculo_Enciclopedia_chinesa_Yongle.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Há 128 anos, os EUA apoiaram a independência de Cuba",
-        "link": "https://super.abril.com.br/historia/ha-128-anos-os-eua-apoiaram-a-independencia-de-cuba/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-29T22:00:43.000Z",
-        "resumo": "Os Estados Unidos passaram a apoiar Cuba na luta contra os espanhóis em 1898, depois de uma explosão no mesmo porto que Donald Trump atacou.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_eua-apoiou-cuba_site.jpg",
         "idioma": "pt"
       },
       {
@@ -423,7 +420,7 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Como apenas 20 minutos de meditação podem ajudar a cometer menos erros",
+        "titulo": "Como apenas 20 minutos de meditação podem ajudar você a cometer menos erros",
         "link": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-28T17:07:57.000Z",
@@ -497,7 +494,25 @@
     ],
     "saude": [
       {
-        "titulo": "O segredo do poder protetor do exercício no cérebro pode estar escondido em seu sangue",
+        "titulo": "Intensidade do exercício influencia na recuperação do corpo em dias de calor",
+        "link": "https://super.abril.com.br/saude/intensidade-do-exercicio-influencia-na-recuperacao-do-corpo-em-dias-de-calor/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-30T18:00:21.000Z",
+        "resumo": "Diante das ondas de calor previstas para o verão, especialistas recomendam planejar as atividades já considerando a necessidade de resfriamento do corpo",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2025/12/2912-calor-layout_site.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Novo remédio para insônia promete menor potencial de dependência do que o zolpidem",
+        "link": "https://drauziovarella.uol.com.br/medicamentos/novo-remedio-para-insonia-promete-menor-potencial-de-dependencia-do-que-o-zolpidem/",
+        "fonte": "Drauzio Varella",
+        "publicado_em": "2026-12-30T18:00:00.000Z",
+        "resumo": "O lemborexant é o novo medicamento para insônia comercializado no Brasil. Conheça os efeitos e riscos. The post Novo remédio para insônia promete menor potencial de dependência do que o zolpidem first appeared…",
+        "imagem": null,
+        "idioma": "pt"
+      },
+      {
+        "titulo": "O segredo do poder protetor do exercício para o cérebro pode estar escondido no seu sangue",
         "link": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-30T16:10:10.000Z",
@@ -551,24 +566,6 @@
         "publicado_em": "2026-12-28T14:45:16.000Z",
         "resumo": "Embora o Alzheimer geralmente seja diagnosticado clinicamente em pessoas com mais de 60 anos, o início dessa doença neurodegenerativa ocorre muito antes",
         "imagem": "https://images.theconversation.com/files/779922/original/file-20261215-62-hhgvep.jpg?ixlib=rb-4.1.1&rect=0%2C0%2C5293%2C3528&q=45&auto=format&w=1050&h=700&fit=crop",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "O que são os vírus gigantes e como eles desafiam a biologia tradicional",
-        "link": "https://super.abril.com.br/ciencia/o-que-sao-os-virus-gigantes-e-como-eles-desafiam-a-biologia-tradicional/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-27T23:00:20.000Z",
-        "resumo": "Descobertas de genomas com milhares de genes e partículas visíveis reorganizaram os conceitos sobre o que define a vida.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/04/SI_486_Virus_gigantes.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Insolação pode ser grave. Veja como tratá-la e evitá-la",
-        "link": "https://drauziovarella.uol.com.br/clinica-geral/insolacao-pode-ser-grave-veja-como-trata-la-e-evita-la/",
-        "fonte": "Drauzio Varella",
-        "publicado_em": "2026-12-24T18:00:34.000Z",
-        "resumo": "A insolação pode levar a sintomas como dor de cabeça, tontura, desidratação e até morte. Saiba como evitá-la. The post Insolação pode ser grave. Veja como tratá-la e evitá-la first appeared on Portal Drauzio…",
-        "imagem": null,
         "idioma": "pt"
       },
       {
@@ -662,7 +659,7 @@
   "fontes_ok": {
     "atualidades": 12,
     "podcasts": 12,
-    "super": 41,
+    "super": 40,
     "super_cultura": 1,
     "fapesp": 23,
     "usp": 6,
@@ -671,10 +668,10 @@
     "sciencedaily": 60,
     "mit": 10,
     "scmp_tech": 30,
-    "canaltech": 15,
+    "canaltech": 11,
     "tecnoblog": 23,
-    "olhardigital": 5,
+    "olhardigital": 6,
     "agenciabrasil_cultura": 9,
-    "traducao": "13/13"
+    "traducao": "11/11"
   }
 }
