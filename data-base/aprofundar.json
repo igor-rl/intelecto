@@ -1,6 +1,6 @@
 {
   "edicao": "2026-12-31",
-  "gerado_em": "2026-12-31T13:25:18.433Z",
+  "gerado_em": "2026-12-31T17:25:17.110Z",
   "grupos": {
     "entender": [
       {
@@ -116,22 +116,22 @@
         "posicao": 2
       },
       {
-        "titulo": "O Assunto",
-        "link": "https://podcasts.apple.com/br/podcast/o-assunto/id1477406521?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "G1 · Notícias",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/1a/07/7b/1a077b7a-9897-08fd-0b34-ca126757736b/mza_659742744913709222.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 3
-      },
-      {
         "titulo": "Projeto Humanos",
         "link": "https://podcasts.apple.com/br/podcast/projeto-humanos/id1023477643?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
         "resumo": "Ivan Mizanzuk · Sociedade e cultura",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c3/79/5f/c3795fb0-b58c-7cf8-f038-4716650c604f/mza_11387436950990453858.jpg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 3
+      },
+      {
+        "titulo": "O Assunto",
+        "link": "https://podcasts.apple.com/br/podcast/o-assunto/id1477406521?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "G1 · Notícias",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/1a/07/7b/1a077b7a-9897-08fd-0b34-ca126757736b/mza_659742744913709222.jpg/300x300bb.png",
         "idioma": "pt",
         "posicao": 4
       },
@@ -146,16 +146,6 @@
         "posicao": 5
       },
       {
-        "titulo": "Modus Operandi",
-        "link": "https://podcasts.apple.com/br/podcast/modus-operandi/id1492958937?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "Modus Operandi · Crimes verídicos",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/d8/0c/06d80c01-9805-92be-3014-15110a5fa23f/mza_15419489522249389235.jpeg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 6
-      },
-      {
         "titulo": "Café Com Deus Pai | Podcast oficial",
         "link": "https://podcasts.apple.com/br/podcast/caf%C3%A9-com-deus-pai-podcast-oficial/id1715521195?uo=2",
         "fonte": "Apple Podcasts · Brasil",
@@ -163,27 +153,29 @@
         "resumo": "Junior Rostirola · Religião e espiritualidade",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c8/6f/65/c86f6539-6362-4581-b44c-49afe8ed9263/mza_10814374570282812992.jpeg/300x300bb.png",
         "idioma": "pt",
+        "posicao": 6
+      },
+      {
+        "titulo": "Modus Operandi",
+        "link": "https://podcasts.apple.com/br/podcast/modus-operandi/id1492958937?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "Modus Operandi · Crimes verídicos",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/d8/0c/06d80c01-9805-92be-3014-15110a5fa23f/mza_15419489522249389235.jpeg/300x300bb.png",
+        "idioma": "pt",
         "posicao": 7
       },
       {
-        "titulo": "Petit Journal",
-        "link": "https://podcasts.apple.com/br/podcast/petit-journal/id1193387182?uo=2",
+        "titulo": "a notícia",
+        "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
-        "resumo": "Petit Journal · Notícias",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/92/0a/bc/920abc52-a830-7d40-4c97-ca20496b13be/mza_15900765804048820826.jpg/300x300bb.png",
+        "resumo": "tns · Notícias diárias",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 8
-      },
-      {
-        "titulo": "Quinta Misteriosa",
-        "link": "https://podcasts.apple.com/br/podcast/quinta-misteriosa/id1518653164?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "Jaqueline Guerreiro · Crimes verídicos",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/bb/2d/d0/bb2dd0ea-e36a-05f3-3647-6295da021556/mza_8918538417999068147.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 9
+        "posicao": 8,
+        "titulo_original": "the news",
+        "traduzido": true
       },
       {
         "titulo": "Foro de Teresina",
@@ -193,26 +185,81 @@
         "resumo": "piauí · Política",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/39/e5/bd/39e5bd2c-3c6f-452f-ff95-7f75abc2a804/mza_4513085051670041992.jpeg/300x300bb.png",
         "idioma": "pt",
+        "posicao": 9
+      },
+      {
+        "titulo": "Jota Jota Podcast | Joel Jota",
+        "link": "https://podcasts.apple.com/br/podcast/jota-jota-podcast-joel-jota/id1482769780?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "ATrinca Mídia · Negócios",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6d/f8/5d/6df85d76-fd8c-7357-4c45-9c8c8c34f04f/mza_6148786104275616349.jpg/300x300bb.png",
+        "idioma": "pt",
         "posicao": 10
       }
     ],
     "tecnologia": [
       {
-        "titulo": "Como povos antigos tentavam se proteger do El Niño",
-        "link": "https://olhardigital.com.br/2026/12/31/ciencia-e-espaco/como-povos-antigos-tentavam-se-proteger-do-el-nino/",
+        "titulo": "Mega da virada: até que horas posso apostar?",
+        "link": "https://olhardigital.com.br/2026/12/31/internet-e-redes-sociais/mega-da-virada-ate-que-horas-posso-apostar/",
         "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-31T12:30:00.000Z",
-        "resumo": "No Peru, povos antigos construíram estruturas com o objetivo de tentar reduzir os impactos do El Nino",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/ancient-peruvians-may-1-1024x535.jpg",
+        "publicado_em": "2026-12-31T16:00:00.000Z",
+        "resumo": "Para este ano, a Caixa estima que o prêmio da Mega-Sena da Virada alcançará o maior valor da história",
+        "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713875&o=node",
         "idioma": "pt"
       },
       {
-        "titulo": "Grécia proíbe acesso de menores de 15 anos às redes sociais a partir de 1º de janeiro",
-        "link": "https://olhardigital.com.br/2026/12/31/internet-e-redes-sociais/grecia-proibe-acesso-de-menores-de-15-anos-as-redes-sociais-a-partir-de-1o-de-janeiro/",
+        "titulo": "Noventiq lança SOC no Brasil com tecnologia Microsoft e monitoramento de ameaças 24 horas por dia",
+        "link": "https://tecnoblog.net/publieditoriais/noventiq-lanca-soc-no-brasil-com-tecnologia-microsoft-e-monitoramento-de-ameacas-24-horas-por-dia/",
+        "fonte": "Tecnoblog",
+        "publicado_em": "2026-12-31T15:31:54.000Z",
+        "resumo": "Novo centro de operações utiliza o Microsoft Sentinel para monitorar ambientes corporativos e ajudar empresas a identificar e responder a ameaças digitais. Noventiq lança SOC no Brasil com tecnologia Microsoft…",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/noventiq-1060x596.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Custo-benefício: JBL Quantum 100M2 custa menos de R$ 155 na Amazon",
+        "link": "https://tecnoblog.net/achados/custo-beneficio-jbl-quantum-100m2-custa-menos-de-r-155-na-amazon/",
+        "fonte": "Tecnoblog",
+        "publicado_em": "2026-12-31T15:06:12.000Z",
+        "resumo": "Quantum 100M2 tem drivers de 40 mm, compatibilidade com PC e consoles e som imersivo; headset da JBL sai 33% mais barato que o preço original em oferta no Pix Custo-benefício: JBL Quantum 100M2 custa menos de…",
+        "imagem": "https://tecnoblog.net/wp-content/themes/tb/blocks/toc-oferta/img/amz.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Operadoras terão de enviar alerta de pessoas desaparecidas",
+        "link": "https://tecnoblog.net/noticias/operadoras-terao-de-enviar-alerta-de-pessoas-desaparecidas/",
+        "fonte": "Tecnoblog",
+        "publicado_em": "2026-12-31T14:42:40.000Z",
+        "resumo": "Lei do Alerta Pri prevê aviso gratuito a quem estiver na região do desaparecimento de crianças, adolescentes, idosos e pessoas com deficiência. Governo ainda precisa definir quem vai coordenar os disparos.…",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2024/05/capa-alerta-defesa-civil_tb-1060x596.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Ciclone extratropical causa mortes e destruição no RS na véspera do Réveillon",
+        "link": "https://olhardigital.com.br/2026/12/31/ciencia-e-espaco/ciclone-extratropical-causa-mortes-e-destruicao-no-rs-na-vespera-do-reveillon/",
         "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-31T12:15:34.000Z",
-        "resumo": "País será o primeiro da União Europeia a adotar uma restrição nacional e responsabilizar plataformas digitais pela verificação da idade dos usuários. Medida busca proteger crianças, mas especialistas alertam…",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/Grcia-vai-proibir-acesso-s-redes-sociais-por-menores-de-15-anos-1-1024x576.jpg",
+        "publicado_em": "2026-12-31T14:24:44.000Z",
+        "resumo": "O mau tempo deixou mais de 1,2 milhão de pessoas sem luz e provocou o cancelamento da festa de Réveillon em Porto Alegre",
+        "imagem": null,
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Bancos da Europa e Ásia reforçam segurança digital após onda de ataques cibernéticos",
+        "link": "https://olhardigital.com.br/2026/12/31/inteligencia-artificial/bancos-buscam-seguranca-digital/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-31T14:24:25.000Z",
+        "resumo": "Uso de inteligência artificial por hackers, em ataques recentes, aumenta preocupação de governos e autoridades reguladoras",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/Bancos-da-Europa-e-sia-reforam-segurana-digital-2-1024x576.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "7 motivos para usar o agente de IA Muse",
+        "link": "https://canaltech.com.br/inteligencia-artificial/motivos-para-usar-muse/",
+        "fonte": "Canaltech",
+        "publicado_em": "2026-12-31T14:00:05.000Z",
+        "resumo": "7 motivos para usar o agente de IA Muse Imagine ter um assistente que responde &agrave;s suas perguntas, organiza sua agenda, resolve tarefas pela internet, cuida dos e-mails e at&eacute; cria pequenos…",
+        "imagem": "https://tl.ctcdn.com.br/HqxsNTOCEZSYTZbkQJhd3NiB6RQ=/1200x675/smart/filters:format(webp):quality(85)/1a06d835-5d0d-4637-a37d-4bd1cf76a68c.png",
         "idioma": "pt"
       },
       {
@@ -220,7 +267,7 @@
         "link": "https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-31T11:30:09.000Z",
-        "resumo": "O regulador de tecnologia e indústria da China já alertou que hackers estão usando ferramentas de inteligência artificial para drenar contas corporativas por meio de links diretos de pagamento bancário, marcando o segundo alerta urgente de Pequim sobre…",
+        "resumo": "O regulador de tecnologia e indústria da China alertou que hackers estão usando ferramentas de inteligência artificial para drenar contas corporativas por meio de links diretos de pagamento bancário, marcando o segundo alerta urgente de Pequim sobre…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/1d7cf0e6-259b-465e-9db9-ec7b5b305b31_9990327f.jpg?itok=maaTZiBp&v=1798713962",
         "idioma": "pt",
         "titulo_original": "China issues second urgent alert in 3 days over AI hackers draining corporate accounts",
@@ -228,11 +275,11 @@
         "resumo_original": "China’s technology and industry regulator has warned that hackers are using artificial intelligence tools to drain corporate accounts through direct bank-payment links, marking Beijing’s second urgent alert on…"
       },
       {
-        "titulo": "Ações da China continental e Hong Kong encerram ano doloroso após esperanças de estímulo evaporarem. O que vem a seguir?",
+        "titulo": "Ações da China continental e Hong Kong encerram ano doloroso após expectativas de estímulo diminuírem. O que vem a seguir?",
         "link": "https://www.scmp.com/business/china-business/article/3379834/mainland-china-hong-kong-stocks-end-bruising-year-after-stimulus-hopes-fade-whats-next",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-31T09:00:11.000Z",
-        "resumo": "As ações chinesas continentais e de Hong Kong enfrentaram um 2026 frustrante enquanto Pequim se abstenha de introduzir medidas de estímulo em larga escala e a liquidez global mais apertada desencadeou saídas de capital. O Índice CSI 300,…",
+        "resumo": "As ações da China continental e Hong Kong enfrentaram um 2026 frustrante enquanto Pequim se abstenha de introduzir medidas de estímulo em larga escala e a liquidez global mais apertada desencadeou saídas de capital. O Índice CSI 300,…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/0a1f52ab-2d35-4936-9d66-c2fadbdcd03a_d3d84eab.jpg?itok=5ZU5hDpM&v=1798624908",
         "idioma": "pt",
         "titulo_original": "Mainland China, Hong Kong stocks end bruising year after stimulus hopes fade. What’s next?",
@@ -244,30 +291,12 @@
         "link": "https://www.scmp.com/tech/tech-war/article/3379910/good-news-coming-china-teases-chip-gains-zai-amid-tightening-us-curbs",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-31T07:00:11.000Z",
-        "resumo": "O aperto das sanções de exportação dos EUA não garantirá vitória sobre a China na corrida pela inteligência artificial, já que os esforços de substituição doméstica continuam progredindo, com mais avanços esperados em breve,…",
+        "resumo": "O aperto das sanções de exportação dos EUA não garantirá vitória sobre a China na corrida pela inteligência artificial, pois os esforços de substituição doméstica continuam a avançar, com mais avanços esperados em breve,…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/1373441f-9e6e-4081-86a2-6a36f088ab24_bf9c246a.jpg?itok=CmKff5L9&v=1798697197",
         "idioma": "pt",
         "titulo_original": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
         "traduzido": true,
         "resumo_original": "Tightening US export controls will not guarantee victory over China in the artificial intelligence race, as domestic substitution efforts continue to make progress, with further breakthroughs expected soon,…"
-      },
-      {
-        "titulo": "Grok teria sido treinado indevidamente com IA da Anthropic",
-        "link": "https://tecnoblog.net/noticias/grok-teria-sido-treinado-indevidamente-com-ia-da-anthropic/",
-        "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-31T05:58:59.000Z",
-        "resumo": "Empresa de Elon Musk teria contornado bloqueios da Anthropic por mais de um ano. Grok teria sido treinado indevidamente com IA da Anthropic",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2025/02/Capa-Grok-Musk-1060x596.png",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Lei do Streaming é sancionada com novo tributo e cota de 10% para obras nacionais",
-        "link": "https://tecnoblog.net/noticias/lei-do-streaming-e-sancionada-com-novo-tributo-e-cota-de-10-para-obras-nacionais/",
-        "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-31T05:54:38.000Z",
-        "resumo": "Nova legislação começa a valer em dezembro de 2027. Lei do Streaming é sancionada com novo tributo e cota de 10% para obras nacionais",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/apps-streaming-1060x596.jpg",
-        "idioma": "pt"
       },
       {
         "titulo": "Google confirma ataque hacker e roubo de códigos de dois modelos de IA. O que isso significa?",
@@ -286,36 +315,27 @@
         "resumo": "O que acontece quando você entra numa fila virtual para comprar ingresso? Comprar ingresso para shows e grandes eventos concorridos no Brasil pode exigir muita paci&ecirc;ncia — e um pouco de sorte. Vendas com…",
         "imagem": "https://tl.ctcdn.com.br/w7PR8mgVDwPPrfVbFQEyUOydPww=/1200x675/smart/filters:format(webp):quality(85)/5d4fcc62-bf38-4329-b4cc-e6e62eff6aa3.png",
         "idioma": "pt"
-      },
-      {
-        "titulo": "Introdução",
-        "link": "https://mittechreview.com.br/introducao-what-why-next-2027/",
-        "fonte": "MIT Technology Review Brasil",
-        "publicado_em": "2026-12-30T19:05:55.000Z",
-        "resumo": "Download E-mail Enviar O que acontece depois da resposta Uma pessoa confere na tela uma compra feita pelo seu agente de IA. Um paciente consulta seu gêmeo digital para saber os próximos passos de um…",
-        "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "A economia da autonomia",
-        "link": "https://mittechreview.com.br/a-economia-da-autonomia/",
-        "fonte": "MIT Technology Review Brasil",
-        "publicado_em": "2026-12-30T19:05:44.000Z",
-        "resumo": "Download E-mail Enviar WHAT No serviço de pagamentos agênticos da Iniciador, um assistente prepara um Pix. O usuário vê o valor e o nome de quem vai receber, confirma por biometria e o banco processa a…",
-        "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "A empresa reinventada pela IA",
-        "link": "https://mittechreview.com.br/a-empresa-reinventada-pela-ia/",
-        "fonte": "MIT Technology Review Brasil",
-        "publicado_em": "2026-12-30T19:05:32.000Z",
-        "resumo": "Download E-mail Enviar WHAT Em um atendimento, redigir uma resposta costuma ser mais fácil do que descobrir qual resposta a empresa tem condições de cumprir. Um assistente que consulta contratos, identifica…",
-        "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
-        "idioma": "pt"
       }
     ],
     "ciencia": [
+      {
+        "titulo": "Qual é o primeiro lugar a comemorar o Ano-Novo?",
+        "link": "https://super.abril.com.br/mundo-estranho/qual-e-o-primeiro-lugar-a-comemorar-o-ano-novo/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-31T17:00:38.000Z",
+        "resumo": "Adeus, ano velho...",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2020/12/d-1.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Duas árvores clonadas teriam galhos idênticos?",
+        "link": "https://super.abril.com.br/coluna/oraculo/duas-arvores-clonadas-teriam-galhos-identicos/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-31T15:01:41.000Z",
+        "resumo": "Irmãos gêmeos têm a mesma digital?",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Oraculo_Arvore_clonada.jpg",
+        "idioma": "pt"
+      },
       {
         "titulo": "Champanhe: conheça a história da bebida que pisca",
         "link": "https://super.abril.com.br/historia/champanhe-conheca-a-historia-da-bebida-que-pisca/",
@@ -332,24 +352,6 @@
         "publicado_em": "2026-12-31T12:02:41.000Z",
         "resumo": "Carro voador, super El Niño, sinais precoces do Alzheimer e a matemática diante da IA estão entre os destaques do ano",
         "imagem": null,
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Artrópodes gigantes do Carbonífero teriam surgido por falta de predadores, não por excesso de oxigênio",
-        "link": "https://super.abril.com.br/ciencia/artropodes-gigantes-do-carbonifero-teriam-surgido-por-falta-de-predadores-nao-por-excesso-de-oxigenio/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-31T10:00:55.000Z",
-        "resumo": "Estudo da UFSCar contesta a hipótese mais aceita até então para o gigantismo de invertebrados que viviam entre 360 e 300 milhões de anos atrás.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/Arthropleura_Reconstruction.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Os dois maiores planos da NASA para 2027",
-        "link": "https://super.abril.com.br/ciencia/os-dois-maiores-planos-da-nasa-para-2027/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-30T19:00:01.000Z",
-        "resumo": "A agência pretende reviver a cápsula que deixou astronautas presos na Estação Espacial Internacional e fazer um voo preparatório para o retorno do humano à Lua",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_missoes-nasa-2027_site.jpg",
         "idioma": "pt"
       },
       {
@@ -452,7 +454,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-24T05:33:48.000Z",
-        "resumo": "Pesquisadores descobriram que bactérias intestinais envelhecidas podem perturbar uma via de comunicação crítica entre intestino e cérebro, impulsionando a queda da memória em camundongos. Restaurar essa conexão reverteu notavelmente a memória…",
+        "resumo": "Pesquisadores descobriram que bactérias intestinais envelhecidas podem interromper uma via de comunicação crítica entre intestino e cérebro, impulsionando a queda da memória em camundongos. Restaurar essa conexão reverteu notavelmente a memória…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
@@ -519,7 +521,7 @@
         "idioma": "pt"
       },
       {
-        "titulo": "O segredo do poder protetor do exercício no cérebro pode estar escondido no seu sangue",
+        "titulo": "O segredo do poder protetor do exercício no cérebro pode estar escondido em seu sangue",
         "link": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-30T16:10:10.000Z",
@@ -576,11 +578,11 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Consumir menos açúcar cedo na vida pode proteger sua saúde mental por décadas",
+        "titulo": "Comer menos açúcar cedo na vida pode proteger sua saúde mental por décadas",
         "link": "https://www.sciencedaily.com/releases/2026/12/261218221256.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-22T18:58:35.000Z",
-        "resumo": "Um experimento histórico envolvendo racionamento de açúcar britânico sugere que limitar o açúcar durante a gravidez e a primeira infância pode oferecer proteção duradoura contra ansiedade e depressão. Pessoas expostas ao açúcar…",
+        "resumo": "Um experimento histórico envolvendo a racionamento de açúcar britânico sugere que limitar o açúcar durante a gravidez e a primeira infância pode oferecer proteção duradoura contra ansiedade e depressão. Pessoas expostas ao açúcar…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "Eating less sugar early in life may protect your mental health for decades",
@@ -666,7 +668,7 @@
   "fontes_ok": {
     "atualidades": 12,
     "podcasts": 12,
-    "super": 42,
+    "super": 43,
     "super_cultura": 1,
     "fapesp": 24,
     "usp": 6,
@@ -674,11 +676,11 @@
     "drauzio": 30,
     "sciencedaily": 60,
     "mit": 10,
-    "scmp_tech": 30,
+    "scmp_tech": 29,
     "canaltech": 9,
-    "tecnoblog": 22,
-    "olhardigital": 2,
+    "tecnoblog": 23,
+    "olhardigital": 3,
     "agenciabrasil_cultura": 9,
-    "traducao": "16/16"
+    "traducao": "17/17"
   }
 }
