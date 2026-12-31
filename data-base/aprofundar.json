@@ -1,6 +1,6 @@
 {
   "edicao": "2026-12-31",
-  "gerado_em": "2026-12-31T09:25:18.988Z",
+  "gerado_em": "2026-12-31T13:25:18.433Z",
   "grupos": {
     "entender": [
       {
@@ -126,22 +126,22 @@
         "posicao": 3
       },
       {
-        "titulo": "Inteligência Ltda.",
-        "link": "https://podcasts.apple.com/br/podcast/intelig%C3%AAncia-ltda/id1566207871?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "Rogério Vilela · Entrevistas cômicas",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/41/8e/e8/418ee807-c149-96f6-bf81-c379538c1571/mza_9306777545034514338.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 4
-      },
-      {
         "titulo": "Projeto Humanos",
         "link": "https://podcasts.apple.com/br/podcast/projeto-humanos/id1023477643?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
         "resumo": "Ivan Mizanzuk · Sociedade e cultura",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c3/79/5f/c3795fb0-b58c-7cf8-f038-4716650c604f/mza_11387436950990453858.jpg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 4
+      },
+      {
+        "titulo": "Inteligência Ltda.",
+        "link": "https://podcasts.apple.com/br/podcast/intelig%C3%AAncia-ltda/id1566207871?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "Rogério Vilela · Entrevistas cômicas",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/41/8e/e8/418ee807-c149-96f6-bf81-c379538c1571/mza_9306777545034514338.jpg/300x300bb.png",
         "idioma": "pt",
         "posicao": 5
       },
@@ -176,6 +176,16 @@
         "posicao": 8
       },
       {
+        "titulo": "Quinta Misteriosa",
+        "link": "https://podcasts.apple.com/br/podcast/quinta-misteriosa/id1518653164?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "Jaqueline Guerreiro · Crimes verídicos",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/bb/2d/d0/bb2dd0ea-e36a-05f3-3647-6295da021556/mza_8918538417999068147.jpg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 9
+      },
+      {
         "titulo": "Foro de Teresina",
         "link": "https://podcasts.apple.com/br/podcast/foro-de-teresina/id1384660882?uo=2",
         "fonte": "Apple Podcasts · Brasil",
@@ -183,28 +193,46 @@
         "resumo": "piauí · Política",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/39/e5/bd/39e5bd2c-3c6f-452f-ff95-7f75abc2a804/mza_4513085051670041992.jpeg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 9
-      },
-      {
-        "titulo": "a notícia",
-        "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "tns · Notícias diárias",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 10,
-        "titulo_original": "the news",
-        "traduzido": true
+        "posicao": 10
       }
     ],
     "tecnologia": [
       {
-        "titulo": "Ações da China continental e de Hong Kong encerram ano doloroso após expectativas de estímulo diminuírem. O que vem a seguir?",
+        "titulo": "Como povos antigos tentavam se proteger do El Niño",
+        "link": "https://olhardigital.com.br/2026/12/31/ciencia-e-espaco/como-povos-antigos-tentavam-se-proteger-do-el-nino/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-31T12:30:00.000Z",
+        "resumo": "No Peru, povos antigos construíram estruturas com o objetivo de tentar reduzir os impactos do El Nino",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/ancient-peruvians-may-1-1024x535.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Grécia proíbe acesso de menores de 15 anos às redes sociais a partir de 1º de janeiro",
+        "link": "https://olhardigital.com.br/2026/12/31/internet-e-redes-sociais/grecia-proibe-acesso-de-menores-de-15-anos-as-redes-sociais-a-partir-de-1o-de-janeiro/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2026-12-31T12:15:34.000Z",
+        "resumo": "País será o primeiro da União Europeia a adotar uma restrição nacional e responsabilizar plataformas digitais pela verificação da idade dos usuários. Medida busca proteger crianças, mas especialistas alertam…",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/Grcia-vai-proibir-acesso-s-redes-sociais-por-menores-de-15-anos-1-1024x576.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "China emite segundo alerta urgente em 3 dias sobre hackers de IA drenando contas corporativas",
+        "link": "https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts",
+        "fonte": "South China Morning Post · Tech",
+        "publicado_em": "2026-12-31T11:30:09.000Z",
+        "resumo": "O regulador de tecnologia e indústria da China já alertou que hackers estão usando ferramentas de inteligência artificial para drenar contas corporativas por meio de links diretos de pagamento bancário, marcando o segundo alerta urgente de Pequim sobre…",
+        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/1d7cf0e6-259b-465e-9db9-ec7b5b305b31_9990327f.jpg?itok=maaTZiBp&v=1798713962",
+        "idioma": "pt",
+        "titulo_original": "China issues second urgent alert in 3 days over AI hackers draining corporate accounts",
+        "traduzido": true,
+        "resumo_original": "China’s technology and industry regulator has warned that hackers are using artificial intelligence tools to drain corporate accounts through direct bank-payment links, marking Beijing’s second urgent alert on…"
+      },
+      {
+        "titulo": "Ações da China continental e Hong Kong encerram ano doloroso após esperanças de estímulo evaporarem. O que vem a seguir?",
         "link": "https://www.scmp.com/business/china-business/article/3379834/mainland-china-hong-kong-stocks-end-bruising-year-after-stimulus-hopes-fade-whats-next",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-31T09:00:11.000Z",
-        "resumo": "As ações da China continental e de Hong Kong enfrentaram um 2026 frustrante enquanto Pequim se abstenha de introduzir medidas de estímulo em grande escala e a liquidez global mais apertada desencadeou saídas de capital. O Índice CSI 300, …",
+        "resumo": "As ações chinesas continentais e de Hong Kong enfrentaram um 2026 frustrante enquanto Pequim se abstenha de introduzir medidas de estímulo em larga escala e a liquidez global mais apertada desencadeou saídas de capital. O Índice CSI 300,…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/0a1f52ab-2d35-4936-9d66-c2fadbdcd03a_d3d84eab.jpg?itok=5ZU5hDpM&v=1798624908",
         "idioma": "pt",
         "titulo_original": "Mainland China, Hong Kong stocks end bruising year after stimulus hopes fade. What’s next?",
@@ -212,29 +240,11 @@
         "resumo_original": "Mainland Chinese and Hong Kong stocks endured a frustrating 2026 as Beijing held back from introducing large-scale stimulus measures and tighter global liquidity triggered capital outflows. The CSI 300 Index,…"
       },
       {
-        "titulo": "Relembre os maiores espetáculos astronômicos de 2026",
-        "link": "https://olhardigital.com.br/2026/12/31/ciencia-e-espaco/relembre-os-maiores-espetaculos-astronomicos-de-2026/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-31T08:00:00.000Z",
-        "resumo": "O céu nos encantou em 2026 com eclipses, auroras, bolas de fogo e encontros planetários. Confira os fenômenos que marcaram o ano",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/08/zurita-montagem-1024x576.png",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "O que mudou na sua internet em 2026 – e o que ainda vem por aí em 2027",
-        "link": "https://olhardigital.com.br/2026/12/31/internet-e-redes-sociais/o-que-mudou-na-sua-internet-em-2026-e-o-que-ainda-vem-por-ai-em-2027/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-31T07:03:00.000Z",
-        "resumo": "Contas de adolescentes ganharam travas e as big techs vão pagar um novo tributo; entenda o que já vale e o que ainda depende de decisão",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2025/12/Crianca-usando-celular-1024x576.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "‘Boa notícia’ em caminho: China anuncia ganhos de chip na Z.ai em meio a restrições dos EUA",
+        "titulo": "‘Boa notícia’ chegando: China anuncia ganhos de chip na Z.ai em meio a restrições dos EUA",
         "link": "https://www.scmp.com/tech/tech-war/article/3379910/good-news-coming-china-teases-chip-gains-zai-amid-tightening-us-curbs",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-31T07:00:11.000Z",
-        "resumo": "O aperto das exportações dos EUA não garantirá vitória sobre a China na corrida de inteligência artificial, pois os esforços de substituição doméstica continuam progredindo, com mais avanços esperados em breve, …",
+        "resumo": "O aperto das sanções de exportação dos EUA não garantirá vitória sobre a China na corrida pela inteligência artificial, já que os esforços de substituição doméstica continuam progredindo, com mais avanços esperados em breve,…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/1373441f-9e6e-4081-86a2-6a36f088ab24_bf9c246a.jpg?itok=CmKff5L9&v=1798697197",
         "idioma": "pt",
         "titulo_original": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
@@ -256,28 +266,7 @@
         "fonte": "Tecnoblog",
         "publicado_em": "2026-12-31T05:54:38.000Z",
         "resumo": "Nova legislação começa a valer em dezembro de 2027. Lei do Streaming é sancionada com novo tributo e cota de 10% para obras nacionais",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2022/01/especial_series-22_capa-1-1060x596.png",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "A demanda aumenta, mas gargalos persistem. Até onde pode chegar a cadeia de suprimentos de chips da China em 2027?",
-        "link": "https://www.scmp.com/tech/big-tech/article/3379007/demand-surges-bottlenecks-persist-how-far-can-chinas-chip-supply-chain-go-2027",
-        "fonte": "South China Morning Post · Tech",
-        "publicado_em": "2026-12-31T02:00:18.000Z",
-        "resumo": "A busca da China por autossuficiência em semicondutores entra em fase decisiva em 2027, enquanto as restrições de exportação dos EUA forçam empresas locais a dependerem mais de chips domésticos. Enquanto a pressão de Pequim ajuda…",
-        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/19354ffb-c33a-46fe-a7ca-0c719f3cff4b_632826b1.jpg?itok=EN_Opcrc&v=1797933518",
-        "idioma": "pt",
-        "titulo_original": "Demand surges, but bottlenecks persist. How far can China’s chip supply chain go in 2027?",
-        "traduzido": true,
-        "resumo_original": "China’s semiconductor self-sufficiency drive is entering a pivotal phase in 2027, as tightening US export controls force local tech firms to rely more heavily on domestic chips. While Beijing’s push is helping…"
-      },
-      {
-        "titulo": "Justiça dos EUA libera lei que restringe recursos viciantes de redes sociais para menores",
-        "link": "https://olhardigital.com.br/2026/12/30/pro/justica-dos-eua-libera-lei-que-restringe-recursos-viciantes-de-redes-sociais-para-menores/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-31T01:27:13.000Z",
-        "resumo": "Juiz federal rejeitou pedido de Google, Meta e TikTok para suspender a legislação, que entra em vigor na sexta-feira (1)",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/crianca-redes-sociais-1024x681.jpg",
+        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2026/12/apps-streaming-1060x596.jpg",
         "idioma": "pt"
       },
       {
@@ -315,9 +304,45 @@
         "resumo": "Download E-mail Enviar WHAT No serviço de pagamentos agênticos da Iniciador, um assistente prepara um Pix. O usuário vê o valor e o nome de quem vai receber, confirma por biometria e o banco processa a…",
         "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
         "idioma": "pt"
+      },
+      {
+        "titulo": "A empresa reinventada pela IA",
+        "link": "https://mittechreview.com.br/a-empresa-reinventada-pela-ia/",
+        "fonte": "MIT Technology Review Brasil",
+        "publicado_em": "2026-12-30T19:05:32.000Z",
+        "resumo": "Download E-mail Enviar WHAT Em um atendimento, redigir uma resposta costuma ser mais fácil do que descobrir qual resposta a empresa tem condições de cumprir. Um assistente que consulta contratos, identifica…",
+        "imagem": "https://mittechreview.com.br/wp-content/uploads/2022/10/icon_pdf_01.jpg",
+        "idioma": "pt"
       }
     ],
     "ciencia": [
+      {
+        "titulo": "Champanhe: conheça a história da bebida que pisca",
+        "link": "https://super.abril.com.br/historia/champanhe-conheca-a-historia-da-bebida-que-pisca/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-31T13:00:56.000Z",
+        "resumo": "A origem acidental. As aventuras de Dom Pérignon e da Viúva Clicquot. Os segredos da produção. E um brinde ao vinho com gosto de estrelas.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2020/12/SI_422_Champanhe_Abre.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "As reportagens mais lidas de cada edição",
+        "link": "https://revistapesquisa.fapesp.br/as-reportagens-mais-lidas-de-cada-edicao/",
+        "fonte": "Pesquisa FAPESP",
+        "publicado_em": "2026-12-31T12:02:41.000Z",
+        "resumo": "Carro voador, super El Niño, sinais precoces do Alzheimer e a matemática diante da IA estão entre os destaques do ano",
+        "imagem": null,
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Artrópodes gigantes do Carbonífero teriam surgido por falta de predadores, não por excesso de oxigênio",
+        "link": "https://super.abril.com.br/ciencia/artropodes-gigantes-do-carbonifero-teriam-surgido-por-falta-de-predadores-nao-por-excesso-de-oxigenio/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-31T10:00:55.000Z",
+        "resumo": "Estudo da UFSCar contesta a hipótese mais aceita até então para o gigantismo de invertebrados que viviam entre 360 e 300 milhões de anos atrás.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/Arthropleura_Reconstruction.jpg",
+        "idioma": "pt"
+      },
       {
         "titulo": "Os dois maiores planos da NASA para 2027",
         "link": "https://super.abril.com.br/ciencia/os-dois-maiores-planos-da-nasa-para-2027/",
@@ -328,30 +353,12 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Como as estações de metrô não alagam quando chove forte?",
-        "link": "https://super.abril.com.br/coluna/oraculo/como-as-estacoes-de-metro-nao-alagam-quando-chove-forte/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-30T17:00:08.000Z",
-        "resumo": "Entenda a engenharia por trás das estações",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Oraculo_Estacao_de_Metro.jpg",
-        "idioma": "pt"
-      },
-      {
         "titulo": "As entrevistas de Pesquisa FAPESP",
         "link": "https://revistapesquisa.fapesp.br/as-entrevistas-de-pesquisa-fapesp/",
         "fonte": "Pesquisa FAPESP",
         "publicado_em": "2026-12-30T15:15:39.000Z",
         "resumo": "Amir Caldeira, Henrique Toma, Denise Duarte, Antoine Petit e outros: relembre as principais entrevistas com cientistas publicadas em 2026",
         "imagem": null,
-        "idioma": "pt"
-      },
-      {
-        "titulo": "É verdade que os chineses dividiam enciclopédias por rima em vez da ordem alfabética?",
-        "link": "https://super.abril.com.br/coluna/oraculo/e-verdade-que-os-chineses-dividiam-enciclopedias-por-rima-em-vez-da-ordem-alfabetica/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-30T14:00:28.000Z",
-        "resumo": "Na China não há abecedário, então eles tinham que organizar as palavras de alguma outra forma.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Oraculo_Enciclopedia_chinesa_Yongle.jpg",
         "idioma": "pt"
       },
       {
@@ -398,18 +405,18 @@
         "resumo": "Publicado pela Editora Elefante, livro reúne pesquisas sobre a participação feminina na extrema direita e as relações entre conservadorismo, religião e hierarquias de gênero",
         "imagem": "https://jornal.usp.br/wp-content/uploads/2020/04/Brasilia_-Congresso-Nacional_-Fto-Jorge-Maruta.jpg",
         "idioma": "pt"
-      },
-      {
-        "titulo": "Ciência mundial cresce cinco vezes em 30 anos com Ásia no topo",
-        "link": "https://revistapesquisa.fapesp.br/ciencia-mundial-cresce-cinco-vezes-em-30-anos-com-asia-no-topo/",
-        "fonte": "Pesquisa FAPESP",
-        "publicado_em": "2026-12-18T14:13:20.000Z",
-        "resumo": "A produção científica mundial disparou e mudou de eixo, com a Ásia no topo",
-        "imagem": null,
-        "idioma": "pt"
       }
     ],
     "comportamento": [
+      {
+        "titulo": "Roupa branca e comer lentilha: qual a origem dessas tradições de Ano-Novo?",
+        "link": "https://super.abril.com.br/sociedade/roupa-branca-e-comer-lentilha-qual-a-origem-dessas-tradicoes-de-ano-novo/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2026-12-31T12:02:24.000Z",
+        "resumo": "Supostos costumes da Roma Antiga e uma estratégia para combater a intolerância religiosa estão por trás de alguns dos costumes do réveillon brasileiro.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_supersticao-ano-novo_site.jpg",
+        "idioma": "pt"
+      },
       {
         "titulo": "Por que as casas dos EUA têm porão, mas isso não é comum no Brasil?",
         "link": "https://super.abril.com.br/coluna/oraculo/por-que-as-casas-dos-eua-tem-porao-mas-isso-nao-e-comum-no-brasil/",
@@ -429,7 +436,7 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Como apenas 20 minutos de meditação podem ajudar a cometer menos erros",
+        "titulo": "Como apenas 20 minutos de meditação podem ajudar você a cometer menos erros",
         "link": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-28T17:07:57.000Z",
@@ -441,20 +448,11 @@
         "resumo_original": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially improve attention and reduce…"
       },
       {
-        "titulo": "Como funciona o programa de Renda Básica Universal adotado nas Ilhas Marshall",
-        "link": "https://super.abril.com.br/sociedade/como-funciona-o-programa-de-renda-basica-universal-adotado-nas-ilhas-marshall/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-27T21:02:48.000Z",
-        "resumo": "Pequeno arquipélago no Oceano Pacífico se tornou a primeira nação a pagar transferência incondicional de dinheiro a todos os seus moradores.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/09/SI_491_Renda_basica_universal_1.jpg",
-        "idioma": "pt"
-      },
-      {
         "titulo": "Cientistas da Stanford descobrem maneira surpreendente de reverter perda de memória através do intestino",
         "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-24T05:33:48.000Z",
-        "resumo": "Pesquisadores descobriram que bactérias intestinais envelhecidas podem interromper uma via de comunicação crítica entre intestino e cérebro, provocando declínio de memória em camundongos. Restaurar essa conexão reverteu notavelmente a memória…",
+        "resumo": "Pesquisadores descobriram que bactérias intestinais envelhecidas podem perturbar uma via de comunicação crítica entre intestino e cérebro, impulsionando a queda da memória em camundongos. Restaurar essa conexão reverteu notavelmente a memória…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
@@ -466,7 +464,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-22T15:37:12.000Z",
-        "resumo": "Compostos naturalmente encontrados em tunas melhoraram memória, reduziram inflamação cerebral e estimularam crescimento capilar juvenil em camundongos idosos. Os resultados sugerem que plasmalogênios poderiam potencialmente ajudar…",
+        "resumo": "Compostos naturalmente encontrados em tunas melhoraram a memória, reduziram inflamação cerebral e estimularam crescimento capilar juvenil em camundongos idosos. Os resultados sugerem que plasmalogênios podem potencialmente ajudar…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
@@ -521,7 +519,7 @@
         "idioma": "pt"
       },
       {
-        "titulo": "O segredo do poder protetor do exercício no cérebro pode estar escondido em seu sangue",
+        "titulo": "O segredo do poder protetor do exercício no cérebro pode estar escondido no seu sangue",
         "link": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-30T16:10:10.000Z",
@@ -668,19 +666,19 @@
   "fontes_ok": {
     "atualidades": 12,
     "podcasts": 12,
-    "super": 41,
+    "super": 42,
     "super_cultura": 1,
-    "fapesp": 23,
+    "fapesp": 24,
     "usp": 6,
     "conversation": 19,
     "drauzio": 30,
     "sciencedaily": 60,
     "mit": 10,
     "scmp_tech": 30,
-    "canaltech": 10,
-    "tecnoblog": 23,
-    "olhardigital": 9,
+    "canaltech": 9,
+    "tecnoblog": 22,
+    "olhardigital": 2,
     "agenciabrasil_cultura": 9,
-    "traducao": "17/17"
+    "traducao": "16/16"
   }
 }
