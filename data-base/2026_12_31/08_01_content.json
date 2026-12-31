@@ -1,0 +1,503 @@
+{
+  "nome": "Intelecto News",
+  "atualizado_em": "2026-12-31T08:01:00-03:00",
+  "edicao": "2026-12-31",
+  "itens_urgentes": {},
+  "capa": {
+    "categoria_nome": "Conflitos e negociações",
+    "titulo": "Nova trégua de Ano Novo na Ucrânia gera disputas sobre violações e troca de prisioneiros",
+    "subtitulo": "Enquanto a Rússia acusa Kiev de romper o cessar‑fogo, a imprensa ocidental destaca a mediação dos EUA e a continuidade das trocas de prisioneiros",
+    "resumo": "A principal pauta do dia gira em torno da trégua de Ano Novo anunciada entre Rússia e Ucrânia. Fontes russas, como RT e The Straits Times, ressaltam que Moscou acusa Kiev de violar o acordo, citando incidentes de ataque e destacando a troca de 700 prisioneiros como prova de boa‑fé. Em contraste, veículos ocidentais – The New York Times, The Moscow Times, Deutsche Welle e France 24 – enfatizam a mediação dos Estados Unidos, a conclusão de uma grande troca de prisioneiros e a existência de relatos de violações de ambos os lados, sem atribuir culpa exclusiva. O foco nas negociações de cessar‑fogo aparece também em The Hindu, que relata um cessar‑fogo de dois dias e a promessa de novas trocas, e em CGTN, que destaca a saudação de Ano Novo entre Xi e Putin como sinal de cooperação. \nAlém do conflito ucraniano, outras temáticas cruzam as coberturas: a tensão entre Irã e Estados Unidos aparece em múltiplas manchetes – NYT, The Guardian, DW, Infobae e SMH – com ênfase em alertas de guerra, sanções e retórica agressiva, enquanto a imprensa chinesa (SCMP, CGTN) foca em políticas internas como a lei anti‑espionagem. A imposição de tarifa de 15% sobre cobre refinado pelos EUA é reportada por The Guardian, The Straits Times, SCMP e DW, evidenciando um ponto de convergência econômica. Por outro lado, eventos como a avalanche em Caxemira, que matou cerca de 60 pessoas, recebem cobertura limitada, aparecendo apenas em SCMP e SMH, sem menção nas principais fontes ocidentais. \nTemas menos visíveis incluem a iniciativa keniana de reciclar papel para lápis (Africanews) e a expansão de concessões comerciais entre Índia e Reino Unido (The Hindu). Essas pautas revelam lacunas na agenda das grandes redações internacionais, que concentram atenção em conflitos geopolíticos e questões comerciais de maior repercussão. \nO panorama demonstra como diferentes blocos midiáticos enquadram o mesmo evento – a trégua ucraniana – com ênfases distintas, ao mesmo tempo em que deixam de lado crises regionais como a avalanche no Cáspio. O leitor é convidado a comparar essas abordagens para entender melhor as prioridades e narrativas que moldam a percepção global.",
+    "fonte": "Intelecto News · Redação",
+    "publicado_em": "2026-12-31T08:01:00-03:00",
+    "link": null,
+    "imagem": null
+  },
+  "temas_principais": [
+    {
+      "tema": "Trégua de Ano Novo na Ucrânia",
+      "descricao": "Rússia e Ucrânia anunciam cessar‑fogo para o início de 2026, mas se acusam mutuamente de violações enquanto trocam prisioneiros.",
+      "divergencia_de_enquadramento": "RT e The Straits Times apresentam Moscou como vítima de agressões ucranianas, enquanto The New York Times, The Moscow Times e France 24 destacam a mediação americana e a reciprocidade das violações, sem apontar culpado único.",
+      "impacto": "A troca de 700 prisioneiros e a mediação dos EUA podem influenciar futuras negociações de paz e a percepção internacional do conflito.",
+      "n_veiculos": 6,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "rt",
+        "st",
+        "mt",
+        "f24",
+        "hindu",
+        "cgtn"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "scmp",
+        "smh",
+        "dw",
+        "aj",
+        "afn",
+        "infobae"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Trégua de Ano Novo Rússia-Ucrânia entra em vigor",
+              "link": "https://rt-english.com/russia/650853-russia-ukraine-new-year-truce/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        },
+        {
+          "slug": "st",
+          "nome": "The Straits Times",
+          "manchetes": [
+            {
+              "titulo": "Rússia acusa Ucrânia de violar trégua de Ano Novo enquanto 700 prisioneiros de guerra são trocados",
+              "link": "https://www.straitstimes.com/world/europe/russia-accuses-ukraine-of-violating-new-year-truce-as-700-pows-are-exchanged"
+            }
+          ]
+        },
+        {
+          "slug": "mt",
+          "nome": "The Moscow Times",
+          "manchetes": [
+            {
+              "titulo": "Exército Russo Acusa Ucrânia de Violação de Cessar-Fogo de Ano Novo enquanto Troca de Prisioneiros Conclui",
+              "link": "https://www.themoscowtimes.com/2026/12/31/russian-army-accuses-ukraine-of-violating-new-years-ceasefire-as-prisoner-swap-a812647"
+            },
+            {
+              "titulo": "Rússia e Ucrânia Concluem Troca de Prisioneiros Mediada pelos EUA",
+              "link": "https://www.themoscowtimes.com/2026/12/29/russia-and-ukraine-to-complete-us-brokered-prisoner-swap-this-week-a812635"
+            }
+          ]
+        },
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Rússia acusa Ucrânia de mais de 420 violações de cessar-fogo enquanto trocam prisioneiros de guerra",
+              "link": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors"
+            },
+            {
+              "titulo": "Maior troca de prisioneiros de guerra entre Rússia e Ucrânia entra na fase final",
+              "link": "https://www.france24.com/en/video/20261230-largest-russia-ukraine-pow-swap-since-start-of-war-enters-final-stage"
+            }
+          ]
+        },
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "Rússia e Ucrânia entram em cessar-fogo de 2 dias de Ano Novo, prometem trocar mais prisioneiros",
+              "link": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece"
+            }
+          ]
+        },
+        {
+          "slug": "cgtn",
+          "nome": "CGTN (China)",
+          "manchetes": [
+            {
+              "titulo": "Rússia anuncia trégua de Ano Novo na fronteira da Ucrânia",
+              "link": "https://news.cgtn.com/news/2026-12-31/Russia-announces-New-Year-truce-along-Ukraine-conflict-frontline-1TjwuOITtlK/p.html"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Guerra Russo-Ucraniana",
+          "artigo_original": "Russia–Ukraine war",
+          "data": "2026-12-30",
+          "visualizacoes_dia": 0,
+          "media_dias_anteriores": 2,
+          "variacao_pct": -100,
+          "link": "https://pt.wikipedia.org/wiki/Guerra_Russo-Ucraniana"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Cessar-fogo",
+          "artigo_original": "Ceasefire",
+          "data": "2026-12-30",
+          "visualizacoes_dia": 109,
+          "media_dias_anteriores": 193,
+          "variacao_pct": -44,
+          "link": "https://pt.wikipedia.org/wiki/Cessar-fogo"
+        }
+      ]
+    },
+    {
+      "tema": "Tensões Irã‑EUA",
+      "descricao": "Irã avisa sobre prontidão para guerra e aumenta a retórica contra os Estados Unidos, enquanto Washington impõe sanções e tarifas.",
+      "divergencia_de_enquadramento": "A imprensa ocidental (NYT, The Guardian, DW) enfatiza a ameaça iraniana e as sanções, enquanto RT e CGTN não abordam o tema, e a cobertura chinesa foca em políticas internas.",
+      "impacto": "Sanções e alertas de guerra podem afetar mercados de energia e relações diplomáticas na região.",
+      "n_veiculos": 5,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "the_guardian",
+        "dw",
+        "infobae",
+        "smh"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Irã 'pronto para a guerra', diz ministro estrangeiro",
+              "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html"
+            },
+            {
+              "titulo": "Mísseis russos atingem Kiev e cidades ucranianas antes do armistício",
+              "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html"
+            }
+          ]
+        },
+        {
+          "slug": "the_guardian",
+          "nome": "The Guardian",
+          "manchetes": [
+            {
+              "titulo": "EUA sancionam venda de carros chineses até 2042",
+              "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+            }
+          ]
+        },
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "Irã alerta EUA contra novos ataques",
+              "link": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        },
+        {
+          "slug": "infobae",
+          "nome": "Infobae (América Latina)",
+          "manchetes": [
+            {
+              "titulo": "Irã aumenta tensão com EUA e Israel, armas carregadas",
+              "link": "https://www.infobae.com/america/mundo/2026/12/31/a-horas-del-ano-nuevo-iran-eleva-la-tension-con-estados-unidos-e-israel-tenemos-las-armas-cargadas/"
+            }
+          ]
+        },
+        {
+          "slug": "smh",
+          "nome": "The Sydney Morning Herald (SMH)",
+          "manchetes": [
+            {
+              "titulo": "Sanções contra Irã aumentam após novas ameaças nucleares",
+              "link": "https://www.smh.com.au/world/north-america/trump-formally-notifies-congress-of-cuba-strikes-calls-attack-limited-measured-planned-20261231-p61pj6.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Irã",
+          "artigo_original": "Iran",
+          "data": "2026-12-30",
+          "visualizacoes_dia": 5799,
+          "media_dias_anteriores": 5855,
+          "variacao_pct": -1,
+          "link": "https://pt.wikipedia.org/wiki/Ir%C3%A3"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "United States sanctions",
+          "artigo_original": "United States sanctions",
+          "data": "2026-12-30",
+          "visualizacoes_dia": 34,
+          "media_dias_anteriores": 22,
+          "variacao_pct": 55,
+          "link": "https://en.wikipedia.org/wiki/United_States_sanctions"
+        }
+      ]
+    },
+    {
+      "tema": "Tarifa de cobre dos EUA",
+      "descricao": "Estados Unidos impõem tarifa de 15% sobre cobre refinado, afetando exportadores globais.",
+      "divergencia_de_enquadramento": "A cobertura ocidental destaca o impacto econômico e a política protecionista, enquanto a mídia chinesa (SCMP) relata o fato de forma factual sem juízo de valor.",
+      "impacto": "A tarifa pode reverberar nos preços globais de cobre e nas cadeias de suprimento industriais.",
+      "n_veiculos": 4,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "the_guardian",
+        "st",
+        "scmp",
+        "dw"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "rt",
+        "mt",
+        "smh",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "the_guardian",
+          "nome": "The Guardian",
+          "manchetes": [
+            {
+              "titulo": "EUA sancionam venda de carros chineses até 2042",
+              "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+            }
+          ]
+        },
+        {
+          "slug": "st",
+          "nome": "The Straits Times",
+          "manchetes": [
+            {
+              "titulo": "Trump impõe tarifa de 15% sobre importação de cobre refinado",
+              "link": "https://www.straitstimes.com/world/trump-imposes-15-import-duty-on-refined-copper-from-january-1"
+            }
+          ]
+        },
+        {
+          "slug": "scmp",
+          "nome": "South China Morning Post",
+          "manchetes": [
+            {
+              "titulo": "Trump impõe tarifa de 15% sobre importações de cobre",
+              "link": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports"
+            }
+          ]
+        },
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "Trump sanciona proibição de carros chineses até 2042",
+              "link": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Cobre",
+          "artigo_original": "Copper",
+          "data": "2026-12-30",
+          "visualizacoes_dia": 1090,
+          "media_dias_anteriores": 1004,
+          "variacao_pct": 9,
+          "link": "https://pt.wikipedia.org/wiki/Cobre"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Taxa alfandegária",
+          "artigo_original": "Tariff",
+          "data": "2026-12-30",
+          "visualizacoes_dia": 183,
+          "media_dias_anteriores": 166,
+          "variacao_pct": 10,
+          "link": "https://pt.wikipedia.org/wiki/Taxa_alfandeg%C3%A1ria"
+        }
+      ]
+    }
+  ],
+  "temas_subcobertos": [
+    {
+      "tema": "Avalanche em Caxemira",
+      "por_que_importa": "A tragédia matou cerca de 60 pessoas, mas recebeu pouca atenção fora de alguns veículos regionais, indicando um viés de cobertura que privilegia conflitos geopolíticos sobre desastres humanos.",
+      "n_veiculos": 2,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "scmp",
+        "smh"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "st",
+        "mt",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "scmp",
+          "nome": "South China Morning Post",
+          "manchetes": [
+            {
+              "titulo": "Mais de 60 mortos em avalanche no Caxemira, Índia",
+              "link": "https://www.scmp.com/news/asia/south-asia/article/3379961/more-60-feared-killed-avalanche-indian-kashmir"
+            }
+          ]
+        },
+        {
+          "slug": "smh",
+          "nome": "The Sydney Morning Herald (SMH)",
+          "manchetes": [
+            {
+              "titulo": "Avalancha na região de Cachemira mata cerca de 60 pessoas",
+              "link": "https://www.smh.com.au/world/asia/around-60-feared-killed-in-avalanche-in-indian-kashmir-20261231-p61pkr.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    },
+    {
+      "tema": "Iniciativa de reciclagem no Quênia",
+      "por_que_importa": "Projeto de transformar papel reciclado em lápis demonstra inovação sustentável na África, porém permanece ausente na maioria das grandes redações internacionais.",
+      "n_veiculos": 1,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "afn"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "Empresa keniana dá nova vida a jornais reciclados",
+              "link": "http://www.africanews.com/2026/12/31/kenyan-company-gives-recycled-newspapers-a-new-life/"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    }
+  ],
+  "fontes": [
+    {
+      "slug": "new_york_times",
+      "nome": "The New York Times"
+    },
+    {
+      "slug": "the_guardian",
+      "nome": "The Guardian"
+    },
+    {
+      "slug": "rt",
+      "nome": "Russia Today"
+    },
+    {
+      "slug": "scmp",
+      "nome": "South China Morning Post"
+    },
+    {
+      "slug": "st",
+      "nome": "The Straits Times"
+    },
+    {
+      "slug": "mt",
+      "nome": "The Moscow Times"
+    },
+    {
+      "slug": "smh",
+      "nome": "The Sydney Morning Herald (SMH)"
+    },
+    {
+      "slug": "dw",
+      "nome": "Deutsche Welle"
+    },
+    {
+      "slug": "f24",
+      "nome": "France 24"
+    },
+    {
+      "slug": "aj",
+      "nome": "Al Jazeera"
+    },
+    {
+      "slug": "hindu",
+      "nome": "The Hindu"
+    },
+    {
+      "slug": "afn",
+      "nome": "Africanews"
+    },
+    {
+      "slug": "infobae",
+      "nome": "Infobae (América Latina)"
+    },
+    {
+      "slug": "cgtn",
+      "nome": "CGTN (China)"
+    }
+  ],
+  "fontes_brasil": [
+    {
+      "slug": "brasil",
+      "nome": "Brasil"
+    }
+  ],
+  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 14 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
+  "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
+  "uso_tokens": {
+    "total": 20550,
+    "editor": 6562,
+    "por_fonte": {
+      "new_york_times": 946,
+      "the_guardian": 902,
+      "rt": 848,
+      "scmp": 1104,
+      "st": 874,
+      "mt": 834,
+      "smh": 969,
+      "dw": 899,
+      "f24": 865,
+      "aj": 811,
+      "hindu": 962,
+      "afn": 805,
+      "infobae": 1050,
+      "cgtn": 884,
+      "brasil": 1235
+    }
+  }
+}
