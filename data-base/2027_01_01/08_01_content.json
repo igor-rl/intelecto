@@ -1,0 +1,537 @@
+{
+  "nome": "Intelecto News",
+  "atualizado_em": "2027-01-01T08:01:00-03:00",
+  "edicao": "2027-01-01",
+  "itens_urgentes": {},
+  "capa": {
+    "categoria_nome": "Conflitos e tensões globais",
+    "titulo": "Nova troca de prisioneiros e alegações de violação de cessar-fogo marcam o impasse na guerra da Ucrânia",
+    "subtitulo": "Enquanto Ocidente e Rússia trocam acusações sobre o cessar-fogo, tarifas sobre veículos canadenses e tensões Irã‑EUA ganham destaque em diferentes blocos de imprensa",
+    "resumo": "O dia foi dominado por relatos sobre a guerra na Ucrânia, onde a primeira troca de centenas de prisioneiros no cessar-fogo de Ano Novo foi anunciada por France 24, ao passo que RT, The Moscow Times e The Straits Times destacaram supostas violações da trégua por ambas as partes. A narrativa ocidental enfatiza o gesto de confiança entre Kiev e Moscou, enquanto a imprensa pró‑Rússia sublinha as supostas quebras de acordo, criando um quadro de desconfiança mútua. Paralelamente, a política comercial de Donald Trump voltou ao centro das manchetes: The Guardian, Deutsche Welle e The New York Times relataram o aumento de tarifas sobre veículos e peças automotivas canadenses, enquanto The Moscow Times apontou retaliações russas sobre produtos alimentícios de países considerados inimigos. Essa cobertura demonstra como o tema econômico é tratado como medida de pressão política nos blocos ocidentais e como a Rússia o enquadra como resposta a sanções ocidentais. Em outra frente, a escalada de tensões entre Irã e Estados Unidos recebeu atenção de RT, CGTN, The Hindu e Al Jazeera, que variam entre alertas de prontidão para guerra, críticas a políticas americanas e chamadas a diálogos regionais. O mesmo padrão de divergência aparece na cobertura das relações Cuba‑EUA: enquanto fontes latino‑americanas como Al Jazeera e Infobae destacam pedidos de diálogo e acusações de violações de direito internacional, veículos ocidentais como The New York Times e The Sydney Morning Herald focam nas retóricas de Trump e nas respostas cubanas. Por fim, temas como as inundações em Sulawesi (The Hindu) ou o cessar-fogo no Congo (The Guardian) aparecem apenas em poucos veículos, indicando lacunas de atenção entre as grandes redes de notícias. O panorama evidencia como diferentes blocos midiáticos priorizam, enquadram e omitem fatos, oferecendo ao leitor múltiplas lentes para compreender os eventos globais.",
+    "fonte": "Intelecto News · Redação",
+    "publicado_em": "2027-01-01T08:01:00-03:00",
+    "link": null,
+    "imagem": null
+  },
+  "temas_principais": [
+    {
+      "tema": "Tensões Irã‑EUA",
+      "descricao": "Ameaças de guerra e alertas diplomáticos entre Irã e Estados Unidos.",
+      "divergencia_de_enquadramento": "RT e CGTN descrevem o Irã como pronto para o conflito, enquanto Al Jazeera e The Hindu relatam iniciativas de diálogo regional, mostrando contraste entre narrativas de ameaça e de busca por solução.",
+      "n_veiculos": 5,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "rt",
+        "smh",
+        "cgtn",
+        "hindu",
+        "afn"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "scmp",
+        "st",
+        "mt",
+        "dw",
+        "f24",
+        "aj",
+        "infobae"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Irã mais pronto que nunca para guerra com EUA, diz ministro das Relações Exteriores",
+              "link": "https://rt-english.com/news/650873-iran-ready-war-us/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        },
+        {
+          "slug": "smh",
+          "nome": "The Sydney Morning Herald (SMH)",
+          "manchetes": [
+            {
+              "titulo": "Irã alerta para conflito regional enquanto Trump considera novas ofensivas",
+              "link": "https://www.smh.com.au/world/north-america/we-are-ready-for-war-iran-warns-of-middle-east-wide-conflict-as-trump-mulls-new-strikes-20270101-p61plc.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            }
+          ]
+        },
+        {
+          "slug": "cgtn",
+          "nome": "CGTN (China)",
+          "manchetes": [
+            {
+              "titulo": "Irã alerta EUA sobre prontidão para guerra enquanto Trump avalia novas retaliações",
+              "link": "https://newsus.cgtn.com/news/2027-01-01/Iran-warns-US-it-s-ready-for-war-as-Trump-weighs-fresh-strikes-1TleRsgsvUk/p.html"
+            }
+          ]
+        },
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "Irã sediará cúpula regional enquanto EUA ponderam novas ações",
+              "link": "https://www.thehindu.com/news/international/iran-to-host-regional-summit-as-us-weighs-new-attacks/article71879716.ece"
+            }
+          ]
+        },
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "Iran says Israel behind assassination of scientist near Tehran",
+              "link": "http://www.africanews.com/2026/12/31/iran-says-israel-behind-assassination-of-scientist-near-tehran/"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Relações entre Estados Unidos e Irã",
+          "artigo_original": "Iran–United States relations",
+          "data": "2026-12-31",
+          "visualizacoes_dia": 243,
+          "media_dias_anteriores": 259,
+          "variacao_pct": -6,
+          "link": "https://pt.wikipedia.org/wiki/Rela%C3%A7%C3%B5es_entre_Estados_Unidos_e_Ir%C3%A3"
+        }
+      ]
+    },
+    {
+      "tema": "Relações Cuba‑EUA",
+      "descricao": "Diálogo e retórica militar entre Cuba e Estados Unidos após ataques recentes.",
+      "divergencia_de_enquadramento": "Mídia latino‑americana (Al Jazeera, Infobae) enfatiza pedidos de diálogo e acusações de violações de direito internacional, enquanto veículos ocidentais (NYT, SMH) destacam a postura agressiva de Trump e as respostas cubanas, refletindo diferentes focos de responsabilidade.",
+      "n_veiculos": 5,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "smh",
+        "aj",
+        "f24",
+        "infobae"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "dw",
+        "hindu",
+        "afn",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Cuba questiona eficácia de ataques dos EUA contra Havana",
+              "link": "https://www.nytimes.com/2027/01/01/world/americas/despite-us-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump.html"
+            }
+          ]
+        },
+        {
+          "slug": "smh",
+          "nome": "The Sydney Morning Herald (SMH)",
+          "manchetes": [
+            {
+              "titulo": "Trump ameaça local misterioso de Pickaxe Mountain na Iran",
+              "link": "https://www.smh.com.au/world/middle-east/why-is-trump-threatening-iran-s-mysterious-pickaxe-mountain-site-20270101-p61pn5.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            },
+            {
+              "titulo": "Trump substitui diplomacia por guerra em Cuba e Irã",
+              "link": "https://www.smh.com.au/world/north-america/from-iran-to-cuba-trump-s-taste-for-blood-is-replacing-diplomacy-with-war-20270101-p61phs.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Cuba pronta para conversas sérias com EUA após ataque",
+              "link": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Cuba pede diálogo respeitoso com EUA e posiciona artilharia anti‑aérea em Havana",
+              "link": "https://www.france24.com/en/americas/20261231-cuba-calls-for-respectful-dialogue-with-us-deploys-anti-aircraft-guns-in-havana"
+            }
+          ]
+        },
+        {
+          "slug": "infobae",
+          "nome": "Infobae (América Latina)",
+          "manchetes": [
+            {
+              "titulo": "Cubalex eleva número de eventos represivos a 112 após operação dos EUA em Havana",
+              "link": "https://www.infobae.com/cuba/2027/01/01/cubalex-elevo-a-112-la-cifra-de-eventos-represivos-tras-el-operativo-de-estados-unidos-en-la-habana/"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Relações entre Cuba e Estados Unidos",
+          "artigo_original": "Cuba–United States relations",
+          "data": "2026-12-31",
+          "visualizacoes_dia": 4528,
+          "media_dias_anteriores": 9308,
+          "variacao_pct": -51,
+          "link": "https://pt.wikipedia.org/wiki/Rela%C3%A7%C3%B5es_entre_Cuba_e_Estados_Unidos"
+        }
+      ]
+    },
+    {
+      "tema": "Guerra na Ucrânia",
+      "descricao": "Troca de prisioneiros e acusações de violação do cessar-fogo de Ano Novo entre Rússia e Ucrânia.",
+      "divergencia_de_enquadramento": "Fontes ocidentais (France 24) apresentam a troca como um passo de confiança, enquanto RT, The Moscow Times e The Straits Times enfatizam as supostas quebras de trégua, pintando a outra parte como agressora.",
+      "impacto": "A troca de prisioneiros pode influenciar negociações de paz e a percepção internacional sobre a viabilidade do cessar-fogo.",
+      "n_veiculos": 4,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "rt",
+        "mt",
+        "st",
+        "f24"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "scmp",
+        "smh",
+        "dw",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Ucrânia violou trégua de Ano Novo 420 vezes, afirma Moscou",
+              "link": "https://rt-english.com/russia/650870-ukraine-violated-new-year-truce/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        },
+        {
+          "slug": "mt",
+          "nome": "The Moscow Times",
+          "manchetes": [
+            {
+              "titulo": "Rússia e Ucrânia Acusam Violação de Cessar-Fogo de Ano Novo",
+              "link": "https://www.themoscowtimes.com/2026/12/31/russia-and-ukraine-accuse-each-other-of-violating-new-years-ceasefire-a812647"
+            }
+          ]
+        },
+        {
+          "slug": "st",
+          "nome": "The Straits Times",
+          "manchetes": [
+            {
+              "titulo": "Rússia mata seis em violação de cessar-fogo, diz Ucrânia",
+              "link": "https://www.straitstimes.com/world/europe/russia-kills-six-in-violation-of-ceasefire-ukraine-says"
+            }
+          ]
+        },
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Rússia e Ucrânia trocam centenas de prisioneiros no primeiro dia do cessar-fogo de Ano Novo",
+              "link": "https://www.france24.com/en/15-injured-since-ceasefire-began-on-december-30-kyiv-says"
+            },
+            {
+              "titulo": "Rússia e Ucrânia trocam centenas de prisioneiros no primeiro dia do cessar-fogo de Ano Novo",
+              "link": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Guerra Russo-Ucraniana",
+          "artigo_original": "Russia–Ukraine war",
+          "data": "2026-12-31",
+          "visualizacoes_dia": 1,
+          "media_dias_anteriores": 1,
+          "variacao_pct": 0,
+          "link": "https://pt.wikipedia.org/wiki/Guerra_Russo-Ucraniana"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Cessar-fogo",
+          "artigo_original": "Ceasefire",
+          "data": "2026-12-31",
+          "visualizacoes_dia": 119,
+          "media_dias_anteriores": 195,
+          "variacao_pct": -39,
+          "link": "https://pt.wikipedia.org/wiki/Cessar-fogo"
+        }
+      ]
+    },
+    {
+      "tema": "Tarifas sobre veículos canadenses",
+      "descricao": "Aumento de tarifas por parte dos EUA sobre automóveis e peças canadenses, gerando retaliações comerciais.",
+      "divergencia_de_enquadramento": "A imprensa ocidental (The Guardian, NYT, DW) foca no impacto econômico para a indústria canadense, enquanto The Moscow Times enquadra a medida como resposta a sanções ocidentais, usando linguagem de retaliação.",
+      "impacto": "Possível retração nas exportações automotivas canadenses e aumento de custos para consumidores nos EUA.",
+      "n_veiculos": 4,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "the_guardian",
+        "dw",
+        "new_york_times",
+        "mt"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "rt",
+        "scmp",
+        "st",
+        "smh",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "the_guardian",
+          "nome": "The Guardian",
+          "manchetes": [
+            {
+              "titulo": "Trump aumenta tarifas de carros e peças automotivas canadenses para 35%",
+              "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+            }
+          ]
+        },
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "EUA aumenta tarifas sobre veículos e peças automotivas canadenses",
+              "link": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        },
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Indústria automotiva canadense se prepara para novas tarifas de Trump",
+              "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html"
+            }
+          ]
+        },
+        {
+          "slug": "mt",
+          "nome": "The Moscow Times",
+          "manchetes": [
+            {
+              "titulo": "Rússia Aumenta Tarifas de Café, Frutos do Mar e Doces de Países Inimigos",
+              "link": "https://www.themoscowtimes.com/2026/12/30/russia-hikes-tariffs-on-coffee-seafood-and-sweets-from-unfriendly-countries-a812643"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Taxa alfandegária",
+          "artigo_original": "Tariff",
+          "data": "2026-12-31",
+          "visualizacoes_dia": 204,
+          "media_dias_anteriores": 162,
+          "variacao_pct": 26,
+          "link": "https://pt.wikipedia.org/wiki/Taxa_alfandeg%C3%A1ria"
+        }
+      ]
+    }
+  ],
+  "temas_subcobertos": [
+    {
+      "tema": "Inundações em Sulawesi",
+      "por_que_importa": "Desastres naturais na Indonésia geram mortes e desaparecidos, mas recebem pouca atenção fora da imprensa local.",
+      "n_veiculos": 1,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "hindu"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "Inundações na ilha de Sulawesi, na Indonésia, causam 4 mortes e 13 desaparecidos",
+              "link": "https://www.thehindu.com/news/international/flash-floods-hit-indonesias-sulawesi-island-leaving-at-least-4-people-dead-and-13-missing/article71879636.ece"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    },
+    {
+      "tema": "Cessar-fogo no Congo",
+      "por_que_importa": "Acordo humanitário de um mês pode reduzir violência no leste do país, porém é mencionado apenas por The Guardian.",
+      "n_veiculos": 1,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "the_guardian"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "the_guardian",
+          "nome": "The Guardian",
+          "manchetes": [
+            {
+              "titulo": "Congo Democrático aceita cessar-fogo humanitário de um mês com grupos rebeldes",
+              "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    }
+  ],
+  "fontes": [
+    {
+      "slug": "new_york_times",
+      "nome": "The New York Times"
+    },
+    {
+      "slug": "the_guardian",
+      "nome": "The Guardian"
+    },
+    {
+      "slug": "rt",
+      "nome": "Russia Today"
+    },
+    {
+      "slug": "scmp",
+      "nome": "South China Morning Post"
+    },
+    {
+      "slug": "st",
+      "nome": "The Straits Times"
+    },
+    {
+      "slug": "mt",
+      "nome": "The Moscow Times"
+    },
+    {
+      "slug": "smh",
+      "nome": "The Sydney Morning Herald (SMH)"
+    },
+    {
+      "slug": "dw",
+      "nome": "Deutsche Welle"
+    },
+    {
+      "slug": "f24",
+      "nome": "France 24"
+    },
+    {
+      "slug": "aj",
+      "nome": "Al Jazeera"
+    },
+    {
+      "slug": "hindu",
+      "nome": "The Hindu"
+    },
+    {
+      "slug": "afn",
+      "nome": "Africanews"
+    },
+    {
+      "slug": "infobae",
+      "nome": "Infobae (América Latina)"
+    },
+    {
+      "slug": "cgtn",
+      "nome": "CGTN (China)"
+    }
+  ],
+  "fontes_brasil": [
+    {
+      "slug": "brasil",
+      "nome": "Brasil"
+    }
+  ],
+  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 14 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
+  "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
+  "uso_tokens": {
+    "total": 20953,
+    "editor": 7051,
+    "por_fonte": {
+      "new_york_times": 950,
+      "the_guardian": 922,
+      "rt": 764,
+      "scmp": 1017,
+      "st": 735,
+      "mt": 792,
+      "smh": 985,
+      "dw": 893,
+      "f24": 964,
+      "aj": 784,
+      "hindu": 959,
+      "afn": 921,
+      "infobae": 1045,
+      "cgtn": 901,
+      "brasil": 1270
+    }
+  }
+}
