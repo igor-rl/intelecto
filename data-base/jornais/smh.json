@@ -1,64 +1,56 @@
 {
   "slug": "smh",
   "nome": "The Sydney Morning Herald (SMH)",
-  "edicao": "2026-12-31",
-  "gerado_em": "2026-12-31T11:00:52.652Z",
+  "edicao": "2027-01-01",
+  "gerado_em": "2027-01-01T11:00:52.064Z",
   "artigos": [
     {
-      "id": "smh-2026-12-31-08-01",
-      "titulo": "Avalancha na região de Cachemira mata cerca de 60 pessoas",
-      "resumo": "A maior queda de neve em décadas causou uma avalanche que matou aproximadamente 60 pessoas em Cachemira, Índia.",
-      "imagem": "https://static.ffx.io/images/$zoom_0.12256944444444444%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_54/t_crop_custom/q_86%2Cf_auto/7f5a4db5aa1f385511640f2a00024963b93cd175",
+      "id": "smh-2027-01-01-08-01",
+      "titulo": "Netanyahu recusa sair da casa do primeiro-ministro",
+      "resumo": "O ex-líder israelense se recusa a deixar a residência do atual primeiro-ministro, intensificando tensões internas.",
+      "imagem": "https://static.ffx.io/images/$zoom_0.5008%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_135%2C$y_45/t_crop_custom/q_86%2Cf_auto/8118657db7b159718f1d08d389ec0c58befdd5cf",
+      "link": "https://www.smh.com.au/world/middle-east/netanyahu-refuses-to-quit-prime-minister-s-house-20270101-p61plm.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+      "publicado_em": "2027-01-01T05:46:36.000Z"
+    },
+    {
+      "id": "smh-2027-01-01-08-02",
+      "titulo": "Trump ameaça local misterioso de Pickaxe Mountain na Iran",
+      "resumo": "Ex-oficiais consideram o local um alvo desafiador, aumentando a tensão entre EUA e Irã.",
+      "imagem": "https://static.ffx.io/images/$zoom_0.1765%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/7efc19561185aa6097f203b253b49ad761f98f3a",
+      "link": "https://www.smh.com.au/world/middle-east/why-is-trump-threatening-iran-s-mysterious-pickaxe-mountain-site-20270101-p61pn5.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+      "publicado_em": "2027-01-01T05:28:56.000Z"
+    },
+    {
+      "id": "smh-2027-01-01-08-03",
+      "titulo": "Trump substitui diplomacia por guerra em Cuba e Irã",
+      "resumo": "As ações de Trump geram conflitos não resolvidos, alterando o equilíbrio geopolítico.",
+      "imagem": "https://static.ffx.io/images/$zoom_0.2532%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_11/t_crop_custom/q_86%2Cf_auto/6d227faee9fde4b00fb83a1404e88e29b1603f6b",
+      "link": "https://www.smh.com.au/world/north-america/from-iran-to-cuba-trump-s-taste-for-blood-is-replacing-diplomacy-with-war-20270101-p61phs.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+      "publicado_em": "2027-01-01T02:59:05.000Z"
+    },
+    {
+      "id": "smh-2027-01-01-08-04",
+      "titulo": "Irã alerta para conflito regional enquanto Trump considera novas ofensivas",
+      "resumo": "",
+      "imagem": "https://static.ffx.io/images/$zoom_0.4203817663817664%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_200%2C$y_40/t_crop_custom/q_86%2Cf_auto/d4abc4d260a23399cc100c24ec15eef40bf01fe0",
+      "link": "https://www.smh.com.au/world/north-america/we-are-ready-for-war-iran-warns-of-middle-east-wide-conflict-as-trump-mulls-new-strikes-20270101-p61plc.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+      "publicado_em": "2026-12-31T21:14:41.000Z"
+    },
+    {
+      "id": "smh-2027-01-01-08-05",
+      "titulo": "Dozens of people killed in avalanche in Indian Kashmir",
+      "resumo": "",
+      "imagem": "https://static.ffx.io/images/$zoom_0.6806%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/99bc59e549b764c88ff615a794f42a08ec503856",
       "link": "https://www.smh.com.au/world/asia/around-60-feared-killed-in-avalanche-in-indian-kashmir-20261231-p61pkr.html?ref=rss&utm_medium=rss&utm_source=rss_world",
       "publicado_em": "2026-12-31T09:10:01.000Z"
     },
     {
-      "id": "smh-2026-12-31-08-02",
-      "titulo": "Ataques dos EUA a Cuba: presidente declara ação limitada e planejada",
-      "resumo": "O presidente dos EUA notificou o Congresso sobre ataques a Cuba, descrevendo-os como limitados, medidos e planejados.",
+      "id": "smh-2027-01-01-08-06",
+      "titulo": "Fim do caso: alerta de espionagem, silêncio de Trump e queda de Jensen Huang",
+      "resumo": "",
       "imagem": "https://static.ffx.io/images/$zoom_0.7844%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_99%2C$y_0/t_crop_custom/q_86%2Cf_auto/1546ab11e13fd6b05716431609b0a15e5c9698f5",
       "link": "https://www.smh.com.au/world/north-america/the-end-of-the-affair-a-spy-warning-trump-s-silence-and-the-undoing-of-jensen-huang-20261231-p61pfq.html?ref=rss&utm_medium=rss&utm_source=rss_world",
       "publicado_em": "2026-12-31T08:30:00.000Z"
-    },
-    {
-      "id": "smh-2026-12-31-08-03",
-      "titulo": "Eleições na Ucrânia: novas tensões com a Rússia",
-      "resumo": "As eleições na Ucrânia foram marcadas por tensões crescentes com a Rússia, com preocupações sobre interferência e segurança.",
-      "imagem": "https://static.ffx.io/images/$zoom_0.217%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/f2462d3d387dbc3ed6de745e7d51a689d1a75e9b",
-      "link": "https://www.smh.com.au/world/north-america/look-the-other-way-new-epstein-ranch-report-exposes-missed-chances-to-investigate-abuse-20261231-p61pgx.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-      "publicado_em": "2026-12-31T04:30:00.000Z"
-    },
-    {
-      "id": "smh-2026-12-31-08-04",
-      "titulo": "Sanções contra Irã aumentam após novas ameaças nucleares",
-      "resumo": "",
-      "imagem": "https://static.ffx.io/images/$zoom_0.223%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_52/t_crop_custom/q_86%2Cf_auto/ba90e49f7b5f75dbff6590a23fadeed873b7cd54",
-      "link": "https://www.smh.com.au/world/north-america/trump-formally-notifies-congress-of-cuba-strikes-calls-attack-limited-measured-planned-20261231-p61pj6.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-      "publicado_em": "2026-12-31T03:02:34.000Z"
-    },
-    {
-      "id": "smh-2026-12-31-08-05",
-      "titulo": "Crise climática na África: escassez de água ameaça comunidades",
-      "resumo": "",
-      "imagem": "https://static.ffx.io/images/$zoom_0.2163%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/723e24ba9e26a6e2bf5295d3f7cafe3adb4b9366",
-      "link": "https://www.smh.com.au/world/middle-east/trump-weighing-new-round-of-major-strikes-against-iran-20261231-p61pii.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-      "publicado_em": "2026-12-31T01:45:41.000Z"
-    },
-    {
-      "id": "smh-2026-12-31-08-06",
-      "titulo": "Decisão da China de aumentar tarifas sobre produtos europeus",
-      "resumo": "",
-      "imagem": "https://static.ffx.io/images/$zoom_0.5223%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_513%2C$y_66/t_crop_custom/q_86%2Cf_auto/a1bc487d6a4905321c381bd1ee368ac3f3b34936",
-      "link": "https://www.smh.com.au/world/north-america/will-the-democrats-add-fuel-to-trump-s-fiscal-bonfire-20261231-p61pgb.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-      "publicado_em": "2026-12-31T01:30:11.000Z"
-    },
-    {
-      "id": "smh-2026-12-31-08-07",
-      "titulo": "Investigações sobre suposto vazamento de dados militares dos EUA",
-      "resumo": "",
-      "imagem": "https://static.ffx.io/images/$zoom_0.4428842592592593%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_285%2C$y_277/t_crop_custom/q_86%2Cf_auto/e6393c7765c3106cc81876ba7e2f59856b691c21",
-      "link": "https://www.smh.com.au/world/north-america/taj-mahal-in-havana-trump-s-decades-long-dream-of-a-cuban-casino-empire-20261231-p61pft.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-      "publicado_em": "2026-12-31T00:21:29.000Z"
     }
   ]
 }
