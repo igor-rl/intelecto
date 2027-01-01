@@ -1,6 +1,6 @@
 {
   "edicao": "2027-01-01",
-  "gerado_em": "2027-01-01T09:25:17.659Z",
+  "gerado_em": "2027-01-01T13:25:17.997Z",
   "grupos": {
     "entender": [
       {
@@ -126,22 +126,22 @@
         "posicao": 3
       },
       {
-        "titulo": "O Assunto",
-        "link": "https://podcasts.apple.com/br/podcast/o-assunto/id1477406521?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "G1 · Notícias",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/1a/07/7b/1a077b7a-9897-08fd-0b34-ca126757736b/mza_659742744913709222.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 4
-      },
-      {
         "titulo": "Inteligência Ltda.",
         "link": "https://podcasts.apple.com/br/podcast/intelig%C3%AAncia-ltda/id1566207871?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
         "resumo": "Rogério Vilela · Entrevistas cômicas",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/41/8e/e8/418ee807-c149-96f6-bf81-c379538c1571/mza_9306777545034514338.jpg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 4
+      },
+      {
+        "titulo": "O Assunto",
+        "link": "https://podcasts.apple.com/br/podcast/o-assunto/id1477406521?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "G1 · Notícias",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/1a/07/7b/1a077b7a-9897-08fd-0b34-ca126757736b/mza_659742744913709222.jpg/300x300bb.png",
         "idioma": "pt",
         "posicao": 5
       },
@@ -166,24 +166,22 @@
         "posicao": 7
       },
       {
-        "titulo": "a notícia",
-        "link": "https://podcasts.apple.com/br/podcast/the-news/id1728539426?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "tns · Notícias diárias",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 8,
-        "titulo_original": "the news",
-        "traduzido": true
-      },
-      {
         "titulo": "Noites Gregas",
         "link": "https://podcasts.apple.com/br/podcast/noites-gregas/id1492808646?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
         "resumo": "Cláudio Moreno & Filipe Speck · Sociedade e cultura",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/4c/4f/0f/4c4f0f88-9aea-eea7-d09c-b8ced38c8cfa/mza_5192708291333176230.jpg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 8
+      },
+      {
+        "titulo": "TICARACATICAST",
+        "link": "https://podcasts.apple.com/br/podcast/ticaracaticast/id1578114483?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "TICARACATICAST - BOLA E CARIOCA · Entrevistas cômicas",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/b1/d8/d2/b1d8d2b8-4ac2-3f70-fa06-cc4936fe3a80/mza_692331806189956406.png/300x300bb.png",
         "idioma": "pt",
         "posicao": 9
       },
@@ -200,16 +198,43 @@
     ],
     "tecnologia": [
       {
-        "titulo": "Fases da Lua em janeiro de 2027: veja datas e horários",
-        "link": "https://olhardigital.com.br/2027/01/01/ciencia-e-espaco/fases-da-lua-em-janeiro-de-2027-veja-datas-e-horarios/",
+        "titulo": "Calendário astronômico: janeiro terá superlua, chuva de meteoros e encontros entre astros",
+        "link": "https://olhardigital.com.br/2027/01/01/ciencia-e-espaco/calendario-astronomico-janeiro-tera-superlua-chuva-de-meteoros-e-encontros-entre-astros/",
         "fonte": "Olhar Digital",
-        "publicado_em": "2027-01-01T08:07:00.000Z",
-        "resumo": "As fases da Lua no mês de janeiro de 2027 começam no dia 7, com a Lua Nova, às 17h24 (pelo horário de Brasília)",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/07/fases-da-lua-3-1024x576.jpg",
+        "publicado_em": "2027-01-01T11:30:00.000Z",
+        "resumo": "Primeiro mês de 2027 reserva aproximações entre a Lua e planetas, passagem de Vênus por seu maior afastamento aparente do Sol e outros fenômenos para observar no céu",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/lua_pleiades-768x1024.jpg",
         "idioma": "pt"
       },
       {
-        "titulo": "O aplicativo de estilo de vida da China, Rednote, faz push de IA silenciosamente com modelos Dots",
+        "titulo": "Muse da Meta pode roubar seus dados? Veja como se proteger",
+        "link": "https://canaltech.com.br/apps/muse-da-meta-pode-roubar-seus-dados-como-se-proteger/",
+        "fonte": "Canaltech",
+        "publicado_em": "2027-01-01T11:00:00.000Z",
+        "resumo": "Muse da Meta pode roubar seus dados? Veja como se proteger O Muse, agente pessoal de intelig&ecirc;ncia artificial (IA) da Meta, pode acessar seus e-mails, consultar sua agenda de compromissos e at&eacute;…",
+        "imagem": "https://tl.ctcdn.com.br/i6PAJPZcDUKsm72BFmrC9QK8ah0=/1200x675/smart/filters:format(webp):quality(85)/cde1addc-2dfe-43f6-a779-e14630943d20.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Voyager 1 volta a enviar dados científicos à Terra após falha e mira feito inédito",
+        "link": "https://olhardigital.com.br/2027/01/01/ciencia-e-espaco/voyager-1-volta-a-enviar-dados-cientificos-a-terra-apos-falha-e-mira-feito-inedito/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2027-01-01T10:00:00.000Z",
+        "resumo": "Esta foi a terceira vez na história da missão que a Voyager 1 deixou de transmitir dados à Terra",
+        "imagem": null,
+        "idioma": "pt"
+      },
+      {
+        "titulo": "IA analisa fala e prevê Alzheimer com 78,5% de precisão, diz estudo",
+        "link": "https://olhardigital.com.br/2027/01/01/medicina-e-saude/ia-analisa-fala-e-preve-alzheimer-com-785-de-precisao-diz-estudo/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2027-01-01T09:30:00.000Z",
+        "resumo": "Uma das vantagens do método é não exigir amostras biológicas ou procedimentos invasivos para detectar o Alzheimer",
+        "imagem": null,
+        "idioma": "pt"
+      },
+      {
+        "titulo": "O aplicativo de estilo de vida da China, Rednote, faz avanço silencioso com modelos AI Dots",
         "link": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2027-01-01T08:00:10.000Z",
@@ -219,24 +244,6 @@
         "titulo_original": "China’s lifestyle app Rednote quietly makes AI push with Dots models",
         "traduzido": true,
         "resumo_original": "Rednote is best known as a Chinese lifestyle app for travel itineraries, health tips and shopping inspiration. But on Hugging Face, its open-source AI models have quietly amassed nearly 11 million downloads,…"
-      },
-      {
-        "titulo": "Eclipses, superluas e alinhamentos planetários: o que observar no céu em 2027",
-        "link": "https://olhardigital.com.br/2027/01/01/ciencia-e-espaco/eclipses-superluas-e-alinhamentos-planetarios-o-que-observar-no-ceu-em-2027/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2027-01-01T07:45:00.000Z",
-        "resumo": "O céu de 2027 terá eclipses solares e lunares, superluas, chuvas de meteoros e desfiles de planetas. Confira as datas dos principais eventos",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/chuva-de-metoros-994x1024.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Cientistas trabalham para redefinir o segundo com relógios atômicos milhares de vezes mais precisos",
-        "link": "https://olhardigital.com.br/2026/12/31/ciencia-e-espaco/definicao-de-segundo/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2026-12-31T19:48:58.000Z",
-        "resumo": "Nova geração de relógios ópticos promete revolucionar a medição do tempo a partir de 2030, com impactos na exploração espacial, nas telecomunicações, no GPS e em sistemas essenciais para o funcionamento da…",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/cientistas-querem-redefinir-o-segundo-3-1024x576.jpg",
-        "idioma": "pt"
       },
       {
         "titulo": "Previsão de Sam Altman de avançar 1000 anos de ciência em 1 é apenas argumento de venda",
@@ -300,21 +307,12 @@
         "link": "https://www.scmp.com/business/china-business/article/3379834/mainland-china-hong-kong-stocks-end-bruising-year-after-stimulus-hopes-fade-whats-next",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2026-12-31T09:00:11.000Z",
-        "resumo": "As ações chinesas continentais e de Hong Kong suportaram um 2026 frustrante enquanto Pequim se abstenha de introduzir medidas de estímulo em larga escala e a liquidez global mais apertada desencadeou saídas de capital. O índice CSI 300, …",
+        "resumo": "As ações chinesas continentais e de Hong Kong enfrentaram um 2026 frustrante enquanto Pequim se abstenha de introduzir medidas de estímulo em grande escala e a liquidez global mais apertada desencadeou saídas de capital. O Índice CSI 300, …",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/0a1f52ab-2d35-4936-9d66-c2fadbdcd03a_d3d84eab.jpg?itok=5ZU5hDpM&v=1798624908",
         "idioma": "pt",
         "titulo_original": "Mainland China, Hong Kong stocks end bruising year after stimulus hopes fade. What’s next?",
         "traduzido": true,
         "resumo_original": "Mainland Chinese and Hong Kong stocks endured a frustrating 2026 as Beijing held back from introducing large-scale stimulus measures and tighter global liquidity triggered capital outflows. The CSI 300 Index,…"
-      },
-      {
-        "titulo": "Google confirma ataque hacker e roubo de códigos de dois modelos de IA. O que isso significa?",
-        "link": "https://super.abril.com.br/tecnologia/google-confirma-ataque-hacker-e-roubo-de-codigos-de-dois-modelos-de-ia-o-que-isso-significa/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-30T22:00:58.000Z",
-        "resumo": "Em nota, a empresa explica que invasor usou credencial de funcionário para acessar códigos do Gemini 4: o Carbon e o Hydrogen.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_-ataque-hacker-google_site.jpg",
-        "idioma": "pt"
       }
     ],
     "ciencia": [
@@ -411,6 +409,15 @@
     ],
     "comportamento": [
       {
+        "titulo": "Como se organizar para 2027 sem virar refém da lista de metas",
+        "link": "https://super.abril.com.br/comportamento/como-se-organizar-para-2027-sem-virar-refem-da-lista-de-metas/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2027-01-01T10:01:05.000Z",
+        "resumo": "Transformar promessa em horário marcado, desapegar aos poucos e reservar tempo para o ócio: o que a ciência diz sobre pôr a vida em ordem.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2017/05/produtividade-1_organizacao.jpg",
+        "idioma": "pt"
+      },
+      {
         "titulo": "Roupa branca e comer lentilha: qual a origem dessas tradições de Ano-Novo?",
         "link": "https://super.abril.com.br/sociedade/roupa-branca-e-comer-lentilha-qual-a-origem-dessas-tradicoes-de-ano-novo/",
         "fonte": "Superinteressante",
@@ -429,15 +436,6 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Como funciona o embargo dos EUA a Cuba, em vigor há 68 anos",
-        "link": "https://super.abril.com.br/historia/como-funciona-o-embargo-dos-eua-a-cuba-em-vigor-ha-68-anos/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-28T21:02:51.000Z",
-        "resumo": "As sanções econômicas começaram com uma proibição da venda de armas durante um conflito revolucionário – e continuaram mesmo depois da Guerra Fria.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_embargo-EUA-Cuba_site.jpg",
-        "idioma": "pt"
-      },
-      {
         "titulo": "Como apenas 20 minutos de meditação podem ajudar você a cometer menos erros",
         "link": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
         "fonte": "ScienceDaily",
@@ -450,11 +448,11 @@
         "resumo_original": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially improve attention and reduce…"
       },
       {
-        "titulo": "Cientistas da Stanford descobrem uma maneira surpreendente de reverter a perda de memória através do intestino",
+        "titulo": "Cientistas da Stanford descobrem uma maneira surpreendente de reverter perda de memória através do intestino",
         "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-24T05:33:48.000Z",
-        "resumo": "Pesquisadores descobriram que bactérias intestinais envelhecidas podem perturbar uma via de comunicação crítica entre o intestino e o cérebro, impulsionando a queda da memória em camundongos. Restaurar essa conexão reverteu notavelmente a memória…",
+        "resumo": "Pesquisadores descobriram que bactérias intestinais envelhecidas podem interromper uma via de comunicação crítica entre o intestino e o cérebro, impulsionando a queda da memória em camundongos. Restaurar essa conexão reverteu notavelmente a memória…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
@@ -466,7 +464,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-22T15:37:12.000Z",
-        "resumo": "Compostos naturalmente encontrados em tunas melhoraram a memória, reduziram a inflamação cerebral e estimularam o crescimento capilar juvenil em camundongos idosos. Os resultados sugerem que os plasmalogênios poderiam potencialmente ajudar…",
+        "resumo": "Compostos naturalmente encontrados em tunas melhoraram a memória, reduziram a inflamação cerebral e estimularam o crescimento capilar juvenil em camundongos idosos. Os resultados sugerem que plasmalogênios poderiam potencialmente ajudar…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
@@ -521,7 +519,7 @@
         "idioma": "pt"
       },
       {
-        "titulo": "O segredo do poder protetor do exercício para o cérebro pode estar escondido em seu sangue",
+        "titulo": "O segredo do poder protetor do exercício no cérebro pode estar escondido em seu sangue",
         "link": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-30T16:10:10.000Z",
@@ -578,7 +576,7 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Comer menos açúcar cedo na vida pode proteger sua saúde mental por décadas",
+        "titulo": "Consumir menos açúcar cedo na vida pode proteger sua saúde mental por décadas",
         "link": "https://www.sciencedaily.com/releases/2026/12/261218221256.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-22T18:58:35.000Z",
@@ -668,7 +666,7 @@
   "fontes_ok": {
     "atualidades": 12,
     "podcasts": 12,
-    "super": 42,
+    "super": 41,
     "super_cultura": 1,
     "fapesp": 24,
     "usp": 6,
@@ -676,11 +674,11 @@
     "drauzio": 30,
     "sciencedaily": 60,
     "mit": 10,
-    "scmp_tech": 29,
-    "canaltech": 8,
+    "scmp_tech": 28,
+    "canaltech": 7,
     "tecnoblog": 23,
-    "olhardigital": 7,
+    "olhardigital": 3,
     "agenciabrasil_cultura": 9,
-    "traducao": "17/17"
+    "traducao": "16/16"
   }
 }
