@@ -2,47 +2,87 @@
   "slug": "st",
   "nome": "The Straits Times",
   "edicao": "2027-01-02",
-  "gerado_em": "2027-01-02T11:00:31.549Z",
+  "gerado_em": "2027-01-02T14:30:24.349Z",
   "artigos": [
     {
-      "id": "st-2027-01-02-08-01",
-      "titulo": "Bélgica expressa preocupação com hostilidades renovadas entre EUA, Israel e Irã, pede diplomacia",
-      "resumo": "Bélgica alerta para escalada e pede diálogo diplomático",
+      "id": "st-2027-01-02-11-01",
+      "titulo": "Hezbollah condena agressão 'israelense-americana' contra o Irã",
+      "resumo": "Hezbollah critica a agressão como bárbara e pede fim imediato.",
+      "imagem": null,
+      "link": "https://www.straitstimes.com/world/hezbollah-condemns-israeli-american-aggression-against-iran",
+      "publicado_em": "2027-01-02T14:25:30.000Z"
+    },
+    {
+      "id": "st-2027-01-02-11-02",
+      "titulo": "Ascensão de Rezaei ao poder começou no campo de batalha da guerra Irã-Iraque",
+      "resumo": "",
+      "imagem": null,
+      "link": "https://www.straitstimes.com/world/middle-east/irans-rezaeis-rise-to-top-began-on-iran-iraq-war-battlefield",
+      "publicado_em": "2027-01-02T14:16:38.000Z"
+    },
+    {
+      "id": "st-2027-01-02-11-03",
+      "titulo": "Ataques EUA-Israel ao Irã podem causar sofrimento civil em escala chocante",
+      "resumo": "O chefe de direitos humanos da ONU alerta que os ataques podem gerar grande sofrimento civil.",
+      "imagem": null,
+      "link": "https://www.straitstimes.com/world/middle-east/us-israeli-strikes-on-iran-risk-unleashing-civilian-suffering-on-shocking-scale-un",
+      "publicado_em": "2027-01-02T13:48:38.000Z"
+    },
+    {
+      "id": "st-2027-01-02-11-04",
+      "titulo": "Caos nos voos na região do Oriente Médio após hostilidades renovadas",
+      "resumo": "",
+      "imagem": null,
+      "link": "https://www.straitstimes.com/world/europe/air-travel-chaos-deepens-in-middle-east-after-renewed-us-iran-hostilities",
+      "publicado_em": "2027-01-02T13:43:16.000Z"
+    },
+    {
+      "id": "st-2027-01-02-11-05",
+      "titulo": "O que é a MOAB, a 'mãe de todas as bombas' que os EUA lançaram no Irã",
+      "resumo": "",
+      "imagem": null,
+      "link": "https://www.straitstimes.com/world/middle-east/what-is-the-moab-the-mother-of-all-bombs-the-us-dropped-on-iran",
+      "publicado_em": "2027-01-02T13:37:30.000Z"
+    },
+    {
+      "id": "st-2027-01-02-11-06",
+      "titulo": "Portos do Oriente Médio ordenam saída de navios após ameaças do Irã",
+      "resumo": "",
+      "imagem": null,
+      "link": "https://www.straitstimes.com/world/middle-east/middle-east-ports-order-vessels-to-leave-after-iran-threats",
+      "publicado_em": "2027-01-02T12:19:11.000Z"
+    },
+    {
+      "id": "st-2027-01-02-11-07",
+      "titulo": "Reação às hostilidades renovadas entre EUA e Israel contra o Irã",
+      "resumo": "",
+      "imagem": null,
+      "link": "https://www.straitstimes.com/world/middle-east/reaction-to-renewed-us-and-israeli-strikes-on-iran",
+      "publicado_em": "2027-01-02T11:05:52.000Z"
+    },
+    {
+      "id": "st-2027-01-02-11-08",
+      "titulo": "Novas ofensivas do Trump contra o Irã testam poder dos democratas em controlar ambições militares",
+      "resumo": "",
+      "imagem": null,
+      "link": "https://www.straitstimes.com/world/trumps-new-iran-strikes-test-democrats-power-to-rein-in-his-military-ambitions",
+      "publicado_em": "2027-01-02T11:05:30.000Z"
+    },
+    {
+      "id": "st-2027-01-02-11-09",
+      "titulo": "Bélgica expressa preocupação com hostilidades renovadas EUA-Israel-Irã e pede diplomacia",
+      "resumo": "",
       "imagem": null,
       "link": "https://www.straitstimes.com/world/europe/belgium-voices-concern-over-renewed-us-israel-iran-hostilities-urges-diplomacy",
       "publicado_em": "2027-01-02T10:02:41.000Z"
     },
     {
-      "id": "st-2027-01-02-08-02",
-      "titulo": "Viagens aéreas interrompidas no Oriente Médio após hostilidades renovadas entre EUA e Irã",
+      "id": "st-2027-01-02-11-10",
+      "titulo": "Voos interrompidos em todo o Oriente Médio após hostilidades renovadas entre EUA e Irã",
       "resumo": "",
       "imagem": null,
       "link": "https://www.straitstimes.com/world/middle-east/air-travel-disrupted-across-the-middle-east-after-renewed-us-iran-hostilities",
       "publicado_em": "2027-01-02T08:40:00.000Z"
-    },
-    {
-      "id": "st-2027-01-02-08-03",
-      "titulo": "Chefes de inteligência dos EUA afirmam que Irã acelera desenvolvimento de armas químicas",
-      "resumo": "EUA e Israel lançam nova onda de ataques, Irã intensifica armas químicas",
-      "imagem": null,
-      "link": "https://www.straitstimes.com/world/middle-east/us-intelligence-chiefs-say-iran-accelerating-chemical-weapons-development",
-      "publicado_em": "2027-01-02T07:57:10.000Z"
-    },
-    {
-      "id": "st-2027-01-02-08-04",
-      "titulo": "Irã defenderá-se contra ataques dos EUA com força total, diz ministro das Relações Exteriores",
-      "resumo": "",
-      "imagem": null,
-      "link": "https://www.straitstimes.com/world/iran-will-defend-itself-against-us-attacks-with-full-force-says-foreign-minister-araghchi",
-      "publicado_em": "2027-01-02T07:48:00.000Z"
-    },
-    {
-      "id": "st-2027-01-02-08-05",
-      "titulo": "Qualquer ataque do Líbano será respondido com 'resposta severa', diz oficial militar israelense",
-      "resumo": "",
-      "imagem": null,
-      "link": "https://www.straitstimes.com/world/middle-east/any-attack-from-lebanon-will-be-met-with-severe-response-israeli-military-official",
-      "publicado_em": "2027-01-02T06:05:00.000Z"
     }
   ]
 }
