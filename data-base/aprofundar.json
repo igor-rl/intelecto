@@ -1,6 +1,6 @@
 {
   "edicao": "2027-01-02",
-  "gerado_em": "2027-01-02T17:25:17.850Z",
+  "gerado_em": "2027-01-02T21:25:17.625Z",
   "grupos": {
     "entender": [
       {
@@ -156,22 +156,22 @@
         "posicao": 6
       },
       {
-        "titulo": "O Assunto",
-        "link": "https://podcasts.apple.com/br/podcast/o-assunto/id1477406521?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "G1 · Notícias",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/1a/07/7b/1a077b7a-9897-08fd-0b34-ca126757736b/mza_659742744913709222.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 7
-      },
-      {
         "titulo": "Modus Operandi",
         "link": "https://podcasts.apple.com/br/podcast/modus-operandi/id1492958937?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
         "resumo": "Modus Operandi · Crimes verídicos",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/d8/0c/06d80c01-9805-92be-3014-15110a5fa23f/mza_15419489522249389235.jpeg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 7
+      },
+      {
+        "titulo": "O Assunto",
+        "link": "https://podcasts.apple.com/br/podcast/o-assunto/id1477406521?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "G1 · Notícias",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/1a/07/7b/1a077b7a-9897-08fd-0b34-ca126757736b/mza_659742744913709222.jpg/300x300bb.png",
         "idioma": "pt",
         "posicao": 8
       },
@@ -200,13 +200,52 @@
     ],
     "tecnologia": [
       {
-        "titulo": "FCC aprova data center de IA orbital para a Starcloud com 88 mil satélites",
-        "link": "https://olhardigital.com.br/2027/01/02/ciencia-e-espaco/satelites-starcloud/",
+        "titulo": "Descubra o que acontece com o seu cérebro quando você usa o ChatGPT",
+        "link": "https://olhardigital.com.br/2027/01/02/inteligencia-artificial/descubra-o-que-acontece-com-o-seu-cerebro-quando-voce-usa-o-chatgpt/",
         "fonte": "Olhar Digital",
-        "publicado_em": "2027-01-02T14:01:38.000Z",
-        "resumo": "Em menos de um mês, é a segunda liberação para data centers de IA orbital concedida pela Comissão Federal de Comunicações dos Estados Unidos (FCC)",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2027/01/Starcloud-recebe-autorizao-da-FCC-para-enviar-88-mil-satlites-ao-espao-3-1024x576.jpg",
+        "publicado_em": "2027-01-02T19:00:00.000Z",
+        "resumo": "Estudo revela que o uso frequente de chatbots de IA pode estimular o que cientistas chamam de descarga cognitiva",
+        "imagem": null,
         "idioma": "pt"
+      },
+      {
+        "titulo": "Ataque cibernético com auxílio de inteligência artificial rouba dados de clientes de empresa italiana",
+        "link": "https://olhardigital.com.br/2027/01/02/seguranca/ataque-cibernetico-com-auxilio-de-inteligencia-artificial-rouba-dados-de-clientes-de-empresa-italiana/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2027-01-02T18:45:53.000Z",
+        "resumo": "Crime contra a companhia de energia A2A expôs informações pessoais de consumidores e obrigou a empresa a suspender temporariamente seus serviços digitais",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2027/01/Ataque-ciberntico-com-auxlio-de-inteligncia-artificial-rouba-dados-de-clientes-de-empresa-italiana-1-1024x576.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Cadeia de pensamento (Chain-of-Thought): como pesquisadores monitoram as decisões de uma IA",
+        "link": "https://canaltech.com.br/inteligencia-artificial/cadeia-de-pensamento-chain-of-thought-como-pesquisadores-monitoram-as-decisoes-de-uma-ia/",
+        "fonte": "Canaltech",
+        "publicado_em": "2027-01-02T18:00:05.000Z",
+        "resumo": "Cadeia de pensamento (Chain-of-Thought): como pesquisadores monitoram as decisões de uma IA A t&eacute;cnica de cadeia de pensamento (Chain-of-Thought, ou CoT, na sigla em ingl&ecirc;s) envolve fazer uma IA…",
+        "imagem": "https://tl.ctcdn.com.br/gUqUyANich0kk9tVm3ap--qYLNk=/1200x675/smart/filters:format(webp):quality(85)/0178f6ae-ed74-450a-ba0a-5251de1b0158.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "EUA usam ‘mãe de todas as bombas’ contra o Irã; conheça a arma",
+        "link": "https://olhardigital.com.br/2027/01/02/pro/eua-usam-mae-de-todas-as-bombas-contra-o-ira-conheca-a-arma/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2027-01-02T18:00:00.000Z",
+        "resumo": "A bomba GBU-43/B é uma das armas convencionais mais poderosas do arsenal do exército dos Estados Unidos",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2027/01/moab.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "EUA restringe acesso da China a chips de IA após escândalo da Nvidia",
+        "link": "https://www.scmp.com/news/world/united-states-canada/article/3380138/us-restricts-chinas-access-ai-chips-following-nvidia-scandal",
+        "fonte": "South China Morning Post · Tech",
+        "publicado_em": "2027-01-02T17:49:52.000Z",
+        "resumo": "O presidente dos EUA, Donald Trump, permitiu que a legislação que endurece as restrições ao acesso chinês à tecnologia avançada de chips dos EUA se tornasse lei no sábado sem sua assinatura, colocando em risco o ressurgimento de tensões comerciais entre os…",
+        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/03/5ab87b15-fa1f-40e5-9239-d0ade364d10f_86bdd130.jpg?itok=h5pBgw6J&v=1798912186",
+        "idioma": "pt",
+        "titulo_original": "US restricts China’s access to AI chips following Nvidia scandal",
+        "traduzido": true,
+        "resumo_original": "US President Donald Trump allowed legislation tightening curbs on Chinese access to advanced US chip technology to become law on Saturday without his signature, risking renewed trade tensions between the…"
       },
       {
         "titulo": "8 motivos para NÃO usar o agente de IA Muse",
@@ -227,11 +266,11 @@
         "idioma": "pt"
       },
       {
-        "titulo": "A indústria de robótica da China busca seu ‘momento ChatGPT’ em 2027 enquanto avanços em IA aceleram",
+        "titulo": "A indústria de robótica da China mira seu ‘momento ChatGPT’ em 2027 enquanto avanços em IA aceleram",
         "link": "https://www.scmp.com/tech/tech-trends/article/3380030/chinas-robotics-industry-eyes-its-chatgpt-moment-2027-ai-breakthroughs-accelerate",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2027-01-02T06:00:16.000Z",
-        "resumo": "Durante anos, a indústria de robótica da China se perguntou quando seu “momento ChatGPT” chegaria – o ponto em que a tecnologia subjacente atinge um nível de maturidade que desencadeia adoção generalizada na sociedade e…",
+        "resumo": "Durante anos, a indústria de robótica da China se perguntou quando seu “momento ChatGPT” chegaria – o ponto em que a tecnologia subjacente atinge um nível de maturidade que desencadeia adoção societal generalizada e…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/4711c955-f936-4726-8b25-f3c695343ef3_851fa8e8.jpg?itok=F8XvbSQZ&v=1798782271",
         "idioma": "pt",
         "titulo_original": "China’s robotics industry eyes its ‘ChatGPT moment’ in 2027 as AI breakthroughs accelerate",
@@ -239,16 +278,7 @@
         "resumo_original": "For years, China’s robotics industry has wondered when its “ChatGPT moment” would arrive – the point when the underlying technology reaches a level of maturity that it triggers widespread societal adoption and…"
       },
       {
-        "titulo": "Modo Eco da máquina de lavar realmente economiza água e energia?",
-        "link": "https://canaltech.com.br/eletro/modo-eco-da-maquina-de-lavar-realmente-economiza-agua-e-energia/",
-        "fonte": "Canaltech",
-        "publicado_em": "2027-01-02T01:00:00.000Z",
-        "resumo": "Modo Eco da máquina de lavar realmente economiza água e energia? O modo Eco &eacute; uma alternativa para quem quer economizar &aacute;gua e energia na hora de lavar as roupas. Mas, apesar de alguns modelos de…",
-        "imagem": "https://tl.ctcdn.com.br/93rY7MbefGTz_CON5iXw545GXLQ=/1200x675/smart/filters:format(webp):quality(85)/666a8ec7-3319-4672-9ed7-cdcbcd899d95.png",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "O aplicativo de estilo de vida Rednote da China faz avanço silencioso em IA com modelos Dots",
+        "titulo": "O aplicativo de estilo de vida Rednote da China faz push de IA silenciosamente com modelos Dots",
         "link": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2027-01-01T08:00:10.000Z",
@@ -285,39 +315,27 @@
         "resumo": "Quantum 100M2 tem drivers de 40 mm, compatibilidade com PC e consoles e som imersivo; headset da JBL sai 33% mais barato que o preço original em oferta no Pix Custo-benefício: JBL Quantum 100M2 custa menos de…",
         "imagem": "https://tecnoblog.net/wp-content/themes/tb/blocks/toc-oferta/img/amz.png",
         "idioma": "pt"
-      },
-      {
-        "titulo": "Operadoras terão de enviar alerta de pessoas desaparecidas",
-        "link": "https://tecnoblog.net/noticias/operadoras-terao-de-enviar-alerta-de-pessoas-desaparecidas/",
-        "fonte": "Tecnoblog",
-        "publicado_em": "2026-12-31T14:42:40.000Z",
-        "resumo": "Lei do Alerta Pri prevê aviso gratuito a quem estiver na região do desaparecimento de crianças, adolescentes, idosos e pessoas com deficiência. Governo ainda precisa definir quem vai coordenar os disparos.…",
-        "imagem": "https://files.tecnoblog.net/wp-content/uploads/2024/05/capa-alerta-defesa-civil_tb-1060x596.png",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "China emite segundo alerta urgente em 3 dias sobre hackers de IA drenando contas corporativas",
-        "link": "https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts",
-        "fonte": "South China Morning Post · Tech",
-        "publicado_em": "2026-12-31T11:30:09.000Z",
-        "resumo": "O regulador de tecnologia e indústria da China avisou que hackers estão usando ferramentas de inteligência artificial para drenar contas corporativas por meio de links diretos de pagamento bancário, marcando o segundo alerta urgente de Pequim sobre…",
-        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/1d7cf0e6-259b-465e-9db9-ec7b5b305b31_9990327f.jpg?itok=maaTZiBp&v=1798713962",
-        "idioma": "pt",
-        "titulo_original": "China issues second urgent alert in 3 days over AI hackers draining corporate accounts",
-        "traduzido": true,
-        "resumo_original": "China’s technology and industry regulator has warned that hackers are using artificial intelligence tools to drain corporate accounts through direct bank-payment links, marking Beijing’s second urgent alert on…"
-      },
-      {
-        "titulo": "Google confirma ataque hacker e roubo de códigos de dois modelos de IA. O que isso significa?",
-        "link": "https://super.abril.com.br/tecnologia/google-confirma-ataque-hacker-e-roubo-de-codigos-de-dois-modelos-de-ia-o-que-isso-significa/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-30T22:00:58.000Z",
-        "resumo": "Em nota, a empresa explica que invasor usou credencial de funcionário para acessar códigos do Gemini 4: o Carbon e o Hydrogen.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_-ataque-hacker-google_site.jpg",
-        "idioma": "pt"
       }
     ],
     "ciencia": [
+      {
+        "titulo": "Para que serve o papo do pelicano? Entenda a função da bolsa da ave",
+        "link": "https://super.abril.com.br/mundo-estranho/para-que-serve-o-papo-do-pelicano-entenda-a-funcao-da-bolsa-da-ave/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2027-01-02T21:00:42.000Z",
+        "resumo": "O nome oficial é \"bolsa gular\". Entenda como essa estrutura facilita a caça e garante vantagem evolutiva ao pelicano",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/ME_pelicano-papudo_site.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Da cura do beribéri à febre da vitamina C: a história das vitaminas",
+        "link": "https://super.abril.com.br/historia/da-cura-do-beriberi-a-febre-da-vitamina-c-a-historia-das-vitaminas/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2027-01-02T19:00:17.000Z",
+        "resumo": "Elas nasceram de um mistério envolvendo galinhas e arroz, viraram pílula nos anos 1920 e ganharam um garoto-propaganda com dois Nobel.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2025/06/0706-vitaminas-layout_site.jpg",
+        "idioma": "pt"
+      },
       {
         "titulo": "Como funciona o repelente elétrico de tomada e qual é sua eficácia?",
         "link": "https://super.abril.com.br/mundo-estranho/como-funciona-o-repelente-eletrico-de-tomada-e-qual-e-sua-eficacia/",
@@ -325,24 +343,6 @@
         "publicado_em": "2027-01-02T11:00:38.000Z",
         "resumo": "Entenda a ação do repelente elétrico contra o mosquito da dengue, como usar o aparelho com segurança e a verdade sobre os modelos ultrassônicos.",
         "imagem": "https://super.abril.com.br/wp-content/uploads/2018/07/psd_repelente_mosquito_flat.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Por que tantos nazistas fugiram para a América do Sul depois da 2ª Guerra?",
-        "link": "https://super.abril.com.br/coluna/oraculo/por-que-tantos-nazistas-fugiram-para-a-america-do-sul-depois-da-2a-guerra/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2027-01-02T09:04:46.000Z",
-        "resumo": "Porque havia quem quisesse recebê-los. Entenda essa história.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Oraculo_Fuga_de_nazistas.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Como usar a física do ar e o ventilador para refrescar o quarto",
-        "link": "https://super.abril.com.br/ciencia/como-usar-a-fisica-do-ar-e-o-ventilador-para-refrescar-o-quarto/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2027-01-02T09:00:48.000Z",
-        "resumo": "A combinação de aparelho de teto, ligado na exaustão, e um dispositivo portátil na janela reduz o calor no ambiente.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2025/02/2602-calor-layout_site.jpg",
         "idioma": "pt"
       },
       {
@@ -450,11 +450,11 @@
         "resumo_original": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially improve attention and reduce…"
       },
       {
-        "titulo": "Cientistas de Stanford descobrem maneira surpreendente de reverter perda de memória através do intestino",
+        "titulo": "Cientistas de Stanford descobrem uma maneira surpreendente de reverter perda de memória através do intestino",
         "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-24T05:33:48.000Z",
-        "resumo": "Pesquisadores descobriram que bactérias intestinais envelhecidas podem perturbar uma via de comunicação crítica entre intestino e cérebro, impulsionando a queda da memória em camundongos. Restaurar essa conexão reverteu notavelmente a memória…",
+        "resumo": "Pesquisadores descobriram que bactérias intestinais envelhecidas podem perturbar uma via de comunicação crítica entre o intestino e o cérebro, impulsionando a queda da memória em camundongos. Restaurar essa conexão reverteu notavelmente a memória…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
@@ -466,7 +466,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-22T15:37:12.000Z",
-        "resumo": "Compostos naturalmente encontrados em tunas melhoraram a memória, reduziram inflamação cerebral e estimularam crescimento capilar juvenil em camundongos idosos. Os resultados sugerem que plasmalogênios poderiam potencialmente ajudar…",
+        "resumo": "Compostos naturalmente encontrados em tunas melhoraram a memória, reduziram inflamação cerebral e estimularam crescimento capilar juvenil em camundongos idosos. As descobertas sugerem que plasmalogênios poderiam potencialmente ajudar…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
@@ -516,7 +516,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2027-01-01T12:53:41.000Z",
-        "resumo": "Cientistas identificaram dois tipos de células cerebrais com atividade genética alterada em pessoas com depressão, revelando disrupções em sistemas que regulam humor, estresse e inflamação. A descoberta pode…",
+        "resumo": "Cientistas identificaram dois tipos de células cerebrais com atividade genética alterada em pessoas com depressão, revelando interrupções em sistemas que regulam humor, estresse e inflamação. A descoberta pode…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "For the first time, scientists pinpoint two types of brain cells linked to depression",
@@ -542,11 +542,11 @@
         "idioma": "pt"
       },
       {
-        "titulo": "O segredo do poder protetor do exercício no cérebro pode estar escondido em seu sangue",
+        "titulo": "O segredo do poder protetor do exercício para o cérebro pode estar escondido em seu sangue",
         "link": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-30T16:10:10.000Z",
-        "resumo": "Cientistas descobriram que o exercício enriquece pequenas partículas circulantes com uma proteína produzida pelo músculo que ajuda a proteger a memória. Essas partículas melhoraram a memória em camundongos envelhecidos e impediram…",
+        "resumo": "Cientistas descobriram que o exercício enriquece pequenas partículas circulantes com uma proteína produzida pelos músculos que ajuda a proteger a memória. Essas partículas melhoraram a memória em camundongos envelhecidos e impediram…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "The secret to exercise’s brain-protecting power may be hiding in your blood",
@@ -680,9 +680,9 @@
     "sciencedaily": 60,
     "mit": 10,
     "scmp_tech": 29,
-    "canaltech": 7,
+    "canaltech": 8,
     "tecnoblog": 23,
-    "olhardigital": 1,
+    "olhardigital": 4,
     "agenciabrasil_cultura": 9,
     "traducao": "19/19"
   }
