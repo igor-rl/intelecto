@@ -1,6 +1,6 @@
 {
   "edicao": "2027-01-01",
-  "gerado_em": "2027-01-01T21:25:17.938Z",
+  "gerado_em": "2027-01-02T01:25:18.951Z",
   "grupos": {
     "entender": [
       {
@@ -126,6 +126,16 @@
         "posicao": 3
       },
       {
+        "titulo": "Foro de Teresina",
+        "link": "https://podcasts.apple.com/br/podcast/foro-de-teresina/id1384660882?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "piauí · Política",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/39/e5/bd/39e5bd2c-3c6f-452f-ff95-7f75abc2a804/mza_4513085051670041992.jpeg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 4
+      },
+      {
         "titulo": "Café Com Deus Pai | Podcast oficial",
         "link": "https://podcasts.apple.com/br/podcast/caf%C3%A9-com-deus-pai-podcast-oficial/id1715521195?uo=2",
         "fonte": "Apple Podcasts · Brasil",
@@ -133,7 +143,7 @@
         "resumo": "Junior Rostirola · Religião e espiritualidade",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c8/6f/65/c86f6539-6362-4581-b44c-49afe8ed9263/mza_10814374570282812992.jpeg/300x300bb.png",
         "idioma": "pt",
-        "posicao": 4
+        "posicao": 5
       },
       {
         "titulo": "Inteligência Ltda.",
@@ -142,16 +152,6 @@
         "publicado_em": null,
         "resumo": "Rogério Vilela · Entrevistas cômicas",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/41/8e/e8/418ee807-c149-96f6-bf81-c379538c1571/mza_9306777545034514338.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 5
-      },
-      {
-        "titulo": "Foro de Teresina",
-        "link": "https://podcasts.apple.com/br/podcast/foro-de-teresina/id1384660882?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "piauí · Política",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/39/e5/bd/39e5bd2c-3c6f-452f-ff95-7f75abc2a804/mza_4513085051670041992.jpeg/300x300bb.png",
         "idioma": "pt",
         "posicao": 6
       },
@@ -200,30 +200,39 @@
     ],
     "tecnologia": [
       {
+        "titulo": "Modo Eco da máquina de lavar realmente economiza água e energia?",
+        "link": "https://canaltech.com.br/eletro/modo-eco-da-maquina-de-lavar-realmente-economiza-agua-e-energia/",
+        "fonte": "Canaltech",
+        "publicado_em": "2027-01-02T01:00:00.000Z",
+        "resumo": "Modo Eco da máquina de lavar realmente economiza água e energia? O modo Eco &eacute; uma alternativa para quem quer economizar &aacute;gua e energia na hora de lavar as roupas. Mas, apesar de alguns modelos de…",
+        "imagem": "https://tl.ctcdn.com.br/93rY7MbefGTz_CON5iXw545GXLQ=/1200x675/smart/filters:format(webp):quality(85)/666a8ec7-3319-4672-9ed7-cdcbcd899d95.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Anthropic admite que compartilhou dados de conversas e localização de usuários do Claude",
+        "link": "https://olhardigital.com.br/2027/01/01/seguranca/anthropic-admite-que-compartilhou-dados-de-conversas-e-localizacao-de-usuarios-do-claude/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2027-01-01T21:31:46.000Z",
+        "resumo": "Informações incluíam títulos de conversas, projetos e arquivos criados com o chatbot",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/anthropic-1-1024x680.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Alerta do ChatGPT sobre possível ameaça a mulher leva polícia a investigar homem em MT",
+        "link": "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/alerta-do-chatgpt-sobre-possivel-ameaca-a-mulher-leva-policia-a-investigar-homem-em-mt/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2027-01-01T21:14:01.000Z",
+        "resumo": "Empresa responsável pelo ChatGPT identificou mensagens potencialmente ameaçadoras escritas por um usuário e comunicou o caso às autoridades",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/openai-5-1024x683.jpg",
+        "idioma": "pt"
+      },
+      {
         "titulo": "Meteoro que cruzou céu de SP e RJ liberou energia equivalente a 80 toneladas de TNT",
         "link": "https://olhardigital.com.br/2027/01/01/ciencia-e-espaco/meteoro-que-cruzou-ceu-de-sp-e-rj-liberou-energia-equivalente-a-80-toneladas-de-tnt/",
         "fonte": "Olhar Digital",
         "publicado_em": "2027-01-01T20:13:16.000Z",
         "resumo": "Cálculo foi realizado por pesquisadores brasileiros e estadunidenses a partir de registros de um satélite meteorológico",
         "imagem": "https://olhardigital.com.br/wp-content/uploads/2027/01/meteoro_rj_sp_2.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "EUA aprovam novas restrições a chips para China e arriscam tensão comercial",
-        "link": "https://olhardigital.com.br/2027/01/01/pro/eua-aprovam-novas-restricoes-a-chips-para-china-e-arriscam-tensao-comercial/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2027-01-01T19:33:55.000Z",
-        "resumo": "Decisão pode provocar novas tensões comerciais entre Washington e Pequim, que já ameaçou adotar medidas de retaliação",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/nvidia_fachada-1-1024x682.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Robôs Optimus da Tesla jogam futebol e carregam sofá em vídeos",
-        "link": "https://olhardigital.com.br/2027/01/01/robotica/robos-optimus-da-tesla-jogam-futebol-e-carregam-sofa-em-videos/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2027-01-01T19:07:59.000Z",
-        "resumo": "Postagens da tesla mostram a nova geração do humanoide marcando gols e executando tarefas; autonomia não foi verificada de forma independente",
-        "imagem": null,
         "idioma": "pt"
       },
       {
@@ -290,15 +299,6 @@
         "publicado_em": "2026-12-31T14:42:40.000Z",
         "resumo": "Lei do Alerta Pri prevê aviso gratuito a quem estiver na região do desaparecimento de crianças, adolescentes, idosos e pessoas com deficiência. Governo ainda precisa definir quem vai coordenar os disparos.…",
         "imagem": "https://files.tecnoblog.net/wp-content/uploads/2024/05/capa-alerta-defesa-civil_tb-1060x596.png",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "7 motivos para usar o agente de IA Muse",
-        "link": "https://canaltech.com.br/inteligencia-artificial/motivos-para-usar-muse/",
-        "fonte": "Canaltech",
-        "publicado_em": "2026-12-31T14:00:05.000Z",
-        "resumo": "7 motivos para usar o agente de IA Muse Imagine ter um assistente que responde &agrave;s suas perguntas, organiza sua agenda, resolve tarefas pela internet, cuida dos e-mails e at&eacute; cria pequenos…",
-        "imagem": "https://tl.ctcdn.com.br/HqxsNTOCEZSYTZbkQJhd3NiB6RQ=/1200x675/smart/filters:format(webp):quality(85)/1a06d835-5d0d-4637-a37d-4bd1cf76a68c.png",
         "idioma": "pt"
       },
       {
@@ -543,7 +543,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-30T16:10:10.000Z",
-        "resumo": "Cientistas descobriram que o exercício enriquece pequenas partículas circulantes com uma proteína produzida pelos músculos que ajuda a proteger a memória. Essas partículas melhoraram a memória em camundongos envelhecidos e impediram…",
+        "resumo": "Cientistas descobriram que o exercício enriquece pequenas partículas circulantes com uma proteína produzida pelo músculo que ajuda a proteger a memória. Essas partículas melhoraram a memória em camundongos envelhecidos e impediram…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "The secret to exercise’s brain-protecting power may be hiding in your blood",
@@ -679,7 +679,7 @@
     "scmp_tech": 28,
     "canaltech": 6,
     "tecnoblog": 23,
-    "olhardigital": 7,
+    "olhardigital": 8,
     "agenciabrasil_cultura": 9,
     "traducao": "17/17"
   }
