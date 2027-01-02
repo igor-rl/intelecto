@@ -1,6 +1,6 @@
 {
   "edicao": "2027-01-02",
-  "gerado_em": "2027-01-02T05:25:21.480Z",
+  "gerado_em": "2027-01-02T09:25:19.623Z",
   "grupos": {
     "entender": [
       {
@@ -136,22 +136,22 @@
         "posicao": 4
       },
       {
-        "titulo": "Café Com Deus Pai | Podcast oficial",
-        "link": "https://podcasts.apple.com/br/podcast/caf%C3%A9-com-deus-pai-podcast-oficial/id1715521195?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "Junior Rostirola · Religião e espiritualidade",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c8/6f/65/c86f6539-6362-4581-b44c-49afe8ed9263/mza_10814374570282812992.jpeg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 5
-      },
-      {
         "titulo": "Inteligência Ltda.",
         "link": "https://podcasts.apple.com/br/podcast/intelig%C3%AAncia-ltda/id1566207871?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
         "resumo": "Rogério Vilela · Entrevistas cômicas",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/41/8e/e8/418ee807-c149-96f6-bf81-c379538c1571/mza_9306777545034514338.jpg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 5
+      },
+      {
+        "titulo": "Café Com Deus Pai | Podcast oficial",
+        "link": "https://podcasts.apple.com/br/podcast/caf%C3%A9-com-deus-pai-podcast-oficial/id1715521195?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "Junior Rostirola · Religião e espiritualidade",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c8/6f/65/c86f6539-6362-4581-b44c-49afe8ed9263/mza_10814374570282812992.jpeg/300x300bb.png",
         "idioma": "pt",
         "posicao": 6
       },
@@ -198,6 +198,27 @@
     ],
     "tecnologia": [
       {
+        "titulo": "Lua hoje: confira a fase da Lua deste sábado 2/01/2027",
+        "link": "https://olhardigital.com.br/2027/01/02/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-deste-sabado-2-01-2027/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2027-01-02T08:30:00.000Z",
+        "resumo": "Em qual fase a Lua está hoje, 2 de janeiro de 2027? Confira e veja o calendário completo do mês",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2022/07/fases-da-Lua-1024x186.png",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "A indústria de robótica da China busca seu ‘momento ChatGPT’ em 2027 à medida que os avanços em IA aceleram",
+        "link": "https://www.scmp.com/tech/tech-trends/article/3380030/chinas-robotics-industry-eyes-its-chatgpt-moment-2027-ai-breakthroughs-accelerate",
+        "fonte": "South China Morning Post · Tech",
+        "publicado_em": "2027-01-02T06:00:16.000Z",
+        "resumo": "Durante anos, a indústria de robótica da China se perguntou quando seu “momento ChatGPT” chegaria – o ponto em que a tecnologia subjacente atinge um nível de maturidade que desencadeia adoção generalizada na sociedade e…",
+        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/4711c955-f936-4726-8b25-f3c695343ef3_851fa8e8.jpg?itok=F8XvbSQZ&v=1798782271",
+        "idioma": "pt",
+        "titulo_original": "China’s robotics industry eyes its ‘ChatGPT moment’ in 2027 as AI breakthroughs accelerate",
+        "traduzido": true,
+        "resumo_original": "For years, China’s robotics industry has wondered when its “ChatGPT moment” would arrive – the point when the underlying technology reaches a level of maturity that it triggers widespread societal adoption and…"
+      },
+      {
         "titulo": "Modo Eco da máquina de lavar realmente economiza água e energia?",
         "link": "https://canaltech.com.br/eletro/modo-eco-da-maquina-de-lavar-realmente-economiza-agua-e-energia/",
         "fonte": "Canaltech",
@@ -225,15 +246,6 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Meteoro que cruzou céu de SP e RJ liberou energia equivalente a 80 toneladas de TNT",
-        "link": "https://olhardigital.com.br/2027/01/01/ciencia-e-espaco/meteoro-que-cruzou-ceu-de-sp-e-rj-liberou-energia-equivalente-a-80-toneladas-de-tnt/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2027-01-01T20:13:16.000Z",
-        "resumo": "Cálculo foi realizado por pesquisadores brasileiros e estadunidenses a partir de registros de um satélite meteorológico",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2027/01/meteoro_rj_sp_2.jpg",
-        "idioma": "pt"
-      },
-      {
         "titulo": "O que o Muse pode fazer pelo WhatsApp?",
         "link": "https://canaltech.com.br/inteligencia-artificial/o-que-muse-pode-fazer-whatsapp/",
         "fonte": "Canaltech",
@@ -252,11 +264,11 @@
         "idioma": "pt"
       },
       {
-        "titulo": "O aplicativo de estilo de vida da China, Rednote, faz um avanço silencioso com modelos AI Dots",
+        "titulo": "O aplicativo de estilo de vida Rednote da China faz um avanço silencioso em IA com modelos Dots",
         "link": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2027-01-01T08:00:10.000Z",
-        "resumo": "Rednote é mais conhecido como um aplicativo de estilo de vida chinês para itinerários de viagem, dicas de saúde e inspiração de compras. Mas, no Hugging Face, seus modelos AI de código aberto acumularam silenciosamente quase 11 milhões de downloads, …",
+        "resumo": "Rednote é mais conhecido como um aplicativo de estilo de vida chinês para itinerários de viagem, dicas de saúde e inspiração de compras. Mas no Hugging Face, seus modelos de IA de código aberto acumularam silenciosamente quase 11 milhões de downloads,…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/3d95624f-32e0-45ef-a3e7-efc04a9907a4_b998d4c2.jpg?itok=5JO-C6PA&v=1798709392",
         "idioma": "pt",
         "titulo_original": "China’s lifestyle app Rednote quietly makes AI push with Dots models",
@@ -298,21 +310,27 @@
         "resumo": "Lei do Alerta Pri prevê aviso gratuito a quem estiver na região do desaparecimento de crianças, adolescentes, idosos e pessoas com deficiência. Governo ainda precisa definir quem vai coordenar os disparos.…",
         "imagem": "https://files.tecnoblog.net/wp-content/uploads/2024/05/capa-alerta-defesa-civil_tb-1060x596.png",
         "idioma": "pt"
-      },
-      {
-        "titulo": "China emite segundo alerta urgente em 3 dias sobre hackers de IA drenando contas corporativas",
-        "link": "https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts",
-        "fonte": "South China Morning Post · Tech",
-        "publicado_em": "2026-12-31T11:30:09.000Z",
-        "resumo": "O regulador de tecnologia e indústria da China avisou que hackers estão usando ferramentas de inteligência artificial para drenar contas corporativas por meio de links diretos de pagamento bancário, marcando o segundo alerta urgente de Pequim sobre…",
-        "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/1d7cf0e6-259b-465e-9db9-ec7b5b305b31_9990327f.jpg?itok=maaTZiBp&v=1798713962",
-        "idioma": "pt",
-        "titulo_original": "China issues second urgent alert in 3 days over AI hackers draining corporate accounts",
-        "traduzido": true,
-        "resumo_original": "China’s technology and industry regulator has warned that hackers are using artificial intelligence tools to drain corporate accounts through direct bank-payment links, marking Beijing’s second urgent alert on…"
       }
     ],
     "ciencia": [
+      {
+        "titulo": "Por que tantos nazistas fugiram para a América do Sul depois da 2ª Guerra?",
+        "link": "https://super.abril.com.br/coluna/oraculo/por-que-tantos-nazistas-fugiram-para-a-america-do-sul-depois-da-2a-guerra/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2027-01-02T09:04:46.000Z",
+        "resumo": "Porque havia quem quisesse recebê-los. Entenda essa história.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Oraculo_Fuga_de_nazistas.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Como usar a física do ar e o ventilador para refrescar o quarto",
+        "link": "https://super.abril.com.br/ciencia/como-usar-a-fisica-do-ar-e-o-ventilador-para-refrescar-o-quarto/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2027-01-02T09:00:48.000Z",
+        "resumo": "A combinação de aparelho de teto, ligado na exaustão, e um dispositivo portátil na janela reduz o calor no ambiente.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2025/02/2602-calor-layout_site.jpg",
+        "idioma": "pt"
+      },
       {
         "titulo": "Qual é o primeiro lugar a comemorar o Ano-Novo?",
         "link": "https://super.abril.com.br/mundo-estranho/qual-e-o-primeiro-lugar-a-comemorar-o-ano-novo/",
@@ -320,24 +338,6 @@
         "publicado_em": "2026-12-31T17:00:38.000Z",
         "resumo": "Adeus, ano velho...",
         "imagem": "https://super.abril.com.br/wp-content/uploads/2020/12/d-1.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Duas árvores clonadas teriam galhos idênticos?",
-        "link": "https://super.abril.com.br/coluna/oraculo/duas-arvores-clonadas-teriam-galhos-identicos/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-31T15:01:41.000Z",
-        "resumo": "Irmãos gêmeos têm a mesma digital?",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Oraculo_Arvore_clonada.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Champanhe: conheça a história da bebida que pisca",
-        "link": "https://super.abril.com.br/historia/champanhe-conheca-a-historia-da-bebida-que-pisca/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-31T13:00:56.000Z",
-        "resumo": "A origem acidental. As aventuras de Dom Pérignon e da Viúva Clicquot. Os segredos da produção. E um brinde ao vinho com gosto de estrelas.",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2020/12/SI_422_Champanhe_Abre.png",
         "idioma": "pt"
       },
       {
@@ -449,7 +449,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2026-12-24T05:33:48.000Z",
-        "resumo": "Pesquisadores descobriram que bactérias intestinais envelhecidas podem interromper uma via de comunicação crítica entre o intestino e o cérebro, impulsionando a queda da memória em camundongos. Restaurar essa conexão reverteu notavelmente a memória…",
+        "resumo": "Pesquisadores descobriram que bactérias intestinais envelhecidas podem perturbar uma via de comunicação crítica entre o intestino e o cérebro, impulsionando a queda da memória em camundongos. Restaurar essa conexão reverteu notavelmente a memória…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
@@ -666,7 +666,7 @@
   "fontes_ok": {
     "atualidades": 12,
     "podcasts": 12,
-    "super": 40,
+    "super": 42,
     "super_cultura": 1,
     "fapesp": 24,
     "usp": 6,
@@ -674,7 +674,7 @@
     "drauzio": 30,
     "sciencedaily": 60,
     "mit": 10,
-    "scmp_tech": 28,
+    "scmp_tech": 29,
     "canaltech": 6,
     "tecnoblog": 23,
     "olhardigital": 8,
