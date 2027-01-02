@@ -1,0 +1,437 @@
+{
+  "nome": "Intelecto News",
+  "atualizado_em": "2027-01-02T11:30:00-03:00",
+  "edicao": "2027-01-02",
+  "itens_urgentes": {},
+  "capa": {
+    "categoria_nome": "Conflito no Oriente Médio",
+    "titulo": "Escalada de ataques entre EUA, Israel e Irã domina a agenda internacional",
+    "subtitulo": "Enquanto a imprensa ocidental enfatiza a resposta americana, veículos russos e chineses destacam a retaliação iraniana e o risco de expansão regional",
+    "resumo": "A principal pauta do dia foi a intensificação dos confrontos entre os Estados Unidos, Israel e o Irã, com múltiplas manchetes relatando novos bombardeios, respostas de retaliação e advertências de ampliação do conflito. A imprensa ocidental, representada pelo New York Times e pelo The Guardian, focou na decisão de Trump de ordenar novos ataques a Teerã e nas consequências humanitárias, usando termos como \"intensos ataques\" e \"espaço aéreo vazio\". Em contraste, a RT e a CGTN apresentaram a perspectiva de que o Irã já havia respondido a esses bombardeios, descrevendo as ações como \"retaliação\" e alertando que a operação israelense poderia se prolongar. O The Straits Times trouxe uma análise de risco civil, apontando que os ataques poderiam causar sofrimento em escala \"chocante\", enquanto o France 24 detalhou o número de mortos e feridos, reforçando o impacto imediato nos hospitais iranianos. A Al Jazeera, por sua vez, destacou a retaliação iraniana contra embaixadas americanas na Arábia Saudita, Qatar e Iraque, ampliando o foco para alvos diplomáticos. Essa divergência de enquadramento evidencia como cada bloco de mídia escolhe enfatizar o agressor ou a vítima: a imprensa ocidental tende a legitimar a ação americana como resposta a ameaças, enquanto a mídia russa e chinesa sublinha a agressão iraniana como reação a intervenções externas. Entre os demais temas, poucos veículos abordaram o cessar‑fogo humanitário de um mês na República Democrática do Congo, mencionado apenas pelo Guardian, CGTN e Africanews, indicando que a crise africana ficou à margem da cobertura dominante. Outro ponto menos citado foi o acidente marítimo na costa da Tunísia, relatado exclusivamente pela Africanews, que evidencia a escassez de atenção a crises humanitárias fora do eixo Oriente Médio‑Ocidente. O panorama demonstra como a mesma sequência de eventos pode ser narrada de forma distinta, dependendo da orientação editorial, e convida o leitor a comparar as diferentes leituras para formar sua própria compreensão dos desdobramentos geopolíticos.",
+    "fonte": "Intelecto News · Redação",
+    "publicado_em": "2027-01-02T11:30:00-03:00",
+    "link": null,
+    "imagem": null
+  },
+  "temas_principais": [
+    {
+      "tema": "Escalada EUA‑Israel‑Irã",
+      "descricao": "Novos bombardeios americanos e israelenses sobre o Irã geram retaliação iraniana e aumentam o risco de expansão regional.",
+      "divergencia_de_enquadramento": "A imprensa ocidental (NYT, Guardian, SMH, France 24) descreve os ataques como respostas a ameaças iranianas, usando termos como \"intensos\" e \"reação\" e enfatiza o número de vítimas civis. A RT e a CGTN apresentam a ação iraniana como \"retaliação\" e alertam que a operação israelense pode se prolongar, colocando o Irã como agente defensivo. O The Straits Times destaca o risco humanitário dos bombardeios, enquanto a Al Jazeera foca na retaliação contra embaixadas americanas, ampliando o escopo da resposta iraniana.",
+      "impacto": "Mortes e feridos em hospitais iranianos; risco de expansão do conflito para outras áreas do Oriente Médio; tensão nas relações EUA‑Israel‑Irã.",
+      "n_veiculos": 11,
+      "n_analisados": 11,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "st",
+        "smh",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "sem_manchete_sobre_o_tema": [],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Presidente Trump Fala à Nação Após Ataques a Irã",
+              "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes"
+            }
+          ]
+        },
+        {
+          "slug": "the_guardian",
+          "nome": "The Guardian",
+          "manchetes": [
+            {
+              "titulo": "Ataques a Cuba e Irã demonstram perigos da presidência de Trump",
+              "link": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency"
+            },
+            {
+              "titulo": "Trump reage com raiva e fogo no Irã enquanto seu poder enfraquece em casa",
+              "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis"
+            }
+          ]
+        },
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Iran retaliação: o que já foi atingido",
+              "link": "https://rt-english.com/news/650994-iran-launches-retaliatory-strikes-across-middle-east/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            },
+            {
+              "titulo": "Iran atinge Israel após lançamento de 'Mãe de Todas as Bombas'",
+              "link": "https://rt-english.com/news/650895-iran-mashhad-multiple-explosions/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        },
+        {
+          "slug": "st",
+          "nome": "The Straits Times",
+          "manchetes": [
+            {
+              "titulo": "Hezbollah condena agressão 'israelense-americana' contra o Irã",
+              "link": "https://www.straitstimes.com/world/hezbollah-condemns-israeli-american-aggression-against-iran"
+            },
+            {
+              "titulo": "Ataques EUA-Israel ao Irã podem causar sofrimento civil em escala chocante",
+              "link": "https://www.straitstimes.com/world/middle-east/us-israeli-strikes-on-iran-risk-unleashing-civilian-suffering-on-shocking-scale-un"
+            },
+            {
+              "titulo": "O que é a MOAB, a 'mãe de todas as bombas' que os EUA lançaram no Irã",
+              "link": "https://www.straitstimes.com/world/middle-east/what-is-the-moab-the-mother-of-all-bombs-the-us-dropped-on-iran"
+            }
+          ]
+        },
+        {
+          "slug": "smh",
+          "nome": "The Sydney Morning Herald (SMH)",
+          "manchetes": [
+            {
+              "titulo": "Ataques dos EUA a Irã: Trump ordena ataques militares em Teerã",
+              "link": "https://www.smh.com.au/world/middle-east/us-attacks-iran-live-updates-trump-orders-new-strikes-on-tehran-20270102-p61pie.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            },
+            {
+              "titulo": "EUA e Israel retomam ataques a Irã",
+              "link": "https://www.smh.com.au/world/us-and-israel-resume-strikes-on-iran-20270102-p61prx.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            },
+            {
+              "titulo": "Trump afirma que Irã pode pulverizar fentanil nas cidades",
+              "link": "https://www.smh.com.au/world/north-america/trump-warned-iran-could-spray-aerosolised-fentanyl-it-has-been-used-to-kill-before-20270102-p61pql.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            }
+          ]
+        },
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Espaço aéreo do Irã esvazia após ataques dos EUA e Israel",
+              "link": "https://www.france24.com/en/video/20270102-middle-east-airspace-over-iran-empties-out-after-us-israeli-strikes"
+            },
+            {
+              "titulo": "EUA e Israel intensificam guerra com novos ataques no Irã",
+              "link": "https://www.france24.com/en/video/20270102-iran-us-and-israel-escalate-war-with-major-new-strikes"
+            },
+            {
+              "titulo": "Ministério de Saúde do Irã relata 97 mortos e centenas de feridos em ataques dos EUA e Israel",
+              "link": "https://www.france24.com/en/iran-s-health-ministry-says-us-israeli-strikes-killed-97-wounded-hundreds"
+            },
+            {
+              "titulo": "Live: 97 mortos e 389 feridos em ataques dos EUA e Israel, diz Ministério de Saúde do Irã",
+              "link": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds"
+            },
+            {
+              "titulo": "Guerra no Irã reaviva com ataques intensos dos EUA e Israel",
+              "link": "https://www.france24.com/en/the-war-in-iran-reignites-with-very-intensive-strikes-by-the-us-and-israel"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Embaixadas dos EUA na Arábia Saudita, Qatar e Iraque são alvo de ataques iranianos",
+              "link": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss"
+            },
+            {
+              "titulo": "Um antigo inimigo e nova guerra: Israel volta ao conflito de décadas com o Irã",
+              "link": "https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran?traffic_source=rss"
+            },
+            {
+              "titulo": "Mísseis sobre a Cisjordânia ocupada enquanto o Irã retalia ataques EUA-Israel",
+              "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss"
+            },
+            {
+              "titulo": "Oficial de segurança do Irã promete retaliação",
+              "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "Ataques dos EUA e Israel ao Irã: atualizações ao vivo",
+              "link": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece"
+            },
+            {
+              "titulo": "Israel confirma ataque direcionado ao Líder Supremo iraniano, ainda cedo para saber se foi morto",
+              "link": "https://www.thehindu.com/news/international/irans-supreme-leader-mojtaba-khamenei-targeted-us-israel-strikes-army-assessment/article71883341.ece"
+            }
+          ]
+        },
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "Irã sofre com ataques EUA-Israel, morte aumenta para pelo menos 58",
+              "link": "http://www.africanews.com/2027/01/02/iran-reels-from-deadly-us-israeli-strikes-as-death-toll-rises-to-at-least-58/"
+            },
+            {
+              "titulo": "Irã promete resposta \"histórica\" ao ataque EUA-Israel",
+              "link": "http://www.africanews.com/2027/01/02/iran-promises-historic-response-to-us-israeli-attack/"
+            }
+          ]
+        },
+        {
+          "slug": "infobae",
+          "nome": "Infobae (América Latina)",
+          "manchetes": [
+            {
+              "titulo": "Guerra no Oriente Médio em tempo real",
+              "link": "https://www.infobae.com/america/mundo/2027/01/02/en-vivo-estados-unidos-e-israel-lanzaron-una-ofensiva-aerea-masiva-contra-iran/"
+            },
+            {
+              "titulo": "Donald Trump compartilha mapa de ataques no Irã",
+              "link": "https://www.infobae.com/estados-unidos/2027/01/02/159-ubicaciones-en-27-provincias-donald-trump-compartio-un-mapa-que-mostro-la-magnitud-de-los-ataques-en-todo-iran/"
+            }
+          ]
+        },
+        {
+          "slug": "cgtn",
+          "nome": "CGTN (China)",
+          "manchetes": [
+            {
+              "titulo": "Operação de Israel contra Irã pode se prolongar, diz Eisenkot",
+              "link": "https://news.cgtn.com/news/2027-01-02/news-1TmSwnHcFxK/p.html"
+            },
+            {
+              "titulo": "Trump anuncia novas ofensivas militares contra Irã",
+              "link": "https://news.cgtn.com/news/2027-01-02/Trump-announces-new-US-military-strikes-against-Iran-1TmPtpSOsCI/p.html"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Irã",
+          "artigo_original": "Iran",
+          "data": "2027-01-01",
+          "visualizacoes_dia": 8707,
+          "media_dias_anteriores": 5907,
+          "variacao_pct": 47,
+          "link": "https://pt.wikipedia.org/wiki/Ir%C3%A3"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Estados Unidos",
+          "artigo_original": "United States",
+          "data": "2027-01-01",
+          "visualizacoes_dia": 23320,
+          "media_dias_anteriores": 22642,
+          "variacao_pct": 3,
+          "link": "https://pt.wikipedia.org/wiki/Estados_Unidos"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Israel",
+          "artigo_original": "Israel",
+          "data": "2027-01-01",
+          "visualizacoes_dia": 7416,
+          "media_dias_anteriores": 7657,
+          "variacao_pct": -3,
+          "link": "https://pt.wikipedia.org/wiki/Israel"
+        }
+      ]
+    },
+    {
+      "tema": "Cessar‑fogo na DR Congo",
+      "descricao": "Acordo de um mês para pausa humanitária entre o governo congoles e grupos rebeldes no leste do país.",
+      "divergencia_de_enquadramento": "O Guardian relata o acordo como um passo humanitário importante, destacando a destruição causada pelo conflito. A CGTN menciona a pausa como parte de negociações internacionais, enquanto a Africanews aponta que a pausa já está comprometida por acusações, sugerindo fragilidade do acordo.",
+      "impacto": "Possível alívio para civis em áreas de conflito; dependência de cumprimento das partes envolvidas.",
+      "n_veiculos": 3,
+      "n_analisados": 11,
+      "fontes_que_cobriram": [
+        "the_guardian",
+        "cgtn",
+        "afn"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "rt",
+        "st",
+        "smh",
+        "f24",
+        "aj",
+        "hindu",
+        "infobae"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "the_guardian",
+          "nome": "The Guardian",
+          "manchetes": [
+            {
+              "titulo": "DR Congo aceita cessar-fogo humanitário de um mês com grupos rebeldes",
+              "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+            }
+          ]
+        },
+        {
+          "slug": "cgtn",
+          "nome": "CGTN (China)",
+          "manchetes": [
+            {
+              "titulo": "Governo do DR Congo e rebeldes FRN concordam com pausa humanitária de um mês",
+              "link": "https://newsaf.cgtn.com/news/2027-01-01/DR-Congo-government-FRN-rebels-agree-to-month-long-humanitarian-pause-1TlG45f72KY/p.html"
+            }
+          ]
+        },
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "Nova pausa humanitária na DR Congo já comprometida por acusações",
+              "link": "http://www.africanews.com/2027/01/01/new-humanitarian-pause-in-dr-congo-already-undermined-by-accusations/"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "República Democrática do Congo",
+          "artigo_original": "Democratic Republic of the Congo",
+          "data": "2027-01-01",
+          "visualizacoes_dia": 4055,
+          "media_dias_anteriores": 4355,
+          "variacao_pct": -7,
+          "link": "https://pt.wikipedia.org/wiki/Rep%C3%BAblica_Democr%C3%A1tica_do_Congo"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Rebelião",
+          "artigo_original": "Rebel groups",
+          "data": "2027-01-01",
+          "visualizacoes_dia": 1,
+          "media_dias_anteriores": 0,
+          "variacao_pct": null,
+          "link": "https://pt.wikipedia.org/wiki/Rebeli%C3%A3o"
+        }
+      ]
+    }
+  ],
+  "temas_subcobertos": [
+    {
+      "tema": "Acidente marítimo na Tunísia",
+      "por_que_importa": "O desastre resultou em dezenas de mortos e centenas de resgates, evidenciando crises migratórias no Mediterrâneo que recebem pouca atenção nos grandes veículos ocidentais.",
+      "n_veiculos": 1,
+      "n_analisados": 11,
+      "fontes_que_cobriram": [
+        "afn"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "st",
+        "smh",
+        "f24",
+        "aj",
+        "hindu",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "Sobreviventes relatam pelo menos 25 mortos após barcos atingirem plataforma na costa da Tunísia",
+              "link": "http://www.africanews.com/2027/01/02/survivors-report-at-least-25-dead-after-boats-hit-rig-off-the-coast-of-tunisia/"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    }
+  ],
+  "fontes": [
+    {
+      "slug": "new_york_times",
+      "nome": "The New York Times"
+    },
+    {
+      "slug": "the_guardian",
+      "nome": "The Guardian"
+    },
+    {
+      "slug": "rt",
+      "nome": "Russia Today"
+    },
+    {
+      "slug": "st",
+      "nome": "The Straits Times"
+    },
+    {
+      "slug": "smh",
+      "nome": "The Sydney Morning Herald (SMH)"
+    },
+    {
+      "slug": "f24",
+      "nome": "France 24"
+    },
+    {
+      "slug": "aj",
+      "nome": "Al Jazeera"
+    },
+    {
+      "slug": "hindu",
+      "nome": "The Hindu"
+    },
+    {
+      "slug": "afn",
+      "nome": "Africanews"
+    },
+    {
+      "slug": "infobae",
+      "nome": "Infobae (América Latina)"
+    },
+    {
+      "slug": "cgtn",
+      "nome": "CGTN (China)"
+    }
+  ],
+  "fontes_brasil": [
+    {
+      "slug": "brasil",
+      "nome": "Brasil"
+    }
+  ],
+  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 11 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
+  "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
+  "uso_tokens": {
+    "total": 18128,
+    "editor": 6510,
+    "por_fonte": {
+      "new_york_times": 903,
+      "the_guardian": 781,
+      "rt": 868,
+      "st": 986,
+      "smh": 952,
+      "f24": 921,
+      "aj": 921,
+      "hindu": 1027,
+      "afn": 1049,
+      "infobae": 1038,
+      "cgtn": 876,
+      "brasil": 1296
+    }
+  }
+}
