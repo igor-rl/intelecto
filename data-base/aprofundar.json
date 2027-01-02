@@ -1,6 +1,6 @@
 {
   "edicao": "2027-01-02",
-  "gerado_em": "2027-01-02T09:25:19.623Z",
+  "gerado_em": "2027-01-02T13:25:16.883Z",
   "grupos": {
     "entender": [
       {
@@ -156,22 +156,22 @@
         "posicao": 6
       },
       {
-        "titulo": "O Assunto",
-        "link": "https://podcasts.apple.com/br/podcast/o-assunto/id1477406521?uo=2",
-        "fonte": "Apple Podcasts · Brasil",
-        "publicado_em": null,
-        "resumo": "G1 · Notícias",
-        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/1a/07/7b/1a077b7a-9897-08fd-0b34-ca126757736b/mza_659742744913709222.jpg/300x300bb.png",
-        "idioma": "pt",
-        "posicao": 7
-      },
-      {
         "titulo": "Modus Operandi",
         "link": "https://podcasts.apple.com/br/podcast/modus-operandi/id1492958937?uo=2",
         "fonte": "Apple Podcasts · Brasil",
         "publicado_em": null,
         "resumo": "Modus Operandi · Crimes verídicos",
         "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/d8/0c/06d80c01-9805-92be-3014-15110a5fa23f/mza_15419489522249389235.jpeg/300x300bb.png",
+        "idioma": "pt",
+        "posicao": 7
+      },
+      {
+        "titulo": "O Assunto",
+        "link": "https://podcasts.apple.com/br/podcast/o-assunto/id1477406521?uo=2",
+        "fonte": "Apple Podcasts · Brasil",
+        "publicado_em": null,
+        "resumo": "G1 · Notícias",
+        "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/1a/07/7b/1a077b7a-9897-08fd-0b34-ca126757736b/mza_659742744913709222.jpg/300x300bb.png",
         "idioma": "pt",
         "posicao": 8
       },
@@ -198,16 +198,43 @@
     ],
     "tecnologia": [
       {
-        "titulo": "Lua hoje: confira a fase da Lua deste sábado 2/01/2027",
-        "link": "https://olhardigital.com.br/2027/01/02/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-deste-sabado-2-01-2027/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2027-01-02T08:30:00.000Z",
-        "resumo": "Em qual fase a Lua está hoje, 2 de janeiro de 2027? Confira e veja o calendário completo do mês",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2022/07/fases-da-Lua-1024x186.png",
+        "titulo": "Fiz um app com IA. Como colocá-lo no ar?",
+        "link": "https://canaltech.com.br/apps/fiz-um-app-com-ia-como-coloca-lo-no-ar/",
+        "fonte": "Canaltech",
+        "publicado_em": "2027-01-02T11:00:00.000Z",
+        "resumo": "Fiz um app com IA. Como colocá-lo no ar? Ferramentas de intelig&ecirc;ncia artificial permitem criar um aplicativo do zero em poucos minutos e sem dom&iacute;nio de programa&ccedil;&atilde;o. Por&eacute;m, o…",
+        "imagem": "https://tl.ctcdn.com.br/bpFPJ9o-tny1CtQpYQCN7nqvdBs=/1200x675/smart/filters:format(webp):quality(85)/29d67f88-4bd8-4526-b750-346ceef72c67.png",
         "idioma": "pt"
       },
       {
-        "titulo": "A indústria de robótica da China busca seu ‘momento ChatGPT’ em 2027 à medida que os avanços em IA aceleram",
+        "titulo": "O sinal que intriga cientistas que caçam matéria escura",
+        "link": "https://olhardigital.com.br/2027/01/02/ciencia-e-espaco/o-sinal-que-intriga-cientistas-que-cacam-materia-escura/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2027-01-02T10:02:00.000Z",
+        "resumo": "Detector nos EUA registrou um evento difícil de explicar; pesquisadores dizem que ainda é cedo para falar em descoberta",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/10/Como-sabemos-que-a-matria-escura-existe-819x1024.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Internet lunar, Voyager 1 vive e drones “saltadores” na Lua; confira o resumo da semana!",
+        "link": "https://olhardigital.com.br/2027/01/02/ciencia-e-espaco/internet-lunar-voyager-1-vive-e-drones-saltadores-na-lua-confira-o-resumo-da-semana/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2027-01-02T09:00:00.000Z",
+        "resumo": "Também foram destaque em Ciência e Espaço: meteoro potente que cruzou o Brasil, calendário astronômico e mais!",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/Conexo-Lunar_-Redes-Entre-Terra-e-Lua-1024x577.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "Cientistas descobrem quando 60 mil manuscritos foram escondidos em caverna na China",
+        "link": "https://olhardigital.com.br/2027/01/02/ciencia-e-espaco/cientistas-descobrem-quando-60-mil-manuscritos-foram-escondidos-em-caverna-na-china/",
+        "fonte": "Olhar Digital",
+        "publicado_em": "2027-01-02T09:00:00.000Z",
+        "resumo": "Pesquisadores conseguiram determinar com maior precisão quando o esconderijo foi fechado",
+        "imagem": "https://olhardigital.com.br/wp-content/uploads/2027/01/manuscritos_china-747x1024.jpg",
+        "idioma": "pt"
+      },
+      {
+        "titulo": "A indústria de robótica da China busca seu ‘momento ChatGPT’ em 2027 à medida que avanços em IA aceleram",
         "link": "https://www.scmp.com/tech/tech-trends/article/3380030/chinas-robotics-industry-eyes-its-chatgpt-moment-2027-ai-breakthroughs-accelerate",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2027-01-02T06:00:16.000Z",
@@ -228,24 +255,6 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Anthropic admite que compartilhou dados de conversas e localização de usuários do Claude",
-        "link": "https://olhardigital.com.br/2027/01/01/seguranca/anthropic-admite-que-compartilhou-dados-de-conversas-e-localizacao-de-usuarios-do-claude/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2027-01-01T21:31:46.000Z",
-        "resumo": "Informações incluíam títulos de conversas, projetos e arquivos criados com o chatbot",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/anthropic-1-1024x680.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Alerta do ChatGPT sobre possível ameaça a mulher leva polícia a investigar homem em MT",
-        "link": "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/alerta-do-chatgpt-sobre-possivel-ameaca-a-mulher-leva-policia-a-investigar-homem-em-mt/",
-        "fonte": "Olhar Digital",
-        "publicado_em": "2027-01-01T21:14:01.000Z",
-        "resumo": "Empresa responsável pelo ChatGPT identificou mensagens potencialmente ameaçadoras escritas por um usuário e comunicou o caso às autoridades",
-        "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/openai-5-1024x683.jpg",
-        "idioma": "pt"
-      },
-      {
         "titulo": "O que o Muse pode fazer pelo WhatsApp?",
         "link": "https://canaltech.com.br/inteligencia-artificial/o-que-muse-pode-fazer-whatsapp/",
         "fonte": "Canaltech",
@@ -255,20 +264,11 @@
         "idioma": "pt"
       },
       {
-        "titulo": "Muse da Meta pode roubar seus dados? Veja como se proteger",
-        "link": "https://canaltech.com.br/apps/muse-da-meta-pode-roubar-seus-dados-como-se-proteger/",
-        "fonte": "Canaltech",
-        "publicado_em": "2027-01-01T11:00:00.000Z",
-        "resumo": "Muse da Meta pode roubar seus dados? Veja como se proteger O Muse, agente pessoal de intelig&ecirc;ncia artificial (IA) da Meta, pode acessar seus e-mails, consultar sua agenda de compromissos e at&eacute;…",
-        "imagem": "https://tl.ctcdn.com.br/i6PAJPZcDUKsm72BFmrC9QK8ah0=/1200x675/smart/filters:format(webp):quality(85)/cde1addc-2dfe-43f6-a779-e14630943d20.png",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "O aplicativo de estilo de vida Rednote da China faz um avanço silencioso em IA com modelos Dots",
+        "titulo": "O aplicativo de estilo de vida Rednote da China impulsiona discretamente a IA com modelos Dots",
         "link": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models",
         "fonte": "South China Morning Post · Tech",
         "publicado_em": "2027-01-01T08:00:10.000Z",
-        "resumo": "Rednote é mais conhecido como um aplicativo de estilo de vida chinês para itinerários de viagem, dicas de saúde e inspiração de compras. Mas no Hugging Face, seus modelos de IA de código aberto acumularam silenciosamente quase 11 milhões de downloads,…",
+        "resumo": "Rednote é mais conhecido como um aplicativo chinês de estilo de vida para itinerários de viagem, dicas de saúde e inspiração de compras. Mas no Hugging Face, seus modelos de IA de código aberto acumularam discretamente quase 11 milhões de downloads,…",
         "imagem": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/3d95624f-32e0-45ef-a3e7-efc04a9907a4_b998d4c2.jpg?itok=5JO-C6PA&v=1798709392",
         "idioma": "pt",
         "titulo_original": "China’s lifestyle app Rednote quietly makes AI push with Dots models",
@@ -314,6 +314,15 @@
     ],
     "ciencia": [
       {
+        "titulo": "Como funciona o repelente elétrico de tomada e qual é sua eficácia?",
+        "link": "https://super.abril.com.br/mundo-estranho/como-funciona-o-repelente-eletrico-de-tomada-e-qual-e-sua-eficacia/",
+        "fonte": "Superinteressante",
+        "publicado_em": "2027-01-02T11:00:38.000Z",
+        "resumo": "Entenda a ação do repelente elétrico contra o mosquito da dengue, como usar o aparelho com segurança e a verdade sobre os modelos ultrassônicos.",
+        "imagem": "https://super.abril.com.br/wp-content/uploads/2018/07/psd_repelente_mosquito_flat.jpg",
+        "idioma": "pt"
+      },
+      {
         "titulo": "Por que tantos nazistas fugiram para a América do Sul depois da 2ª Guerra?",
         "link": "https://super.abril.com.br/coluna/oraculo/por-que-tantos-nazistas-fugiram-para-a-america-do-sul-depois-da-2a-guerra/",
         "fonte": "Superinteressante",
@@ -329,15 +338,6 @@
         "publicado_em": "2027-01-02T09:00:48.000Z",
         "resumo": "A combinação de aparelho de teto, ligado na exaustão, e um dispositivo portátil na janela reduz o calor no ambiente.",
         "imagem": "https://super.abril.com.br/wp-content/uploads/2025/02/2602-calor-layout_site.jpg",
-        "idioma": "pt"
-      },
-      {
-        "titulo": "Qual é o primeiro lugar a comemorar o Ano-Novo?",
-        "link": "https://super.abril.com.br/mundo-estranho/qual-e-o-primeiro-lugar-a-comemorar-o-ano-novo/",
-        "fonte": "Superinteressante",
-        "publicado_em": "2026-12-31T17:00:38.000Z",
-        "resumo": "Adeus, ano velho...",
-        "imagem": "https://super.abril.com.br/wp-content/uploads/2020/12/d-1.jpg",
         "idioma": "pt"
       },
       {
@@ -511,7 +511,7 @@
         "link": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
         "fonte": "ScienceDaily",
         "publicado_em": "2027-01-01T12:53:41.000Z",
-        "resumo": "Cientistas identificaram dois tipos de células cerebrais com atividade gênica alterada em pessoas com depressão, revelando disrupções em sistemas que regulam humor, estresse e inflamação. A descoberta pode…",
+        "resumo": "Cientistas identificaram dois tipos de células cerebrais com atividade gênica alterada em pessoas com depressão, revelando interrupções em sistemas que regulam humor, estresse e inflamação. A descoberta pode…",
         "imagem": null,
         "idioma": "pt",
         "titulo_original": "For the first time, scientists pinpoint two types of brain cells linked to depression",
@@ -677,7 +677,7 @@
     "scmp_tech": 29,
     "canaltech": 6,
     "tecnoblog": 23,
-    "olhardigital": 8,
+    "olhardigital": 3,
     "agenciabrasil_cultura": 9,
     "traducao": "16/16"
   }
