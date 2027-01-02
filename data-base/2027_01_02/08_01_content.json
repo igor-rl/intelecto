@@ -1,0 +1,459 @@
+{
+  "nome": "Intelecto News",
+  "atualizado_em": "2027-01-02T08:01:00-03:00",
+  "edicao": "2027-01-02",
+  "itens_urgentes": {},
+  "capa": {
+    "categoria_nome": "Conflito no Oriente Médio",
+    "titulo": "Escalada de ataques entre EUA, Israel e Irã domina a agenda global",
+    "subtitulo": "Enquanto a imprensa ocidental enfatiza a resposta americana, veículos russos e chineses destacam a retórica de Trump e a pressão sobre o mercado de energia",
+    "resumo": "A principal pauta do dia gira em torno da intensificação dos confrontos entre Estados Unidos, Israel e Irã, com múltiplas manchetes relatando novos bombardeios, respostas de mísseis e advertências de retaliação. A imprensa ocidental – New York Times, The Guardian, The Straits Times e France 24 – apresenta os ataques como parte de uma campanha coordenada contra o Irã, ressaltando a participação israelense e a justificativa de segurança americana. Em contraste, a RT descreve a postura de Trump como “fúria épica” e acusa os EUA de reviver uma guerra comercial, enquanto o SCMP liga a escalada ao aumento dos preços do petróleo e à crítica chinesa às greves no Irã. O Moscow Times, embora focado em questões internas da Rússia, menciona a elevação de tarifas sobre produtos de países inimigos, sugerindo repercussões econômicas globais. Poucos veículos abordam o impacto direto nos civis, mas o Al Jazeera e a Hindu relatam interrupções de voos e danos colaterais em cidades iranianas. Entre os temas menos citados, destaca‑se o cessar‑fogo humanitário na República Democrática do Congo, mencionado apenas pelo Guardian e CGTN, e a crise humanitária no Sudão, presente apenas na Africanews. O panorama evidencia como diferentes blocos midiáticos enquadram o mesmo conflito: enquanto o Ocidente enfatiza a legitimidade da ação militar, a narrativa russa destaca a agressividade americana e a chinesa aponta para consequências econômicas. Essa pluralidade de olhares convida o leitor a comparar as versões e a perceber quais questões permanecem à margem da cobertura dominante.",
+    "fonte": "Intelecto News · Redação",
+    "publicado_em": "2027-01-02T08:01:00-03:00",
+    "link": null,
+    "imagem": null
+  },
+  "temas_principais": [
+    {
+      "tema": "Conflito Irã‑EUA‑Israel",
+      "descricao": "Novos ataques aéreos dos EUA e Israel contra alvos iranianos geram retaliações de mísseis e aumentam a tensão regional.",
+      "divergencia_de_enquadramento": "A imprensa ocidental (NYT, Guardian, France 24) descreve os ataques como respostas a ameaças iranianas e destaca a cooperação EUA‑Israel; a RT rotula a ação como “fúria épica” de Trump e acusa os EUA de agressão comercial; o SCMP enfatiza o impacto nos mercados de energia e critica a postura chinesa frente às greves no Irã; o Moscow Times não cobre diretamente o conflito, mas menciona sanções econômicas relacionadas a países considerados inimigos, sugerindo repercussões globais.",
+      "impacto": "Aumento dos preços do petróleo e elevação de tarifas sobre produtos de países inimigos são citados nas manchetes do SCMP e Moscow Times.",
+      "n_veiculos": 13,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae",
+        "cgtn"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "mt"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "new_york_times",
+          "nome": "The New York Times",
+          "manchetes": [
+            {
+              "titulo": "Irã dispara mísseis pelo Oriente Médio em retaliação a ataques EUA-Israel",
+              "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes"
+            },
+            {
+              "titulo": "Ataques israelenses matam 18 pessoas em Gaza",
+              "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
+            },
+            {
+              "titulo": "Ataques trazem guerra para a capital da Arábia Saudita, aumentando medo e determinação",
+              "link": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html"
+            },
+            {
+              "titulo": "Irã vai sediar encontros com potências regionais enquanto Trump pondera ataques",
+              "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html"
+            },
+            {
+              "titulo": "Para Eisenkot, guerra que não queria traz vantagens políticas",
+              "link": "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html"
+            }
+          ]
+        },
+        {
+          "slug": "the_guardian",
+          "nome": "The Guardian",
+          "manchetes": [
+            {
+              "titulo": "Ataques a Cuba e Irã demonstram perigos da presidência de Trump",
+              "link": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency"
+            },
+            {
+              "titulo": "Trump reage com raiva e fogo no Irã enquanto seu poder enfraquece em casa",
+              "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis"
+            }
+          ]
+        },
+        {
+          "slug": "rt",
+          "nome": "Russia Today",
+          "manchetes": [
+            {
+              "titulo": "Fúria épica dupla: Trump promete continuar bombardeando Irã",
+              "link": "https://rt-english.com/news/650940-trump-double-epic-fury/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+            }
+          ]
+        },
+        {
+          "slug": "scmp",
+          "nome": "South China Morning Post",
+          "manchetes": [
+            {
+              "titulo": "China critica novas greves no Irã enquanto analistas alertam para guerra perpétua",
+              "link": "https://www.scmp.com/news/china/diplomacy/article/3380117/why-fresh-us-israel-strikes-iran-risk-forever-war-under-unreined-trump"
+            },
+            {
+              "titulo": "Escalada de tensões: petróleo sobe, bitcoin cai após novos ataques dos EUA ao Irã",
+              "link": "https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran"
+            }
+          ]
+        },
+        {
+          "slug": "st",
+          "nome": "The Straits Times",
+          "manchetes": [
+            {
+              "titulo": "Bélgica expressa preocupação com hostilidades renovadas entre EUA, Israel e Irã, pede diplomacia",
+              "link": "https://www.straitstimes.com/world/europe/belgium-voices-concern-over-renewed-us-israel-iran-hostilities-urges-diplomacy"
+            },
+            {
+              "titulo": "Viagens aéreas interrompidas no Oriente Médio após hostilidades renovadas entre EUA e Irã",
+              "link": "https://www.straitstimes.com/world/middle-east/air-travel-disrupted-across-the-middle-east-after-renewed-us-iran-hostilities"
+            },
+            {
+              "titulo": "Chefes de inteligência dos EUA afirmam que Irã acelera desenvolvimento de armas químicas",
+              "link": "https://www.straitstimes.com/world/middle-east/us-intelligence-chiefs-say-iran-accelerating-chemical-weapons-development"
+            },
+            {
+              "titulo": "Irã defenderá-se contra ataques dos EUA com força total, diz ministro das Relações Exteriores",
+              "link": "https://www.straitstimes.com/world/iran-will-defend-itself-against-us-attacks-with-full-force-says-foreign-minister-araghchi"
+            }
+          ]
+        },
+        {
+          "slug": "smh",
+          "nome": "The Sydney Morning Herald (SMH)",
+          "manchetes": [
+            {
+              "titulo": "Ataques dos EUA a Irã: Trump ordena ataques a Teerã",
+              "link": "https://www.smh.com.au/world/middle-east/us-attacks-iran-live-updates-trump-orders-new-strikes-on-tehran-20270102-p61pie.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            },
+            {
+              "titulo": "Trump e Israel atacam Irã com bombas de 10 toneladas",
+              "link": "https://www.smh.com.au/world/middle-east/trump-targets-and-a-10-tonne-bomb-what-we-know-so-far-20270102-p61prk.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            },
+            {
+              "titulo": "EUA e Israel retomam ataques a Irã",
+              "link": "https://www.smh.com.au/world/us-and-israel-resume-strikes-on-iran-20270102-p61prx.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            },
+            {
+              "titulo": "EUA e Israel visam líderes iranianos em novo ataque",
+              "link": "https://www.smh.com.au/world/middle-east/explosions-reported-in-iran-20270102-p61ppy.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+            }
+          ]
+        },
+        {
+          "slug": "dw",
+          "nome": "Deutsche Welle",
+          "manchetes": [
+            {
+              "titulo": "EUA e Israel lançam novas ofensivas contra Irã enquanto Teerã retalia",
+              "link": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran-as-tehran-retaliates/live-80333504?maca=en-rss-en-all-1573-xml-mrss"
+            }
+          ]
+        },
+        {
+          "slug": "f24",
+          "nome": "France 24",
+          "manchetes": [
+            {
+              "titulo": "Israel e Estados Unidos lançam ataques conjuntos contra o Irã",
+              "link": "https://www.france24.com/en/israel-and-the-united-states-launched-joint-strikes-against-iran"
+            },
+            {
+              "titulo": "Guerra no Oriente Médio reaviva com ataques dos EUA e Israel, retaliação do Irã",
+              "link": "https://www.france24.com/en/middle-east-war-reignites-with-major-us-israeli-strikes-iran-retaliation"
+            },
+            {
+              "titulo": "Guerra no Irã reavivada com novos ataques dos EUA e Israel",
+              "link": "https://www.france24.com/en/iran-war-reignited-with-new-strikes-from-us-and-israel"
+            },
+            {
+              "titulo": "EUA e Israel lançam ataques contra o Irã, Teerã responde com mísseis",
+              "link": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles"
+            }
+          ]
+        },
+        {
+          "slug": "aj",
+          "nome": "Al Jazeera",
+          "manchetes": [
+            {
+              "titulo": "Nova onda de ataques EUA-Iran interrompe viagens aéreas no Oriente Médio",
+              "link": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss"
+            },
+            {
+              "titulo": "EUA e Israel retomam ataques a Irã: o que acontece a seguir?",
+              "link": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss"
+            },
+            {
+              "titulo": "Irã promete resposta militar após ataques EUA-Israel a oficiais-chave",
+              "link": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss"
+            },
+            {
+              "titulo": "Ataques EUA-Israel atingem cidades do Irã, vítimas aumentam",
+              "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "slug": "hindu",
+          "nome": "The Hindu",
+          "manchetes": [
+            {
+              "titulo": "Ataques dos EUA a Irã interrompem voos, Air India alerta sobre atrasos e cancelamentos",
+              "link": "https://www.thehindubusinessline.com/economy/logistics/us-strikes-on-iran-disrupts-flights-air-india-warns-of-delays-and-cancellations/article71882567.ece"
+            }
+          ]
+        },
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "EUA e Israel lançam novos ataques conjuntos contra Irã",
+              "link": "http://www.africanews.com/2027/01/02/the-us-and-israel-launch-new-joint-strikes-against-iran-on-saturday/"
+            }
+          ]
+        },
+        {
+          "slug": "infobae",
+          "nome": "Infobae (América Latina)",
+          "manchetes": [
+            {
+              "titulo": "Guerra no Oriente Médio em tempo real",
+              "link": "https://www.infobae.com/america/mundo/2027/01/02/en-vivo-estados-unidos-e-israel-lanzaron-una-ofensiva-aerea-masiva-contra-iran/"
+            },
+            {
+              "titulo": "EUA e Israel abatem líderes do regime iraniano",
+              "link": "https://www.infobae.com/america/mundo/2027/01/02/estados-unidos-e-israel-abatieron-a-dos-destacados-dirigentes-del-regimen-irani/"
+            },
+            {
+              "titulo": "Irã ameaça atacar navios petrolíferos no Golfo Pérsico",
+              "link": "https://www.infobae.com/america/mundo/2027/01/01/estados-unidos-e-israel-lanzaron-nuevos-ataques-contra-iran/"
+            },
+            {
+              "titulo": "Canceler iraniano promete retaliação total contra ataques dos EUA e Israel",
+              "link": "https://www.infobae.com/america/mundo/2027/01/02/el-canciller-del-regimen-irani-aseguro-que-teheran-respondera-con-todas-sus-fuerzas-a-los-ataques-de-eeuu-e-israel/"
+            }
+          ]
+        },
+        {
+          "slug": "cgtn",
+          "nome": "CGTN (China)",
+          "manchetes": [
+            {
+              "titulo": "Operação contra o Irã pode se prolongar, diz Eisenkot",
+              "link": "https://news.cgtn.com/news/2027-01-02/news-1TmSwnHcFxK/p.html"
+            },
+            {
+              "titulo": "Trump anuncia novas ofensivas militares contra o Irã",
+              "link": "https://news.cgtn.com/news/2027-01-02/Trump-announces-new-US-military-strikes-against-Iran-1TmPtpSOsCI/p.html"
+            }
+          ]
+        }
+      ],
+      "atencao": [
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Irã",
+          "artigo_original": "Iran",
+          "data": "2027-01-01",
+          "visualizacoes_dia": 8707,
+          "media_dias_anteriores": 5907,
+          "variacao_pct": 47,
+          "link": "https://pt.wikipedia.org/wiki/Ir%C3%A3"
+        },
+        {
+          "fonte": "Wikipédia",
+          "artigo": "Relações entre Estados Unidos e Israel",
+          "artigo_original": "Israel–United States relations",
+          "data": "2027-01-01",
+          "visualizacoes_dia": 171,
+          "media_dias_anteriores": 182,
+          "variacao_pct": -6,
+          "link": "https://pt.wikipedia.org/wiki/Rela%C3%A7%C3%B5es_entre_Estados_Unidos_e_Israel"
+        }
+      ]
+    }
+  ],
+  "temas_subcobertos": [
+    {
+      "tema": "Cessar‑fogo na DR Congo",
+      "por_que_importa": "O acordo humanitário de um mês pode aliviar o sofrimento civil no leste da República Democrática do Congo, mas recebe pouca atenção nos veículos ocidentais.",
+      "n_veiculos": 2,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "the_guardian",
+        "cgtn"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "afn",
+        "infobae"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "the_guardian",
+          "nome": "The Guardian",
+          "manchetes": [
+            {
+              "titulo": "DR Congo aceita cessar-fogo humanitário de um mês com grupos rebeldes",
+              "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+            }
+          ]
+        },
+        {
+          "slug": "cgtn",
+          "nome": "CGTN (China)",
+          "manchetes": [
+            {
+              "titulo": "Governo do DR Congo e rebeldes FRN concordam com pausa humanitária de um mês",
+              "link": "https://newsaf.cgtn.com/news/2027-01-01/DR-Congo-government-FRN-rebels-agree-to-month-long-humanitarian-pause-1TlG45f72KY/p.html"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    },
+    {
+      "tema": "Crise no Sudão",
+      "por_que_importa": "Os bombardeios na fronteira sudanesa geram deslocamento massivo de civis, porém são mencionados apenas por Africanews, indicando baixa prioridade na cobertura internacional.",
+      "n_veiculos": 1,
+      "n_analisados": 14,
+      "fontes_que_cobriram": [
+        "afn"
+      ],
+      "sem_manchete_sobre_o_tema": [
+        "new_york_times",
+        "the_guardian",
+        "rt",
+        "scmp",
+        "st",
+        "mt",
+        "smh",
+        "dw",
+        "f24",
+        "aj",
+        "hindu",
+        "infobae",
+        "cgtn"
+      ],
+      "manchetes_por_veiculo": [
+        {
+          "slug": "afn",
+          "nome": "Africanews",
+          "manchetes": [
+            {
+              "titulo": "Ethiopianos fogem de cidade fronteiriça após bombardeios na guerra do Sudão",
+              "link": "http://www.africanews.com/2027/01/01/ethiopians-flee-border-town-after-deadly-bombardments-amid-sudan-conflict/"
+            }
+          ]
+        }
+      ],
+      "atencao": []
+    }
+  ],
+  "fontes": [
+    {
+      "slug": "new_york_times",
+      "nome": "The New York Times"
+    },
+    {
+      "slug": "the_guardian",
+      "nome": "The Guardian"
+    },
+    {
+      "slug": "rt",
+      "nome": "Russia Today"
+    },
+    {
+      "slug": "scmp",
+      "nome": "South China Morning Post"
+    },
+    {
+      "slug": "st",
+      "nome": "The Straits Times"
+    },
+    {
+      "slug": "mt",
+      "nome": "The Moscow Times"
+    },
+    {
+      "slug": "smh",
+      "nome": "The Sydney Morning Herald (SMH)"
+    },
+    {
+      "slug": "dw",
+      "nome": "Deutsche Welle"
+    },
+    {
+      "slug": "f24",
+      "nome": "France 24"
+    },
+    {
+      "slug": "aj",
+      "nome": "Al Jazeera"
+    },
+    {
+      "slug": "hindu",
+      "nome": "The Hindu"
+    },
+    {
+      "slug": "afn",
+      "nome": "Africanews"
+    },
+    {
+      "slug": "infobae",
+      "nome": "Infobae (América Latina)"
+    },
+    {
+      "slug": "cgtn",
+      "nome": "CGTN (China)"
+    }
+  ],
+  "fontes_brasil": [
+    {
+      "slug": "brasil",
+      "nome": "Brasil"
+    }
+  ],
+  "cobertura_metodo": "Contagem feita pelo sistema sobre as 5 primeiras manchetes selecionadas de cada um dos 14 veículos de hoje; a IA apenas agrupa as manchetes por tema. Não aparecer aqui não significa que o veículo não tratou do assunto.",
+  "atencao_metodo": "Visualizações diárias na Wikipédia em inglês (leitura mundial) dos artigos indicados pela IA para cada tema, com o nome e o link da versão em português quando existe (dado público da Wikimedia); variação em relação à média dos dias anteriores. Sem dado, nada é exibido.",
+  "uso_tokens": {
+    "total": 21128,
+    "editor": 6687,
+    "por_fonte": {
+      "new_york_times": 935,
+      "the_guardian": 900,
+      "rt": 898,
+      "scmp": 1145,
+      "st": 856,
+      "mt": 994,
+      "smh": 934,
+      "dw": 800,
+      "f24": 981,
+      "aj": 912,
+      "hindu": 941,
+      "afn": 975,
+      "infobae": 1033,
+      "cgtn": 953,
+      "brasil": 1184
+    }
+  }
+}
